@@ -50,7 +50,7 @@ hash = "8b72cbb0464b7eb45ec70dc9c960fc0a65c5dffee418a0e09e59b2c2210654e0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "1929aaf3df7891fe38c1a58b313ff316dd93022cb6823d00b54a43c26d46a18f"
+hash = "605a22a01966784ef8a1cdef39c2dd8ccf6004a95f7785a5d4a0574aa6e459c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nuclearscience.snbt"
