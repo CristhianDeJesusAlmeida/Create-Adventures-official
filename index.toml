@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".claude/settings.json"
+hash = "19faac27959234364424cc9ef7795dbe359bcaba1a88f2b7dbf2ab86950ddddb"
+
+[[files]]
 file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 

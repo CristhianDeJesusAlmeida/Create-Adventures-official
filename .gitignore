@@ -14,3 +14,4 @@ kubejs/probe/**
 CLAUDE.local.md
 .claude/logs/
 .claude/cache/
+.claude/
