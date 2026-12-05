@@ -705,6 +705,11 @@ hash = "981fb9251bce1e694272d49e0fc0f6b4632bd7ddc2f9f5396b61a365f2ab73bd"
 metafile = true
 
 [[files]]
+file = "mods/e4mc.pw.toml"
+hash = "c64bffb51596c65dbea0a7f12a6bd55ea55ef015dcc27779a87f7092714fe9a9"
+metafile = true
+
+[[files]]
 file = "mods/electrodynamics.pw.toml"
 hash = "2453863dd789ca832b6c13cfb72d06a78acf90aafc72a76868054a76f5bcaca4"
 metafile = true
