@@ -1,0 +1,8 @@
+name = "originsumbrella-0.2.0+1.21.1"
+filename = "originsumbrella-0.2.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CristhianDeJesusAlmeida/guardar-jar/raw/refs/heads/main/originsumbrella-0.2.0+1.21.1.jar"
+hash-format = "sha256"
+hash = "39898d2fc118323e8d5eabcf41646734ffc1ce7245ecd1e032532b71cd73b4bc"

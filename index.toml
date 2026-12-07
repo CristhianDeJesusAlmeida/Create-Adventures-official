@@ -1175,6 +1175,11 @@ hash = "1681ebeefae8ae129d77571979ee0e004a291af051fb262835052571982a51c9"
 metafile = true
 
 [[files]]
+file = "mods/originsumbrella-0-2-0-1-21-1.pw.toml"
+hash = "14486939dc4a9e046a1198dc44792e699b0fc90f8bbb291fc44779520e6341ae"
+metafile = true
+
+[[files]]
 file = "mods/oritech-black-hole-dislocator.pw.toml"
 hash = "613fdcdbed5678b462ca60fcf8bbde3bbb9664a38780d37dbe9a268f37f37b7c"
 metafile = true
