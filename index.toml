@@ -580,6 +580,11 @@ hash = "5f76bdf0fe120e62cc3ae298e911727fa45c70dd191fd9c2b213029c7601576c"
 metafile = true
 
 [[files]]
+file = "mods/create-frogport-reworked.pw.toml"
+hash = "469da9fe2ba890f64b9e140c180958f8038ef2f170ac3c4ec883113c5167e642"
+metafile = true
+
+[[files]]
 file = "mods/create-jetpack.pw.toml"
 hash = "157b009cd9b2a7f55f2b7d0abdc2f9f7d49eade208a786c71cc6d2f8430bba4a"
 metafile = true
@@ -677,6 +682,11 @@ metafile = true
 [[files]]
 file = "mods/creator-sword.pw.toml"
 hash = "000a2c63c67ff8c3243636b218a7614138f08b27ad489e4b23832172942a3ee5"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "2484b38bf65c7eceef1902fa2a1c3de97333a18d220dab213390da887c4141ee"
 metafile = true
 
 [[files]]
@@ -1382,6 +1392,11 @@ metafile = true
 [[files]]
 file = "mods/storagedrawers.pw.toml"
 hash = "1d277d4c4d8f3abc49176d3b029584b70d92dcb9b89cf2cf6094e674fe9885c8"
+metafile = true
+
+[[files]]
+file = "mods/studious-keybinds.pw.toml"
+hash = "8756dbffb30cd0b46bd6dae57bb47566b2cf07a2ced90e5cdada4582db861ac5"
 metafile = true
 
 [[files]]
