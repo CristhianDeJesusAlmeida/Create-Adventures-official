@@ -65,6 +65,12 @@ const shapelessRecipes = [
             'create:water_wheel', 
             'ars_nouveau:starbuncle_shards'
         ]
+    },
+    {
+        output: 'create:rose_quartz',
+        input: [
+            'create:rose_quartz_block',
+        ]
     }
 ];
 
