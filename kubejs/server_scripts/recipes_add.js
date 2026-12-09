@@ -67,7 +67,7 @@ const shapelessRecipes = [
         ]
     },
     {
-        output: 'create:rose_quartz',
+        output: '9x create:rose_quartz',
         input: [
             'create:rose_quartz_block',
         ]
