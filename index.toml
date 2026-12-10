@@ -1495,6 +1495,16 @@ hash = "a7fc8c31dabaa7c69e27865c7302c3bf750a17fc627746a34c3a8d07a41fbbcd"
 metafile = true
 
 [[files]]
+file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
+hash = "92b873f62ee5f13702757ed97e5dffc563c927a61cfc1a35204724b21790727a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-storages.pw.toml"
+hash = "016d41a88d2043e425e397800b03999f6f5fd6cc9b8ae45bcb98492139198e95"
+metafile = true
+
+[[files]]
 file = "resourcepacks/enhanced-boss-bars.pw.toml"
 hash = "13f3872896bc7f72e1a05325658bc093161de52cbfc16580002b51a74262db24"
 metafile = true
