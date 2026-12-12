@@ -1250,6 +1250,11 @@ hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
 
 [[files]]
+file = "mods/owonetfix-1-0-0.pw.toml"
+hash = "7beef3727d2112ab94337aa2b15536f61aede6ac82c65e819f931b0620eff7d7"
+metafile = true
+
+[[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true

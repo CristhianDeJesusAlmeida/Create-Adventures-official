@@ -1,0 +1,8 @@
+name = "owonetfix-1.0.0"
+filename = "owonetfix-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CristhianDeJesusAlmeida/guardar-jar/raw/refs/heads/main/owonetfix-1.0.0.jar"
+hash-format = "sha256"
+hash = "acecbf9ad0ba2dad8f931a6cf9dd4cb7a538bd887e28df7a36056a1f3bb8c842"
