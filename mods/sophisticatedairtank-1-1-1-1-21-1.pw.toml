@@ -1,0 +1,8 @@
+name = "sophisticatedairtank-1.1.1-1.21.1"
+filename = "sophisticatedairtank-1.1.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CristhianDeJesusAlmeida/guardar-jar/raw/refs/heads/main/sophisticatedairtank-1.1.1-1.21.1.jar"
+hash-format = "sha256"
+hash = "ccc3a785d38252d1e8615259377519ba39c0f200af44ad3c8879ce0f768456d0"
