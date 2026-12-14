@@ -72,12 +72,12 @@ const shapelessRecipes = [
 const crushingAndMillingRecipes = [
     {
         output: [
-            'create:rose_quartz',
-            CreateItem.of('create:rose_quartz', 0.25)
+            CreateItem.of('create:rose_quartz', 0.35) // 35% de chance de 1 unidade
         ],
         input: 'create:rose_quartz_block'
     }
 ];
+
 
 // MAIN RECIPE EVENT
 ServerEvents.recipes(event => {
