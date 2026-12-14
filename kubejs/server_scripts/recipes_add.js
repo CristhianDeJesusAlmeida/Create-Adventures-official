@@ -65,12 +65,17 @@ const shapelessRecipes = [
             'create:water_wheel', 
             'ars_nouveau:starbuncle_shards'
         ]
-    },
+    }
+];
+
+// Array de Receitas de Trituração (Millstone + Crushing Wheels)
+const crushingAndMillingRecipes = [
     {
-        output: '9x create:rose_quartz',
-        input: [
-            'create:rose_quartz_block',
-        ]
+        output: [
+            'create:rose_quartz',
+            CreateItem.of('create:rose_quartz', 0.25)
+        ],
+        input: 'create:rose_quartz_block'
     }
 ];
 
@@ -85,6 +90,12 @@ ServerEvents.recipes(event => {
     // Registra todas as receitas sem forma
     shapelessRecipes.forEach(recipe => {
         event.shapeless(recipe.output, recipe.input);
+    });
+
+    // Registra as receitas no Moinho (Millstone) e nas Rodas de Trituração (Crushing)
+    crushingAndMillingRecipes.forEach(recipe => {
+        event.recipes.create.crushing(recipe.output, recipe.input);
+        event.recipes.create.milling(recipe.output, recipe.input);
     });
 
 });
