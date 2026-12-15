@@ -78,6 +78,15 @@ const crushingAndMillingRecipes = [
     }
 ];
 
+const crushingOnlyRecipes = [
+    {
+        output: [
+            CreateItem.of('mekanism:nugget_osmium', 0.10)
+        ],
+        input: 'minecraft:cobbled_deepslate'
+    }
+];
+
 
 // MAIN RECIPE EVENT
 ServerEvents.recipes(event => {
