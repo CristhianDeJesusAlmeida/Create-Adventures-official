@@ -12,6 +12,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Quests do jogo base ampliadas: O Começo (+14), O Nether (+8) e O Fim (+5), e a Introdução ganhou desempenho/shaders e um aviso de capítulos em construção.
 - Quests: ordem conferida pelas receitas em AE2, Create, Immersive Engineering, Mekanism, Nuclear Science, Oritech, Ars Nouveau e Iron's Spells; 381 quests de Mekanism, Powah e Immersive Engineering ganharam descrição.
 - Capítulos novos de quests (ainda sem teste no jogo): Create Crafts & Additions, Create: Extras, Armas (Simply Swords e Weapons of Miracles), Supplementaries, AppFlux e Aventura (Cataclysm, Alex's Mobs e Mowzie's).
+- Mais capítulos de quests (sem teste no jogo): Create Ore Excavation, Ars Nouveau: Addons (Additions, Elemancy, Energistique e Ocultas) e Epic Fight e Cavaleiros (Epic Fight e Epic Knights).
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Smooth Loading Screen.
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
 - Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.

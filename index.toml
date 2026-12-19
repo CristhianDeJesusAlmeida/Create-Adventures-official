@@ -46,7 +46,7 @@ hash = "25ab17948e3eb99e35a69415e2180b627d637fe9013b86f454098443d7018a8a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_addons.snbt"
-hash = "3e1fb634f9c5482ce01f777df663d3abfae9073b5929454269f3f45328b80426"
+hash = "51d4ec7b7901ce9a0def001ff38f12e47123136d739247b705960b2fad7484b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
@@ -91,6 +91,10 @@ hash = "0eaf5b4c4ba67630ab2cb6e183cd12f19817809f76544f0a3cdc6086a9c96b98"
 [[files]]
 file = "config/ftbquests/quests/chapters/electrodynamics.snbt"
 hash = "96adcfed1d95a50166f1c6a02b9abdebf1351d65f5d2eaabaf00d0132206bb69"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/epic_fight.snbt"
+hash = "a03a2c59f4b345581811a9007ac0cfdc7c17e717b0da4a5b41514d5432dd4f04"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"

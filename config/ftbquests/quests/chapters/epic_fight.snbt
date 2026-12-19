@@ -1,0 +1,2060 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "epic_fight"
+	title: "Epic Fight e Cavaleiros"
+	group: "0000000000000002"
+	icon: {
+		id: "epicfight:uchigatana"
+	}
+	id: "1000000000007500"
+	images: [ ]
+	order_index: 25
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Luva de Combate"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:glove"
+			}
+			id: "20000000750001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000075100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 1.1d
+			description: [
+				"Luva que muda o jeito de lutar: soca e golpeia com as mãos."
+			]
+			tasks: [
+				{
+					id: "3000000075000000"
+					item: {
+						count: 1
+						id: "epicfight:glove"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bokken"
+			dependencies: [
+				"20000000750001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:bokken"
+			}
+			id: "20000000750002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Espada de treino de madeira."
+			]
+			tasks: [
+				{
+					id: "3000000075000001"
+					item: {
+						count: 1
+						id: "epicfight:bokken"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Uchigatana"
+			dependencies: [
+				"20000000750002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:uchigatana"
+			}
+			id: "20000000750003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 1.1d
+			description: [
+				"Espada japonesa lendária, que dá combos rápidos."
+			]
+			tasks: [
+				{
+					id: "3000000075000002"
+					item: {
+						count: 1
+						id: "epicfight:uchigatana"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro de Habilidades"
+			dependencies: [
+				"20000000750001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:skillbook"
+			}
+			id: "20000000750004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000075100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100007"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Ensina uma habilidade nova de combate. Abra o painel de habilidades para usar."
+			]
+			tasks: [
+				{
+					id: "3000000075000003"
+					item: {
+						count: 1
+						id: "epicfight:skillbook"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tachi de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:iron_tachi"
+			}
+			id: "20000000750005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 0.0d
+			description: [
+				"Espada japonesa longa e curva, rápida e precisa."
+			]
+			tasks: [
+				{
+					id: "3000000075000004"
+					item: {
+						count: 1
+						id: "epicfight:iron_tachi"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tachi de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000750005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:diamond_tachi"
+			}
+			id: "20000000750006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 0.0d
+			description: [
+				"Espada japonesa longa e curva, rápida e precisa."
+			]
+			tasks: [
+				{
+					id: "3000000075000005"
+					item: {
+						count: 1
+						id: "epicfight:diamond_tachi"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tachi de Netherita"
+			dependencies: [
+				"20000000750006"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:netherite_tachi"
+			}
+			id: "20000000750007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 0.0d
+			description: [
+				"Espada japonesa longa e curva, rápida e precisa."
+			]
+			tasks: [
+				{
+					id: "3000000075000006"
+					item: {
+						count: 1
+						id: "epicfight:netherite_tachi"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:iron_longsword"
+			}
+			id: "20000000750008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 7.1d
+			description: [
+				"Espada longa de duas mãos, com golpes amplos."
+			]
+			tasks: [
+				{
+					id: "3000000075000007"
+					item: {
+						count: 1
+						id: "epicfight:iron_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000750008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:diamond_longsword"
+			}
+			id: "20000000750009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 7.1d
+			description: [
+				"Espada longa de duas mãos, com golpes amplos."
+			]
+			tasks: [
+				{
+					id: "3000000075000008"
+					item: {
+						count: 1
+						id: "epicfight:diamond_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa de Netherita"
+			dependencies: [
+				"20000000750009"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:netherite_longsword"
+			}
+			id: "20000000750010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 7.1d
+			description: [
+				"Espada longa de duas mãos, com golpes amplos."
+			]
+			tasks: [
+				{
+					id: "3000000075000009"
+					item: {
+						count: 1
+						id: "epicfight:netherite_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lança de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:iron_spear"
+			}
+			id: "20000000750011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 7.1d
+			description: [
+				"Lança que acerta de longe e perfura."
+			]
+			tasks: [
+				{
+					id: "3000000075000010"
+					item: {
+						count: 1
+						id: "epicfight:iron_spear"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lança de Diamante"
+			dependencies: [
+				"20000000750011"
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:diamond_spear"
+			}
+			id: "20000000750012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 7.1d
+			description: [
+				"Lança que acerta de longe e perfura."
+			]
+			tasks: [
+				{
+					id: "3000000075000011"
+					item: {
+						count: 1
+						id: "epicfight:diamond_spear"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lança de Netherita"
+			dependencies: [
+				"20000000750012"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:netherite_spear"
+			}
+			id: "20000000750013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 7.1d
+			description: [
+				"Lança que acerta de longe e perfura."
+			]
+			tasks: [
+				{
+					id: "3000000075000012"
+					item: {
+						count: 1
+						id: "epicfight:netherite_spear"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Montante de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:iron_greatsword"
+			}
+			id: "20000000750014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 11.9d
+			description: [
+				"Espada enorme: devagar, mas muito forte."
+			]
+			tasks: [
+				{
+					id: "3000000075000013"
+					item: {
+						count: 1
+						id: "epicfight:iron_greatsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Montante de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000750014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:diamond_greatsword"
+			}
+			id: "20000000750015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 11.9d
+			description: [
+				"Espada enorme: devagar, mas muito forte."
+			]
+			tasks: [
+				{
+					id: "3000000075000014"
+					item: {
+						count: 1
+						id: "epicfight:diamond_greatsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Montante de Netherita"
+			dependencies: [
+				"20000000750015"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:netherite_greatsword"
+			}
+			id: "20000000750016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 11.9d
+			description: [
+				"Espada enorme: devagar, mas muito forte."
+			]
+			tasks: [
+				{
+					id: "3000000075000015"
+					item: {
+						count: 1
+						id: "epicfight:netherite_greatsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Adaga de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:iron_dagger"
+			}
+			id: "20000000750017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 11.9d
+			description: [
+				"Arma curta e rápida, boa para combos."
+			]
+			tasks: [
+				{
+					id: "3000000075000016"
+					item: {
+						count: 1
+						id: "epicfight:iron_dagger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Adaga de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000750017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:diamond_dagger"
+			}
+			id: "20000000750018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 11.9d
+			description: [
+				"Arma curta e rápida, boa para combos."
+			]
+			tasks: [
+				{
+					id: "3000000075000017"
+					item: {
+						count: 1
+						id: "epicfight:diamond_dagger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Adaga de Netherita"
+			dependencies: [
+				"20000000750018"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "epicfight:netherite_dagger"
+			}
+			id: "20000000750019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 11.9d
+			description: [
+				"Arma curta e rápida, boa para combos."
+			]
+			tasks: [
+				{
+					id: "3000000075000018"
+					item: {
+						count: 1
+						id: "epicfight:netherite_dagger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tira de Couro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:leather_strip"
+			}
+			id: "20000000750020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000075100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100039"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 16.7d
+			description: [
+				"Material básico para cabos. Duas peças de couro viram seis tiras."
+			]
+			tasks: [
+				{
+					id: "3000000075000019"
+					item: {
+						count: 1
+						id: "magistuarmory:leather_strip"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cabo"
+			dependencies: [
+				"20000000750020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:hilt"
+			}
+			id: "20000000750021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 16.7d
+			description: [
+				"Cabo de armas medievais, feito de graveto e tira de couro."
+			]
+			tasks: [
+				{
+					id: "3000000075000020"
+					item: {
+						count: 1
+						id: "magistuarmory:hilt"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Haste"
+			dependencies: [
+				"20000000750021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:pole"
+			}
+			id: "20000000750022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 17.8d
+			description: [
+				"Haste longa para lanças e alabardas."
+			]
+			tasks: [
+				{
+					id: "3000000075000021"
+					item: {
+						count: 1
+						id: "magistuarmory:pole"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Aço"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:steel_ingot"
+			}
+			id: "20000000750023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 19.0d
+			description: [
+				"Obtida fundindo barras de ferro em um alto-forno."
+			]
+			tasks: [
+				{
+					id: "3000000075000022"
+					item: {
+						count: 1
+						id: "magistuarmory:steel_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa Pequena de Aço"
+			dependencies: [
+				"20000000750023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:small_steel_plate"
+			}
+			id: "20000000750024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 19.0d
+			description: [
+				"Placa pequena feita de pepitas de aço."
+			]
+			tasks: [
+				{
+					id: "3000000075000023"
+					item: {
+						count: 1
+						id: "magistuarmory:small_steel_plate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Curta de Ferro"
+			dependencies: [
+				"20000000750021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:iron_shortsword"
+			}
+			id: "20000000750025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000075100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100049"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 9.8d
+			y: 17.8d
+			description: [
+				"Espada medieval curta. Base para as espadas maiores."
+			]
+			tasks: [
+				{
+					id: "3000000075000024"
+					item: {
+						count: 1
+						id: "magistuarmory:iron_shortsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Claymore de Ferro"
+			dependencies: [
+				"20000000750025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:iron_claymore"
+			}
+			id: "20000000750026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 16.7d
+			description: [
+				"Espada grande de duas mãos."
+			]
+			tasks: [
+				{
+					id: "3000000075000025"
+					item: {
+						count: 1
+						id: "magistuarmory:iron_claymore"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Bastarda de Ferro"
+			dependencies: [
+				"20000000750025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:iron_bastardsword"
+			}
+			id: "20000000750027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 19.0d
+			description: [
+				"Espada usada com uma ou duas mãos."
+			]
+			tasks: [
+				{
+					id: "3000000075000026"
+					item: {
+						count: 1
+						id: "magistuarmory:iron_bastardsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Zweihander de Aço"
+			dependencies: [
+				"20000000750023"
+				"20000000750025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:steel_zweihander"
+			}
+			id: "20000000750028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 21.3d
+			description: [
+				"Espadão de aço, enorme e pesado."
+			]
+			tasks: [
+				{
+					id: "3000000075000027"
+					item: {
+						count: 1
+						id: "magistuarmory:steel_zweihander"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pique de Ferro"
+			dependencies: [
+				"20000000750022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:iron_pike"
+			}
+			id: "20000000750029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 23.6d
+			description: [
+				"Lança longa, para manter inimigos à distância."
+			]
+			tasks: [
+				{
+					id: "3000000075000028"
+					item: {
+						count: 1
+						id: "magistuarmory:iron_pike"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Maça Pesada de Ferro"
+			dependencies: [
+				"20000000750021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:iron_heavymace"
+			}
+			id: "20000000750030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 20.1d
+			description: [
+				"Maça que quebra armaduras."
+			]
+			tasks: [
+				{
+					id: "3000000075000029"
+					item: {
+						count: 1
+						id: "magistuarmory:iron_heavymace"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Martelo de Ferreiro"
+			dependencies: [
+				"20000000750023"
+				"20000000750021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:blacksmith_hammer"
+			}
+			id: "20000000750031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 22.4d
+			description: [
+				"Martelo de aço, usado também como arma."
+			]
+			tasks: [
+				{
+					id: "3000000075000030"
+					item: {
+						count: 1
+						id: "magistuarmory:blacksmith_hammer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arco Longo"
+			dependencies: [
+				"20000000750021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:longbow"
+			}
+			id: "20000000750032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 24.8d
+			description: [
+				"Arco maior, com mais alcance."
+			]
+			tasks: [
+				{
+					id: "3000000075000031"
+					item: {
+						count: 1
+						id: "magistuarmory:longbow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Besta Pesada"
+			dependencies: [
+				"20000000750023"
+				"20000000750022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:heavy_crossbow"
+			}
+			id: "20000000750033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 25.9d
+			description: [
+				"Besta de aço, forte e lenta."
+			]
+			tasks: [
+				{
+					id: "3000000075000032"
+					item: {
+						count: 1
+						id: "magistuarmory:heavy_crossbow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escudo Heater de Madeira"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:wood_heatershield"
+			}
+			id: "20000000750034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000075100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100067"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 31.8d
+			description: [
+				"Escudo medieval de madeira. Base para os escudos de metal."
+			]
+			tasks: [
+				{
+					id: "3000000075000033"
+					item: {
+						count: 1
+						id: "magistuarmory:wood_heatershield"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escudo Heater de Ferro"
+			dependencies: [
+				"20000000750034"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:iron_heatershield"
+			}
+			id: "20000000750035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 30.7d
+			description: [
+				"Escudo reforçado com ferro."
+			]
+			tasks: [
+				{
+					id: "3000000075000034"
+					item: {
+						count: 1
+						id: "magistuarmory:iron_heatershield"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escudo Heater de Diamante"
+			dependencies: [
+				"20000000750034"
+				"20000000750035"
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:diamond_heatershield"
+			}
+			id: "20000000750036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 31.8d
+			description: [
+				"Escudo reforçado com diamante."
+			]
+			tasks: [
+				{
+					id: "3000000075000035"
+					item: {
+						count: 1
+						id: "magistuarmory:diamond_heatershield"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escudo Heater de Netherita"
+			dependencies: [
+				"20000000750036"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:netherite_heatershield"
+			}
+			id: "20000000750037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 31.8d
+			description: [
+				"O escudo mais forte do mod."
+			]
+			tasks: [
+				{
+					id: "3000000075000036"
+					item: {
+						count: 1
+						id: "magistuarmory:netherite_heatershield"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Broquel de Aço"
+			dependencies: [
+				"20000000750023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:steel_buckler"
+			}
+			id: "20000000750038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 33.0d
+			description: [
+				"Escudo pequeno e leve, de aço."
+			]
+			tasks: [
+				{
+					id: "3000000075000037"
+					item: {
+						count: 1
+						id: "magistuarmory:steel_buckler"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gambeson"
+			dependencies: [
+				"20000000750020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:gambeson_chestplate"
+			}
+			id: "20000000750039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000075100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100077"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 12.4d
+			y: 34.1d
+			description: [
+				"Armadura acolchoada, a primeira peça de proteção medieval."
+			]
+			tasks: [
+				{
+					id: "3000000075000038"
+					item: {
+						count: 1
+						id: "magistuarmory:gambeson_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cota de Malha"
+			dependencies: [
+				"20000000750039"
+				"20000000750023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:chainmail_chestplate"
+			}
+			id: "20000000750040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 31.8d
+			description: [
+				"Armadura de malha de aço."
+			]
+			tasks: [
+				{
+					id: "3000000075000039"
+					item: {
+						count: 1
+						id: "magistuarmory:chainmail_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Meia-Armadura"
+			dependencies: [
+				"20000000750023"
+				"20000000750024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:halfarmor_chestplate"
+			}
+			id: "20000000750041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 34.1d
+			description: [
+				"Peitoral de aço com placas."
+			]
+			tasks: [
+				{
+					id: "3000000075000040"
+					item: {
+						count: 1
+						id: "magistuarmory:halfarmor_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Armadura de Cavaleiro"
+			dependencies: [
+				"20000000750041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:knight_chestplate"
+			}
+			id: "20000000750042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 35.3d
+			description: [
+				"Armadura completa de placas de aço. Evolui da meia-armadura."
+			]
+			tasks: [
+				{
+					id: "3000000075000041"
+					item: {
+						count: 1
+						id: "magistuarmory:knight_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Armadura de Cruzado"
+			dependencies: [
+				"20000000750040"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:crusader_chestplate"
+			}
+			id: "20000000750043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 30.7d
+			description: [
+				"Armadura de cruzado, com tecido por cima da malha reforçada."
+			]
+			tasks: [
+				{
+					id: "3000000075000042"
+					item: {
+						count: 1
+						id: "magistuarmory:crusader_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barbuta"
+			dependencies: [
+				"20000000750023"
+				"20000000750024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:barbute"
+			}
+			id: "20000000750044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 36.5d
+			description: [
+				"Elmo medieval de aço."
+			]
+			tasks: [
+				{
+					id: "3000000075000043"
+					item: {
+						count: 1
+						id: "magistuarmory:barbute"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Elmo Armet"
+			dependencies: [
+				"20000000750044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:armet"
+			}
+			id: "20000000750045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 37.6d
+			description: [
+				"Elmo fechado de cavaleiro, evolução da barbuta."
+			]
+			tasks: [
+				{
+					id: "3000000075000044"
+					item: {
+						count: 1
+						id: "magistuarmory:armet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Grande Elmo"
+			dependencies: [
+				"20000000750040"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "magistuarmory:greathelm"
+			}
+			id: "20000000750046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000075100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000075100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 33.0d
+			description: [
+				"Elmo grande e fechado, com malha por baixo."
+			]
+			tasks: [
+				{
+					id: "3000000075000045"
+					item: {
+						count: 1
+						id: "magistuarmory:greathelm"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
