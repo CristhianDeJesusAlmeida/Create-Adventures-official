@@ -9,6 +9,12 @@ LICENSE
 .gitignore
 .gitattributes
 .packwizignore
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/logs/
+.claude/cache/
+.claude/
+graphify-out/
 
 # Exportações e ferramentas
 *.mrpack
@@ -21,3 +27,5 @@ crash-reports/
 screenshots/
 kubejs/exported/
 kubejs/probe/
+
+graphify-out/
