@@ -1,0 +1,2222 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "supplementaries"
+	title: "Supplementaries"
+	group: "0000000000000002"
+	icon: {
+		id: "supplementaries:rope"
+	}
+	id: "1000000000009300"
+	images: [ ]
+	order_index: 20
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Corda"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:rope"
+			}
+			id: "20000000930001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000093100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"A corda é a base de várias engenhocas. Pode ser pendurada para subir e descer."
+			]
+			tasks: [
+				{
+					id: "3000000093000000"
+					item: {
+						count: 1
+						id: "supplementaries:rope"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Flecha de Corda"
+			dependencies: [
+				"20000000930001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:rope_arrow"
+			}
+			id: "20000000930002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Flecha que solta uma corda onde acerta."
+			]
+			tasks: [
+				{
+					id: "3000000093000001"
+					item: {
+						count: 1
+						id: "supplementaries:rope_arrow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Polia"
+			dependencies: [
+				"20000000930001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:pulley_block"
+			}
+			id: "20000000930003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Sobe e desce blocos presos a uma corda."
+			]
+			tasks: [
+				{
+					id: "3000000093000002"
+					item: {
+						count: 1
+						id: "supplementaries:pulley_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Saco"
+			dependencies: [
+				"20000000930001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:sack"
+			}
+			id: "20000000930004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 4.6d
+			description: [
+				"Saco que guarda itens e fica na mão."
+			]
+			tasks: [
+				{
+					id: "3000000093000003"
+					item: {
+						count: 1
+						id: "supplementaries:sack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cesta de Lanche"
+			dependencies: [
+				"20000000930004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:lunch_basket"
+			}
+			id: "20000000930005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 2.3d
+			description: [
+				"Cesta que guarda comida."
+			]
+			tasks: [
+				{
+					id: "3000000093000004"
+					item: {
+						count: 1
+						id: "supplementaries:lunch_basket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pote"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:jar"
+			}
+			id: "20000000930006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 2.3d
+			description: [
+				"Pote de vidro que guarda líquidos, criaturas pequenas e itens."
+			]
+			tasks: [
+				{
+					id: "3000000093000005"
+					item: {
+						count: 1
+						id: "supplementaries:jar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaiola"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:cage"
+			}
+			id: "20000000930007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 4.6d
+			description: [
+				"Captura criaturas e as carrega."
+			]
+			tasks: [
+				{
+					id: "3000000093000006"
+					item: {
+						count: 1
+						id: "supplementaries:cage"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chave"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:key"
+			}
+			id: "20000000930008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 0.0d
+			description: [
+				"Chave para abrir portas e baús trancados."
+			]
+			tasks: [
+				{
+					id: "3000000093000007"
+					item: {
+						count: 1
+						id: "supplementaries:key"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Trava"
+			dependencies: [
+				"1000000000940003"
+				"20000000930008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:lock_block"
+			}
+			id: "20000000930009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 2.3d
+			description: [
+				"Trava portas e baús para quem não tem a chave."
+			]
+			tasks: [
+				{
+					id: "3000000093000008"
+					item: {
+						count: 1
+						id: "supplementaries:lock_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chave Inglesa"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:wrench"
+			}
+			id: "20000000930010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 2.3d
+			description: [
+				"Gira blocos e configura peças."
+			]
+			tasks: [
+				{
+					id: "3000000093000009"
+					item: {
+						count: 1
+						id: "supplementaries:wrench"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Engrenagem"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:cog_block"
+			}
+			id: "20000000930011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 4.6d
+			description: [
+				"Engrenagem decorativa de metal."
+			]
+			tasks: [
+				{
+					id: "3000000093000010"
+					item: {
+						count: 1
+						id: "supplementaries:cog_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Manivela"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:crank"
+			}
+			id: "20000000930012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 9.4d
+			description: [
+				"Gera sinal de redstone ao girar."
+			]
+			tasks: [
+				{
+					id: "3000000093000011"
+					item: {
+						count: 1
+						id: "supplementaries:crank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mesa Giratória"
+			dependencies: [
+				"1000000000940003"
+				"20000000930012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:turn_table"
+			}
+			id: "20000000930013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 11.7d
+			description: [
+				"Gira blocos para os lados."
+			]
+			tasks: [
+				{
+					id: "3000000093000012"
+					item: {
+						count: 1
+						id: "supplementaries:turn_table"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Relê"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:relayer"
+			}
+			id: "20000000930014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 11.7d
+			description: [
+				"Repassa sinais de redstone."
+			]
+			tasks: [
+				{
+					id: "3000000093000013"
+					item: {
+						count: 1
+						id: "supplementaries:relayer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Iluminador de Redstone"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:redstone_illuminator"
+			}
+			id: "20000000930015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 14.0d
+			description: [
+				"Acende luz conforme a redstone."
+			]
+			tasks: [
+				{
+					id: "3000000093000014"
+					item: {
+						count: 1
+						id: "supplementaries:redstone_illuminator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Som"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:speaker_block"
+			}
+			id: "20000000930016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 9.4d
+			description: [
+				"Toca mensagens e sons."
+			]
+			tasks: [
+				{
+					id: "3000000093000015"
+					item: {
+						count: 1
+						id: "supplementaries:speaker_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lançador de Mola"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:spring_launcher"
+			}
+			id: "20000000930017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 11.7d
+			description: [
+				"Lança quem pisa nele para o alto."
+			]
+			tasks: [
+				{
+					id: "3000000093000016"
+					item: {
+						count: 1
+						id: "supplementaries:spring_launcher"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco Deslizante"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:slidy_block"
+			}
+			id: "20000000930018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 14.0d
+			description: [
+				"Bloco que desliza por superfícies."
+			]
+			tasks: [
+				{
+					id: "3000000093000017"
+					item: {
+						count: 1
+						id: "supplementaries:slidy_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Canhão"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:cannon"
+			}
+			id: "20000000930019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 9.4d
+			description: [
+				"Dispara balas de canhão e outros itens."
+			]
+			tasks: [
+				{
+					id: "3000000093000018"
+					item: {
+						count: 1
+						id: "supplementaries:cannon"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bala de Canhão"
+			dependencies: [
+				"20000000930019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:cannonball"
+			}
+			id: "20000000930020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 9.4d
+			description: [
+				"Munição do canhão."
+			]
+			tasks: [
+				{
+					id: "3000000093000019"
+					item: {
+						count: 1
+						id: "supplementaries:cannonball"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bomba"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:bomb"
+			}
+			id: "20000000930021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 11.7d
+			description: [
+				"Explosivo de arremesso."
+			]
+			tasks: [
+				{
+					id: "3000000093000020"
+					item: {
+						count: 1
+						id: "supplementaries:bomb"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estilingue"
+			dependencies: [
+				"20000000930001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:slingshot"
+			}
+			id: "20000000930022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 11.7d
+			description: [
+				"Dispara blocos e itens."
+			]
+			tasks: [
+				{
+					id: "3000000093000021"
+					item: {
+						count: 1
+						id: "supplementaries:slingshot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Soprador de Bolhas"
+			dependencies: [
+				"20000000930024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:bubble_blower"
+			}
+			id: "20000000930023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 14.0d
+			description: [
+				"Faz bolhas de sabão e dá poder a quem usa."
+			]
+			tasks: [
+				{
+					id: "3000000093000022"
+					item: {
+						count: 1
+						id: "supplementaries:bubble_blower"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sabão"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:soap"
+			}
+			id: "20000000930024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 14.0d
+			description: [
+				"Sabão, para limpar e para as bolhas."
+			]
+			tasks: [
+				{
+					id: "3000000093000023"
+					item: {
+						count: 1
+						id: "supplementaries:soap"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arandela"
+			dependencies: [
+				"1000000000940001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:sconce"
+			}
+			id: "20000000930025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 18.8d
+			description: [
+				"Arandela que ilumina."
+			]
+			tasks: [
+				{
+					id: "3000000093000024"
+					item: {
+						count: 1
+						id: "supplementaries:sconce"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Castiçal"
+			dependencies: [
+				"1000000000940001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:candle_holder"
+			}
+			id: "20000000930026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 21.1d
+			description: [
+				"Suporte de vela."
+			]
+			tasks: [
+				{
+					id: "3000000093000025"
+					item: {
+						count: 1
+						id: "supplementaries:candle_holder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arandela de Cobre"
+			dependencies: [
+				"20000000930025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:copper_sconce"
+			}
+			id: "20000000930027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 19.9d
+			description: [
+				"Arandela de cobre."
+			]
+			tasks: [
+				{
+					id: "3000000093000026"
+					item: {
+						count: 1
+						id: "supplementaries:copper_sconce"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lâmpada de Pedra"
+			dependencies: [
+				"1000000000940001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:stone_lamp"
+			}
+			id: "20000000930028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 23.4d
+			description: [
+				"Lâmpada de pedra."
+			]
+			tasks: [
+				{
+					id: "3000000093000027"
+					item: {
+						count: 1
+						id: "supplementaries:stone_lamp"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lâmpada de Blackstone"
+			dependencies: [
+				"20000000930028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:blackstone_lamp"
+			}
+			id: "20000000930029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 22.2d
+			description: [
+				"Lâmpada de blackstone."
+			]
+			tasks: [
+				{
+					id: "3000000093000028"
+					item: {
+						count: 1
+						id: "supplementaries:blackstone_lamp"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lâmpada de End Stone"
+			dependencies: [
+				"20000000930028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:end_stone_lamp"
+			}
+			id: "20000000930030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 24.5d
+			description: [
+				"Lâmpada de pedra do Fim."
+			]
+			tasks: [
+				{
+					id: "3000000093000029"
+					item: {
+						count: 1
+						id: "supplementaries:end_stone_lamp"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lanterna de Redstone"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:redstone_lantern"
+			}
+			id: "20000000930031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 25.7d
+			description: [
+				"Lanterna ligada à redstone."
+			]
+			tasks: [
+				{
+					id: "3000000093000030"
+					item: {
+						count: 1
+						id: "supplementaries:redstone_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ampulheta"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:hourglass"
+			}
+			id: "20000000930032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 18.8d
+			description: [
+				"Mede o tempo."
+			]
+			tasks: [
+				{
+					id: "3000000093000031"
+					item: {
+						count: 1
+						id: "supplementaries:hourglass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Altímetro"
+			dependencies: [
+				"1000000000940003"
+				"1000000000940005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:altimeter"
+			}
+			id: "20000000930033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 21.1d
+			description: [
+				"Mostra a altitude."
+			]
+			tasks: [
+				{
+					id: "3000000093000032"
+					item: {
+						count: 1
+						id: "supplementaries:altimeter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Globo"
+			dependencies: [
+				"20000000930024"
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:globe"
+			}
+			id: "20000000930034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 21.1d
+			description: [
+				"Mostra um mapa do mundo."
+			]
+			tasks: [
+				{
+					id: "3000000093000033"
+					item: {
+						count: 1
+						id: "supplementaries:globe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Relógio"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:clock_block"
+			}
+			id: "20000000930035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 23.4d
+			description: [
+				"Relógio de parede."
+			]
+			tasks: [
+				{
+					id: "3000000093000034"
+					item: {
+						count: 1
+						id: "supplementaries:clock_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cata-vento"
+			dependencies: [
+				"1000000000940003"
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:wind_vane"
+			}
+			id: "20000000930036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 25.7d
+			description: [
+				"Mostra a direção do vento."
+			]
+			tasks: [
+				{
+					id: "3000000093000035"
+					item: {
+						count: 1
+						id: "supplementaries:wind_vane"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Prateleira"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:item_shelf"
+			}
+			id: "20000000930037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 28.0d
+			description: [
+				"Prateleira para itens."
+			]
+			tasks: [
+				{
+					id: "3000000093000036"
+					item: {
+						count: 1
+						id: "supplementaries:item_shelf"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vaso de Plantas"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:planter"
+			}
+			id: "20000000930038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 19.9d
+			description: [
+				"Vaso para plantas e cultivos."
+			]
+			tasks: [
+				{
+					id: "3000000093000037"
+					item: {
+						count: 1
+						id: "supplementaries:planter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jardineira"
+			dependencies: [
+				"20000000930038"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:flower_box"
+			}
+			id: "20000000930039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 23.4d
+			description: [
+				"Jardineira para flores."
+			]
+			tasks: [
+				{
+					id: "3000000093000038"
+					item: {
+						count: 1
+						id: "supplementaries:flower_box"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lousa"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:blackboard"
+			}
+			id: "20000000930040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 22.2d
+			description: [
+				"Lousa para desenhar com giz."
+			]
+			tasks: [
+				{
+					id: "3000000093000039"
+					item: {
+						count: 1
+						id: "supplementaries:blackboard"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Quadro de Avisos"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:notice_board"
+			}
+			id: "20000000930041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 24.5d
+			description: [
+				"Quadro de avisos."
+			]
+			tasks: [
+				{
+					id: "3000000093000040"
+					item: {
+						count: 1
+						id: "supplementaries:notice_board"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pedestal"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:pedestal"
+			}
+			id: "20000000930042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 26.8d
+			description: [
+				"Mostra itens."
+			]
+			tasks: [
+				{
+					id: "3000000093000041"
+					item: {
+						count: 1
+						id: "supplementaries:pedestal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estátua"
+			dependencies: [
+				"20000000930042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:statue"
+			}
+			id: "20000000930043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 25.7d
+			description: [
+				"Estátua decorativa."
+			]
+			tasks: [
+				{
+					id: "3000000093000042"
+					item: {
+						count: 1
+						id: "supplementaries:statue"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Flauta"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:flute"
+			}
+			id: "20000000930044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 32.8d
+			description: [
+				"Instrumento que chama animais."
+			]
+			tasks: [
+				{
+					id: "3000000093000043"
+					item: {
+						count: 1
+						id: "supplementaries:flute"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Panqueca"
+			dependencies: [
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:pancake"
+			}
+			id: "20000000930045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 35.1d
+			description: [
+				"Comida feita na frigideira."
+			]
+			tasks: [
+				{
+					id: "3000000093000044"
+					item: {
+						count: 1
+						id: "supplementaries:pancake"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Doce"
+			dependencies: [
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:candy"
+			}
+			id: "20000000930046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 37.4d
+			description: [
+				"Doce simples."
+			]
+			tasks: [
+				{
+					id: "3000000093000045"
+					item: {
+						count: 1
+						id: "supplementaries:candy"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Presente"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:present"
+			}
+			id: "20000000930047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 39.7d
+			description: [
+				"Presente embrulhado."
+			]
+			tasks: [
+				{
+					id: "3000000093000046"
+					item: {
+						count: 1
+						id: "supplementaries:present"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Presente Armadilha"
+			dependencies: [
+				"20000000930047"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:trapped_present"
+			}
+			id: "20000000930048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 36.3d
+			description: [
+				"Presente que explode."
+			]
+			tasks: [
+				{
+					id: "3000000093000047"
+					item: {
+						count: 1
+						id: "supplementaries:trapped_present"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estalo de Confete"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:confetti_popper"
+			}
+			id: "20000000930049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 42.0d
+			description: [
+				"Solta confetes."
+			]
+			tasks: [
+				{
+					id: "3000000093000048"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Torneira"
+			dependencies: [
+				"20000000930006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:faucet"
+			}
+			id: "20000000930050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 38.5d
+			description: [
+				"Despeja líquidos em potes e caldeirões."
+			]
+			tasks: [
+				{
+					id: "3000000093000049"
+					item: {
+						count: 1
+						id: "supplementaries:faucet"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

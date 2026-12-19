@@ -1,0 +1,1639 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "appflux"
+	title: "AppFlux"
+	group: "0000000000000002"
+	icon: {
+		id: "appflux:energy_processor"
+	}
+	id: "1000000000009800"
+	images: [ ]
+	order_index: 21
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Cristal de Redstone"
+			dependencies: [
+				"1000000000007403"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:redstone_crystal"
+			}
+			id: "20000000980001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000098100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 3.4d
+			description: [
+				"Cristal feito de redstone, base do AppFlux."
+			]
+			tasks: [
+				{
+					id: "3000000098000000"
+					item: {
+						count: 1
+						id: "appflux:redstone_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal de Redstone Carregado"
+			dependencies: [
+				"20000000980001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:charged_redstone"
+			}
+			id: "20000000980002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Cristal de redstone com carga."
+			]
+			tasks: [
+				{
+					id: "3000000098000001"
+					item: {
+						count: 1
+						id: "appflux:charged_redstone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Cristal de Redstone Carregado"
+			dependencies: [
+				"20000000980002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:charged_redstone_block"
+			}
+			id: "20000000980003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 2.3d
+			description: [
+				"Bloco do cristal carregado."
+			]
+			tasks: [
+				{
+					id: "3000000098000002"
+					item: {
+						count: 1
+						id: "appflux:charged_redstone_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Resina Isolante"
+			dependencies: [
+				"20000000980001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:insulating_resin"
+			}
+			id: "20000000980004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Resina que isola os circuitos de energia."
+			]
+			tasks: [
+				{
+					id: "3000000098000003"
+					item: {
+						count: 1
+						id: "appflux:insulating_resin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Resina Isolante Endurecida"
+			dependencies: [
+				"20000000980004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:harden_insulating_resin"
+			}
+			id: "20000000980005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 4.6d
+			description: [
+				"Resina endurecida."
+			]
+			tasks: [
+				{
+					id: "3000000098000004"
+					item: {
+						count: 1
+						id: "appflux:harden_insulating_resin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pó de Diamante"
+			dependencies: [
+				"20000000980001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:diamond_dust"
+			}
+			id: "20000000980006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 4.6d
+			description: [
+				"Pó de diamante, feito na prensa."
+			]
+			tasks: [
+				{
+					id: "3000000098000005"
+					item: {
+						count: 1
+						id: "appflux:diamond_dust"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pó de Esmeralda"
+			dependencies: [
+				"20000000980001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:emerald_dust"
+			}
+			id: "20000000980007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 6.9d
+			description: [
+				"Pó de esmeralda."
+			]
+			tasks: [
+				{
+					id: "3000000098000006"
+					item: {
+						count: 1
+						id: "appflux:emerald_dust"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Circuito de Energia Impresso"
+			dependencies: [
+				"20000000980002"
+				"20000000980004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:printed_energy_processor"
+			}
+			id: "20000000980008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 1.1d
+			description: [
+				"Circuito impresso, usado no processador de energia."
+			]
+			tasks: [
+				{
+					id: "3000000098000007"
+					item: {
+						count: 1
+						id: "appflux:printed_energy_processor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Prensa de Processador de Energia"
+			dependencies: [
+				"20000000980008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:energy_processor_press"
+			}
+			id: "20000000980009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 0.0d
+			description: [
+				"Prensa que imprime o circuito."
+			]
+			tasks: [
+				{
+					id: "3000000098000008"
+					item: {
+						count: 1
+						id: "appflux:energy_processor_press"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Processador de Energia"
+			dependencies: [
+				"1000000000007410"
+				"1000000000940003"
+				"20000000980008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:energy_processor"
+			}
+			id: "20000000980010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000098100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100019"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 12.4d
+			y: 2.3d
+			description: [
+				"Processador que gerencia FE na rede ME."
+			]
+			tasks: [
+				{
+					id: "3000000098000009"
+					item: {
+						count: 1
+						id: "appflux:energy_processor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caixa de Célula FE"
+			dependencies: [
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_cell_housing"
+			}
+			id: "20000000980011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 11.7d
+			description: [
+				"Caixa para células de FE."
+			]
+			tasks: [
+				{
+					id: "3000000098000010"
+					item: {
+						count: 1
+						id: "appflux:fe_cell_housing"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 1k"
+			dependencies: [
+				"20000000980001"
+				"1000000000007411"
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_1k"
+			}
+			id: "20000000980012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 14.0d
+			description: [
+				"Menor componente de energia."
+			]
+			tasks: [
+				{
+					id: "3000000098000011"
+					item: {
+						count: 1
+						id: "appflux:core_1k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 4k"
+			dependencies: [
+				"20000000980012"
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_4k"
+			}
+			id: "20000000980013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 12.8d
+			description: [
+				"Componente de energia 4k."
+			]
+			tasks: [
+				{
+					id: "3000000098000012"
+					item: {
+						count: 1
+						id: "appflux:core_4k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 16k"
+			dependencies: [
+				"20000000980013"
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_16k"
+			}
+			id: "20000000980014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 12.8d
+			description: [
+				"Componente de energia 16k."
+			]
+			tasks: [
+				{
+					id: "3000000098000013"
+					item: {
+						count: 1
+						id: "appflux:core_16k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 64k"
+			dependencies: [
+				"20000000980014"
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_64k"
+			}
+			id: "20000000980015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 12.8d
+			description: [
+				"Componente de energia 64k."
+			]
+			tasks: [
+				{
+					id: "3000000098000014"
+					item: {
+						count: 1
+						id: "appflux:core_64k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 256k"
+			dependencies: [
+				"20000000980015"
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_256k"
+			}
+			id: "20000000980016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 12.8d
+			description: [
+				"Componente de energia 256k."
+			]
+			tasks: [
+				{
+					id: "3000000098000015"
+					item: {
+						count: 1
+						id: "appflux:core_256k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 1M"
+			dependencies: [
+				"20000000980016"
+				"1000000000007413"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_1m"
+			}
+			id: "20000000980017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 13.0d
+			y: 12.8d
+			description: [
+				"Componente de energia 1M."
+			]
+			tasks: [
+				{
+					id: "3000000098000016"
+					item: {
+						count: 1
+						id: "appflux:core_1m"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 4M"
+			dependencies: [
+				"20000000980017"
+				"1000000000007413"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_4m"
+			}
+			id: "20000000980018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.6d
+			y: 12.8d
+			description: [
+				"Componente de energia 4M."
+			]
+			tasks: [
+				{
+					id: "3000000098000017"
+					item: {
+						count: 1
+						id: "appflux:core_4m"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 16M"
+			dependencies: [
+				"20000000980018"
+				"1000000000007413"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_16m"
+			}
+			id: "20000000980019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 18.2d
+			y: 12.8d
+			description: [
+				"Componente de energia 16M."
+			]
+			tasks: [
+				{
+					id: "3000000098000018"
+					item: {
+						count: 1
+						id: "appflux:core_16m"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 64M"
+			dependencies: [
+				"20000000980019"
+				"1000000000007413"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_64m"
+			}
+			id: "20000000980020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.8d
+			y: 12.8d
+			description: [
+				"Componente de energia 64M."
+			]
+			tasks: [
+				{
+					id: "3000000098000019"
+					item: {
+						count: 1
+						id: "appflux:core_64m"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento 256M"
+			dependencies: [
+				"20000000980020"
+				"1000000000007413"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:core_256m"
+			}
+			id: "20000000980021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 23.4d
+			y: 12.8d
+			description: [
+				"O maior componente de energia."
+			]
+			tasks: [
+				{
+					id: "3000000098000020"
+					item: {
+						count: 1
+						id: "appflux:core_256m"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 1k"
+			dependencies: [
+				"20000000980012"
+				"20000000980011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_1k_cell"
+			}
+			id: "20000000980022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 28.0d
+			y: 11.7d
+			description: [
+				"Guarda FE na rede ME."
+			]
+			tasks: [
+				{
+					id: "3000000098000021"
+					item: {
+						count: 1
+						id: "appflux:fe_1k_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 4k"
+			dependencies: [
+				"20000000980013"
+				"20000000980022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_4k_cell"
+			}
+			id: "20000000980023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 30.6d
+			y: 11.7d
+			description: [
+				"Célula de FE 4k."
+			]
+			tasks: [
+				{
+					id: "3000000098000022"
+					item: {
+						count: 1
+						id: "appflux:fe_4k_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 16k"
+			dependencies: [
+				"20000000980014"
+				"20000000980023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_16k_cell"
+			}
+			id: "20000000980024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 33.2d
+			y: 11.7d
+			description: [
+				"Célula de FE 16k."
+			]
+			tasks: [
+				{
+					id: "3000000098000023"
+					item: {
+						count: 1
+						id: "appflux:fe_16k_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 64k"
+			dependencies: [
+				"20000000980015"
+				"20000000980024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_64k_cell"
+			}
+			id: "20000000980025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 35.8d
+			y: 11.7d
+			description: [
+				"Célula de FE 64k."
+			]
+			tasks: [
+				{
+					id: "3000000098000024"
+					item: {
+						count: 1
+						id: "appflux:fe_64k_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 256k"
+			dependencies: [
+				"20000000980016"
+				"20000000980025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_256k_cell"
+			}
+			id: "20000000980026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 38.4d
+			y: 11.7d
+			description: [
+				"Célula de FE 256k."
+			]
+			tasks: [
+				{
+					id: "3000000098000025"
+					item: {
+						count: 1
+						id: "appflux:fe_256k_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 1M"
+			dependencies: [
+				"20000000980017"
+				"20000000980026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_1m_cell"
+			}
+			id: "20000000980027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 41.0d
+			y: 11.7d
+			description: [
+				"Célula de FE 1M."
+			]
+			tasks: [
+				{
+					id: "3000000098000026"
+					item: {
+						count: 1
+						id: "appflux:fe_1m_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 4M"
+			dependencies: [
+				"20000000980018"
+				"20000000980027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_4m_cell"
+			}
+			id: "20000000980028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 43.6d
+			y: 11.7d
+			description: [
+				"Célula de FE 4M."
+			]
+			tasks: [
+				{
+					id: "3000000098000027"
+					item: {
+						count: 1
+						id: "appflux:fe_4m_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 16M"
+			dependencies: [
+				"20000000980019"
+				"20000000980028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_16m_cell"
+			}
+			id: "20000000980029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 46.2d
+			y: 11.7d
+			description: [
+				"Célula de FE 16M."
+			]
+			tasks: [
+				{
+					id: "3000000098000028"
+					item: {
+						count: 1
+						id: "appflux:fe_16m_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 64M"
+			dependencies: [
+				"20000000980020"
+				"20000000980029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_64m_cell"
+			}
+			id: "20000000980030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 48.8d
+			y: 11.7d
+			description: [
+				"Célula de FE 64M."
+			]
+			tasks: [
+				{
+					id: "3000000098000029"
+					item: {
+						count: 1
+						id: "appflux:fe_64m_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula FE 256M"
+			dependencies: [
+				"20000000980021"
+				"20000000980030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_256m_cell"
+			}
+			id: "20000000980031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 51.4d
+			y: 11.7d
+			description: [
+				"A maior célula de FE."
+			]
+			tasks: [
+				{
+					id: "3000000098000030"
+					item: {
+						count: 1
+						id: "appflux:fe_256m_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula Portátil FE 1k"
+			dependencies: [
+				"1000000000007427"
+				"20000000980012"
+				"1000000000007417"
+				"20000000980011"
+				"20000000980022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_1k_portable_cell"
+			}
+			id: "20000000980032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 18.8d
+			description: [
+				"Célula FE portátil."
+			]
+			tasks: [
+				{
+					id: "3000000098000031"
+					item: {
+						count: 1
+						id: "appflux:fe_1k_portable_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula Portátil FE 64k"
+			dependencies: [
+				"1000000000007427"
+				"20000000980015"
+				"1000000000007417"
+				"20000000980011"
+				"20000000980025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_64k_portable_cell"
+			}
+			id: "20000000980033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 18.8d
+			description: [
+				"Célula FE portátil 64k."
+			]
+			tasks: [
+				{
+					id: "3000000098000032"
+					item: {
+						count: 1
+						id: "appflux:fe_64k_portable_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula Portátil FE 1M"
+			dependencies: [
+				"1000000000007427"
+				"20000000980017"
+				"1000000000007418"
+				"20000000980011"
+				"20000000980027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:fe_1m_portable_cell"
+			}
+			id: "20000000980034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 18.8d
+			description: [
+				"Célula FE portátil 1M."
+			]
+			tasks: [
+				{
+					id: "3000000098000033"
+					item: {
+						count: 1
+						id: "appflux:fe_1m_portable_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Acessor de Fluxo"
+			dependencies: [
+				"1000000000007416"
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:flux_accessor"
+			}
+			id: "20000000980035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 18.8d
+			description: [
+				"Liga a rede ME à energia de máquinas ao lado."
+			]
+			tasks: [
+				{
+					id: "3000000098000034"
+					item: {
+						count: 1
+						id: "appflux:flux_accessor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cartão de Indução"
+			dependencies: [
+				"20000000980035"
+				"20000000980010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "appflux:induction_card"
+			}
+			id: "20000000980036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000098100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000098100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 18.8d
+			description: [
+				"Cartão que carrega energia nas máquinas."
+			]
+			tasks: [
+				{
+					id: "3000000098000035"
+					item: {
+						count: 1
+						id: "appflux:induction_card"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

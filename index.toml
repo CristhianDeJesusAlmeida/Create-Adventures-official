@@ -33,6 +33,10 @@ file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
 hash = "9e5d7e8a015a5af0b1477664af0caf8efd750d1a67d6cf6fab263b9795139f42"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/appflux.snbt"
+hash = "edb18aca4b9742e01a515c8ca0c23573e3e3e9744835c80676ff7483f9e6ae86"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/armas.snbt"
 hash = "f4b45a4ee2bfbbb44144460d50fb38d65feb722b2f8f259d7b97d74907d0bc9d"
 
@@ -127,6 +131,10 @@ hash = "ebf97be8d7a8038422053200949b5f749da397ce94b47b837ecc764f10cb7ced"
 [[files]]
 file = "config/ftbquests/quests/chapters/steam_n_rails.snbt"
 hash = "0043159daa79b9e913eefd49dc08bf04eb639c69d3ea090d8fc6160144bbf1dc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/supplementaries.snbt"
+hash = "a296b9a452474e14df8660ff3af62494cee2fd0c1512ea0dac38a3ac28444a84"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
