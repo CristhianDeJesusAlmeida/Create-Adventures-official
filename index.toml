@@ -38,7 +38,7 @@ hash = "25ab17948e3eb99e35a69415e2180b627d637fe9013b86f454098443d7018a8a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "374f7d610d0049501c4401be98ff444972e3aeef4ee6b40ae50d7b1c45fe9db7"
+hash = "a320fed06d8c53b70ea6c4254476eab8f1b090aeff66efaa204b8684e16daa1e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -74,7 +74,7 @@ hash = "b0f378a04562ec32554454d4a35460c5e47ab1d002ff72c3bfc147d9884ae7bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spellbooks.snbt"
-hash = "8b72cbb0464b7eb45ec70dc9c960fc0a65c5dffee418a0e09e59b2c2210654e0"
+hash = "e433aa3ea7e7f76b1f249a8037b9af532bbf80f20faf8537805321e57f1bc23e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kaleidoscope_cookery.snbt"

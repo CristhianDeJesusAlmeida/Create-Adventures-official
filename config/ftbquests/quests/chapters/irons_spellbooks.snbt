@@ -403,6 +403,7 @@
 		{
 			title: "Livro do Aprendiz"
 			dependencies: [
+				"2000000000014024"
 				"2000000000014008"
 			]
 			dependency_requirement: "all_completed"
@@ -490,6 +491,7 @@
 		{
 			title: "Tecido Arcano"
 			dependencies: [
+				"2000000000014024"
 				"2000000000014005"
 			]
 			dependency_requirement: "all_completed"
@@ -578,6 +580,7 @@
 		{
 			title: "Códice Ancestral"
 			dependencies: [
+				"2000000000014011"
 				"2000000000014009"
 			]
 			dependency_requirement: "all_completed"
@@ -622,6 +625,7 @@
 		{
 			title: "Livros Únicos: Grimórios"
 			dependencies: [
+				"2000000000014011"
 				"2000000000014005"
 			]
 			dependency_requirement: "all_completed"
@@ -693,6 +697,8 @@
 		{
 			title: "Livros Únicos: Tomos"
 			dependencies: [
+				"2000000000014011"
+				"2000000000014025"
 				"2000000000014014"
 			]
 			dependency_requirement: "all_completed"
@@ -764,6 +770,8 @@
 		{
 			title: "Orbe de Melhoria Vazio"
 			dependencies: [
+				"2000000000014025"
+				"2000000000014049"
 				"2000000000014005"
 			]
 			dependency_requirement: "all_completed"
@@ -853,6 +861,9 @@
 		{
 			title: "Orbes de Escola"
 			dependencies: [
+				"2000000000014021"
+				"2000000000014021"
+				"2000000000014021"
 				"2000000000014016"
 			]
 			dependency_requirement: "all_completed"
@@ -959,6 +970,7 @@
 		{
 			title: "Runa em Branco"
 			dependencies: [
+				"2000000000014019"
 				"2000000000014003"
 			]
 			dependency_requirement: "all_completed"
@@ -1412,6 +1424,9 @@
 		{
 			title: "Armaduras Iniciais"
 			dependencies: [
+				"2000000000014011"
+				"2000000000014024"
+				"2000000000014011"
 				"2000000000014008"
 			]
 			dependency_requirement: "all_completed"
@@ -1476,6 +1491,12 @@
 		{
 			title: "Armaduras de Escola"
 			dependencies: [
+				"2000000000014024"
+				"2000000000014021"
+				"2000000000014024"
+				"2000000000014021"
+				"2000000000014024"
+				"2000000000014021"
 				"2000000000014029"
 			]
 			dependency_requirement: "all_completed"
@@ -1538,6 +1559,12 @@
 		{
 			title: "Armaduras Avançadas"
 			dependencies: [
+				"2000000000014024"
+				"2000000000014021"
+				"2000000000014024"
+				"2000000000014022"
+				"2000000000014024"
+				"2000000000014022"
 				"2000000000014030"
 			]
 			dependency_requirement: "all_completed"
@@ -1600,6 +1627,11 @@
 		{
 			title: "Armaduras Sombrias"
 			dependencies: [
+				"2000000000014050"
+				"2000000000014024"
+				"2000000000014022"
+				"2000000000014024"
+				"2000000000014022"
 				"2000000000014031"
 			]
 			dependency_requirement: "all_completed"
@@ -1662,6 +1694,7 @@
 		{
 			title: "Armaduras de Batalha"
 			dependencies: [
+				"2000000000014050"
 				"2000000000014032"
 				"2000000000014005"
 			]
@@ -1716,6 +1749,8 @@
 		{
 			title: "Cajados"
 			dependencies: [
+				"2000000000014024"
+				"2000000000014011"
 				"2000000000014009"
 			]
 			dependency_requirement: "all_completed"
@@ -1806,6 +1841,7 @@
 		{
 			title: "Espadas Encantadas"
 			dependencies: [
+				"2000000000014048"
 				"2000000000014008"
 				"2000000000014005"
 			]
@@ -1887,6 +1923,7 @@
 		{
 			title: "Armas de Chefes"
 			dependencies: [
+				"2000000000014048"
 				"2000000000014035"
 			]
 			dependency_requirement: "all_completed"
@@ -2046,6 +2083,7 @@
 		{
 			title: "Evocador de Almas Cindéreo"
 			dependencies: [
+				"2000000000014049"
 				"2000000000014036"
 			]
 			dependency_requirement: "all_completed"
@@ -2090,6 +2128,7 @@
 		{
 			title: "Anéis de Mana e Recuperação"
 			dependencies: [
+				"2000000000014025"
 				"2000000000014009"
 			]
 			dependency_requirement: "all_completed"
@@ -2198,6 +2237,7 @@
 		{
 			title: "Amuletos"
 			dependencies: [
+				"2000000000014026"
 				"2000000000014040"
 			]
 			dependency_requirement: "all_completed"
@@ -2304,6 +2344,7 @@
 		{
 			title: "Proteções"
 			dependencies: [
+				"2000000000014049"
 				"2000000000014040"
 			]
 			dependency_requirement: "all_completed"
@@ -2366,6 +2407,7 @@
 		{
 			title: "Bússola Errante"
 			dependencies: [
+				"2000000000014024"
 				"2000000000014009"
 			]
 			dependency_requirement: "all_completed"
