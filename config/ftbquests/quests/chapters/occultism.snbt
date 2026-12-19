@@ -1,0 +1,2920 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "occultism"
+	title: "Occultism"
+	group: "0000000000000002"
+	icon: {
+		id: "occultism:dictionary_of_spirits"
+	}
+	id: "1000000000008800"
+	images: [ ]
+	order_index: 15
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Dicionário dos Espíritos"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:dictionary_of_spirits"
+			}
+			id: "2000000000880001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000088100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"O livro-guia do Occultism. Ele ensina os rituais e os espíritos."
+			]
+			tasks: [
+				{
+					id: "3000000088000000"
+					item: {
+						count: 1
+						id: "occultism:dictionary_of_spirits"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Giz Branco"
+			dependencies: [
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:chalk_white"
+			}
+			id: "2000000000880002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Desenha os círculos mágicos no chão."
+			]
+			tasks: [
+				{
+					id: "3000000088000001"
+					item: {
+						count: 1
+						id: "occultism:chalk_white"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Giz Dourado"
+			dependencies: [
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:chalk_gold"
+			}
+			id: "2000000000880003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Giz dourado para glifos avançados."
+			]
+			tasks: [
+				{
+					id: "3000000088000002"
+					item: {
+						count: 1
+						id: "occultism:chalk_gold"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Giz Roxo"
+			dependencies: [
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:chalk_purple"
+			}
+			id: "2000000000880004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Giz roxo para glifos de espíritos."
+			]
+			tasks: [
+				{
+					id: "3000000088000003"
+					item: {
+						count: 1
+						id: "occultism:chalk_purple"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Giz Vermelho"
+			dependencies: [
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:chalk_red"
+			}
+			id: "2000000000880005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 7.5d
+			description: [
+				"Giz vermelho para glifos de poder."
+			]
+			tasks: [
+				{
+					id: "3000000088000004"
+					item: {
+						count: 1
+						id: "occultism:chalk_red"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pincel de Giz"
+			dependencies: [
+				"2000000000880002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:brush"
+			}
+			id: "2000000000880006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Apaga e redesenha glifos."
+			]
+			tasks: [
+				{
+					id: "3000000088000005"
+					item: {
+						count: 1
+						id: "occultism:brush"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tigela de Sacrifício"
+			dependencies: [
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:sacrificial_bowl"
+			}
+			id: "2000000000880007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000088100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100013"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 10.0d
+			description: [
+				"Tigela que recebe os itens do ritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000006"
+					item: {
+						count: 1
+						id: "occultism:sacrificial_bowl"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tigela de Ritual Dourada"
+			dependencies: [
+				"2000000000880007"
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:golden_sacrificial_bowl"
+			}
+			id: "2000000000880008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Tigela mais forte para rituais maiores."
+			]
+			tasks: [
+				{
+					id: "3000000088000007"
+					item: {
+						count: 1
+						id: "occultism:golden_sacrificial_bowl"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tigela de Sacrifício de Prata"
+			dependencies: [
+				"2000000000880007"
+				"2000000000880017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:silver_sacrificial_bowl"
+			}
+			id: "2000000000880009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Tigela de prata."
+			]
+			tasks: [
+				{
+					id: "3000000088000008"
+					item: {
+						count: 1
+						id: "occultism:silver_sacrificial_bowl"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vela Grande"
+			dependencies: [
+				"2000000000880011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:large_candle"
+			}
+			id: "2000000000880010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 7.5d
+			description: [
+				"Alimenta os glifos com a luz do ritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000009"
+					item: {
+						count: 1
+						id: "occultism:large_candle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sebo"
+			dependencies: [
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:tallow"
+			}
+			id: "2000000000880011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 12.5d
+			description: [
+				"Gordura usada em velas e tochas."
+			]
+			tasks: [
+				{
+					id: "3000000088000010"
+					item: {
+						count: 1
+						id: "occultism:tallow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tocha Espiritual"
+			dependencies: [
+				"2000000000880011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:spirit_torch"
+			}
+			id: "2000000000880012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 10.0d
+			description: [
+				"Tocha que repele espíritos."
+			]
+			tasks: [
+				{
+					id: "3000000088000011"
+					item: {
+						count: 1
+						id: "occultism:spirit_torch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lanterna Espiritual"
+			dependencies: [
+				"2000000000880012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:spirit_lantern"
+			}
+			id: "2000000000880013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Lanterna espiritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000012"
+					item: {
+						count: 1
+						id: "occultism:spirit_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fogueira Espiritual"
+			dependencies: [
+				"2000000000880015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:spirit_campfire"
+			}
+			id: "2000000000880014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 0.0d
+			description: [
+				"Fogueira que atrai espíritos."
+			]
+			tasks: [
+				{
+					id: "3000000088000013"
+					item: {
+						count: 1
+						id: "occultism:spirit_campfire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cinzas do Outro Mundo"
+			dependencies: [
+				"2000000000880002"
+				"2000000000880008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:otherworld_ashes"
+			}
+			id: "2000000000880015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 18.0d
+			description: [
+				"Cinzas feitas no fogo espiritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000014"
+					item: {
+						count: 1
+						id: "occultism:otherworld_ashes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gema Sintonizada com Espíritos"
+			dependencies: [
+				"2000000000880015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:spirit_attuned_gem"
+			}
+			id: "2000000000880016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 18.0d
+			description: [
+				"Gema que cria o elo com os espíritos."
+			]
+			tasks: [
+				{
+					id: "3000000088000015"
+					item: {
+						count: 1
+						id: "occultism:spirit_attuned_gem"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Prata"
+			dependencies: [
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:silver_ingot"
+			}
+			id: "2000000000880017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 18.0d
+			description: [
+				"Prata do Occultism, usada em ferramentas e tigelas."
+			]
+			tasks: [
+				{
+					id: "3000000088000016"
+					item: {
+						count: 1
+						id: "occultism:silver_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Iesnium"
+			dependencies: [
+				"2000000000880008"
+				"2000000000880017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:iesnium_ingot"
+			}
+			id: "2000000000880018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000088100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100035"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.5d
+			y: 20.5d
+			description: [
+				"Metal do Outro Mundo, base das ferramentas avançadas."
+			]
+			tasks: [
+				{
+					id: "3000000088000017"
+					item: {
+						count: 1
+						id: "occultism:iesnium_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gema da Alma"
+			dependencies: [
+				"2000000000880016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:soul_gem"
+			}
+			id: "2000000000880019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 18.0d
+			description: [
+				"Guarda a alma de uma criatura."
+			]
+			tasks: [
+				{
+					id: "3000000088000018"
+					item: {
+						count: 1
+						id: "occultism:soul_gem"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gema Trindade"
+			dependencies: [
+				"2000000000880019"
+				"2000000000880005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:trinity_gem"
+			}
+			id: "2000000000880020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 18.0d
+			description: [
+				"Gema de alto nível, feita por ritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000019"
+					item: {
+						count: 1
+						id: "occultism:trinity_gem"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pó de Witherite"
+			dependencies: [
+				"2000000000880005"
+				"2000000000880008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:witherite_dust"
+			}
+			id: "2000000000880021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 23.0d
+			description: [
+				"Pó raro, feito por ritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000020"
+					item: {
+						count: 1
+						id: "occultism:witherite_dust"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mel Amaldiçoado"
+			dependencies: [
+				"2000000000880008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:cursed_honey"
+			}
+			id: "2000000000880022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 25.5d
+			description: [
+				"Mel usado em rituais."
+			]
+			tasks: [
+				{
+					id: "3000000088000021"
+					item: {
+						count: 1
+						id: "occultism:cursed_honey"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pedra do Outro Mundo"
+			dependencies: [
+				"2000000000880008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:otherrock"
+			}
+			id: "2000000000880023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 28.0d
+			description: [
+				"Pedra do mundo espiritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000022"
+					item: {
+						count: 1
+						id: "occultism:otherrock"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tábuas do Outro Mundo"
+			dependencies: [
+				"2000000000880008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:otherplanks"
+			}
+			id: "2000000000880024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 30.5d
+			description: [
+				"Tábuas da madeira do outro mundo."
+			]
+			tasks: [
+				{
+					id: "3000000088000023"
+					item: {
+						count: 1
+						id: "occultism:otherplanks"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Óculos do Outro Mundo"
+			dependencies: [
+				"2000000000880027"
+				"2000000000880028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:otherworld_goggles"
+			}
+			id: "2000000000880025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.0d
+			y: 18.0d
+			description: [
+				"Mostram o que é invisível aos olhos."
+			]
+			tasks: [
+				{
+					id: "3000000088000024"
+					item: {
+						count: 1
+						id: "occultism:otherworld_goggles"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lentes de Vidro"
+			dependencies: [
+				"2000000000880016"
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:lenses"
+			}
+			id: "2000000000880026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 20.5d
+			description: [
+				"Lentes simples."
+			]
+			tasks: [
+				{
+					id: "3000000088000025"
+					item: {
+						count: 1
+						id: "occultism:lenses"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Moldura de Lente"
+			dependencies: [
+				"2000000000880026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:lens_frame"
+			}
+			id: "2000000000880027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 20.5d
+			description: [
+				"Moldura para as lentes."
+			]
+			tasks: [
+				{
+					id: "3000000088000026"
+					item: {
+						count: 1
+						id: "occultism:lens_frame"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lentes Infundidas"
+			dependencies: [
+				"2000000000880026"
+				"2000000000880027"
+				"2000000000880016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:infused_lenses"
+			}
+			id: "2000000000880028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 18.0d
+			description: [
+				"Lentes carregadas de energia espiritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000027"
+					item: {
+						count: 1
+						id: "occultism:infused_lenses"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Açougueiro"
+			dependencies: [
+				"2000000000880001"
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:butcher_knife"
+			}
+			id: "2000000000880029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 36.0d
+			description: [
+				"Colhe itens de criaturas."
+			]
+			tasks: [
+				{
+					id: "3000000088000028"
+					item: {
+						count: 1
+						id: "occultism:butcher_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Açougueiro de Iesnium"
+			dependencies: [
+				"2000000000880029"
+				"2000000000880018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:iesnium_butcher_knife"
+			}
+			id: "2000000000880030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 36.0d
+			description: [
+				"Versão de Iesnium da faca."
+			]
+			tasks: [
+				{
+					id: "3000000088000029"
+					item: {
+						count: 1
+						id: "occultism:iesnium_butcher_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Picareta de Iesnium"
+			dependencies: [
+				"2000000000880018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:iesnium_pickaxe"
+			}
+			id: "2000000000880031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 38.5d
+			description: [
+				"Picareta forte, boa para minério."
+			]
+			tasks: [
+				{
+					id: "3000000088000030"
+					item: {
+						count: 1
+						id: "occultism:iesnium_pickaxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bigorna de Iesnium"
+			dependencies: [
+				"2000000000880018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:iesnium_anvil"
+			}
+			id: "2000000000880032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 41.0d
+			description: [
+				"Bigorna para consertos mais fortes."
+			]
+			tasks: [
+				{
+					id: "3000000088000031"
+					item: {
+						count: 1
+						id: "occultism:iesnium_anvil"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Picareta Infundida"
+			dependencies: [
+				"2000000000880031"
+				"2000000000880016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:infused_pickaxe"
+			}
+			id: "2000000000880033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 36.0d
+			description: [
+				"Picareta que minera um raio maior."
+			]
+			tasks: [
+				{
+					id: "3000000088000032"
+					item: {
+						count: 1
+						id: "occultism:infused_pickaxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Varinha de Adivinhação"
+			dependencies: [
+				"2000000000880016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:divination_rod"
+			}
+			id: "2000000000880034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 38.5d
+			description: [
+				"Aponta onde há minério."
+			]
+			tasks: [
+				{
+					id: "3000000088000033"
+					item: {
+						count: 1
+						id: "occultism:divination_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro de Ligação Vazio"
+			dependencies: [
+				"2000000000880048"
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:book_of_binding_empty"
+			}
+			id: "2000000000880035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 36.0d
+			description: [
+				"Livro usado para ligar espíritos."
+			]
+			tasks: [
+				{
+					id: "3000000088000034"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_empty"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro de Ligação: Foliot"
+			dependencies: [
+				"2000000000880048"
+				"2000000000880035"
+				"2000000000880004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:book_of_binding_foliot"
+			}
+			id: "2000000000880036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 36.0d
+			description: [
+				"Liga um foliot, o espírito mais simples."
+			]
+			tasks: [
+				{
+					id: "3000000088000035"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_foliot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro de Ligação: Djinn"
+			dependencies: [
+				"2000000000880035"
+				"2000000000880036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:book_of_binding_djinni"
+			}
+			id: "2000000000880037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.0d
+			y: 36.0d
+			description: [
+				"Liga um djinn."
+			]
+			tasks: [
+				{
+					id: "3000000088000036"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_djinni"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro de Ligação: Afrit"
+			dependencies: [
+				"2000000000880048"
+				"2000000000880037"
+				"2000000000880005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:book_of_binding_afrit"
+			}
+			id: "2000000000880038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.5d
+			y: 36.0d
+			description: [
+				"Liga um afrit."
+			]
+			tasks: [
+				{
+					id: "3000000088000037"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_afrit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro de Ligação: Marid"
+			dependencies: [
+				"2000000000880048"
+				"2000000000880038"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:book_of_binding_marid"
+			}
+			id: "2000000000880039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 25.0d
+			y: 36.0d
+			description: [
+				"Liga um marid."
+			]
+			tasks: [
+				{
+					id: "3000000088000038"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_marid"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Minerador Foliot"
+			dependencies: [
+				"2000000000880049"
+				"2000000000880031"
+				"2000000000880036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:miner_foliot_unspecialized"
+			}
+			id: "2000000000880040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.0d
+			y: 38.5d
+			description: [
+				"Minerador espiritual simples."
+			]
+			tasks: [
+				{
+					id: "3000000088000039"
+					item: {
+						count: 1
+						id: "occultism:miner_foliot_unspecialized"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Minerador Djinn de Minérios"
+			dependencies: [
+				"2000000000880040"
+				"2000000000880031"
+				"2000000000880037"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:miner_djinni_ores"
+			}
+			id: "2000000000880041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.5d
+			y: 38.5d
+			description: [
+				"Minerador espiritual de minérios."
+			]
+			tasks: [
+				{
+					id: "3000000088000040"
+					item: {
+						count: 1
+						id: "occultism:miner_djinni_ores"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Minerador Afrit de Profundezas"
+			dependencies: [
+				"2000000000880041"
+				"2000000000880031"
+				"2000000000880038"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:miner_afrit_deeps"
+			}
+			id: "2000000000880042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 25.0d
+			y: 38.5d
+			description: [
+				"Minera as profundezas."
+			]
+			tasks: [
+				{
+					id: "3000000088000041"
+					item: {
+						count: 1
+						id: "occultism:miner_afrit_deeps"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Minerador Marid Mestre"
+			dependencies: [
+				"2000000000880042"
+				"2000000000880031"
+				"2000000000880039"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:miner_marid_master"
+			}
+			id: "2000000000880043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 27.5d
+			y: 36.0d
+			description: [
+				"Minerador de alto nível."
+			]
+			tasks: [
+				{
+					id: "3000000088000042"
+					item: {
+						count: 1
+						id: "occultism:miner_marid_master"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Minerador Antigo Eldritch"
+			dependencies: [
+				"2000000000880043"
+				"2000000000880020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:miner_ancient_eldritch"
+			}
+			id: "2000000000880044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 30.0d
+			y: 36.0d
+			description: [
+				"O minerador mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000088000043"
+					item: {
+						count: 1
+						id: "occultism:miner_ancient_eldritch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado da Visão Verdadeira"
+			dependencies: [
+				"2000000000880031"
+				"2000000000880034"
+				"2000000000880025"
+				"2000000000880020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:true_sight_staff"
+			}
+			id: "2000000000880045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.5d
+			y: 41.0d
+			description: [
+				"Revela o que está oculto."
+			]
+			tasks: [
+				{
+					id: "3000000088000044"
+					item: {
+						count: 1
+						id: "occultism:true_sight_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bússola da Vitalidade"
+			dependencies: [
+				"2000000000880016"
+				"2000000000880019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:vitality_compass"
+			}
+			id: "2000000000880046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 38.5d
+			description: [
+				"Mostra a vida por perto."
+			]
+			tasks: [
+				{
+					id: "3000000088000045"
+					item: {
+						count: 1
+						id: "occultism:vitality_compass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tábua do Conhecimento"
+			dependencies: [
+				"2000000000880016"
+				"2000000000880001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:knowledge_tablet"
+			}
+			id: "2000000000880047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 41.0d
+			description: [
+				"Guarda conhecimento de rituais."
+			]
+			tasks: [
+				{
+					id: "3000000088000046"
+					item: {
+						count: 1
+						id: "occultism:knowledge_tablet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro Tabu"
+			dependencies: [
+				"2000000000880014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:taboo_book"
+			}
+			id: "2000000000880048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 43.5d
+			description: [
+				"Livro proibido, feito no fogo espiritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000047"
+					item: {
+						count: 1
+						id: "occultism:taboo_book"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lâmpada Mágica Vazia"
+			dependencies: [
+				"2000000000880016"
+				"2000000000880019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:magic_lamp_empty"
+			}
+			id: "2000000000880049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 41.0d
+			description: [
+				"Lâmpada que guarda um gênio."
+			]
+			tasks: [
+				{
+					id: "3000000088000048"
+					item: {
+						count: 1
+						id: "occultism:magic_lamp_empty"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa Surpreendentemente Substancial"
+			dependencies: [
+				"2000000000880011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:satchel"
+			}
+			id: "2000000000880050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 49.0d
+			description: [
+				"Bolsa grande para o dia a dia."
+			]
+			tasks: [
+				{
+					id: "3000000088000049"
+					item: {
+						count: 1
+						id: "occultism:satchel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa de Ritual: Aprendiz"
+			dependencies: [
+				"2000000000880050"
+				"2000000000880008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:ritual_satchel_t1"
+			}
+			id: "2000000000880051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 49.0d
+			description: [
+				"Guarda itens de ritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000050"
+					item: {
+						count: 1
+						id: "occultism:ritual_satchel_t1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa de Ritual: Artesão"
+			dependencies: [
+				"2000000000880051"
+				"2000000000880018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:ritual_satchel_t2"
+			}
+			id: "2000000000880052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 49.0d
+			description: [
+				"Guarda mais itens de ritual."
+			]
+			tasks: [
+				{
+					id: "3000000088000051"
+					item: {
+						count: 1
+						id: "occultism:ritual_satchel_t2"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa do Ender"
+			dependencies: [
+				"2000000000880050"
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:ender_satchel"
+			}
+			id: "2000000000880053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 51.5d
+			description: [
+				"Bolsa com acesso ao baú do Ender."
+			]
+			tasks: [
+				{
+					id: "3000000088000052"
+					item: {
+						count: 1
+						id: "occultism:ender_satchel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Base do Atuador de Armazenamento"
+			dependencies: [
+				"2000000000880008"
+				"2000000000880018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_controller_base"
+			}
+			id: "2000000000880054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 51.5d
+			description: [
+				"Base do atuador de armazenamento dimensional."
+			]
+			tasks: [
+				{
+					id: "3000000088000053"
+					item: {
+						count: 1
+						id: "occultism:storage_controller_base"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Atuador de Armazenamento Dimensional"
+			dependencies: [
+				"2000000000880054"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_controller"
+			}
+			id: "2000000000880055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000088100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100109"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 12.5d
+			y: 49.0d
+			description: [
+				"Liga o armazenamento a outra dimensão."
+			]
+			tasks: [
+				{
+					id: "3000000088000054"
+					item: {
+						count: 1
+						id: "occultism:storage_controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estabilizador de Armazenamento Dimensional"
+			dependencies: [
+				"2000000000880055"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_stabilizer_tier0"
+			}
+			id: "2000000000880056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 49.0d
+			description: [
+				"Estabilizador básico."
+			]
+			tasks: [
+				{
+					id: "3000000088000055"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier0"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estabilizador de Armazenamento, Nível 1"
+			dependencies: [
+				"2000000000880056"
+				"2000000000880016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_stabilizer_tier1"
+			}
+			id: "2000000000880057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 49.0d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000088000056"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estabilizador de Armazenamento, Nível 2"
+			dependencies: [
+				"2000000000880057"
+				"2000000000880016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_stabilizer_tier2"
+			}
+			id: "2000000000880058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.0d
+			y: 49.0d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000088000057"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier2"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estabilizador de Armazenamento, Nível 3"
+			dependencies: [
+				"2000000000880058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_stabilizer_tier3"
+			}
+			id: "2000000000880059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.5d
+			y: 49.0d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000088000058"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier3"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estabilizador de Armazenamento, Nível 4"
+			dependencies: [
+				"2000000000880059"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_stabilizer_tier4"
+			}
+			id: "2000000000880060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 25.0d
+			y: 49.0d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000088000059"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier4"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estabilizador de Armazenamento, Nível 5"
+			dependencies: [
+				"2000000000880060"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_stabilizer_tier5"
+			}
+			id: "2000000000880061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 27.5d
+			y: 49.0d
+			description: [
+				"O maior estabilizador."
+			]
+			tasks: [
+				{
+					id: "3000000088000060"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier5"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Acessador de Armazenamento Inerte"
+			dependencies: [
+				"2000000000880016"
+				"2000000000880055"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_remote_inert"
+			}
+			id: "2000000000880062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 51.5d
+			description: [
+				"Controle remoto ainda sem energia."
+			]
+			tasks: [
+				{
+					id: "3000000088000061"
+					item: {
+						count: 1
+						id: "occultism:storage_remote_inert"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Acessador de Armazenamento"
+			dependencies: [
+				"2000000000880062"
+				"2000000000880020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:storage_remote"
+			}
+			id: "2000000000880063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 51.5d
+			description: [
+				"Acessa o armazenamento à distância."
+			]
+			tasks: [
+				{
+					id: "3000000088000062"
+					item: {
+						count: 1
+						id: "occultism:storage_remote"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Buraco de Minhoca Estável"
+			dependencies: [
+				"2000000000880020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:stable_wormhole"
+			}
+			id: "2000000000880064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 54.0d
+			description: [
+				"Liga duas posições de forma estável."
+			]
+			tasks: [
+				{
+					id: "3000000088000063"
+					item: {
+						count: 1
+						id: "occultism:stable_wormhole"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Buraco de Minhoca de Entidades"
+			dependencies: [
+				"2000000000880064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "occultism:entity_wormhole"
+			}
+			id: "2000000000880065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000088100128"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000088100129"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.0d
+			y: 51.5d
+			description: [
+				"Transporta entidades."
+			]
+			tasks: [
+				{
+					id: "3000000088000064"
+					item: {
+						count: 1
+						id: "occultism:entity_wormhole"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

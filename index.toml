@@ -101,6 +101,10 @@ file = "config/ftbquests/quests/chapters/o_nether.snbt"
 hash = "520f4c51415f8f7ffb01a8e6163f4dc11c8356b5fee21a2fe8f0683701da8094"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/occultism.snbt"
+hash = "ce7fb8efa79a370f10b34a2f3bedc9e366584f6d4e6be2581ca259e99e3d6b74"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
 hash = "fd361eabde1212b93139937f168c1c5f068a79594c382a1c410baaddb91835c5"
 
