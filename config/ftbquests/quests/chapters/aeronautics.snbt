@@ -417,6 +417,9 @@
 		{
 			title: "Ventilação e Fluxo de Ar"
 			dependencies: [
+				"2000000000003002"
+				"2000000000003044"
+				"2000000000003001"
 				"1000000000001033"
 			]
 			dependency_requirement: "all_completed"
@@ -469,6 +472,9 @@
 		{
 			title: "Montagem Concluída: Sistemas Pneumáticos"
 			dependencies: [
+				"2000000000003002"
+				"2000000000003044"
+				"2000000000003001"
 				"1000000000001040"
 			]
 			dependency_requirement: "all_completed"
@@ -726,6 +732,8 @@
 		{
 			title: "Capturando as Correntes de Ar"
 			dependencies: [
+				"2000000000003002"
+				"2000000000003044"
 				"1000000000001036"
 			]
 			dependency_requirement: "all_completed"
@@ -1249,6 +1257,7 @@
 		{
 			title: "Comando Sem Fios"
 			dependencies: [
+				"2000000000003044"
 				"1000000000001032"
 			]
 			dependency_requirement: "all_completed"

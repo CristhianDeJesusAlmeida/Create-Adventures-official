@@ -659,6 +659,7 @@
 		{
 			title: "Câmara de Vibração"
 			dependencies: [
+				"1000000000007416"
 				"1000000000007404"
 			]
 			dependency_requirement: "all_completed"
@@ -703,7 +704,6 @@
 		{
 			title: "Aceitador de Energia"
 			dependencies: [
-				"1000000000007415"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -791,6 +791,7 @@
 		{
 			title: "Célula de Energia Densa"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007417"
 			]
 			dependency_requirement: "all_completed"
@@ -835,6 +836,7 @@
 		{
 			title: "Gerador de Ressonância Cristalina"
 			dependencies: [
+				"1000000000007405"
 				"1000000000007418"
 			]
 			dependency_requirement: "all_completed"
@@ -1192,6 +1194,8 @@
 		{
 			title: "Baú ME"
 			dependencies: [
+				"1000000000007420"
+				"1000000000007437"
 				"1000000000007411"
 			]
 			dependency_requirement: "all_completed"
@@ -1236,6 +1240,7 @@
 		{
 			title: "Drive ME"
 			dependencies: [
+				"1000000000007413"
 				"1000000000007422"
 			]
 			dependency_requirement: "all_completed"
@@ -1633,6 +1638,7 @@
 		{
 			title: "Terminal ME"
 			dependencies: [
+				"1000000000007411"
 				"1000000000007422"
 			]
 			dependency_requirement: "all_completed"
@@ -1679,6 +1685,7 @@
 		{
 			title: "Terminal de Fabricação"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007437"
 			]
 			dependency_requirement: "all_completed"
@@ -1723,6 +1730,7 @@
 		{
 			title: "Terminal de Codificação de Padrões"
 			dependencies: [
+				"1000000000007413"
 				"1000000000007438"
 			]
 			dependency_requirement: "all_completed"
@@ -1767,6 +1775,7 @@
 		{
 			title: "Terminal de Acesso a Padrões"
 			dependencies: [
+				"1000000000007413"
 				"1000000000007439"
 			]
 			dependency_requirement: "all_completed"
@@ -1943,6 +1952,7 @@
 		{
 			title: "Emissor de Nível"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007443"
 			]
 			dependency_requirement: "all_completed"
@@ -2253,6 +2263,7 @@
 		{
 			title: "Cartão de Energia"
 			dependencies: [
+				"1000000000007418"
 				"1000000000007449"
 			]
 			dependency_requirement: "all_completed"
@@ -2565,6 +2576,7 @@
 		{
 			title: "Unidade de Fabricação"
 			dependencies: [
+				"1000000000007420"
 				"1000000000007412"
 			]
 			dependency_requirement: "all_completed"
@@ -2609,6 +2621,7 @@
 		{
 			title: "Armazenamento de Fabricação 1k"
 			dependencies: [
+				"1000000000007429"
 				"1000000000007458"
 			]
 			dependency_requirement: "all_completed"
@@ -2653,6 +2666,7 @@
 		{
 			title: "Coprocessador de Fabricação"
 			dependencies: [
+				"1000000000007413"
 				"1000000000007458"
 			]
 			dependency_requirement: "all_completed"
@@ -2741,6 +2755,7 @@
 		{
 			title: "Ponto de Acesso Sem Fio"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007437"
 			]
 			dependency_requirement: "all_completed"
@@ -2787,6 +2802,7 @@
 		{
 			title: "Terminal Sem Fio"
 			dependencies: [
+				"1000000000007418"
 				"1000000000007462"
 			]
 			dependency_requirement: "all_completed"
@@ -3007,6 +3023,7 @@
 		{
 			title: "Ferramenta de Rede"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007420"
 			]
 			dependency_requirement: "all_completed"
@@ -3051,6 +3068,7 @@
 		{
 			title: "Cartão de Memória"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007441"
 			]
 			dependency_requirement: "all_completed"
@@ -3185,6 +3203,7 @@
 		{
 			title: "Porta de E/S Espacial"
 			dependencies: [
+				"1000000000007511"
 				"1000000000007471"
 			]
 			dependency_requirement: "all_completed"
@@ -3273,6 +3292,7 @@
 		{
 			title: "Singularidade"
 			dependencies: [
+				"1000000000007514"
 				"1000000000007513"
 			]
 			dependency_requirement: "all_completed"
@@ -3317,6 +3337,7 @@
 		{
 			title: "Anel Quântico"
 			dependencies: [
+				"1000000000007417"
 				"1000000000007475"
 			]
 			dependency_requirement: "all_completed"
@@ -3494,6 +3515,8 @@
 		{
 			title: "Aplicador de Cores"
 			dependencies: [
+				"1000000000007417"
+				"1000000000007432"
 				"1000000000007421"
 			]
 			dependency_requirement: "all_completed"
@@ -3538,6 +3561,7 @@
 		{
 			title: "Acelerador de Crescimento"
 			dependencies: [
+				"1000000000007420"
 				"1000000000007403"
 			]
 			dependency_requirement: "all_completed"
@@ -3626,6 +3650,8 @@
 		{
 			title: "Manipulador de Entropia"
 			dependencies: [
+				"1000000000007413"
+				"1000000000007417"
 				"1000000000007405"
 			]
 			dependency_requirement: "all_completed"
@@ -3670,6 +3696,7 @@
 		{
 			title: "Terminal de Fabricação Sem Fio"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007463"
 			]
 			dependency_requirement: "all_completed"
@@ -3714,6 +3741,7 @@
 		{
 			title: "Cartão de Anulação"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007431"
 			]
 			dependency_requirement: "all_completed"
@@ -3758,6 +3786,7 @@
 		{
 			title: "Cartão de Distribuição Igualitária"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007443"
 			]
 			dependency_requirement: "all_completed"
@@ -3802,6 +3831,7 @@
 		{
 			title: "Bancada de Células"
 			dependencies: [
+				"1000000000007412"
 				"1000000000007431"
 			]
 			dependency_requirement: "all_completed"
@@ -3848,6 +3878,7 @@
 		{
 			title: "Porta de E/S ME"
 			dependencies: [
+				"1000000000007411"
 				"1000000000007428"
 			]
 			dependency_requirement: "all_completed"
@@ -3892,6 +3923,8 @@
 		{
 			title: "Célula Portátil de Itens"
 			dependencies: [
+				"1000000000007417"
+				"1000000000007427"
 				"1000000000007431"
 			]
 			dependency_requirement: "all_completed"
@@ -4026,6 +4059,8 @@
 		{
 			title: "Canhão de Matéria"
 			dependencies: [
+				"1000000000007417"
+				"1000000000007432"
 				"1000000000007514"
 			]
 			dependency_requirement: "all_completed"

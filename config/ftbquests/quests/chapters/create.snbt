@@ -114,6 +114,7 @@
 		{
 			title: "Ventilador Encapsulado"
 			dependencies: [
+				"2000000000003002"
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
@@ -160,6 +161,7 @@
 		{
 			title: "Caixa de Câmbio"
 			dependencies: [
+				"2000000000003065"
 				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
@@ -206,6 +208,7 @@
 		{
 			title: "Embreagem"
 			dependencies: [
+				"2000000000003044"
 				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
@@ -252,6 +255,8 @@
 		{
 			title: "Seletor de Marcha"
 			dependencies: [
+				"2000000000003043"
+				"2000000000003044"
 				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
@@ -298,6 +303,7 @@
 		{
 			title: "Acionamento por Corrente"
 			dependencies: [
+				"2000000000003044"
 				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
@@ -386,6 +392,7 @@
 		{
 			title: "A Prensa Mecânica"
 			dependencies: [
+				"2000000000003002"
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
@@ -432,6 +439,7 @@
 		{
 			title: "O Misturador Mecânico"
 			dependencies: [
+				"2000000000003043"
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
@@ -478,6 +486,7 @@
 		{
 			title: "Bacia"
 			dependencies: [
+				"2000000000003001"
 				"2000000000003050"
 				"2000000000003041"
 			]
@@ -659,6 +668,7 @@
 		{
 			title: "Estressômetro"
 			dependencies: [
+				"2000000000003014"
 				"2000000000003043"
 				"2000000000003044"
 			]
@@ -1211,6 +1221,7 @@
 		{
 			title: "Funil de Andesito"
 			dependencies: [
+				"2000000000003001"
 				"2000000000003041"
 			]
 			dependency_requirement: "all_completed"
@@ -1301,6 +1312,7 @@
 		{
 			title: "Túnel de Andesito"
 			dependencies: [
+				"2000000000003001"
 				"2000000000003041"
 			]
 			dependency_requirement: "all_completed"
@@ -1527,6 +1539,7 @@
 		{
 			title: "Carro de Pórtico"
 			dependencies: [
+				"2000000000003043"
 				"2000000000003058"
 			]
 			dependency_requirement: "all_completed"
@@ -1799,6 +1812,7 @@
 		{
 			title: "Interface de Fluidos Portátil"
 			dependencies: [
+				"2000000000003031"
 				"2000000000003025"
 				"2000000000003058"
 			]
@@ -2196,6 +2210,8 @@
 		{
 			title: "Depósito"
 			dependencies: [
+				"2000000000003044"
+				"2000000000003001"
 				"2000000000003041"
 			]
 			dependency_requirement: "all_completed"
@@ -2241,6 +2257,7 @@
 		{
 			title: "Ejetor Ponderado"
 			dependencies: [
+				"2000000000003043"
 				"2000000000003048"
 			]
 			dependency_requirement: "all_completed"
@@ -2423,6 +2440,7 @@
 		{
 			title: "Moinho de Pedra"
 			dependencies: [
+				"2000000000003043"
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
@@ -2469,6 +2487,7 @@
 		{
 			title: "Movimentação Forçada: Bomba Mecânica"
 			dependencies: [
+				"2000000000003043"
 				"2000000000003050"
 			]
 			dependency_requirement: "all_completed"
@@ -2514,6 +2533,7 @@
 		{
 			title: "Chave Inglesa"
 			dependencies: [
+				"2000000000003043"
 				"1000000000000003"
 			]
 			dependency_requirement: "all_completed"
@@ -2845,6 +2865,8 @@
 		{
 			title: "Mecanismo de Precisão"
 			dependencies: [
+				"2000000000003043"
+				"2000000000003043"
 				"2000000000003022"
 			]
 			dependency_requirement: "all_completed"
@@ -2891,6 +2913,8 @@
 		{
 			title: "Câmbio Sequencial"
 			dependencies: [
+				"2000000000003043"
+				"2000000000003061"
 				"2000000000003006"
 			]
 			dependency_requirement: "all_completed"
@@ -3113,6 +3137,7 @@
 		{
 			title: "Rolamento Mecânico"
 			dependencies: [
+				"2000000000003002"
 				"2000000000003058"
 			]
 			dependency_requirement: "all_completed"
@@ -3158,6 +3183,7 @@
 		{
 			title: "Rolamento de Relógio"
 			dependencies: [
+				"2000000000003061"
 				"2000000000003058"
 			]
 			dependency_requirement: "all_completed"
@@ -3294,6 +3320,7 @@
 		{
 			title: "O Primeiro Trem"
 			dependencies: [
+				"2000000000003062"
 				"2000000000003070"
 				"2000000000003071"
 			]
@@ -3501,6 +3528,7 @@
 		{
 			title: "Controles do Trem"
 			dependencies: [
+				"2000000000003062"
 				"2000000000003072"
 			]
 			dependency_requirement: "all_completed"
@@ -3631,6 +3659,8 @@
 		{
 			title: "Transportador de Corrente"
 			dependencies: [
+				"2000000000003044"
+				"2000000000003043"
 				"2000000000003085"
 			]
 			dependency_requirement: "all_completed"
@@ -3674,6 +3704,8 @@
 		{
 			title: "Porto de Sapo"
 			dependencies: [
+				"2000000000003001"
+				"2000000000003086"
 				"2000000000003079"
 			]
 			dependency_requirement: "all_completed"

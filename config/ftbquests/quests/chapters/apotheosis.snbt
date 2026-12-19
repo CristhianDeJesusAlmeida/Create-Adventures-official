@@ -343,6 +343,8 @@
 		{
 			title: "Teto de Espera"
 			dependencies: [
+				"2000000000003043"
+				"2000000000003043"
 				"1000000000001065"
 			]
 			dependency_requirement: "all_completed"

@@ -463,6 +463,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097012"
+			description: [
+				"Circuito de controle avançada. Ele entra nas máquinas e componentes do mesmo nível."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -536,6 +539,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097014"
+			description: [
+				"Circuito de controle elite. Ele entra nas máquinas e componentes do mesmo nível."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -609,6 +615,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097016"
+			description: [
+				"Circuito de controle suprema. Ele entra nas máquinas e componentes do mesmo nível."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -644,6 +653,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097017"
+			description: [
+				"Minério bruto de estanho. Funda para obter lingotes ou processe na linha de minérios."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -678,6 +690,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097018"
+			description: [
+				"Lingote de estanho. Entra em circuitos, no bronze e em várias receitas do Mekanism."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -713,6 +728,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097019"
+			description: [
+				"Liga de cobre e estanho (infusão de estanho). Usada em ferramentas e armaduras de bronze e em várias máquinas."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -747,6 +765,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097020"
+			description: [
+				"Glowstone refinada, feita infundindo osmium com pó de glowstone. Dá ferramentas e armaduras."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -781,6 +802,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097021"
+			description: [
+				"Obsidiana refinada, feita infundindo osmium com pó de obsidiana. A base das ferramentas mais fortes."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -815,6 +839,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097022"
+			description: [
+				"Minério bruto de chumbo. Funda ou processe para obter lingotes."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -849,6 +876,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097023"
+			description: [
+				"Lingote de chumbo. Entra em receitas de energia e em proteção contra radiação."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -883,6 +913,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097024"
+			description: [
+				"Minério bruto de urânio, que é radioativo. Mantenha distância ou use proteção."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -917,6 +950,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097025"
+			description: [
+				"Lingote de urânio. É o combustível de reatores de fissão e base de materiais nucleares."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -988,6 +1024,7 @@
 		{
 			title: "Câmara de Purificação"
 			dependencies: [
+				"2000000000097009"
 				"2000000000097008"
 				"2000000000097007"
 			]
@@ -1032,6 +1069,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097028"
+			description: [
+				"Máquina que comprime osmium em materiais refinados, como a glowstone refinada."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1067,6 +1107,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097029"
+			description: [
+				"Combina um pó com pedra para recriar minério."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1261,6 +1304,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097034"
+			description: [
+				"Melhoria que faz a máquina filtrar itens indesejados."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1295,6 +1341,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097035"
+			description: [
+				"Melhoria que deixa a máquina silenciosa."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1329,6 +1378,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097036"
+			description: [
+				"Melhoria química para as máquinas que a aceitam."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1363,6 +1415,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097037"
+			description: [
+				"Melhoria que faz a máquina gerar pedra."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1393,6 +1448,7 @@
 		{
 			title: "Gerador Solar"
 			dependencies: [
+				"2000000000097043"
 				"2000000000097008"
 				"2000000000097007"
 			]
@@ -1437,6 +1493,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097039"
+			description: [
+				"Gerador que queima combustível biológico, como bio-combustível, para gerar energia."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1469,6 +1528,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097040"
+			description: [
+				"Combustível feito com sementes e plantas. Alimenta o gerador biológico."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1500,6 +1562,7 @@
 		{
 			title: "Gerador Eólico"
 			dependencies: [
+				"2000000000097043"
 				"2000000000097008"
 				"2000000000097007"
 				"2000000000097011"
@@ -1545,6 +1608,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097042"
+			description: [
+				"Gerador solar mais forte e com melhor eficiência que o solar normal."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1691,11 +1757,17 @@
 		}
 		{
 			dependencies: [
+				"2000000000097180"
+				"2000000000097043"
+				"2000000000097176"
 				"2000000000097008"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097046"
+			description: [
+				"Converte gases em líquidos e líquidos em gases, num só bloco. Muito usado em linhas químicas."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1730,6 +1802,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097047"
+			description: [
+				"Bombeia líquidos de fontes no mundo ou de tanques para encanamentos."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -1760,6 +1835,9 @@
 		{
 			title: "Câmara de Reação Pressurizada"
 			dependencies: [
+				"2000000000097180"
+				"2000000000097009"
+				"2000000000097058"
 				"2000000000097008"
 				"2000000000097012"
 			]
@@ -1840,6 +1918,7 @@
 		{
 			title: "Câmara de Injeção Química"
 			dependencies: [
+				"2000000000097027"
 				"2000000000097008"
 				"2000000000097012"
 			]
@@ -1880,6 +1959,7 @@
 		{
 			title: "Câmara de Dissolução Química"
 			dependencies: [
+				"2000000000097180"
 				"2000000000097008"
 				"2000000000097012"
 			]
@@ -1920,6 +2000,8 @@
 		{
 			title: "Lavador Químico"
 			dependencies: [
+				"2000000000097180"
+				"2000000000097176"
 				"2000000000097008"
 				"2000000000097012"
 			]
@@ -2000,6 +2082,8 @@
 		{
 			title: "Oxidante Químico"
 			dependencies: [
+				"2000000000097180"
+				"2000000000097058"
 				"2000000000097008"
 				"2000000000097012"
 			]
@@ -2083,6 +2167,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097056"
+			description: [
+				"Controlador da usina de evaporação térmica. Usa calor do sol para evaporar líquidos e fazer sal, salmoura e outros."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2116,6 +2203,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097057"
+			description: [
+				"Válvula de entrada e saída da usina de evaporação térmica."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2149,6 +2239,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097058"
+			description: [
+				"Tanque dinâmico de várias camadas, que guarda grandes quantidades de líquido ou gás em uma estrutura multibloco."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2183,6 +2276,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097059"
+			description: [
+				"Válvula para ligar tubulações ao tanque dinâmico."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2216,6 +2312,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097060"
+			description: [
+				"Bloco de casco da caldeira, parte das estruturas de turbina e caldeira."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2250,6 +2349,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097061"
+			description: [
+				"Válvula da caldeira, para entrada de água e saída de vapor."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2284,6 +2386,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097062"
+			description: [
+				"Elemento de aquecimento da caldeira, que ferve a água para produzir vapor."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2314,6 +2419,7 @@
 		{
 			title: "Matriz de Indução"
 			dependencies: [
+				"2000000000097043"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
@@ -2357,6 +2463,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097064"
+			description: [
+				"Porta de acesso à matriz de indução, que guarda e distribui energia."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2387,6 +2496,7 @@
 		{
 			title: "Processador de Antimatéria"
 			dependencies: [
+				"2000000000097088"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
@@ -2430,6 +2540,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097066"
+			description: [
+				"Porta de acesso ao processador de potência supercrítica, que sintetiza antimatéria."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2459,10 +2572,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097008"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097067"
+			description: [
+				"Máquina avançada que cria matéria exótica usando antimatéria e energia."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2492,10 +2609,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097008"
+				"2000000000097088"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097068"
+			description: [
+				"Converte gás de neutrons em materiais ao usar a luz solar."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2525,10 +2647,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097180"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097069"
+			description: [
+				"Separa isótopos, e é usado no combustível nuclear."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2610,6 +2736,8 @@
 		{
 			title: "Reator de Fissão"
 			dependencies: [
+				"2000000000097180"
+				"2000000000097008"
 				"2000000000097063"
 			]
 			dependency_requirement: "all_completed"
@@ -2660,6 +2788,8 @@
 		{
 			title: "Reator de Fusão"
 			dependencies: [
+				"2000000000097180"
+				"2000000000097008"
 				"2000000000097071"
 			]
 			dependency_requirement: "all_completed"
@@ -2713,6 +2843,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097073"
+			description: [
+				"Livro de consulta que mostra as tags de um item, útil para filtros."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2746,6 +2879,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097074"
+			description: [
+				"Ferramenta para guardar e transferir líquidos e gases."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2779,6 +2915,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097075"
+			description: [
+				"Caixa de papelão que transporta blocos com seus dados, como baús e máquinas, de um lugar a outro."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2812,6 +2951,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097076"
+			description: [
+				"Baú pessoal, que só o dono abre."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2845,6 +2987,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097077"
+			description: [
+				"Barril pessoal, que só o dono abre."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2874,10 +3019,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097008"
+				"2000000000097080"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097078"
+			description: [
+				"Mesa de segurança que define quem pode usar blocos protegidos."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2912,6 +3062,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097079"
+			description: [
+				"Placa no chão que carrega os itens de quem pisa nela."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2941,10 +3094,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
 				"2000000000097007"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097080"
+			description: [
+				"Lê e mostra o estado de uma rede de cabos e tubos."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -2978,6 +3135,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097081"
+			description: [
+				"Salva e copia a configuração de uma máquina para outras do mesmo tipo."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3007,10 +3167,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097008"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097082"
+			description: [
+				"Montador de receitas: guarda uma receita e a fabrica automaticamente."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3044,6 +3208,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097083"
+			description: [
+				"Mantém chunks carregados e estabiliza a área em volta."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3116,6 +3283,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097085"
+			description: [
+				"Transportador que só entrega o item ao destino que o aceita."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3149,6 +3319,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097086"
+			description: [
+				"Transportador que envia itens conforme o sinal de redstone."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3182,6 +3355,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097087"
+			description: [
+				"Pelotas de polietileno, feitas a partir de óleo. Servem de base para plásticos."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3216,6 +3392,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097088"
+			description: [
+				"Folha de plástico HDPE. Entra em plásticos e em receitas avançadas."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3250,6 +3429,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097089"
+			description: [
+				"Barra de HDPE, usada em plásticos mais avançados."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3284,6 +3466,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097090"
+			description: [
+				"Moldura do teletransportador, que forma a estrutura em volta do portal."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3354,6 +3539,7 @@
 		{
 			title: "Teletransportador"
 			dependencies: [
+				"2000000000097008"
 				"2000000000097090"
 				"2000000000097091"
 			]
@@ -3394,6 +3580,7 @@
 		{
 			title: "Teletransportador Portátil"
 			dependencies: [
+				"2000000000097043"
 				"2000000000097092"
 			]
 			dependency_requirement: "all_completed"
@@ -3432,10 +3619,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097094"
+			description: [
+				"Bloco quântico que transmite itens, líquidos e energia sem cabos."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3466,6 +3657,10 @@
 		{
 			title: "Minerador Digital"
 			dependencies: [
+				"2000000000097008"
+				"2000000000097091"
+				"2000000000097084"
+				"2000000000097096"
 				"2000000000097014"
 			]
 			dependency_requirement: "all_completed"
@@ -3505,6 +3700,7 @@
 		{
 			title: "Robit"
 			dependencies: [
+				"2000000000097043"
 				"2000000000097014"
 			]
 			dependency_requirement: "all_completed"
@@ -3543,10 +3739,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097008"
+				"2000000000097043"
 				"2000000000097014"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097097"
+			description: [
+				"Dispara um raio de laser que carrega e derrete o que atinge."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3576,10 +3777,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097168"
 				"2000000000097097"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097098"
+			description: [
+				"Amplifica o laser e controla o seu foco."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3609,10 +3814,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097098"
 				"2000000000097097"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097099"
+			description: [
+				"Puxa itens que tocam no laser até um ponto de coleta."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3642,10 +3851,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097100"
+			description: [
+				"Detecta minérios e blocos abaixo do solo com ondas de vibração."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3675,10 +3888,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097008"
 				"2000000000097100"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097101"
+			description: [
+				"Gera as vibrações que o leitor sísmico usa para encontrar minérios."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3709,6 +3926,7 @@
 		{
 			title: "Drive QIO"
 			dependencies: [
+				"2000000000097016"
 				"2000000000097014"
 			]
 			dependency_requirement: "all_completed"
@@ -3748,6 +3966,7 @@
 		{
 			title: "Painel QIO"
 			dependencies: [
+				"2000000000097091"
 				"2000000000097102"
 			]
 			dependency_requirement: "all_completed"
@@ -3786,10 +4005,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097102"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097104"
+			description: [
+				"Importa itens para a rede QIO."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3819,10 +4042,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097102"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097105"
+			description: [
+				"Exporta itens da rede QIO para inventários e máquinas."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3852,10 +4079,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097102"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097106"
+			description: [
+				"Gera sinais de redstone conforme o conteúdo da rede QIO."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3885,10 +4116,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097102"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097107"
+			description: [
+				"Abriga vários drives QIO e forma o centro da rede."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3918,11 +4153,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097102"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097108"
+			description: [
+				"Drive QIO com muita capacidade, para a rede de armazenamento."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3956,6 +4195,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097109"
+			description: [
+				"Drive QIO com capacidade enorme."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -3989,6 +4231,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097110"
+			description: [
+				"Drive QIO com capacidade quase ilimitada. É o melhor drive da rede."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -4018,10 +4263,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097103"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097111"
+			description: [
+				"Painel QIO portátil, que acessa a rede de armazenamento em qualquer lugar."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -4057,6 +4306,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097112"
+			description: [
+				"Fábrica básica de fundição. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4091,6 +4343,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097113"
+			description: [
+				"Fábrica avançada de fundição. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4125,6 +4380,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097114"
+			description: [
+				"Fábrica elite de fundição. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4159,6 +4417,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097115"
+			description: [
+				"Fábrica suprema de fundição. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4193,6 +4454,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097116"
+			description: [
+				"Fábrica básica de enriquecimento. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4227,6 +4491,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097117"
+			description: [
+				"Fábrica avançada de enriquecimento. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4261,6 +4528,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097118"
+			description: [
+				"Fábrica elite de enriquecimento. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4295,6 +4565,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097119"
+			description: [
+				"Fábrica suprema de enriquecimento. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4329,6 +4602,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097120"
+			description: [
+				"Fábrica básica de trituração. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4363,6 +4639,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097121"
+			description: [
+				"Fábrica avançada de trituração. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4397,6 +4676,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097122"
+			description: [
+				"Fábrica elite de trituração. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4431,6 +4713,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097123"
+			description: [
+				"Fábrica suprema de trituração. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4465,6 +4750,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097124"
+			description: [
+				"Fábrica básica de purificação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4499,6 +4787,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097125"
+			description: [
+				"Fábrica avançada de purificação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4533,6 +4824,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097126"
+			description: [
+				"Fábrica elite de purificação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4567,6 +4861,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097127"
+			description: [
+				"Fábrica suprema de purificação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4601,6 +4898,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097128"
+			description: [
+				"Fábrica básica de compressão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4635,6 +4935,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097129"
+			description: [
+				"Fábrica avançada de compressão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4669,6 +4972,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097130"
+			description: [
+				"Fábrica elite de compressão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4703,6 +5009,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097131"
+			description: [
+				"Fábrica suprema de compressão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4737,6 +5046,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097132"
+			description: [
+				"Fábrica básica de combinação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4771,6 +5083,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097133"
+			description: [
+				"Fábrica avançada de combinação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4805,6 +5120,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097134"
+			description: [
+				"Fábrica elite de combinação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4839,6 +5157,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097135"
+			description: [
+				"Fábrica suprema de combinação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4873,6 +5194,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097136"
+			description: [
+				"Fábrica básica de infusão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4907,6 +5231,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097137"
+			description: [
+				"Fábrica avançada de infusão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4941,6 +5268,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097138"
+			description: [
+				"Fábrica elite de infusão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -4975,6 +5305,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097139"
+			description: [
+				"Fábrica suprema de infusão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5009,6 +5342,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097140"
+			description: [
+				"Fábrica básica de injeção. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5043,6 +5379,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097141"
+			description: [
+				"Fábrica avançada de injeção. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5077,6 +5416,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097142"
+			description: [
+				"Fábrica elite de injeção. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5111,6 +5453,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097143"
+			description: [
+				"Fábrica suprema de injeção. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5145,6 +5490,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097144"
+			description: [
+				"Fábrica básica de serragem. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5179,6 +5527,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097145"
+			description: [
+				"Fábrica avançada de serragem. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5213,6 +5564,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097146"
+			description: [
+				"Fábrica elite de serragem. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5247,6 +5601,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097147"
+			description: [
+				"Fábrica suprema de serragem. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5320,6 +5677,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097149"
+			description: [
+				"Cabo universal avançada, que carrega mais energia por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5354,6 +5714,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097150"
+			description: [
+				"Cabo universal elite, que carrega mais energia por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5388,6 +5751,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097151"
+			description: [
+				"Cabo universal suprema, que carrega mais energia por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5461,6 +5827,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097153"
+			description: [
+				"Cano mecânico avançada, que leva mais líquido por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5495,6 +5864,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097154"
+			description: [
+				"Cano mecânico elite, que leva mais líquido por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5529,6 +5901,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097155"
+			description: [
+				"Cano mecânico suprema, que leva mais líquido por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5602,6 +5977,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097157"
+			description: [
+				"Tubo pressurizado avançada, que leva mais gás e químicos por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5636,6 +6014,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097158"
+			description: [
+				"Tubo pressurizado elite, que leva mais gás e químicos por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5670,6 +6051,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097159"
+			description: [
+				"Tubo pressurizado suprema, que leva mais gás e químicos por tick."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5743,6 +6127,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097161"
+			description: [
+				"Transportador logístico avançada, mais rápido para mover itens."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5777,6 +6164,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097162"
+			description: [
+				"Transportador logístico elite, mais rápido para mover itens."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5811,6 +6201,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097163"
+			description: [
+				"Transportador logístico suprema, mais rápido para mover itens."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5844,6 +6237,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097164"
+			description: [
+				"Condutor termodinâmico básica, que leva calor entre máquinas e geradores."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5878,6 +6274,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097165"
+			description: [
+				"Condutor termodinâmico avançada, que leva calor entre máquinas e geradores."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5912,6 +6311,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097166"
+			description: [
+				"Condutor termodinâmico elite, que leva calor entre máquinas e geradores."
+			]
 			rewards: [
 				{
 					count: 2
@@ -5946,6 +6348,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097167"
+			description: [
+				"Condutor termodinâmico suprema, que leva calor entre máquinas e geradores."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6020,6 +6425,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097169"
+			description: [
+				"Cubo de energia avançada, que guarda mais energia e transfere mais rápido."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6054,6 +6462,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097170"
+			description: [
+				"Cubo de energia elite, que guarda mais energia e transfere mais rápido."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6088,6 +6499,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097171"
+			description: [
+				"Cubo de energia suprema, que guarda mais energia e transfere mais rápido."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6161,6 +6575,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097173"
+			description: [
+				"Barril avançada, que guarda um único tipo de item em grande quantidade."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6195,6 +6612,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097174"
+			description: [
+				"Barril elite, que guarda um único tipo de item em grande quantidade."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6229,6 +6649,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097175"
+			description: [
+				"Barril suprema, que guarda um único tipo de item em grande quantidade."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6302,6 +6725,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097177"
+			description: [
+				"Tanque de fluidos avançada, com muito mais capacidade de líquido."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6336,6 +6762,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097178"
+			description: [
+				"Tanque de fluidos elite, com muito mais capacidade de líquido."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6370,6 +6799,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097179"
+			description: [
+				"Tanque de fluidos suprema, com muito mais capacidade de líquido."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6444,6 +6876,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097181"
+			description: [
+				"Tanque químico avançada, com mais capacidade de gás e químicos."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6478,6 +6913,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097182"
+			description: [
+				"Tanque químico elite, com mais capacidade de gás e químicos."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6512,6 +6950,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097183"
+			description: [
+				"Tanque químico suprema, com mais capacidade de gás e químicos."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6540,11 +6981,16 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
+				"2000000000097168"
 				"2000000000097063"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097184"
+			description: [
+				"Célula de indução básica, que guarda energia na matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6573,12 +7019,17 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
+				"2000000000097169"
 				"2000000000097184"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097185"
+			description: [
+				"Célula de indução avançada, que guarda energia na matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6607,12 +7058,17 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
+				"2000000000097170"
 				"2000000000097185"
 				"2000000000097014"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097186"
+			description: [
+				"Célula de indução elite, que guarda energia na matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6641,12 +7097,17 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
+				"2000000000097171"
 				"2000000000097186"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097187"
+			description: [
+				"Célula de indução suprema, que guarda energia na matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6675,11 +7136,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097168"
 				"2000000000097063"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097188"
+			description: [
+				"Provedor de indução básica, que aumenta a taxa de saída da matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6708,12 +7173,16 @@
 		}
 		{
 			dependencies: [
+				"2000000000097169"
 				"2000000000097188"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097189"
+			description: [
+				"Provedor de indução avançada, que aumenta a taxa de saída da matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6742,12 +7211,16 @@
 		}
 		{
 			dependencies: [
+				"2000000000097170"
 				"2000000000097189"
 				"2000000000097014"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097190"
+			description: [
+				"Provedor de indução elite, que aumenta a taxa de saída da matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6776,12 +7249,16 @@
 		}
 		{
 			dependencies: [
+				"2000000000097171"
 				"2000000000097190"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097191"
+			description: [
+				"Provedor de indução suprema, que aumenta a taxa de saída da matriz de indução."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6815,6 +7292,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097192"
+			description: [
+				"Instalador de nível básica. Melhora uma máquina, cubo ou cabo para o próximo nível."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6849,6 +7329,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097193"
+			description: [
+				"Instalador de nível avançada. Melhora uma máquina, cubo ou cabo para o próximo nível."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6883,6 +7366,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097194"
+			description: [
+				"Instalador de nível elite. Melhora uma máquina, cubo ou cabo para o próximo nível."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6917,6 +7403,9 @@
 			dependency_requirement: "all_completed"
 			hide_dependency_lines: true
 			id: "2000000000097195"
+			description: [
+				"Instalador de nível suprema. Melhora uma máquina, cubo ou cabo para o próximo nível."
+			]
 			rewards: [
 				{
 					count: 2
@@ -6946,6 +7435,7 @@
 		{
 			title: "Jetpack"
 			dependencies: [
+				"2000000000097180"
 				"2000000000097012"
 				"2000000000097043"
 			]
@@ -6985,10 +7475,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097180"
 				"2000000000097007"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097197"
+			description: [
+				"Tanque de oxigênio para respirar debaixo d'água."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7024,6 +7518,7 @@
 		{
 			title: "Free Runners"
 			dependencies: [
+				"2000000000097043"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
@@ -7062,10 +7557,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097180"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097199"
+			description: [
+				"Lança-chamas que usa gás para queimar tudo à frente."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7095,10 +7594,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
 				"2000000000097012"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097200"
+			description: [
+				"Arco elétrico, que usa energia para disparar flechas com mais força."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7132,6 +7635,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097201"
+			description: [
+				"Máscara de proteção contra radiação, parte do traje Hazmat."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7180,6 +7686,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097202"
+			description: [
+				"Mede o nível de radiação da área."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7218,6 +7727,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097203"
+			description: [
+				"Cantil para guardar e beber nutrientes."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7248,6 +7760,7 @@
 		{
 			title: "Desmontador Atômico"
 			dependencies: [
+				"2000000000097043"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
@@ -7287,6 +7800,10 @@
 		{
 			title: "Meka-Tool"
 			dependencies: [
+				"2000000000097044"
+				"2000000000097088"
+				"2000000000097184"
+				"2000000000097204"
 				"2000000000097016"
 			]
 			dependency_requirement: "all_completed"
@@ -7325,10 +7842,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097008"
+				"2000000000097088"
 				"2000000000097014"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097206"
+			description: [
+				"Bancada onde se instalam módulos na armadura MekaSuit e nas ferramentas MekaTool."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7359,6 +7881,14 @@
 		{
 			title: "Traje Meka"
 			dependencies: [
+				"2000000000097088"
+				"2000000000097184"
+				"2000000000097088"
+				"2000000000097184"
+				"2000000000097088"
+				"2000000000097184"
+				"2000000000097088"
+				"2000000000097184"
 				"2000000000097016"
 				"2000000000097206"
 			]
@@ -7413,10 +7943,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097088"
+				"2000000000097184"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097208"
+			description: [
+				"Módulo que aumenta a capacidade de energia da MekaSuit ou MekaTool."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7445,10 +7980,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097196"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097209"
+			description: [
+				"Módulo de jetpack para a MekaSuit."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7481,6 +8020,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097210"
+			description: [
+				"Módulo que atrai itens próximos."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7513,6 +8055,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097211"
+			description: [
+				"Módulo que aumenta a velocidade de movimento."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7541,10 +8086,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097191"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097212"
+			description: [
+				"Módulo que permite voar."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7573,10 +8122,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097088"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097213"
+			description: [
+				"Módulo que fornece oxigênio para respirar debaixo d'água."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7605,10 +8158,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097088"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097214"
+			description: [
+				"Módulo para a MekaTool que ara e colhe."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7641,6 +8198,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097215"
+			description: [
+				"Módulo que dá toque suave à MekaTool."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7673,6 +8233,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097216"
+			description: [
+				"Módulo que dá fortuna à MekaTool."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7705,6 +8268,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097217"
+			description: [
+				"Módulo que quebra veios inteiros de minério."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7733,10 +8299,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097091"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097218"
+			description: [
+				"Módulo que teletransporta para onde você aponta."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7765,10 +8335,15 @@
 		}
 		{
 			dependencies: [
+				"2000000000097043"
+				"2000000000097198"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097219"
+			description: [
+				"Módulo que dá mais pulo e passos mais altos."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7797,10 +8372,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097088"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097220"
+			description: [
+				"Módulo que aumenta a velocidade de mineração."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7829,10 +8408,14 @@
 		}
 		{
 			dependencies: [
+				"2000000000097088"
 				"2000000000097206"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097221"
+			description: [
+				"Módulo que aumenta o dano da MekaTool."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7866,6 +8449,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097222"
+			description: [
+				"Picareta de bronze, do Mekanism Tools. Boa durabilidade e velocidade."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7924,6 +8510,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097223"
+			description: [
+				"Capacete de bronze, do Mekanism Tools. Faz parte do conjunto de armadura."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -7978,6 +8567,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097224"
+			description: [
+				"Picareta de lápis-lazúli, do Mekanism Tools. Boa durabilidade e velocidade."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8036,6 +8628,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097225"
+			description: [
+				"Capacete de lápis-lazúli, do Mekanism Tools. Faz parte do conjunto de armadura."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8090,6 +8685,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097226"
+			description: [
+				"Picareta de osmium, do Mekanism Tools. Boa durabilidade e velocidade."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8148,6 +8746,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097227"
+			description: [
+				"Capacete de osmium, do Mekanism Tools. Faz parte do conjunto de armadura."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8202,6 +8803,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097228"
+			description: [
+				"Picareta de glowstone refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8260,6 +8864,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097229"
+			description: [
+				"Capacete de glowstone refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8314,6 +8921,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097230"
+			description: [
+				"Picareta de obsidiana refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8372,6 +8982,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097231"
+			description: [
+				"Capacete de obsidiana refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8426,6 +9039,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097232"
+			description: [
+				"Picareta de aço, do Mekanism Tools. Boa durabilidade e velocidade."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8484,6 +9100,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097233"
+			description: [
+				"Capacete de aço, do Mekanism Tools. Faz parte do conjunto de armadura."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8537,6 +9156,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097234"
+			description: [
+				"Plástico branco, bloco decorativo do Mekanism."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8577,6 +9199,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097235"
+			description: [
+				"Painel de plástico luminoso para decoração."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8611,6 +9236,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097236"
+			description: [
+				"Balão de decoração, que pode ser pintado."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8645,6 +9273,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097237"
+			description: [
+				"Rádio que fala com outros jogadores no mesmo canal."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{
@@ -8678,6 +9309,9 @@
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097238"
+			description: [
+				"TNT de obsidiana, muito mais forte que a TNT comum."
+			]
 			hide_dependency_lines: true
 			rewards: [
 				{

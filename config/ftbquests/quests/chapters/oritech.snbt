@@ -234,6 +234,7 @@
 		{
 			title: "Pulverizador"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007204"
 			]
 			dependency_requirement: "all_completed"
@@ -278,6 +279,7 @@
 		{
 			title: "Fundição"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007206"
 				"1000000000007205"
 			]
@@ -323,6 +325,8 @@
 		{
 			title: "Montador"
 			dependencies: [
+				"1000000000007224"
+				"1000000000007228"
 				"1000000000007207"
 			]
 			dependency_requirement: "all_completed"
@@ -369,6 +373,7 @@
 		{
 			title: "Centrífuga"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007208"
 			]
 			dependency_requirement: "all_completed"
@@ -413,6 +418,7 @@
 		{
 			title: "Forja de Fragmentos"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007209"
 			]
 			dependency_requirement: "all_completed"
@@ -589,6 +595,8 @@
 		{
 			title: "Painel Solar"
 			dependencies: [
+				"1000000000007233"
+				"1000000000007219"
 				"1000000000007213"
 			]
 			dependency_requirement: "all_completed"
@@ -633,6 +641,7 @@
 		{
 			title: "Gerador de Biomassa"
 			dependencies: [
+				"1000000000007229"
 				"1000000000007203"
 			]
 			dependency_requirement: "all_completed"
@@ -1030,7 +1039,7 @@
 		{
 			title: "Motor"
 			dependencies: [
-				"1000000000007208"
+				"1000000000007202"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1338,6 +1347,7 @@
 		{
 			title: "Laser Enderiano"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007208"
 			]
 			dependency_requirement: "all_completed"
@@ -1384,6 +1394,7 @@
 		{
 			title: "Designador de Alvo"
 			dependencies: [
+				"1000000000007223"
 				"1000000000007231"
 			]
 			dependency_requirement: "all_completed"
@@ -1472,6 +1483,7 @@
 		{
 			title: "Forja Atômica"
 			dependencies: [
+				"1000000000007236"
 				"1000000000007233"
 			]
 			dependency_requirement: "all_completed"
@@ -1780,6 +1792,7 @@
 		{
 			title: "Filtro de Itens"
 			dependencies: [
+				"1000000000007223"
 				"1000000000007239"
 			]
 			dependency_requirement: "all_completed"
@@ -1824,6 +1837,7 @@
 		{
 			title: "Bomba"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007240"
 			]
 			dependency_requirement: "all_completed"
@@ -1912,6 +1926,8 @@
 		{
 			title: "Poste de Energia"
 			dependencies: [
+				"1000000000007211"
+				"1000000000007225"
 				"1000000000007213"
 			]
 			dependency_requirement: "all_completed"
@@ -2046,6 +2062,7 @@
 		{
 			title: "Addon de Capacitor"
 			dependencies: [
+				"1000000000007235"
 				"1000000000007245"
 			]
 			dependency_requirement: "all_completed"
@@ -2090,6 +2107,7 @@
 		{
 			title: "Addon de Aceitador"
 			dependencies: [
+				"1000000000007235"
 				"1000000000007247"
 			]
 			dependency_requirement: "all_completed"
@@ -2134,6 +2152,7 @@
 		{
 			title: "Câmara de Processamento Auxiliar"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007209"
 				"1000000000007245"
 			]
@@ -2179,6 +2198,7 @@
 		{
 			title: "Addon de Fluidos"
 			dependencies: [
+				"1000000000007240"
 				"1000000000007245"
 			]
 			dependency_requirement: "all_completed"
@@ -2311,6 +2331,8 @@
 		{
 			title: "Extrator de Bedrock"
 			dependencies: [
+				"1000000000007224"
+				"1000000000007236"
 				"1000000000007233"
 			]
 			dependency_requirement: "all_completed"
@@ -2401,6 +2423,7 @@
 		{
 			title: "Bloco Destruidor"
 			dependencies: [
+				"1000000000007231"
 				"1000000000007224"
 			]
 			dependency_requirement: "all_completed"
@@ -2445,6 +2468,7 @@
 		{
 			title: "Bloco Colocador"
 			dependencies: [
+				"1000000000007223"
 				"1000000000007255"
 			]
 			dependency_requirement: "all_completed"
@@ -2489,6 +2513,7 @@
 		{
 			title: "Bloco Fertilizante"
 			dependencies: [
+				"1000000000007223"
 				"1000000000007256"
 			]
 			dependency_requirement: "all_completed"
@@ -2533,6 +2558,7 @@
 		{
 			title: "Porto de Drones"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007223"
 			]
 			dependency_requirement: "all_completed"
@@ -2577,6 +2603,7 @@
 		{
 			title: "Carregador de Equipamento"
 			dependencies: [
+				"1000000000007213"
 				"1000000000007219"
 			]
 			dependency_requirement: "all_completed"
@@ -2621,6 +2648,8 @@
 		{
 			title: "Furadeira de Mão"
 			dependencies: [
+				"1000000000007224"
+				"1000000000007228"
 				"1000000000007259"
 			]
 			dependency_requirement: "all_completed"
@@ -2665,6 +2694,8 @@
 		{
 			title: "Motosserra"
 			dependencies: [
+				"1000000000007224"
+				"1000000000007228"
 				"1000000000007259"
 			]
 			dependency_requirement: "all_completed"
@@ -2709,6 +2740,8 @@
 		{
 			title: "Laser Portátil"
 			dependencies: [
+				"1000000000007281"
+				"1000000000007228"
 				"1000000000007259"
 				"1000000000007231"
 			]
@@ -2754,6 +2787,8 @@
 		{
 			title: "Maça Elétrica"
 			dependencies: [
+				"1000000000007225"
+				"1000000000007228"
 				"1000000000007259"
 			]
 			dependency_requirement: "all_completed"
@@ -2887,6 +2922,7 @@
 		{
 			title: "Picareta de Prometeu"
 			dependencies: [
+				"1000000000007255"
 				"1000000000007237"
 				"1000000000007259"
 			]
@@ -2978,6 +3014,8 @@
 		{
 			title: "Estação de Pesquisa Quântica"
 			dependencies: [
+				"1000000000007236"
+				"1000000000007209"
 				"1000000000007267"
 			]
 			dependency_requirement: "all_completed"
@@ -3066,6 +3104,7 @@
 		{
 			title: "Centro de Aumento Cibernético"
 			dependencies: [
+				"1000000000007224"
 				"1000000000007267"
 			]
 			dependency_requirement: "all_completed"
@@ -3110,6 +3149,8 @@
 		{
 			title: "Encantador Estabilizado"
 			dependencies: [
+				"1000000000007235"
+				"1000000000007236"
 				"1000000000007269"
 			]
 			dependency_requirement: "all_completed"
@@ -3200,6 +3241,7 @@
 		{
 			title: "Controlador do Reator"
 			dependencies: [
+				"1000000000007274"
 				"1000000000007272"
 				"1000000000007223"
 			]
@@ -3245,7 +3287,6 @@
 		{
 			title: "Parede do Reator"
 			dependencies: [
-				"1000000000007273"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -3289,6 +3330,7 @@
 		{
 			title: "Haste de Combustível"
 			dependencies: [
+				"1000000000007235"
 				"1000000000007273"
 			]
 			dependency_requirement: "all_completed"
@@ -3333,6 +3375,8 @@
 		{
 			title: "Porta de Combustível"
 			dependencies: [
+				"1000000000007239"
+				"1000000000007274"
 				"1000000000007275"
 			]
 			dependency_requirement: "all_completed"
@@ -3377,6 +3421,7 @@
 		{
 			title: "Porta de Energia"
 			dependencies: [
+				"1000000000007213"
 				"1000000000007274"
 			]
 			dependency_requirement: "all_completed"
@@ -3465,6 +3510,9 @@
 		{
 			title: "Refletor de Nêutrons"
 			dependencies: [
+				"1000000000007228"
+				"1000000000007236"
+				"1000000000007274"
 				"1000000000007275"
 			]
 			dependency_requirement: "all_completed"
@@ -3509,6 +3557,8 @@
 		{
 			title: "Controlador do Acelerador"
 			dependencies: [
+				"1000000000007281"
+				"1000000000007236"
 				"1000000000007234"
 				"1000000000007224"
 			]
@@ -3556,7 +3606,7 @@
 		{
 			title: "Motor do Acelerador"
 			dependencies: [
-				"1000000000007280"
+				"1000000000007236"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -3688,6 +3738,7 @@
 		{
 			title: "Coletor de Táquions"
 			dependencies: [
+				"1000000000007214"
 				"1000000000007283"
 			]
 			dependency_requirement: "all_completed"

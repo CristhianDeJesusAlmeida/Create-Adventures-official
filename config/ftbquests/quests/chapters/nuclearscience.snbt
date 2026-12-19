@@ -106,6 +106,7 @@
 		{
 			title: "Contador Geiger"
 			dependencies: [
+				"1000000000007644"
 				"1000000000007901"
 			]
 			dependency_requirement: "all_completed"
@@ -400,6 +401,8 @@
 		{
 			title: "Câmara de Nuvem"
 			dependencies: [
+				"1000000000007657"
+				"1000000000007644"
 				"1000000000007903"
 			]
 			dependency_requirement: "all_completed"
@@ -488,6 +491,8 @@
 		{
 			title: "Purificador de Fallout"
 			dependencies: [
+				"1000000000007657"
+				"1000000000007643"
 				"1000000000007908"
 			]
 			dependency_requirement: "all_completed"
@@ -578,6 +583,7 @@
 		{
 			title: "Extrator Químico"
 			dependencies: [
+				"1000000000007643"
 				"1000000000007911"
 			]
 			dependency_requirement: "all_completed"
@@ -622,6 +628,7 @@
 		{
 			title: "Processador Radioativo"
 			dependencies: [
+				"1000000000007645"
 				"1000000000007912"
 			]
 			dependency_requirement: "all_completed"
@@ -666,6 +673,8 @@
 		{
 			title: "Caldeira Nuclear"
 			dependencies: [
+				"1000000000007643"
+				"1000000000007631"
 				"1000000000007913"
 			]
 			dependency_requirement: "all_completed"
@@ -710,6 +719,7 @@
 		{
 			title: "Centrífuga a Gás"
 			dependencies: [
+				"1000000000007643"
 				"1000000000007914"
 			]
 			dependency_requirement: "all_completed"
@@ -1061,6 +1071,7 @@
 		{
 			title: "Núcleo do Reator de Fissão"
 			dependencies: [
+				"1000000000007643"
 				"1000000000007905"
 				"1000000000007916"
 			]
@@ -1152,6 +1163,8 @@
 		{
 			title: "Turbina a Vapor"
 			dependencies: [
+				"1000000000007686"
+				"1000000000007643"
 				"1000000000007923"
 			]
 			dependency_requirement: "all_completed"
@@ -1726,6 +1739,7 @@
 		{
 			title: "Pré-Processador de Combustível do RSM"
 			dependencies: [
+				"1000000000007645"
 				"1000000000007937"
 			]
 			dependency_requirement: "all_completed"
@@ -1901,6 +1915,7 @@
 		{
 			title: "Eletroímã"
 			dependencies: [
+				"1000000000007643"
 				"1000000000007925"
 			]
 			dependency_requirement: "all_completed"
@@ -1991,6 +2006,7 @@
 		{
 			title: "Núcleo do Reator de Fusão"
 			dependencies: [
+				"1000000000007933"
 				"1000000000007942"
 				"1000000000007928"
 			]
@@ -2081,6 +2097,7 @@
 		{
 			title: "Injetor de Partículas"
 			dependencies: [
+				"1000000000007624"
 				"1000000000007942"
 			]
 			dependency_requirement: "all_completed"
@@ -2125,6 +2142,8 @@
 		{
 			title: "Acelerador Eletromagnético"
 			dependencies: [
+				"1000000000007943"
+				"1000000000007644"
 				"1000000000007946"
 			]
 			dependency_requirement: "all_completed"
@@ -2169,6 +2188,7 @@
 		{
 			title: "Portal Eletromagnético"
 			dependencies: [
+				"1000000000007643"
 				"1000000000007947"
 			]
 			dependency_requirement: "all_completed"
@@ -2257,6 +2277,7 @@
 		{
 			title: "Interruptor Eletromagnético"
 			dependencies: [
+				"1000000000007643"
 				"1000000000007949"
 			]
 			dependency_requirement: "all_completed"
@@ -2301,6 +2322,7 @@
 		{
 			title: "Célula Eletromagnética"
 			dependencies: [
+				"1000000000007644"
 				"1000000000007942"
 			]
 			dependency_requirement: "all_completed"
@@ -2586,6 +2608,8 @@
 		{
 			title: "Interface de Fissão"
 			dependencies: [
+				"1000000000007924"
+				"1000000000007643"
 				"1000000000007956"
 			]
 			dependency_requirement: "all_completed"
@@ -2629,6 +2653,9 @@
 		{
 			title: "Interface de Fusão"
 			dependencies: [
+				"1000000000007924"
+				"1000000000007643"
+				"1000000000007943"
 				"1000000000007956"
 				"1000000000007944"
 			]
@@ -2674,6 +2701,8 @@
 		{
 			title: "Interface do RSM"
 			dependencies: [
+				"1000000000007941"
+				"1000000000007643"
 				"1000000000007956"
 				"1000000000007933"
 			]
@@ -2763,6 +2792,7 @@
 		{
 			title: "Módulo de Barra de Controle"
 			dependencies: [
+				"1000000000007924"
 				"1000000000007956"
 			]
 			dependency_requirement: "all_completed"
@@ -2851,6 +2881,7 @@
 		{
 			title: "Módulo Termômetro"
 			dependencies: [
+				"1000000000007960"
 				"1000000000007956"
 			]
 			dependency_requirement: "all_completed"
