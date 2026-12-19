@@ -1,6 +1,6 @@
 # 🛠️ Create Adventures
 
-Modpack de aventura e automação para **Minecraft 1.21.1** com **NeoForge 21.1.248**, gerenciado com [packwiz](https://packwiz.infra.link/).
+Modpack de aventura e automação para **Minecraft 1.21.1** com **NeoForge 21.1.265**, gerenciado com [packwiz](https://packwiz.infra.link/).
 
 ## 🚀 Filosofia do Modpack (Sandbox Livre)
 
@@ -20,7 +20,7 @@ As receitas não são artificialmente trancadas no início, permitindo que os te
 | Item | Versão |
 |---|---|
 | Minecraft | 1.21.1 |
-| Mod loader | NeoForge 21.1.248 |
+| Mod loader | NeoForge 21.1.265 |
 | Java | 21 |
 | Memória alocada | 8 GB (use 10 GB se o jogo travar por falta de memória) |
 | Launcher | [Prism Launcher](https://prismlauncher.org/) |
@@ -32,7 +32,7 @@ As receitas não são artificialmente trancadas no início, permitindo que os te
 ### 🔧 1. Configuração da Instância
 
 1. Abra o **Prism Launcher** e crie uma nova instância limpa na versão **Minecraft 1.21.1**.
-2. Selecione o modloader **NeoForge** na versão **21.1.248**.
+2. Selecione o modloader **NeoForge** na versão **21.1.265**.
 3. Baixe o `packwiz-installer-bootstrap.jar` na [página de releases](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
 4. Abra a pasta `minecraft` da instância e cole o `packwiz-installer-bootstrap.jar` dentro dela.
 

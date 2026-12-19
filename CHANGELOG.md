@@ -3,19 +3,75 @@
 Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/).
 Versionamento: [SemVer](https://semver.org/lang/pt-BR/) adaptado para modpacks (ver `docs/CONTRIBUINDO.md`).
 
-## [Não lançado]
+## [1.0.0] - Não lançado
+
+Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para 21.1.265, o que conta como MAJOR na regra do projeto. Confirme antes de criar a tag.
 
 ### Adicionado
+- Livro de quests em construção, um capítulo por commit. Completos: Create e Aeronautics. Em andamento (ordem e conteúdo ainda por revisar): Introdução, O Começo, O Nether, O Fim, Mekanism, Oritech, AE2, Electrodynamics, Nuclear Science, Ars Nouveau, Iron's Spells, Apotheosis, Apotheosis Gear, Apothic Enchanting, Powah! e Immersive Engineering.
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Smooth Loading Screen.
-- Repositório reorganizado do zero, com um commit por mod e um por capítulo de quests.
-- 266 mods para Minecraft 1.21.1 com NeoForge 21.1.248, incluindo o Powah e o Extended AE.
-- Livro de quests com os capítulos O Começo (progressão do vanilla), O Nether, O Fim e um capítulo novo de Apothic Enchanting.
-- Shader Complementary Unbound, que começa desligado.
+- Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
+- Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.
+- Resource packs opcionais e shader Complementary Unbound, que começa desligado.
+- Receitas do KubeJS: osmium gerado de forma justa e ajustes no Rose Quartz.
+- `kubejs/config/packicon.png` entra no pack de propósito: é o ícone da instância ao abri-la.
 - Configuração do Ars Nouveau sem o livro inicial: o caderno agora é a recompensa da primeira quest.
 
+### Alterado
+- NeoForge atualizado de 21.1.248 para 21.1.265 (exigido por mods novos; passou antes por 21.1.252 e 21.1.256).
+- Pack com 282 mods.
+- Linhas de dependência escondidas em todos os capítulos de quests.
+
 ### Corrigido
-- Progressão inicial do AE2: Carregador, Manivela e Bússola do Céu vêm antes da Pedra do Céu e das prensas do Cubo Misterioso.
-- Quest do andesito em O Começo com o ID que o capítulo do Create espera, o que restaura o link entre os dois.
-- Mods marcados como só de servidor (`ai-improvements`, `applied-kubejs`, `biolith`, `epic-fight-weapons-compat` e `yungs-better-end-island`) agora instalam no cliente. O `c2me-ocl` continua só no servidor, porque exige Java 25.
+- Ordem das quests do Powah!, do Electrodynamics e do Mekanism refeita a partir das receitas dos próprios mods.
+- Progressão inicial do AE2: Carregador, Manivela e Bússola do Céu vêm antes da Pedra do Céu e das prensas do Cubo Misterioso. Removida a Estação de Segurança, que não existe no AE2 1.21.1.
+- Quest do andesito em O Começo com o ID que o capítulo do Create espera.
 - Todas as quests com dependência exigem que todas as anteriores estejam concluídas.
+- Receitas do Rose Quartz sem o loop infinito.
+- Mods marcados como só de servidor (`ai-improvements`, `applied-kubejs`, `biolith`, `epic-fight-weapons-compat` e `yungs-better-end-island`) agora instalam no cliente. O `c2me-ocl` continua só no servidor, porque exige Java 25.
 - Hashes do `index.toml` calculados com quebras de linha LF, o que evita o erro de download de arquivos no packwiz-installer.
+
+### Removido
+- Tank fix, compat Aeronautics x Curios e integrações Sophisticated x Create antigas, incompatíveis com o Sophisticated novo ou que derrubavam o jogo.
+- Third person e alguns mods trocados por outros mais leves para computadores mais fracos.
+
+## [0.9.0] - 2026-11-17
+### Adicionado
+- Scripts do KubeJS (`main.js`, receitas, pilhas, chave inglesa), configs comuns e de cliente, `defaultoptions.txt` e o ícone do pack.
+- Resource packs Better Lanterns e Enhanced Boss Bars, e o shader Complementary Unbound.
+
+## [0.8.0] - 2026-11-17
+### Adicionado
+- KubeJS e seus addons (Applied, Ars Nouveau, Create, Mekanism, Oritech) e LootJS.
+- Mods FTB: Library, Teams, Chunks, Filter System, JEI Extras, Quests, Quests Optimizer, Ranks, Ultimine e XMod Compat.
+
+## [0.7.0] - 2026-11-17
+### Adicionado
+- Interface e qualidade de vida: Accessories, AppleSkin, Jade, JourneyMap, Mouse Tweaks, Inventory Sorter, Trash Cans, Universal Sawmill, Wet Backpacks e outros.
+
+## [0.6.0] - 2026-11-16
+### Adicionado
+- Comida: Farmer's Delight, Kaleidoscope Cookery, Cooking for Blockheads, Create Central Kitchen e Create Confectionery.
+- Origens: NeoOrigins e seus addons.
+- Decorações: Athena CTM, Chipped, Handcrafted e Supplementaries.
+
+## [0.5.0] - 2026-11-15
+### Adicionado
+- Aventura e combate: Epic Fight e compats, Cataclysm, Mowzie's Mobs, Alex's Mobs e Caves, Artifacts, Lootr, Simply Swords e estruturas.
+
+## [0.4.0] - 2026-11-15
+### Adicionado
+- Magia: Apotheosis, Ars Nouveau e addons, Iron's Spells 'n Spellbooks, Occultism e Tunes 'n Tomes.
+
+## [0.3.0] - 2026-11-15
+### Adicionado
+- Tecnologia: AE2 e addons, Oritech, Mekanism e addons, Electrodynamics, Nuclear Science, Voltaic, Immersive Engineering, Storage Drawers, Actually Additions e Powah!.
+
+## [0.2.0] - 2026-11-15
+### Adicionado
+- Create e addons, incluindo Create Aeronautics, Sable e Copycats.
+
+## [0.1.0] - 2026-11-15
+### Adicionado
+- Estrutura do pack para Minecraft 1.21.1 com NeoForge 21.1.248: `.gitignore`, `.gitattributes`, `.packwizignore`, README e guia de contribuição.
+- Bibliotecas e mods de desempenho, como Sodium, Iris, ModernFix e C2ME.
