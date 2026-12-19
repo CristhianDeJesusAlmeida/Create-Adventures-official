@@ -1,0 +1,3146 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "ars_addons"
+	title: "Ars Nouveau: Addons"
+	group: "0000000000000002"
+	icon: {
+		id: "ars_additions:warp_index"
+	}
+	id: "1000000000007300"
+	images: [ ]
+	order_index: 24
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Lanterna de Pedra-Fonte"
+			dependencies: [
+				"1000000000940001"
+				"2000000000013002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:sourcestone_lantern"
+			}
+			id: "20000000730001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000073100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Lanterna decorativa feita de pedra-fonte."
+			]
+			tasks: [
+				{
+					id: "3000000073000000"
+					item: {
+						count: 1
+						id: "ars_additions:sourcestone_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lanterna de Luz Mágica"
+			dependencies: [
+				"1000000000000007"
+				"2000000000013002"
+				"20000000730001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:magelight_lantern"
+			}
+			id: "20000000730002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Lanterna que brilha com luz mágica."
+			]
+			tasks: [
+				{
+					id: "3000000073000001"
+					item: {
+						count: 1
+						id: "ars_additions:magelight_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lanterna de Madeira Arcana"
+			dependencies: [
+				"1000000000940001"
+				"20000000730001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:archwood_lantern"
+			}
+			id: "20000000730003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Lanterna de madeira arcana."
+			]
+			tasks: [
+				{
+					id: "3000000073000002"
+					item: {
+						count: 1
+						id: "ars_additions:archwood_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lanterna Dourada"
+			dependencies: [
+				"1000000000940001"
+				"20000000730001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:golden_lantern"
+			}
+			id: "20000000730004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 4.6d
+			description: [
+				"Lanterna dourada."
+			]
+			tasks: [
+				{
+					id: "3000000073000003"
+					item: {
+						count: 1
+						id: "ars_additions:golden_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Corrente de Pedra-Fonte"
+			dependencies: [
+				"20000000730001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:sourcestone_chain"
+			}
+			id: "20000000730005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 6.9d
+			description: [
+				"Corrente decorativa."
+			]
+			tasks: [
+				{
+					id: "3000000073000004"
+					item: {
+						count: 1
+						id: "ars_additions:sourcestone_chain"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Porta de Pedra-Fonte"
+			dependencies: [
+				"2000000000013002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:sourcestone_door"
+			}
+			id: "20000000730006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 2.3d
+			description: [
+				"Porta de pedra-fonte."
+			]
+			tasks: [
+				{
+					id: "3000000073000005"
+					item: {
+						count: 1
+						id: "ars_additions:sourcestone_door"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Muro de Pedra-Fonte"
+			dependencies: [
+				"2000000000013002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:sourcestone_wall"
+			}
+			id: "20000000730007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 4.6d
+			description: [
+				"Muro de pedra-fonte."
+			]
+			tasks: [
+				{
+					id: "3000000073000006"
+					item: {
+						count: 1
+						id: "ars_additions:sourcestone_wall"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tapete de Magebloom"
+			dependencies: [
+				"2000000000013002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:magebloom_carpet"
+			}
+			id: "20000000730008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 6.9d
+			description: [
+				"Tapete decorativo de magebloom."
+			]
+			tasks: [
+				{
+					id: "3000000073000007"
+					item: {
+						count: 1
+						id: "ars_additions:magebloom_carpet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Guia de Caminho"
+			dependencies: [
+				"1000000000950004"
+				"2000000000013046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:wayfinder"
+			}
+			id: "20000000730009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 0.0d
+			description: [
+				"Aponta o caminho de volta para um lugar marcado."
+			]
+			tasks: [
+				{
+					id: "3000000073000008"
+					item: {
+						count: 1
+						id: "ars_additions:wayfinder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Guia de Caminho Vinculado"
+			dependencies: [
+				"20000000730009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:bound_wayfinder"
+			}
+			id: "20000000730010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 1.1d
+			description: [
+				"Guia já ligado a um ponto."
+			]
+			tasks: [
+				{
+					id: "3000000073000009"
+					item: {
+						count: 1
+						id: "ars_additions:bound_wayfinder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa Prática"
+			dependencies: [
+				"2000000000013002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:handy_haversack"
+			}
+			id: "20000000730011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 2.3d
+			description: [
+				"Bolsa que guarda itens para levar com você."
+			]
+			tasks: [
+				{
+					id: "3000000073000010"
+					item: {
+						count: 1
+						id: "ars_additions:handy_haversack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Índice de Dobra"
+			dependencies: [
+				"2000000000013038"
+				"2000000000013046"
+				"2000000000013030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:warp_index"
+			}
+			id: "20000000730012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000073100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100023"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.2d
+			y: 4.6d
+			description: [
+				"Guarda vários pergaminhos de dobra em um item só."
+			]
+			tasks: [
+				{
+					id: "3000000073000011"
+					item: {
+						count: 1
+						id: "ars_additions:warp_index"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Índice de Dobra Estabilizado"
+			dependencies: [
+				"2000000000091011"
+				"20000000730012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:stabilized_warp_index"
+			}
+			id: "20000000730013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 3.4d
+			description: [
+				"Versão estável do índice, sem perda ao usar."
+			]
+			tasks: [
+				{
+					id: "3000000073000012"
+					item: {
+						count: 1
+						id: "ars_additions:stabilized_warp_index"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Nexus de Dobra"
+			dependencies: [
+				"20000000730012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:warp_nexus"
+			}
+			id: "20000000730014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 5.8d
+			description: [
+				"Bloco que reúne pontos de dobra."
+			]
+			tasks: [
+				{
+					id: "3000000073000013"
+					item: {
+						count: 1
+						id: "ars_additions:warp_nexus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Varinha de Domínio Avançada"
+			dependencies: [
+				"1000000000950004"
+				"2000000000013024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:advanced_dominion_wand"
+			}
+			id: "20000000730015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 6.9d
+			description: [
+				"Versão melhorada da varinha de domínio."
+			]
+			tasks: [
+				{
+					id: "3000000073000014"
+					item: {
+						count: 1
+						id: "ars_additions:advanced_dominion_wand"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jarra de Experiência"
+			dependencies: [
+				"2000000000013030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:xp_jar"
+			}
+			id: "20000000730016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 1.1d
+			description: [
+				"Guarda a experiência de quem a usa."
+			]
+			tasks: [
+				{
+					id: "3000000073000015"
+					item: {
+						count: 1
+						id: "ars_additions:xp_jar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jarra de Fonte do Ender"
+			dependencies: [
+				"2000000000092001"
+				"2000000000013022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:ender_source_jar"
+			}
+			id: "20000000730017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 3.4d
+			description: [
+				"Jarra de fonte ligada entre pontos distantes."
+			]
+			tasks: [
+				{
+					id: "3000000073000016"
+					item: {
+						count: 1
+						id: "ars_additions:ender_source_jar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gerador de Fonte"
+			dependencies: [
+				"2000000000013040"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:source_spawner"
+			}
+			id: "20000000730018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 5.8d
+			description: [
+				"Gera criaturas usando fonte."
+			]
+			tasks: [
+				{
+					id: "3000000073000017"
+					item: {
+						count: 1
+						id: "ars_additions:source_spawner"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto de Visão Noturna"
+			dependencies: [
+				"1000000000940001"
+				"2000000000013030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:night_vision_charm"
+			}
+			id: "20000000730019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 14.0d
+			description: [
+				"Dá visão noturna enquanto tem carga."
+			]
+			tasks: [
+				{
+					id: "3000000073000018"
+					item: {
+						count: 1
+						id: "ars_additions:night_vision_charm"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto Pluma"
+			dependencies: [
+				"20000000730019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:fall_prevention_charm"
+			}
+			id: "20000000730020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 11.7d
+			description: [
+				"Evita dano de queda."
+			]
+			tasks: [
+				{
+					id: "3000000073000019"
+					item: {
+						count: 1
+						id: "ars_additions:fall_prevention_charm"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto Anti-Fogo"
+			dependencies: [
+				"2000000000091002"
+				"20000000730019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:fire_resistance_charm"
+			}
+			id: "20000000730021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 14.0d
+			description: [
+				"Dá resistência ao fogo."
+			]
+			tasks: [
+				{
+					id: "3000000073000020"
+					item: {
+						count: 1
+						id: "ars_additions:fire_resistance_charm"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto do Oceano"
+			dependencies: [
+				"20000000730019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:water_breathing_charm"
+			}
+			id: "20000000730022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 16.3d
+			description: [
+				"Permite respirar debaixo d'água."
+			]
+			tasks: [
+				{
+					id: "3000000073000021"
+					item: {
+						count: 1
+						id: "ars_additions:water_breathing_charm"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto do Vazio"
+			dependencies: [
+				"20000000730019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:void_protection_charm"
+			}
+			id: "20000000730023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 11.7d
+			description: [
+				"Salva você de cair no vazio."
+			]
+			tasks: [
+				{
+					id: "3000000073000022"
+					item: {
+						count: 1
+						id: "ars_additions:void_protection_charm"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto do Segundo Fôlego"
+			dependencies: [
+				"20000000730019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:undying_charm"
+			}
+			id: "20000000730024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 14.0d
+			description: [
+				"Funciona como um totem da imortalidade recarregável."
+			]
+			tasks: [
+				{
+					id: "3000000073000023"
+					item: {
+						count: 1
+						id: "ars_additions:undying_charm"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto de Amizade Dourada"
+			dependencies: [
+				"2000000000091003"
+				"20000000730019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_additions:golden_charm"
+			}
+			id: "20000000730025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 16.3d
+			description: [
+				"Deixa piglins pacíficos."
+			]
+			tasks: [
+				{
+					id: "3000000073000024"
+					item: {
+						count: 1
+						id: "ars_additions:golden_charm"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Carcaça de Célula de Fonte"
+			dependencies: [
+				"2000000000013002"
+				"1000000000950004"
+				"1000000000007430"
+				"2000000000013022"
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:source_cell_housing"
+			}
+			id: "20000000730026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000073100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100051"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 9.8d
+			y: 14.0d
+			description: [
+				"Peça base das células de fonte do AE2."
+			]
+			tasks: [
+				{
+					id: "3000000073000025"
+					item: {
+						count: 1
+						id: "arseng:source_cell_housing"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jarra de Fonte ME"
+			dependencies: [
+				"2000000000013022"
+				"20000000730026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:me_source_jar"
+			}
+			id: "20000000730027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 11.7d
+			description: [
+				"Jarra de fonte ligada à rede ME."
+			]
+			tasks: [
+				{
+					id: "3000000073000026"
+					item: {
+						count: 1
+						id: "arseng:me_source_jar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Conversor de Fonte ME"
+			dependencies: [
+				"1000000000007416"
+				"20000000730026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:source_acceptor"
+			}
+			id: "20000000730028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 14.0d
+			description: [
+				"Passa fonte da rede ME para outros blocos."
+			]
+			tasks: [
+				{
+					id: "3000000073000027"
+					item: {
+						count: 1
+						id: "arseng:source_acceptor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula de Fonte 1k"
+			dependencies: [
+				"20000000730026"
+				"1000000000007429"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:source_storage_cell_1k"
+			}
+			id: "20000000730029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 16.3d
+			description: [
+				"Armazena fonte na rede ME."
+			]
+			tasks: [
+				{
+					id: "3000000073000028"
+					item: {
+						count: 1
+						id: "arseng:source_storage_cell_1k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula de Fonte 4k"
+			dependencies: [
+				"20000000730026"
+				"1000000000007432"
+				"20000000730029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:source_storage_cell_4k"
+			}
+			id: "20000000730030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 11.7d
+			description: [
+				"Armazena mais fonte."
+			]
+			tasks: [
+				{
+					id: "3000000073000029"
+					item: {
+						count: 1
+						id: "arseng:source_storage_cell_4k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula de Fonte 16k"
+			dependencies: [
+				"20000000730026"
+				"1000000000007433"
+				"20000000730030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:source_storage_cell_16k"
+			}
+			id: "20000000730031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 12.8d
+			description: [
+				"Armazena ainda mais fonte."
+			]
+			tasks: [
+				{
+					id: "3000000073000030"
+					item: {
+						count: 1
+						id: "arseng:source_storage_cell_16k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula de Fonte Portátil 1k"
+			dependencies: [
+				"1000000000007427"
+				"1000000000007429"
+				"1000000000007417"
+				"20000000730026"
+				"20000000730029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:portable_source_cell_1k"
+			}
+			id: "20000000730032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 14.0d
+			description: [
+				"Célula de fonte que você leva com você."
+			]
+			tasks: [
+				{
+					id: "3000000073000031"
+					item: {
+						count: 1
+						id: "arseng:portable_source_cell_1k"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Túnel P2P de Fonte"
+			dependencies: [
+				"20000000730028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:source_p2p_tunnel"
+			}
+			id: "20000000730033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 16.3d
+			description: [
+				"Leva fonte entre dois pontos, sem cabos."
+			]
+			tasks: [
+				{
+					id: "3000000073000032"
+					item: {
+						count: 1
+						id: "arseng:source_p2p_tunnel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Túnel P2P de Feitiços"
+			dependencies: [
+				"20000000730033"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "arseng:spell_p2p_tunnel"
+			}
+			id: "20000000730034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 15.1d
+			description: [
+				"Leva feitiços entre dois pontos."
+			]
+			tasks: [
+				{
+					id: "3000000073000033"
+					item: {
+						count: 1
+						id: "arseng:spell_p2p_tunnel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Altar de Sacrifício"
+			dependencies: [
+				"2000000000880017"
+				"2000000000013047"
+				"2000000000880008"
+				"2000000000013050"
+				"2000000000880007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_ocultas:altar"
+			}
+			id: "20000000730035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000073100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100069"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 21.1d
+			description: [
+				"Altar do Ars Ocultas, usado em rituais que ligam o Ars Nouveau ao Occultism."
+			]
+			tasks: [
+				{
+					id: "3000000073000034"
+					item: {
+						count: 1
+						id: "ars_ocultas:altar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Essência de Cinza"
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:cinder_essence"
+			}
+			id: "20000000730036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 23.4d
+			description: [
+				"Mistura de fogo e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+			]
+			tasks: [
+				{
+					id: "3000000073000035"
+					item: {
+						count: 1
+						id: "ars_elemancy:cinder_essence"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foco de Cinza"
+			dependencies: [
+				"20000000730036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:cinder_focus"
+			}
+			id: "20000000730037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 21.1d
+			description: [
+				"Foco que fortalece feitiços do elemento cinza."
+			]
+			tasks: [
+				{
+					id: "3000000073000036"
+					item: {
+						count: 1
+						id: "ars_elemancy:cinder_focus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vestes de Cinza"
+			dependencies: [
+				"20000000730036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:cinder_robes"
+			}
+			id: "20000000730038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 23.4d
+			description: [
+				"Vestes de mago do elemento cinza. Evolui de duas vestes do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000037"
+					item: {
+						count: 1
+						id: "ars_elemancy:cinder_robes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Cinza"
+			dependencies: [
+				"20000000730036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:cinder_chestplate"
+			}
+			id: "20000000730039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 25.7d
+			description: [
+				"Armadura pesada do elemento cinza. Evolui de duas armaduras do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000038"
+					item: {
+						count: 1
+						id: "ars_elemancy:cinder_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bracelete de Cinza"
+			dependencies: [
+				"20000000730036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:cinder_bangle"
+			}
+			id: "20000000730040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 28.0d
+			description: [
+				"Bracelete do elemento cinza."
+			]
+			tasks: [
+				{
+					id: "3000000073000039"
+					item: {
+						count: 1
+						id: "ars_elemancy:cinder_bangle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Essência de Tempestade"
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:tempest_essence"
+			}
+			id: "20000000730041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 25.7d
+			description: [
+				"Mistura de água e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+			]
+			tasks: [
+				{
+					id: "3000000073000040"
+					item: {
+						count: 1
+						id: "ars_elemancy:tempest_essence"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foco de Tempestade"
+			dependencies: [
+				"20000000730041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:tempest_focus"
+			}
+			id: "20000000730042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 28.0d
+			description: [
+				"Foco que fortalece feitiços do elemento tempestade."
+			]
+			tasks: [
+				{
+					id: "3000000073000041"
+					item: {
+						count: 1
+						id: "ars_elemancy:tempest_focus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vestes de Tempestade"
+			dependencies: [
+				"20000000730041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:tempest_robes"
+			}
+			id: "20000000730043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 30.3d
+			description: [
+				"Vestes de mago do elemento tempestade. Evolui de duas vestes do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000042"
+					item: {
+						count: 1
+						id: "ars_elemancy:tempest_robes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Tempestade"
+			dependencies: [
+				"20000000730041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:tempest_chestplate"
+			}
+			id: "20000000730044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 21.1d
+			description: [
+				"Armadura pesada do elemento tempestade. Evolui de duas armaduras do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000043"
+					item: {
+						count: 1
+						id: "ars_elemancy:tempest_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bracelete de Tempestade"
+			dependencies: [
+				"20000000730041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:tempest_bangle"
+			}
+			id: "20000000730045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 23.4d
+			description: [
+				"Bracelete do elemento tempestade."
+			]
+			tasks: [
+				{
+					id: "3000000073000044"
+					item: {
+						count: 1
+						id: "ars_elemancy:tempest_bangle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Essência de Vapor"
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:vapor_essence"
+			}
+			id: "20000000730046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 28.0d
+			description: [
+				"Mistura de água e fogo. Feita na câmara de imbuição. É a base de tudo deste elemento."
+			]
+			tasks: [
+				{
+					id: "3000000073000045"
+					item: {
+						count: 1
+						id: "ars_elemancy:vapor_essence"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foco de Vapor"
+			dependencies: [
+				"20000000730046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:vapor_focus"
+			}
+			id: "20000000730047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 23.4d
+			description: [
+				"Foco que fortalece feitiços do elemento vapor."
+			]
+			tasks: [
+				{
+					id: "3000000073000046"
+					item: {
+						count: 1
+						id: "ars_elemancy:vapor_focus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vestes de Vapor"
+			dependencies: [
+				"20000000730046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:vapor_robes"
+			}
+			id: "20000000730048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 25.7d
+			description: [
+				"Vestes de mago do elemento vapor. Evolui de duas vestes do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000047"
+					item: {
+						count: 1
+						id: "ars_elemancy:vapor_robes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Vapor"
+			dependencies: [
+				"20000000730046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:vapor_chestplate"
+			}
+			id: "20000000730049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 28.0d
+			description: [
+				"Armadura pesada do elemento vapor. Evolui de duas armaduras do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000048"
+					item: {
+						count: 1
+						id: "ars_elemancy:vapor_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bracelete de Vapor"
+			dependencies: [
+				"20000000730046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:vapor_bangle"
+			}
+			id: "20000000730050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 30.3d
+			description: [
+				"Bracelete do elemento vapor."
+			]
+			tasks: [
+				{
+					id: "3000000073000049"
+					item: {
+						count: 1
+						id: "ars_elemancy:vapor_bangle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Essência de Pântano"
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:mire_essence"
+			}
+			id: "20000000730051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 23.4d
+			description: [
+				"Mistura de água e terra. Feita na câmara de imbuição. É a base de tudo deste elemento."
+			]
+			tasks: [
+				{
+					id: "3000000073000050"
+					item: {
+						count: 1
+						id: "ars_elemancy:mire_essence"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foco de Pântano"
+			dependencies: [
+				"20000000730051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:mire_focus"
+			}
+			id: "20000000730052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 30.3d
+			description: [
+				"Foco que fortalece feitiços do elemento pântano."
+			]
+			tasks: [
+				{
+					id: "3000000073000051"
+					item: {
+						count: 1
+						id: "ars_elemancy:mire_focus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vestes de Pântano"
+			dependencies: [
+				"20000000730051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:mire_robes"
+			}
+			id: "20000000730053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 21.1d
+			description: [
+				"Vestes de mago do elemento pântano. Evolui de duas vestes do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000052"
+					item: {
+						count: 1
+						id: "ars_elemancy:mire_robes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Pântano"
+			dependencies: [
+				"20000000730051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:mire_chestplate"
+			}
+			id: "20000000730054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 23.4d
+			description: [
+				"Armadura pesada do elemento pântano. Evolui de duas armaduras do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000053"
+					item: {
+						count: 1
+						id: "ars_elemancy:mire_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bracelete de Pântano"
+			dependencies: [
+				"20000000730051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:mire_bangle"
+			}
+			id: "20000000730055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 25.7d
+			description: [
+				"Bracelete do elemento pântano."
+			]
+			tasks: [
+				{
+					id: "3000000073000054"
+					item: {
+						count: 1
+						id: "ars_elemancy:mire_bangle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Essência de Lava"
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:lava_essence"
+			}
+			id: "20000000730056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 25.7d
+			description: [
+				"Mistura de fogo e terra. Feita na câmara de imbuição. É a base de tudo deste elemento."
+			]
+			tasks: [
+				{
+					id: "3000000073000055"
+					item: {
+						count: 1
+						id: "ars_elemancy:lava_essence"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foco de Lava"
+			dependencies: [
+				"20000000730056"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:lava_focus"
+			}
+			id: "20000000730057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 25.7d
+			description: [
+				"Foco que fortalece feitiços do elemento lava."
+			]
+			tasks: [
+				{
+					id: "3000000073000056"
+					item: {
+						count: 1
+						id: "ars_elemancy:lava_focus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vestes de Lava"
+			dependencies: [
+				"20000000730056"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:lava_robes"
+			}
+			id: "20000000730058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 28.0d
+			description: [
+				"Vestes de mago do elemento lava. Evolui de duas vestes do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000057"
+					item: {
+						count: 1
+						id: "ars_elemancy:lava_robes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Lava"
+			dependencies: [
+				"20000000730056"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:lava_chestplate"
+			}
+			id: "20000000730059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 30.3d
+			description: [
+				"Armadura pesada do elemento lava. Evolui de duas armaduras do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000058"
+					item: {
+						count: 1
+						id: "ars_elemancy:lava_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bracelete de Lava"
+			dependencies: [
+				"20000000730056"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:lava_bangle"
+			}
+			id: "20000000730060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 21.1d
+			description: [
+				"Bracelete do elemento lava."
+			]
+			tasks: [
+				{
+					id: "3000000073000059"
+					item: {
+						count: 1
+						id: "ars_elemancy:lava_bangle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Essência de Areia"
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:silt_essence"
+			}
+			id: "20000000730061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 28.0d
+			description: [
+				"Mistura de terra e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+			]
+			tasks: [
+				{
+					id: "3000000073000060"
+					item: {
+						count: 1
+						id: "ars_elemancy:silt_essence"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foco de Areia"
+			dependencies: [
+				"20000000730061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:silt_focus"
+			}
+			id: "20000000730062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 22.2d
+			description: [
+				"Foco que fortalece feitiços do elemento areia."
+			]
+			tasks: [
+				{
+					id: "3000000073000061"
+					item: {
+						count: 1
+						id: "ars_elemancy:silt_focus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vestes de Areia"
+			dependencies: [
+				"20000000730061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:silt_robes"
+			}
+			id: "20000000730063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 24.5d
+			description: [
+				"Vestes de mago do elemento areia. Evolui de duas vestes do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000062"
+					item: {
+						count: 1
+						id: "ars_elemancy:silt_robes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Areia"
+			dependencies: [
+				"20000000730061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:silt_chestplate"
+			}
+			id: "20000000730064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 26.8d
+			description: [
+				"Armadura pesada do elemento areia. Evolui de duas armaduras do Ars Elemental."
+			]
+			tasks: [
+				{
+					id: "3000000073000063"
+					item: {
+						count: 1
+						id: "ars_elemancy:silt_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bracelete de Areia"
+			dependencies: [
+				"20000000730061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:silt_bangle"
+			}
+			id: "20000000730065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100128"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100129"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 29.1d
+			description: [
+				"Bracelete do elemento areia."
+			]
+			tasks: [
+				{
+					id: "3000000073000064"
+					item: {
+						count: 1
+						id: "ars_elemancy:silt_bangle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fragmento de Elemancer"
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:elemancer_essence"
+			}
+			id: "20000000730066"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000073100130"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100131"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 38.5d
+			description: [
+				"Une os quatro elementos. Feito na câmara de imbuição."
+			]
+			tasks: [
+				{
+					id: "3000000073000065"
+					item: {
+						count: 1
+						id: "ars_elemancy:elemancer_essence"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foco do Elemancer"
+			dependencies: [
+				"20000000730057"
+				"20000000730042"
+				"20000000730066"
+				"20000000730037"
+				"20000000730062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:elemancer_focus"
+			}
+			id: "20000000730067"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100132"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100133"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 35.1d
+			description: [
+				"Evolução final: junta dois itens de elementos diferentes."
+			]
+			tasks: [
+				{
+					id: "3000000073000066"
+					item: {
+						count: 1
+						id: "ars_elemancy:elemancer_focus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vestes do Elemancer"
+			dependencies: [
+				"20000000730066"
+				"20000000730058"
+				"20000000730043"
+				"20000000730038"
+				"20000000730063"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:elemancer_robes"
+			}
+			id: "20000000730068"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100134"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100135"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 37.4d
+			description: [
+				"Evolução final: junta dois itens de elementos diferentes."
+			]
+			tasks: [
+				{
+					id: "3000000073000067"
+					item: {
+						count: 1
+						id: "ars_elemancy:elemancer_robes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral do Elemancer"
+			dependencies: [
+				"20000000730066"
+				"20000000730059"
+				"20000000730044"
+				"20000000730039"
+				"20000000730064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:elemancer_chestplate"
+			}
+			id: "20000000730069"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100136"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100137"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 39.7d
+			description: [
+				"Evolução final: junta dois itens de elementos diferentes."
+			]
+			tasks: [
+				{
+					id: "3000000073000068"
+					item: {
+						count: 1
+						id: "ars_elemancy:elemancer_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bracelete do Elemancer"
+			dependencies: [
+				"20000000730066"
+				"20000000730060"
+				"20000000730045"
+				"20000000730040"
+				"20000000730065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemancy:elemancer_bangle"
+			}
+			id: "20000000730070"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000073100138"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000073100139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 42.0d
+			description: [
+				"Evolução final: junta dois itens de elementos diferentes."
+			]
+			tasks: [
+				{
+					id: "3000000073000069"
+					item: {
+						count: 1
+						id: "ars_elemancy:elemancer_bangle"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

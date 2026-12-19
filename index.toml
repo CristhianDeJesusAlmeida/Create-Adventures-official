@@ -45,6 +45,10 @@ file = "config/ftbquests/quests/chapters/armazenamento.snbt"
 hash = "25ab17948e3eb99e35a69415e2180b627d637fe9013b86f454098443d7018a8a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/ars_addons.snbt"
+hash = "3e1fb634f9c5482ce01f777df663d3abfae9073b5929454269f3f45328b80426"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
 hash = "a320fed06d8c53b70ea6c4254476eab8f1b090aeff66efaa204b8684e16daa1e"
 
