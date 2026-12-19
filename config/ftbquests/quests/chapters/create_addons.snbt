@@ -1,0 +1,3632 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "create_addons"
+	title: "Create Addons"
+	group: "0000000000000002"
+	icon: {
+		id: "dndesires:hydraulic_press"
+	}
+	id: "1000000000007800"
+	images: [ ]
+	order_index: 26
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Ponte de Estoque AE"
+			dependencies: [
+				"1000000000007452"
+				"1000000000007413"
+				"2000000000003082"
+				"2000000000003083"
+				"1000000000007453"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createstockbridge:ae_bridge"
+			}
+			id: "20000000780001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000078100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 1.1d
+			description: [
+				"Liga o sistema de estoque do Create à rede ME do AE2."
+			]
+			tasks: [
+				{
+					id: "3000000078000000"
+					item: {
+						count: 1
+						id: "createstockbridge:ae_bridge"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Padrão de Pedido"
+			dependencies: [
+				"20000000780001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createstockbridge:request_pattern"
+			}
+			id: "20000000780002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 0.0d
+			description: [
+				"Padrão que faz a rede ME pedir itens pelo sistema de estoque."
+			]
+			tasks: [
+				{
+					id: "3000000078000001"
+					item: {
+						count: 1
+						id: "createstockbridge:request_pattern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Depósito de Troca"
+			dependencies: [
+				"2000000000003048"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "trading_floor:trading_depot"
+			}
+			id: "20000000780003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 3.4d
+			description: [
+				"Depósito que negocia com aldeões usando o Create."
+			]
+			tasks: [
+				{
+					id: "3000000078000002"
+					item: {
+						count: 1
+						id: "trading_floor:trading_depot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Esquema de Padrão Vazio"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_pattern_schematics:empty_pattern_schematic"
+			}
+			id: "20000000780004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 5.8d
+			description: [
+				"Esquema em branco para guardar padrões de construção."
+			]
+			tasks: [
+				{
+					id: "3000000078000003"
+					item: {
+						count: 1
+						id: "create_pattern_schematics:empty_pattern_schematic"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Esquema de Padrão"
+			dependencies: [
+				"20000000780004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_pattern_schematics:pattern_schematic"
+			}
+			id: "20000000780005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 4.6d
+			description: [
+				"Esquema que repete um padrão de blocos."
+			]
+			tasks: [
+				{
+					id: "3000000078000004"
+					item: {
+						count: 1
+						id: "create_pattern_schematics:pattern_schematic"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gerador Mecânico"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003020"
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createcobblestone:mechanical_generator"
+			}
+			id: "20000000780006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 8.0d
+			description: [
+				"Gera pedra e minérios sem lava e água. Clique com o bloco para escolher o que gera."
+			]
+			tasks: [
+				{
+					id: "3000000078000005"
+					item: {
+						count: 1
+						id: "createcobblestone:mechanical_generator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fatiador"
+			dependencies: [
+				"2000000000003043"
+				"2000000000003044"
+				"2000000000003021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sliceanddice:slicer"
+			}
+			id: "20000000780007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 1.1d
+			description: [
+				"Corta alimentos e cultivos com uma lâmina, ligado ao Create."
+			]
+			tasks: [
+				{
+					id: "3000000078000006"
+					item: {
+						count: 1
+						id: "sliceanddice:slicer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Irrigador"
+			dependencies: [
+				"2000000000003050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sliceanddice:sprinkler"
+			}
+			id: "20000000780008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 3.4d
+			description: [
+				"Espalha fertilizante líquido nas plantações."
+			]
+			tasks: [
+				{
+					id: "3000000078000007"
+					item: {
+						count: 1
+						id: "sliceanddice:sprinkler"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Balde de Fertilizante Líquido"
+			dependencies: [
+				"20000000780008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sliceanddice:fertilizer_bucket"
+			}
+			id: "20000000780009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 2.3d
+			description: [
+				"Fertilizante para o irrigador."
+			]
+			tasks: [
+				{
+					id: "3000000078000008"
+					item: {
+						count: 1
+						id: "sliceanddice:fertilizer_bucket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jetpack"
+			dependencies: [
+				"2000000000003031"
+				"2000000000003002"
+				"2000000000003062"
+				"2000000000003025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_jetpack:jetpack"
+			}
+			id: "20000000780010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 5.8d
+			description: [
+				"Mochila a jato do Create, que usa ar comprimido."
+			]
+			tasks: [
+				{
+					id: "3000000078000009"
+					item: {
+						count: 1
+						id: "create_jetpack:jetpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jetpack de Netherita"
+			dependencies: [
+				"2000000000003031"
+				"2000000000003002"
+				"2000000000003062"
+				"20000000780010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_jetpack:netherite_jetpack"
+			}
+			id: "20000000780011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 6.9d
+			description: [
+				"Jetpack mais forte, resistente ao fogo."
+			]
+			tasks: [
+				{
+					id: "3000000078000010"
+					item: {
+						count: 1
+						id: "create_jetpack:netherite_jetpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pneu Pequeno"
+			dependencies: [
+				"2000000000003002"
+				"2000000000003043"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "offroadstepup:tiny_tire"
+			}
+			id: "20000000780012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 8.0d
+			description: [
+				"Pneu pequeno para veículos."
+			]
+			tasks: [
+				{
+					id: "3000000078000011"
+					item: {
+						count: 1
+						id: "offroadstepup:tiny_tire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Suporte de Roda Compacto"
+			dependencies: [
+				"1000000000001048"
+				"1000000000001056"
+				"20000000780012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "offroadstepup:compact_wheel_mount"
+			}
+			id: "20000000780013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 9.2d
+			description: [
+				"Suporte que prende rodas em veículos pequenos."
+			]
+			tasks: [
+				{
+					id: "3000000078000012"
+					item: {
+						count: 1
+						id: "offroadstepup:compact_wheel_mount"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Carcaça Industrial"
+			dependencies: [
+				"2000000000003025"
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:industrial_casing"
+			}
+			id: "20000000780014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000078100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100027"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 9.8d
+			y: 2.3d
+			description: [
+				"Carcaça de ferro usada nas máquinas do Dreams and Desires."
+			]
+			tasks: [
+				{
+					id: "3000000078000013"
+					item: {
+						count: 1
+						id: "dndesires:industrial_casing"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Prensa Hidráulica"
+			dependencies: [
+				"2000000000003046"
+				"2000000000003009"
+				"20000000780014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:hydraulic_press"
+			}
+			id: "20000000780015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 0.0d
+			description: [
+				"Prensa mais forte e rápida que a mecânica."
+			]
+			tasks: [
+				{
+					id: "3000000078000014"
+					item: {
+						count: 1
+						id: "dndesires:hydraulic_press"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ventilador Industrial"
+			dependencies: [
+				"2000000000003043"
+				"20000000780014"
+				"2000000000003003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:industrial_fan"
+			}
+			id: "20000000780016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 2.3d
+			description: [
+				"Ventilador forte, para cozinhar e lavar muitos itens."
+			]
+			tasks: [
+				{
+					id: "3000000078000015"
+					item: {
+						count: 1
+						id: "dndesires:industrial_fan"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Misturador Dourado"
+			dependencies: [
+				"2000000000003062"
+				"2000000000003061"
+				"20000000780014"
+				"2000000000003010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:gold_mixer"
+			}
+			id: "20000000780017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 4.6d
+			description: [
+				"Misturador de ouro, melhor que o de latão."
+			]
+			tasks: [
+				{
+					id: "3000000078000016"
+					item: {
+						count: 1
+						id: "dndesires:gold_mixer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Batedor Dourado"
+			dependencies: [
+				"2000000000003001"
+				"20000000780017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:gold_whisk"
+			}
+			id: "20000000780018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 5.8d
+			description: [
+				"Peça do misturador dourado."
+			]
+			tasks: [
+				{
+					id: "3000000078000017"
+					item: {
+						count: 1
+						id: "dndesires:gold_whisk"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Funil Inteligente"
+			dependencies: [
+				"20000000780014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:smart_hopper"
+			}
+			id: "20000000780019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 6.9d
+			description: [
+				"Funil que filtra o que passa."
+			]
+			tasks: [
+				{
+					id: "3000000078000018"
+					item: {
+						count: 1
+						id: "dndesires:smart_hopper"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor Stirling"
+			dependencies: [
+				"2000000000003001"
+				"20000000780014"
+				"2000000000003012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:stirling_engine"
+			}
+			id: "20000000780020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 9.2d
+			description: [
+				"Gera força a partir de calor."
+			]
+			tasks: [
+				{
+					id: "3000000078000019"
+					item: {
+						count: 1
+						id: "dndesires:stirling_engine"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escotilha de Fluidos"
+			dependencies: [
+				"2000000000003001"
+				"20000000780014"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:fluid_hatch"
+			}
+			id: "20000000780021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 0.0d
+			description: [
+				"Entrada e saída de fluidos para máquinas."
+			]
+			tasks: [
+				{
+					id: "3000000078000020"
+					item: {
+						count: 1
+						id: "dndesires:fluid_hatch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Medidor de Fluidos"
+			dependencies: [
+				"1000000000940002"
+				"1000000000940005"
+				"20000000780021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:fluid_gauge"
+			}
+			id: "20000000780022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 1.1d
+			description: [
+				"Mede o fluido em tanques e canos."
+			]
+			tasks: [
+				{
+					id: "3000000078000021"
+					item: {
+						count: 1
+						id: "dndesires:fluid_gauge"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Manivela de Engrenagem"
+			dependencies: [
+				"2000000000003047"
+				"2000000000003043"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:cog_crank"
+			}
+			id: "20000000780023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 4.6d
+			description: [
+				"Manivela pequena, para girar à mão."
+			]
+			tasks: [
+				{
+					id: "3000000078000022"
+					item: {
+						count: 1
+						id: "dndesires:cog_crank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Manivela de Engrenagem Grande"
+			dependencies: [
+				"20000000780023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:large_cog_crank"
+			}
+			id: "20000000780024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 9.2d
+			description: [
+				"Versão grande da manivela."
+			]
+			tasks: [
+				{
+					id: "3000000078000023"
+					item: {
+						count: 1
+						id: "dndesires:large_cog_crank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Seletor de Marcha Inverso"
+			dependencies: [
+				"2000000000003043"
+				"2000000000003044"
+				"2000000000003006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:inverse_gearshift"
+			}
+			id: "20000000780025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 6.9d
+			description: [
+				"Inverte o sentido da rotação com sinal de redstone."
+			]
+			tasks: [
+				{
+					id: "3000000078000024"
+					item: {
+						count: 1
+						id: "dndesires:inverse_gearshift"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caixa de Câmbio Omni"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003004"
+				"2000000000003065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:omni_gearbox"
+			}
+			id: "20000000780026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 2.3d
+			description: [
+				"Caixa de câmbio que liga todos os lados."
+			]
+			tasks: [
+				{
+					id: "3000000078000025"
+					item: {
+						count: 1
+						id: "dndesires:omni_gearbox"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador de Velocidade Omni"
+			dependencies: [
+				"2000000000003088"
+				"2000000000003043"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:omni_speed_controller"
+			}
+			id: "20000000780027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 4.6d
+			description: [
+				"Controlador de velocidade de vários lados."
+			]
+			tasks: [
+				{
+					id: "3000000078000026"
+					item: {
+						count: 1
+						id: "dndesires:omni_speed_controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Multímetro"
+			dependencies: [
+				"2000000000003015"
+				"2000000000003014"
+				"2000000000003062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:multimeter"
+			}
+			id: "20000000780028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 6.9d
+			description: [
+				"Mostra a rotação e o estresse de um bloco."
+			]
+			tasks: [
+				{
+					id: "3000000078000027"
+					item: {
+						count: 1
+						id: "dndesires:multimeter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Furadeira de Mão"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003061"
+				"2000000000003043"
+				"20000000780014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:handheld_drill"
+			}
+			id: "20000000780029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 2.3d
+			description: [
+				"Furadeira que usa força do Create."
+			]
+			tasks: [
+				{
+					id: "3000000078000028"
+					item: {
+						count: 1
+						id: "dndesires:handheld_drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Serra de Mão"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003044"
+				"2000000000003043"
+				"20000000780029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:handheld_saw"
+			}
+			id: "20000000780030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 3.4d
+			description: [
+				"Serra portátil."
+			]
+			tasks: [
+				{
+					id: "3000000078000029"
+					item: {
+						count: 1
+						id: "dndesires:handheld_saw"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Quebrador Gatling"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003062"
+				"20000000780029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:gatling_breaker"
+			}
+			id: "20000000780031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 5.8d
+			description: [
+				"Quebra blocos muito rápido."
+			]
+			tasks: [
+				{
+					id: "3000000078000030"
+					item: {
+						count: 1
+						id: "dndesires:gatling_breaker"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sentinela de Batata"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003025"
+				"1000000000940002"
+				"20000000780014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:spud_sentry"
+			}
+			id: "20000000780032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 4.6d
+			description: [
+				"Torre que dispara batatas nos inimigos."
+			]
+			tasks: [
+				{
+					id: "3000000078000031"
+					item: {
+						count: 1
+						id: "dndesires:spud_sentry"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mesa de Rolos"
+			dependencies: [
+				"2000000000003048"
+				"20000000780014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:roll_table"
+			}
+			id: "20000000780033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 6.9d
+			description: [
+				"Mesa de rolos para processar itens em linha."
+			]
+			tasks: [
+				{
+					id: "3000000078000032"
+					item: {
+						count: 1
+						id: "dndesires:roll_table"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vela de Defumação"
+			dependencies: [
+				"20000000780016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:smoking_sail"
+			}
+			id: "20000000780034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 8.0d
+			description: [
+				"Vela de catalisador que defuma."
+			]
+			tasks: [
+				{
+					id: "3000000078000033"
+					item: {
+						count: 1
+						id: "dndesires:smoking_sail"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vela de Congelamento"
+			dependencies: [
+				"20000000780016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:freezing_sail"
+			}
+			id: "20000000780035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 1.1d
+			description: [
+				"Vela de catalisador que congela."
+			]
+			tasks: [
+				{
+					id: "3000000078000034"
+					item: {
+						count: 1
+						id: "dndesires:freezing_sail"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vela de Assombração"
+			dependencies: [
+				"20000000780016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:haunting_sail"
+			}
+			id: "20000000780036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 3.4d
+			description: [
+				"Vela de catalisador que assombra."
+			]
+			tasks: [
+				{
+					id: "3000000078000035"
+					item: {
+						count: 1
+						id: "dndesires:haunting_sail"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Balde de Milkshake de Chocolate"
+			dependencies: [
+				"20000000780017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "dndesires:chocolate_milkshake_bucket"
+			}
+			id: "20000000780037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 8.0d
+			description: [
+				"Milkshake líquido de chocolate."
+			]
+			tasks: [
+				{
+					id: "3000000078000036"
+					item: {
+						count: 1
+						id: "dndesires:chocolate_milkshake_bucket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Balde de Sopro do Dragão"
+			dependencies: [
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_dragons_plus:dragon_breath_bucket"
+			}
+			id: "20000000780038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000078100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100075"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 14.0d
+			description: [
+				"Sopro do dragão em estado líquido."
+			]
+			tasks: [
+				{
+					id: "3000000078000037"
+					item: {
+						count: 1
+						id: "create_dragons_plus:dragon_breath_bucket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tanque de Fluidos Frágil"
+			dependencies: [
+				"1000000000950004"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_dragons_plus:fragile_fluid_tank"
+			}
+			id: "20000000780039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 16.3d
+			description: [
+				"Tanque que guarda fluido, mas quebra fácil."
+			]
+			tasks: [
+				{
+					id: "3000000078000038"
+					item: {
+						count: 1
+						id: "create_dragons_plus:fragile_fluid_tank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tanque Frágil de Levitita"
+			dependencies: [
+				"20000000780039"
+				"20000000780038"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_dragons_plus:levitite_fragile_fluid_tank"
+			}
+			id: "20000000780040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 15.2d
+			description: [
+				"Tanque frágil que flutua."
+			]
+			tasks: [
+				{
+					id: "3000000078000039"
+					item: {
+						count: 1
+						id: "create_dragons_plus:levitite_fragile_fluid_tank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Unidade de Controle"
+			dependencies: [
+				"1000000000940005"
+				"2000000000093002"
+				"2000000000003062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:control_unit"
+			}
+			id: "20000000780041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000078100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100081"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.2d
+			y: 18.6d
+			description: [
+				"Peça base dos computadores de voo."
+			]
+			tasks: [
+				{
+					id: "3000000078000040"
+					item: {
+						count: 1
+						id: "create_flight_control:control_unit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Computador de Controle de Voo"
+			dependencies: [
+				"2000000000003061"
+				"20000000780041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:flight_control_computer"
+			}
+			id: "20000000780042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 15.2d
+			description: [
+				"Computador que pilota a aeronave."
+			]
+			tasks: [
+				{
+					id: "3000000078000041"
+					item: {
+						count: 1
+						id: "create_flight_control:flight_control_computer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pistola de Ferramentas de Voo"
+			dependencies: [
+				"1000000000000007"
+				"20000000780042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:flight_control_tool_gun"
+			}
+			id: "20000000780043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 14.0d
+			description: [
+				"Liga assentos, indicadores e controles."
+			]
+			tasks: [
+				{
+					id: "3000000078000042"
+					item: {
+						count: 1
+						id: "create_flight_control:flight_control_tool_gun"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Calculadora"
+			dependencies: [
+				"20000000780041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:calculator"
+			}
+			id: "20000000780044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 17.4d
+			description: [
+				"Mede a posição de uma aeronave montada."
+			]
+			tasks: [
+				{
+					id: "3000000078000043"
+					item: {
+						count: 1
+						id: "create_flight_control:calculator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Indicador de Frente"
+			dependencies: [
+				"2000000000003061"
+				"20000000780041"
+				"20000000780042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:forward_indicator"
+			}
+			id: "20000000780045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 16.3d
+			description: [
+				"Marca qual lado é a frente da aeronave."
+			]
+			tasks: [
+				{
+					id: "3000000078000044"
+					item: {
+						count: 1
+						id: "create_flight_control:forward_indicator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mostrador de Atitude"
+			dependencies: [
+				"2000000000003061"
+				"20000000780041"
+				"2000000000093002"
+				"20000000780042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:attitude_display"
+			}
+			id: "20000000780046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 18.6d
+			description: [
+				"Mostra a inclinação da aeronave."
+			]
+			tasks: [
+				{
+					id: "3000000078000045"
+					item: {
+						count: 1
+						id: "create_flight_control:attitude_display"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Projetor de HUD"
+			dependencies: [
+				"2000000000003061"
+				"20000000780041"
+				"2000000000093002"
+				"20000000780046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:hud_projector"
+			}
+			id: "20000000780047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 18.6d
+			description: [
+				"Projeta dados de voo na sua visão."
+			]
+			tasks: [
+				{
+					id: "3000000078000046"
+					item: {
+						count: 1
+						id: "create_flight_control:hud_projector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mantenedor de Atitude"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003002"
+				"20000000780041"
+				"20000000780042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:attitude_hold"
+			}
+			id: "20000000780048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 20.9d
+			description: [
+				"Mantém a inclinação da aeronave."
+			]
+			tasks: [
+				{
+					id: "3000000078000047"
+					item: {
+						count: 1
+						id: "create_flight_control:attitude_hold"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mantenedor de Altitude"
+			dependencies: [
+				"2000000000003061"
+				"20000000780041"
+				"1000000000001061"
+				"2000000000003002"
+				"20000000780042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:altitude_hold"
+			}
+			id: "20000000780049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 23.2d
+			description: [
+				"Mantém a altura de voo."
+			]
+			tasks: [
+				{
+					id: "3000000078000048"
+					item: {
+						count: 1
+						id: "create_flight_control:altitude_hold"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controle de Voo com Mouse"
+			dependencies: [
+				"1000000000000007"
+				"1000000000940005"
+				"20000000780041"
+				"2000000000003061"
+				"2000000000003002"
+				"20000000780042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:mouse_flight_controller"
+			}
+			id: "20000000780050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 14.0d
+			description: [
+				"Pilota a aeronave com o mouse."
+			]
+			tasks: [
+				{
+					id: "3000000078000049"
+					item: {
+						count: 1
+						id: "create_flight_control:mouse_flight_controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Propulsor Vetorial Inteligente"
+			dependencies: [
+				"2000000000003025"
+				"2000000000003046"
+				"20000000780041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:smart_vector_thruster"
+			}
+			id: "20000000780051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 19.8d
+			description: [
+				"Propulsor que muda de direção sozinho."
+			]
+			tasks: [
+				{
+					id: "3000000078000050"
+					item: {
+						count: 1
+						id: "create_flight_control:smart_vector_thruster"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Propulsor Vetorial Pequeno"
+			dependencies: [
+				"2000000000003064"
+				"2000000000003046"
+				"20000000780041"
+				"20000000780051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:smart_vector_thruster_small"
+			}
+			id: "20000000780052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 18.6d
+			description: [
+				"Versão pequena do propulsor vetorial."
+			]
+			tasks: [
+				{
+					id: "3000000078000051"
+					item: {
+						count: 1
+						id: "create_flight_control:smart_vector_thruster_small"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Propulsor Vetorial Iônico"
+			dependencies: [
+				"2000000000003025"
+				"20000000900023"
+				"20000000780041"
+				"20000000780051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:smart_vector_ion_thruster"
+			}
+			id: "20000000780053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 20.9d
+			description: [
+				"Propulsor iônico, mais eficiente."
+			]
+			tasks: [
+				{
+					id: "3000000078000052"
+					item: {
+						count: 1
+						id: "create_flight_control:smart_vector_ion_thruster"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Terminal de Navegação"
+			dependencies: [
+				"20000000780041"
+				"2000000000003001"
+				"1000000000940003"
+				"20000000780042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:navigation_terminal"
+			}
+			id: "20000000780054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 16.3d
+			description: [
+				"Terminal que guarda rotas de voo."
+			]
+			tasks: [
+				{
+					id: "3000000078000053"
+					item: {
+						count: 1
+						id: "create_flight_control:navigation_terminal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gancho de Pouso"
+			dependencies: [
+				"1000000000000007"
+				"20000000780041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:arrester_hook"
+			}
+			id: "20000000780055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 22.0d
+			description: [
+				"Gancho para pousar em fios de parada."
+			]
+			tasks: [
+				{
+					id: "3000000078000054"
+					item: {
+						count: 1
+						id: "create_flight_control:arrester_hook"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Parada"
+			dependencies: [
+				"1000000000000007"
+				"20000000780041"
+				"20000000780055"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_flight_control:arrester_wire"
+			}
+			id: "20000000780056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 23.2d
+			description: [
+				"Fio que segura o gancho no pouso."
+			]
+			tasks: [
+				{
+					id: "3000000078000055"
+					item: {
+						count: 1
+						id: "create_flight_control:arrester_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Manteiga de Cacau"
+			dependencies: [
+				"2000000000003011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:cocoa_butter"
+			}
+			id: "20000000780057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000078100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100113"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 31.4d
+			description: [
+				"Gordura do cacau, base dos chocolates."
+			]
+			tasks: [
+				{
+					id: "3000000078000056"
+					item: {
+						count: 1
+						id: "create_confectionery:cocoa_butter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cacau em Pó"
+			dependencies: [
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:cocoa_powder"
+			}
+			id: "20000000780058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 33.8d
+			description: [
+				"Cacau moído."
+			]
+			tasks: [
+				{
+					id: "3000000078000057"
+					item: {
+						count: 1
+						id: "create_confectionery:cocoa_powder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bombom de Chocolate"
+			dependencies: [
+				"20000000780058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:chocolate_candy"
+			}
+			id: "20000000780059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 34.9d
+			description: [
+				"Bombom simples."
+			]
+			tasks: [
+				{
+					id: "3000000078000058"
+					item: {
+						count: 1
+						id: "create_confectionery:chocolate_candy"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Chocolate"
+			dependencies: [
+				"20000000780057"
+				"20000000780058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:full_chocolate_bar"
+			}
+			id: "20000000780060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 32.6d
+			description: [
+				"Barra inteira de chocolate."
+			]
+			tasks: [
+				{
+					id: "3000000078000059"
+					item: {
+						count: 1
+						id: "create_confectionery:full_chocolate_bar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Chocolate Branco"
+			dependencies: [
+				"20000000780060"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:full_white_chocolate_bar"
+			}
+			id: "20000000780061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 30.3d
+			description: [
+				"Barra de chocolate branco."
+			]
+			tasks: [
+				{
+					id: "3000000078000060"
+					item: {
+						count: 1
+						id: "create_confectionery:full_white_chocolate_bar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Chocolate Amargo"
+			dependencies: [
+				"20000000780060"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:full_black_chocolate_bar"
+			}
+			id: "20000000780062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 32.6d
+			description: [
+				"Barra de chocolate amargo."
+			]
+			tasks: [
+				{
+					id: "3000000078000061"
+					item: {
+						count: 1
+						id: "create_confectionery:full_black_chocolate_bar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Chocolate Ruby"
+			dependencies: [
+				"20000000780060"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:full_ruby_chocolate_bar"
+			}
+			id: "20000000780063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 34.9d
+			description: [
+				"Barra de chocolate rosado."
+			]
+			tasks: [
+				{
+					id: "3000000078000062"
+					item: {
+						count: 1
+						id: "create_confectionery:full_ruby_chocolate_bar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Balde de Caramelo"
+			dependencies: [
+				"20000000780057"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:caramel_bucket"
+			}
+			id: "20000000780064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 28.0d
+			description: [
+				"Caramelo líquido."
+			]
+			tasks: [
+				{
+					id: "3000000078000063"
+					item: {
+						count: 1
+						id: "create_confectionery:caramel_bucket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Balde de Chocolate Quente"
+			dependencies: [
+				"20000000780057"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:hot_chocolate_bucket"
+			}
+			id: "20000000780065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100128"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100129"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 30.3d
+			description: [
+				"Chocolate quente líquido."
+			]
+			tasks: [
+				{
+					id: "3000000078000064"
+					item: {
+						count: 1
+						id: "create_confectionery:hot_chocolate_bucket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bengala Doce"
+			dependencies: [
+				"20000000780064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:candy_cane"
+			}
+			id: "20000000780066"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100130"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 28.0d
+			description: [
+				"Doce de Natal."
+			]
+			tasks: [
+				{
+					id: "3000000078000065"
+					item: {
+						count: 1
+						id: "create_confectionery:candy_cane"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Homem de Gengibre"
+			dependencies: [
+				"20000000780068"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:gingerbread_man"
+			}
+			id: "20000000780067"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100132"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100133"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 37.2d
+			description: [
+				"Biscoito de gengibre."
+			]
+			tasks: [
+				{
+					id: "3000000078000066"
+					item: {
+						count: 1
+						id: "create_confectionery:gingerbread_man"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Massa de Gengibre"
+			dependencies: [
+				"20000000780058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_confectionery:gingerdough"
+			}
+			id: "20000000780068"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100134"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100135"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 37.2d
+			description: [
+				"Massa para biscoitos de gengibre."
+			]
+			tasks: [
+				{
+					id: "3000000078000067"
+					item: {
+						count: 1
+						id: "create_confectionery:gingerdough"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Passarela de Andesito"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:andesite_catwalk"
+			}
+			id: "20000000780069"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000078100136"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100137"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 9.8d
+			y: 28.0d
+			description: [
+				"Passarela decorativa."
+			]
+			tasks: [
+				{
+					id: "3000000078000068"
+					item: {
+						count: 1
+						id: "createdeco:andesite_catwalk"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Grades de Andesito"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:andesite_bars"
+			}
+			id: "20000000780070"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100138"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 30.3d
+			description: [
+				"Grades decorativas de andesito."
+			]
+			tasks: [
+				{
+					id: "3000000078000069"
+					item: {
+						count: 1
+						id: "createdeco:andesite_bars"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Porta de Andesito"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:andesite_door"
+			}
+			id: "20000000780071"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100140"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100141"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 32.6d
+			description: [
+				"Porta industrial."
+			]
+			tasks: [
+				{
+					id: "3000000078000070"
+					item: {
+						count: 1
+						id: "createdeco:andesite_door"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Casco de Trem de Andesito"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:andesite_hull"
+			}
+			id: "20000000780072"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100142"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100143"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 34.9d
+			description: [
+				"Casco para vagões."
+			]
+			tasks: [
+				{
+					id: "3000000078000071"
+					item: {
+						count: 1
+						id: "createdeco:andesite_hull"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chapa de Andesito"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:andesite_sheet_metal"
+			}
+			id: "20000000780073"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100144"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100145"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 28.0d
+			description: [
+				"Chapa metálica para decoração."
+			]
+			tasks: [
+				{
+					id: "3000000078000072"
+					item: {
+						count: 1
+						id: "createdeco:andesite_sheet_metal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Suporte de Andesito"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:andesite_support"
+			}
+			id: "20000000780074"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100146"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100147"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 30.3d
+			description: [
+				"Viga de suporte decorativa."
+			]
+			tasks: [
+				{
+					id: "3000000078000073"
+					item: {
+						count: 1
+						id: "createdeco:andesite_support"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Passarela de Latão"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:brass_catwalk"
+			}
+			id: "20000000780075"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100148"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100149"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 32.6d
+			description: [
+				"Passarela decorativa de latão."
+			]
+			tasks: [
+				{
+					id: "3000000078000074"
+					item: {
+						count: 1
+						id: "createdeco:brass_catwalk"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Grades de Latão"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:brass_bars"
+			}
+			id: "20000000780076"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100150"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100151"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 34.9d
+			description: [
+				"Grades decorativas de latão."
+			]
+			tasks: [
+				{
+					id: "3000000078000075"
+					item: {
+						count: 1
+						id: "createdeco:brass_bars"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pilha de Moedas de Latão"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:brass_coinstack"
+			}
+			id: "20000000780077"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100152"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100153"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 28.0d
+			description: [
+				"Pilha de moedas decorativa."
+			]
+			tasks: [
+				{
+					id: "3000000078000076"
+					item: {
+						count: 1
+						id: "createdeco:brass_coinstack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lâmpada Gaiola Azul de Latão"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:blue_brass_lamp"
+			}
+			id: "20000000780078"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100154"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100155"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 30.3d
+			description: [
+				"Lâmpada em gaiola de latão."
+			]
+			tasks: [
+				{
+					id: "3000000078000077"
+					item: {
+						count: 1
+						id: "createdeco:blue_brass_lamp"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Contêiner Preto"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:black_shipping_container"
+			}
+			id: "20000000780079"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100156"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100157"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 32.6d
+			description: [
+				"Contêiner decorativo."
+			]
+			tasks: [
+				{
+					id: "3000000078000078"
+					item: {
+						count: 1
+						id: "createdeco:black_shipping_container"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa Preta"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:black_placard"
+			}
+			id: "20000000780080"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100158"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100159"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 34.9d
+			description: [
+				"Placa decorativa."
+			]
+			tasks: [
+				{
+					id: "3000000078000079"
+					item: {
+						count: 1
+						id: "createdeco:black_placard"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

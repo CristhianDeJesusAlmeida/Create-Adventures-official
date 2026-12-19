@@ -61,6 +61,10 @@ file = "config/ftbquests/quests/chapters/create.snbt"
 hash = "faa146ad317b1fcc59ff88ef5f54f503ce2d4fa8a836d66500549cb1601554ea"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/create_addons.snbt"
+hash = "efe6994946bfbc32f7ba6e24690c3c8018b9c6c8af01724761919e25b120dee2"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/create_crafts_additions.snbt"
 hash = "bd1aa96932540e2160ef0b04f096d90ea2fc3e5340890b97c8f9ab2b575d1359"
 
