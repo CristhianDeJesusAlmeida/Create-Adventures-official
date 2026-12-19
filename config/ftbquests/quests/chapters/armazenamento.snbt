@@ -1,0 +1,3498 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "armazenamento"
+	title: "Armazenamento"
+	group: "0000000000000002"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "1000000000008200"
+	images: [ ]
+	order_index: 9
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Baú Sofisticado"
+			dependencies: [
+				"1000000000007705"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:chest"
+			}
+			id: "2000000000820001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100001"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"O baú de madeira que aceita melhorias. Ele é o começo de tudo no Sophisticated Storage."
+			]
+			tasks: [
+				{
+					id: "3000000082000000"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:chest"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barril Sofisticado"
+			dependencies: [
+				"2000000000820001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:barrel"
+			}
+			id: "2000000000820002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Versão em barril, que guarda itens e aceita as mesmas melhorias."
+			]
+			tasks: [
+				{
+					id: "3000000082000001"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:barrel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Base de Melhoria"
+			dependencies: [
+				"2000000000820001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:upgrade_base"
+			}
+			id: "2000000000820003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Peça usada para fabricar todas as melhorias dos baús e barris."
+			]
+			tasks: [
+				{
+					id: "3000000082000002"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Pilha I"
+			dependencies: [
+				"2000000000820003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:stack_upgrade_tier_1"
+			}
+			id: "2000000000820004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Multiplica o tamanho das pilhas guardadas."
+			]
+			tasks: [
+				{
+					id: "3000000082000003"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Vazio"
+			dependencies: [
+				"2000000000820003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:void_upgrade"
+			}
+			id: "2000000000820005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Descarta o excesso de itens em vez de travar o baú."
+			]
+			tasks: [
+				{
+					id: "3000000082000004"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:void_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Funil"
+			dependencies: [
+				"2000000000820003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:hopper_upgrade"
+			}
+			id: "2000000000820006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Move itens de e para o baú sozinho."
+			]
+			tasks: [
+				{
+					id: "3000000082000005"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:hopper_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Compressão"
+			dependencies: [
+				"2000000000820003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:compression_upgrade"
+			}
+			id: "2000000000820007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 7.5d
+			description: [
+				"Comprime itens em blocos para guardar mais."
+			]
+			tasks: [
+				{
+					id: "3000000082000006"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:compression_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tier: de Básico para Cobre"
+			dependencies: [
+				"2000000000820003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
+			}
+			id: "2000000000820008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 10.0d
+			description: [
+				"Aumenta a capacidade do baú para o nível de cobre."
+			]
+			tasks: [
+				{
+					id: "3000000082000007"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baú de Cobre"
+			dependencies: [
+				"2000000000820001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:copper_chest"
+			}
+			id: "2000000000820009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Primeiro tier metálico, com mais espaço que o de madeira."
+			]
+			tasks: [
+				{
+					id: "3000000082000008"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:copper_chest"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baú de Ferro"
+			dependencies: [
+				"2000000000820009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:iron_chest"
+			}
+			id: "2000000000820010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 12.5d
+			description: [
+				"Mais espaço que o de cobre."
+			]
+			tasks: [
+				{
+					id: "3000000082000009"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:iron_chest"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baú de Ouro"
+			dependencies: [
+				"2000000000820010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:gold_chest"
+			}
+			id: "2000000000820011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Mais espaço que o de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000082000010"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:gold_chest"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baú de Diamante"
+			dependencies: [
+				"2000000000820011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:diamond_chest"
+			}
+			id: "2000000000820012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 0.0d
+			description: [
+				"Tier avançado, com muito espaço."
+			]
+			tasks: [
+				{
+					id: "3000000082000011"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:diamond_chest"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baú de Netherite"
+			dependencies: [
+				"2000000000820012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:netherite_chest"
+			}
+			id: "2000000000820013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100025"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 12.5d
+			y: 0.0d
+			description: [
+				"O maior tier de baú."
+			]
+			tasks: [
+				{
+					id: "3000000082000012"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:netherite_chest"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caixa de Shulker Sofisticada"
+			dependencies: [
+				"2000000000820001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:shulker_box"
+			}
+			id: "2000000000820014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 7.5d
+			description: [
+				"Caixa de shulker que aceita melhorias e guarda o conteúdo ao ser quebrada."
+			]
+			tasks: [
+				{
+					id: "3000000082000013"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:shulker_box"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tanque Sofisticado"
+			dependencies: [
+				"2000000000820001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:tank"
+			}
+			id: "2000000000820015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 10.0d
+			description: [
+				"Guarda fluidos em grande quantidade."
+			]
+			tasks: [
+				{
+					id: "3000000082000014"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:tank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barril Limitado"
+			dependencies: [
+				"2000000000820002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:limited_barrel_1"
+			}
+			id: "2000000000820016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 15.0d
+			description: [
+				"Barril que limita quantos itens cada espaço aceita."
+			]
+			tasks: [
+				{
+					id: "3000000082000015"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:limited_barrel_1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mesa de Decoração"
+			dependencies: [
+				"2000000000820003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:decoration_table"
+			}
+			id: "2000000000820017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 17.5d
+			description: [
+				"Pinta e personaliza baús e barris."
+			]
+			tasks: [
+				{
+					id: "3000000082000016"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:decoration_table"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador de Armazenamento"
+			dependencies: [
+				"2000000000820001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:controller"
+			}
+			id: "2000000000820018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100035"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 12.5d
+			description: [
+				"Liga baús e barris próximos numa rede única."
+			]
+			tasks: [
+				{
+					id: "3000000082000017"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ligação de Armazenamento"
+			dependencies: [
+				"2000000000820018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:storage_link"
+			}
+			id: "2000000000820019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 20.0d
+			description: [
+				"Liga um baú ao controlador, mesmo longe."
+			]
+			tasks: [
+				{
+					id: "3000000082000018"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_link"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Entrada/Saída de Armazenamento"
+			dependencies: [
+				"2000000000820018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:storage_io"
+			}
+			id: "2000000000820020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 22.5d
+			description: [
+				"Porta de entrada e saída da rede do controlador."
+			]
+			tasks: [
+				{
+					id: "3000000082000019"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:storage_io"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mochila Sofisticada"
+			dependencies: [
+				"1000000000007705"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "2000000000820021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100041"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 28.0d
+			description: [
+				"A mochila básica, com espaço e espaço para melhorias."
+			]
+			tasks: [
+				{
+					id: "3000000082000020"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Base de Melhoria da Mochila"
+			dependencies: [
+				"2000000000820021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:upgrade_base"
+			}
+			id: "2000000000820022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 28.0d
+			description: [
+				"Peça usada para fabricar as melhorias da mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000021"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mochila de Cobre"
+			dependencies: [
+				"2000000000820021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:copper_backpack"
+			}
+			id: "2000000000820023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 30.5d
+			description: [
+				"Mais espaço que a mochila básica."
+			]
+			tasks: [
+				{
+					id: "3000000082000022"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:copper_backpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mochila de Ferro"
+			dependencies: [
+				"2000000000820023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			id: "2000000000820024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 28.0d
+			description: [
+				"Mais espaço e mais slots de melhoria."
+			]
+			tasks: [
+				{
+					id: "3000000082000023"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mochila de Ouro"
+			dependencies: [
+				"2000000000820024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:gold_backpack"
+			}
+			id: "2000000000820025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 28.0d
+			description: [
+				"Mais espaço que a de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000082000024"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:gold_backpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mochila de Diamante"
+			dependencies: [
+				"2000000000820025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:diamond_backpack"
+			}
+			id: "2000000000820026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 28.0d
+			description: [
+				"Tier avançado."
+			]
+			tasks: [
+				{
+					id: "3000000082000025"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mochila de Netherite"
+			dependencies: [
+				"2000000000820026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:netherite_backpack"
+			}
+			id: "2000000000820027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100053"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 12.5d
+			y: 28.0d
+			description: [
+				"O maior tier de mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000026"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Pilha I"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			}
+			id: "2000000000820028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 30.5d
+			description: [
+				"Aumenta o tamanho das pilhas na mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000027"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Pilha II"
+			dependencies: [
+				"2000000000820028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+			}
+			id: "2000000000820029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 30.5d
+			description: [
+				"Aumenta ainda mais as pilhas."
+			]
+			tasks: [
+				{
+					id: "3000000082000028"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_2"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Pilha III"
+			dependencies: [
+				"2000000000820029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+			}
+			id: "2000000000820030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 30.5d
+			description: [
+				"Pilhas ainda maiores."
+			]
+			tasks: [
+				{
+					id: "3000000082000029"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Pilha IV"
+			dependencies: [
+				"2000000000820030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+			}
+			id: "2000000000820031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 30.5d
+			description: [
+				"O maior multiplicador de pilha."
+			]
+			tasks: [
+				{
+					id: "3000000082000030"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Coleta"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+			id: "2000000000820032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 33.0d
+			description: [
+				"Pega itens do chão automaticamente."
+			]
+			tasks: [
+				{
+					id: "3000000082000031"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Ímã"
+			dependencies: [
+				"2000000000820032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:magnet_upgrade"
+			}
+			id: "2000000000820033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 33.0d
+			description: [
+				"Atrai itens próximos para a mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000032"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Ímã Avançada"
+			dependencies: [
+				"2000000000820033"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:advanced_magnet_upgrade"
+			}
+			id: "2000000000820034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 33.0d
+			description: [
+				"Ímã com filtro e alcance maior."
+			]
+			tasks: [
+				{
+					id: "3000000082000033"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:advanced_magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Filtro"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:filter_upgrade"
+			}
+			id: "2000000000820035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 35.5d
+			description: [
+				"Define o que a mochila aceita ou recusa."
+			]
+			tasks: [
+				{
+					id: "3000000082000034"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:filter_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Alimentação"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			id: "2000000000820036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 38.0d
+			description: [
+				"Come sozinho quando você está com fome."
+			]
+			tasks: [
+				{
+					id: "3000000082000035"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:feeding_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Reabastecimento"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:restock_upgrade"
+			}
+			id: "2000000000820037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 40.5d
+			description: [
+				"Repõe pilhas da mão a partir da mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000036"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:restock_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Depósito"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:deposit_upgrade"
+			}
+			id: "2000000000820038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 43.0d
+			description: [
+				"Deposita itens em baús próximos."
+			]
+			tasks: [
+				{
+					id: "3000000082000037"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:deposit_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Vazio da Mochila"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:void_upgrade"
+			}
+			id: "2000000000820039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 45.5d
+			description: [
+				"Descarta o que você não quer."
+			]
+			tasks: [
+				{
+					id: "3000000082000038"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:void_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Fabricação"
+			dependencies: [
+				"2000000000820022"
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:crafting_upgrade"
+			}
+			id: "2000000000820040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 48.0d
+			description: [
+				"Uma bancada de fabricação dentro da mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000039"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:crafting_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Fundição"
+			dependencies: [
+				"2000000000820022"
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:smelting_upgrade"
+			}
+			id: "2000000000820041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 50.5d
+			description: [
+				"Uma fornalha dentro da mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000040"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:smelting_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Tanque"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:tank_upgrade"
+			}
+			id: "2000000000820042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 53.0d
+			description: [
+				"Guarda fluidos na mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000041"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:tank_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Bomba"
+			dependencies: [
+				"2000000000820022"
+				"2000000000093001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:pump_upgrade"
+			}
+			id: "2000000000820043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 55.5d
+			description: [
+				"Enche e esvazia fluidos do mundo."
+			]
+			tasks: [
+				{
+					id: "3000000082000042"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pump_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Bateria"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:battery_upgrade"
+			}
+			id: "2000000000820044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 58.0d
+			description: [
+				"Guarda energia na mochila."
+			]
+			tasks: [
+				{
+					id: "3000000082000043"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:battery_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria Eterna"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:everlasting_upgrade"
+			}
+			id: "2000000000820045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 60.5d
+			description: [
+				"A mochila não some ao cair no vazio ou no fogo."
+			]
+			tasks: [
+				{
+					id: "3000000082000044"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:everlasting_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria Inception"
+			dependencies: [
+				"2000000000820022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedbackpacks:inception_upgrade"
+			}
+			id: "2000000000820046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 63.0d
+			description: [
+				"Permite guardar outras mochilas dentro dela."
+			]
+			tasks: [
+				{
+					id: "3000000082000045"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:inception_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta 1x1"
+			dependencies: [
+				"1000000000007705"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:oak_full_drawers_1"
+			}
+			id: "2000000000820047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100093"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 68.5d
+			description: [
+				"Uma gaveta que guarda uma pilha enorme de um item."
+			]
+			tasks: [
+				{
+					id: "3000000082000046"
+					item: {
+						count: 1
+						id: "storagedrawers:oak_full_drawers_1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta 1x2"
+			dependencies: [
+				"2000000000820047"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:oak_full_drawers_2"
+			}
+			id: "2000000000820048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 68.5d
+			description: [
+				"Duas gavetas lado a lado."
+			]
+			tasks: [
+				{
+					id: "3000000082000047"
+					item: {
+						count: 1
+						id: "storagedrawers:oak_full_drawers_2"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta 2x2"
+			dependencies: [
+				"2000000000820048"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:oak_full_drawers_4"
+			}
+			id: "2000000000820049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 68.5d
+			description: [
+				"Quatro gavetas na mesma caixa."
+			]
+			tasks: [
+				{
+					id: "3000000082000048"
+					item: {
+						count: 1
+						id: "storagedrawers:oak_full_drawers_4"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Armazenamento I"
+			dependencies: [
+				"2000000000820047"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:obsidian_storage_upgrade"
+			}
+			id: "2000000000820050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 71.0d
+			description: [
+				"A primeira melhoria de capacidade das gavetas."
+			]
+			tasks: [
+				{
+					id: "3000000082000049"
+					item: {
+						count: 1
+						id: "storagedrawers:obsidian_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Armazenamento II"
+			dependencies: [
+				"2000000000820050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:copper_storage_upgrade"
+			}
+			id: "2000000000820051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 71.0d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000082000050"
+					item: {
+						count: 1
+						id: "storagedrawers:copper_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Armazenamento III"
+			dependencies: [
+				"2000000000820051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:iron_storage_upgrade"
+			}
+			id: "2000000000820052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 68.5d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000082000051"
+					item: {
+						count: 1
+						id: "storagedrawers:iron_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Armazenamento IV"
+			dependencies: [
+				"2000000000820052"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:gold_storage_upgrade"
+			}
+			id: "2000000000820053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 68.5d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000082000052"
+					item: {
+						count: 1
+						id: "storagedrawers:gold_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Armazenamento V"
+			dependencies: [
+				"2000000000820053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:emerald_storage_upgrade"
+			}
+			id: "2000000000820054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 68.5d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000082000053"
+					item: {
+						count: 1
+						id: "storagedrawers:emerald_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Armazenamento VI"
+			dependencies: [
+				"2000000000820054"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:diamond_storage_upgrade"
+			}
+			id: "2000000000820055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 68.5d
+			description: [
+				"Mais capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000082000054"
+					item: {
+						count: 1
+						id: "storagedrawers:diamond_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Armazenamento VII"
+			dependencies: [
+				"2000000000820055"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:netherite_storage_upgrade"
+			}
+			id: "2000000000820056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 68.5d
+			description: [
+				"A maior melhoria de capacidade."
+			]
+			tasks: [
+				{
+					id: "3000000082000055"
+					item: {
+						count: 1
+						id: "storagedrawers:netherite_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Vazio"
+			dependencies: [
+				"2000000000820050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:void_upgrade"
+			}
+			id: "2000000000820057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 73.5d
+			description: [
+				"Descarta o excesso em vez de travar a gaveta."
+			]
+			tasks: [
+				{
+					id: "3000000082000056"
+					item: {
+						count: 1
+						id: "storagedrawers:void_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Redstone"
+			dependencies: [
+				"2000000000820050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:redstone_upgrade"
+			}
+			id: "2000000000820058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 76.0d
+			description: [
+				"Emite sinal conforme a gaveta enche."
+			]
+			tasks: [
+				{
+					id: "3000000082000057"
+					item: {
+						count: 1
+						id: "storagedrawers:redstone_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Funil"
+			dependencies: [
+				"2000000000820050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:hopper_upgrade"
+			}
+			id: "2000000000820059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 78.5d
+			description: [
+				"Move itens para a gaveta e dela."
+			]
+			tasks: [
+				{
+					id: "3000000082000058"
+					item: {
+						count: 1
+						id: "storagedrawers:hopper_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta Compactadora"
+			dependencies: [
+				"2000000000820047"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:compacting_drawers_3"
+			}
+			id: "2000000000820060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 73.5d
+			description: [
+				"Guarda um item e seus blocos compactados na mesma gaveta."
+			]
+			tasks: [
+				{
+					id: "3000000082000059"
+					item: {
+						count: 1
+						id: "storagedrawers:compacting_drawers_3"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador de Gavetas"
+			dependencies: [
+				"2000000000820047"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:controller"
+			}
+			id: "2000000000820061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100121"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 76.0d
+			description: [
+				"Liga todas as gavetas próximas numa rede só."
+			]
+			tasks: [
+				{
+					id: "3000000082000060"
+					item: {
+						count: 1
+						id: "storagedrawers:controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador de E/S"
+			dependencies: [
+				"2000000000820061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:controller_io"
+			}
+			id: "2000000000820062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 81.0d
+			description: [
+				"Porta de entrada e saída da rede."
+			]
+			tasks: [
+				{
+					id: "3000000082000061"
+					item: {
+						count: 1
+						id: "storagedrawers:controller_io"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chave de Gaveta"
+			dependencies: [
+				"2000000000820061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "storagedrawers:drawer_key"
+			}
+			id: "2000000000820063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 83.5d
+			description: [
+				"Trava e destrava o conteúdo das gavetas."
+			]
+			tasks: [
+				{
+					id: "3000000082000062"
+					item: {
+						count: 1
+						id: "storagedrawers:drawer_key"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta Funcional 1x1"
+			dependencies: [
+				"1000000000007705"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:oak_1"
+			}
+			id: "2000000000820064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100127"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 89.0d
+			description: [
+				"A gaveta do Functional Storage, com espaço para melhorias."
+			]
+			tasks: [
+				{
+					id: "3000000082000063"
+					item: {
+						count: 1
+						id: "functionalstorage:oak_1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador Funcional"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:storage_controller"
+			}
+			id: "2000000000820065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000082100128"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100129"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 89.0d
+			description: [
+				"Liga as gavetas funcionais numa rede."
+			]
+			tasks: [
+				{
+					id: "3000000082000064"
+					item: {
+						count: 1
+						id: "functionalstorage:storage_controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Extensão do Controlador"
+			dependencies: [
+				"2000000000820065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:controller_extension"
+			}
+			id: "2000000000820066"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100130"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 89.0d
+			description: [
+				"Estende o alcance da rede do controlador."
+			]
+			tasks: [
+				{
+					id: "3000000082000065"
+					item: {
+						count: 1
+						id: "functionalstorage:controller_extension"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta Compactadora Funcional"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:compacting_drawer"
+			}
+			id: "2000000000820067"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100132"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100133"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 91.5d
+			description: [
+				"Compacta itens em blocos automaticamente."
+			]
+			tasks: [
+				{
+					id: "3000000082000066"
+					item: {
+						count: 1
+						id: "functionalstorage:compacting_drawer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta Compactadora Simples"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:simple_compacting_drawer"
+			}
+			id: "2000000000820068"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100134"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100135"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 94.0d
+			description: [
+				"Versão mais simples da compactadora."
+			]
+			tasks: [
+				{
+					id: "3000000082000067"
+					item: {
+						count: 1
+						id: "functionalstorage:simple_compacting_drawer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta do Ender"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:ender_drawer"
+			}
+			id: "2000000000820069"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100136"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100137"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 96.5d
+			description: [
+				"Compartilha o conteúdo entre gavetas de mesmo código."
+			]
+			tasks: [
+				{
+					id: "3000000082000068"
+					item: {
+						count: 1
+						id: "functionalstorage:ender_drawer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gaveta de Fluido"
+			dependencies: [
+				"2000000000093001"
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:fluid_1"
+			}
+			id: "2000000000820070"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100138"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 99.0d
+			description: [
+				"Guarda fluidos como uma gaveta."
+			]
+			tasks: [
+				{
+					id: "3000000082000069"
+					item: {
+						count: 1
+						id: "functionalstorage:fluid_1"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Armário de Armas"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:armory_cabinet"
+			}
+			id: "2000000000820071"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100140"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100141"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 101.5d
+			description: [
+				"Guarda armas e ferramentas."
+			]
+			tasks: [
+				{
+					id: "3000000082000070"
+					item: {
+						count: 1
+						id: "functionalstorage:armory_cabinet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ferramenta de Ligação"
+			dependencies: [
+				"2000000000093002"
+				"2000000000820065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:linking_tool"
+			}
+			id: "2000000000820072"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100142"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100143"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 91.5d
+			description: [
+				"Liga gavetas a um controlador."
+			]
+			tasks: [
+				{
+					id: "3000000082000071"
+					item: {
+						count: 1
+						id: "functionalstorage:linking_tool"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ferramenta de Configuração"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:configuration_tool"
+			}
+			id: "2000000000820073"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100144"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100145"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 104.0d
+			description: [
+				"Copia e cola ajustes entre gavetas."
+			]
+			tasks: [
+				{
+					id: "3000000082000072"
+					item: {
+						count: 1
+						id: "functionalstorage:configuration_tool"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Puxar"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:puller_upgrade"
+			}
+			id: "2000000000820074"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100146"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100147"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 106.5d
+			description: [
+				"Puxa itens de blocos vizinhos."
+			]
+			tasks: [
+				{
+					id: "3000000082000073"
+					item: {
+						count: 1
+						id: "functionalstorage:puller_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Empurrar"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:pusher_upgrade"
+			}
+			id: "2000000000820075"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100148"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100149"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 109.0d
+			description: [
+				"Empurra itens para blocos vizinhos."
+			]
+			tasks: [
+				{
+					id: "3000000082000074"
+					item: {
+						count: 1
+						id: "functionalstorage:pusher_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Coleta"
+			dependencies: [
+				"2000000000820064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "functionalstorage:collector_upgrade"
+			}
+			id: "2000000000820076"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100150"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100151"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 111.5d
+			description: [
+				"Pega itens do chão."
+			]
+			tasks: [
+				{
+					id: "3000000082000075"
+					item: {
+						count: 1
+						id: "functionalstorage:collector_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baú do Ender (Ender Storage)"
+			dependencies: [
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "enderstorage:ender_chest"
+			}
+			id: "2000000000820077"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100152"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100153"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 117.0d
+			description: [
+				"Dois baús com a mesma cor compartilham o conteúdo, em qualquer lugar."
+			]
+			tasks: [
+				{
+					id: "3000000082000076"
+					item: {
+						count: 1
+						id: "enderstorage:ender_chest"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tanque do Ender"
+			dependencies: [
+				"2000000000820077"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "enderstorage:ender_tank"
+			}
+			id: "2000000000820078"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100154"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100155"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 117.0d
+			description: [
+				"Tanques de mesma cor compartilham fluidos."
+			]
+			tasks: [
+				{
+					id: "3000000082000077"
+					item: {
+						count: 1
+						id: "enderstorage:ender_tank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa do Ender"
+			dependencies: [
+				"2000000000820077"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "enderstorage:ender_pouch"
+			}
+			id: "2000000000820079"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100156"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100157"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 119.5d
+			description: [
+				"Leva um baú do Ender no bolso."
+			]
+			tasks: [
+				{
+					id: "3000000082000078"
+					item: {
+						count: 1
+						id: "enderstorage:ender_pouch"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
