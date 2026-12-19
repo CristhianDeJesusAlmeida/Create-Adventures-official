@@ -52,13 +52,13 @@
 		}
 		{
 			title: "Mineração"
+			icon: {
+				id: "electrodynamics:raworetin"
+			}
 			dependencies: [
 				"1000000000007601"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:raworetin"
-			}
 			id: "1000000000007602"
 			hide_dependency_lines: true
 			rewards: [
@@ -114,13 +114,13 @@
 		}
 		{
 			title: "Aço"
+			icon: {
+				id: "electrodynamics:ingotsteel"
+			}
 			dependencies: [
 				"1000000000007602"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotsteel"
-			}
 			id: "1000000000007603"
 			hide_dependency_lines: true
 			rewards: [
@@ -158,13 +158,13 @@
 		}
 		{
 			title: "Gerador Termelétrico"
+			icon: {
+				id: "electrodynamics:thermoelectricgenerator"
+			}
 			dependencies: [
 				"1000000000007603"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:thermoelectricgenerator"
-			}
 			id: "1000000000007604"
 			hide_dependency_lines: true
 			rewards: [
@@ -202,13 +202,13 @@
 		}
 		{
 			title: "Fio de Cobre"
+			icon: {
+				id: "electrodynamics:wirecopper"
+			}
 			dependencies: [
 				"1000000000007601"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:wirecopper"
-			}
 			id: "1000000000007605"
 			hide_dependency_lines: true
 			rewards: [
@@ -246,13 +246,13 @@
 		}
 		{
 			title: "Isolamento"
+			icon: {
+				id: "electrodynamics:insulation"
+			}
 			dependencies: [
 				"1000000000007605"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:insulation"
-			}
 			id: "1000000000007606"
 			hide_dependency_lines: true
 			rewards: [
@@ -290,13 +290,13 @@
 		}
 		{
 			title: "Fio Isolado"
+			icon: {
+				id: "electrodynamics:wireinsulatedcopperblack"
+			}
 			dependencies: [
 				"1000000000007606"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:wireinsulatedcopperblack"
-			}
 			id: "1000000000007607"
 			hide_dependency_lines: true
 			rewards: [
@@ -334,13 +334,13 @@
 		}
 		{
 			title: "Fio Grosso"
-			dependencies: [
-				"1000000000007607"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:wirehighlyinsulatedcopperblack"
 			}
+			dependencies: [
+				"1000000000007606"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007608"
 			hide_dependency_lines: true
 			rewards: [
@@ -378,13 +378,13 @@
 		}
 		{
 			title: "Multímetro de Mão"
-			dependencies: [
-				"1000000000007605"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:multimeter"
 			}
+			dependencies: [
+				"1000000000007639"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007609"
 			hide_dependency_lines: true
 			rewards: [
@@ -422,14 +422,14 @@
 		}
 		{
 			title: "Moinho de Fios"
-			dependencies: [
-				"1000000000007603"
-				"1000000000007605"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:wiremill"
 			}
+			dependencies: [
+				"1000000000007636"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007610"
 			hide_dependency_lines: true
 			rewards: [
@@ -467,13 +467,13 @@
 		}
 		{
 			title: "Gerador a Carvão"
-			dependencies: [
-				"1000000000007604"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:coalgenerator"
 			}
+			dependencies: [
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007611"
 			hide_dependency_lines: true
 			rewards: [
@@ -511,13 +511,14 @@
 		}
 		{
 			title: "Painel Solar"
-			dependencies: [
-				"1000000000007604"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:solarpanel"
 			}
+			dependencies: [
+				"1000000000007605"
+				"1000000000007639"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007612"
 			hide_dependency_lines: true
 			rewards: [
@@ -555,13 +556,13 @@
 		}
 		{
 			title: "Painel Solar Avançado"
+			icon: {
+				id: "electrodynamics:advancedsolarpanel"
+			}
 			dependencies: [
 				"1000000000007612"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:advancedsolarpanel"
-			}
 			id: "1000000000007613"
 			hide_dependency_lines: true
 			rewards: [
@@ -599,13 +600,14 @@
 		}
 		{
 			title: "Moinho de Vento"
-			dependencies: [
-				"1000000000007604"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:windmill"
 			}
+			dependencies: [
+				"1000000000007638"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007614"
 			hide_dependency_lines: true
 			rewards: [
@@ -643,13 +645,13 @@
 		}
 		{
 			title: "Gerador Hidrelétrico"
-			dependencies: [
-				"1000000000007604"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:hydroelectricgenerator"
 			}
+			dependencies: [
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007615"
 			hide_dependency_lines: true
 			rewards: [
@@ -687,13 +689,14 @@
 		}
 		{
 			title: "Câmara de Combustão"
-			dependencies: [
-				"1000000000007604"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:combustionchamber"
 			}
+			dependencies: [
+				"1000000000007638"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007616"
 			hide_dependency_lines: true
 			rewards: [
@@ -731,13 +734,14 @@
 		}
 		{
 			title: "Planta de Fermentação"
-			dependencies: [
-				"1000000000007616"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:fermentationplant"
 			}
+			dependencies: [
+				"1000000000007637"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007617"
 			hide_dependency_lines: true
 			rewards: [
@@ -775,13 +779,13 @@
 		}
 		{
 			title: "Bateria"
+			icon: {
+				id: "electrodynamics:battery"
+			}
 			dependencies: [
 				"1000000000007605"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:battery"
-			}
 			id: "1000000000007618"
 			hide_dependency_lines: true
 			rewards: [
@@ -819,13 +823,14 @@
 		}
 		{
 			title: "Caixa de Baterias"
-			dependencies: [
-				"1000000000007618"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:batterybox"
 			}
+			dependencies: [
+				"1000000000007603"
+				"1000000000007618"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007619"
 			hide_dependency_lines: true
 			rewards: [
@@ -865,13 +870,14 @@
 		}
 		{
 			title: "Baterias de Lítio"
-			dependencies: [
-				"1000000000007619"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:lithiumbattery"
 			}
+			dependencies: [
+				"1000000000007603"
+				"1000000000007686"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007620"
 			hide_dependency_lines: true
 			rewards: [
@@ -918,13 +924,13 @@
 		}
 		{
 			title: "Baterias de Carbino"
-			dependencies: [
-				"1000000000007620"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:carbynebattery"
 			}
+			dependencies: [
+				"1000000000007687"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007621"
 			hide_dependency_lines: true
 			rewards: [
@@ -971,13 +977,14 @@
 		}
 		{
 			title: "Carregadores"
-			dependencies: [
-				"1000000000007619"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:chargerlv"
 			}
+			dependencies: [
+				"1000000000007619"
+				"1000000000007642"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007622"
 			hide_dependency_lines: true
 			rewards: [
@@ -1033,13 +1040,14 @@
 		}
 		{
 			title: "Disjuntor"
-			dependencies: [
-				"1000000000007607"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:circuitbreaker"
 			}
+			dependencies: [
+				"1000000000007605"
+				"1000000000007639"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007623"
 			hide_dependency_lines: true
 			rewards: [
@@ -1077,13 +1085,14 @@
 		}
 		{
 			title: "Transformador Elevador"
-			dependencies: [
-				"1000000000007607"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:upgradetransformer"
 			}
+			dependencies: [
+				"1000000000007603"
+				"1000000000007644"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007624"
 			hide_dependency_lines: true
 			rewards: [
@@ -1121,13 +1130,14 @@
 		}
 		{
 			title: "Transformador Redutor"
-			dependencies: [
-				"1000000000007624"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:downgradetransformer"
 			}
+			dependencies: [
+				"1000000000007603"
+				"1000000000007644"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007625"
 			hide_dependency_lines: true
 			rewards: [
@@ -1165,14 +1175,14 @@
 		}
 		{
 			title: "Triturador de Minérios"
-			dependencies: [
-				"1000000000007610"
-				"1000000000007640"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:mineralcrusher"
 			}
+			dependencies: [
+				"1000000000007605"
+				"1000000000007640"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007626"
 			hide_dependency_lines: true
 			rewards: [
@@ -1212,13 +1222,14 @@
 		}
 		{
 			title: "Moedor de Minérios"
-			dependencies: [
-				"1000000000007626"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:mineralgrinder"
 			}
+			dependencies: [
+				"1000000000007639"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007627"
 			hide_dependency_lines: true
 			rewards: [
@@ -1256,13 +1267,16 @@
 		}
 		{
 			title: "Lavador de Minérios"
-			dependencies: [
-				"1000000000007627"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:mineralwasher"
 			}
+			dependencies: [
+				"1000000000007638"
+				"1000000000007642"
+				"1000000000007651"
+				"1000000000007652"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007628"
 			hide_dependency_lines: true
 			rewards: [
@@ -1299,13 +1313,14 @@
 		}
 		{
 			title: "Fornalha Elétrica"
-			dependencies: [
-				"1000000000007604"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:electricfurnace"
 			}
+			dependencies: [
+				"1000000000007639"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007629"
 			hide_dependency_lines: true
 			rewards: [
@@ -1343,13 +1358,14 @@
 		}
 		{
 			title: "Fornalhas Dupla e Tripla"
-			dependencies: [
-				"1000000000007629"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:electricfurnacedouble"
 			}
+			dependencies: [
+				"1000000000007629"
+				"1000000000007641"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007630"
 			hide_dependency_lines: true
 			rewards: [
@@ -1396,13 +1412,13 @@
 		}
 		{
 			title: "Forno a Arco Elétrico"
+			icon: {
+				id: "electrodynamics:electricarcfurnace"
+			}
 			dependencies: [
 				"1000000000007629"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:electricarcfurnace"
-			}
 			id: "1000000000007631"
 			hide_dependency_lines: true
 			rewards: [
@@ -1440,13 +1456,15 @@
 		}
 		{
 			title: "Processamento Duplo"
-			dependencies: [
-				"1000000000007627"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:mineralcrusherdouble"
 			}
+			dependencies: [
+				"1000000000007610"
+				"1000000000007627"
+				"1000000000007641"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007632"
 			hide_dependency_lines: true
 			rewards: [
@@ -1502,13 +1520,15 @@
 		}
 		{
 			title: "Processamento Triplo"
-			dependencies: [
-				"1000000000007632"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:mineralcrushertriple"
 			}
+			dependencies: [
+				"1000000000007632"
+				"1000000000007638"
+				"1000000000007642"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007633"
 			hide_dependency_lines: true
 			rewards: [
@@ -1564,13 +1584,14 @@
 		}
 		{
 			title: "Torno"
-			dependencies: [
-				"1000000000007626"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:lathe"
 			}
+			dependencies: [
+				"1000000000007610"
+				"1000000000007641"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007634"
 			hide_dependency_lines: true
 			rewards: [
@@ -1608,13 +1629,13 @@
 		}
 		{
 			title: "Fundidores de Liga"
-			dependencies: [
-				"1000000000007634"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:energizedalloyer"
 			}
+			dependencies: [
+				"1000000000007641"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007635"
 			hide_dependency_lines: true
 			rewards: [
@@ -1661,13 +1682,13 @@
 		}
 		{
 			title: "Bronze"
+			icon: {
+				id: "electrodynamics:ingotbronze"
+			}
 			dependencies: [
 				"1000000000007626"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotbronze"
-			}
 			id: "1000000000007636"
 			hide_dependency_lines: true
 			rewards: [
@@ -1705,13 +1726,13 @@
 		}
 		{
 			title: "Placas de Metal"
+			icon: {
+				id: "electrodynamics:plateiron"
+			}
 			dependencies: [
 				"1000000000007626"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:plateiron"
-			}
 			id: "1000000000007637"
 			hide_dependency_lines: true
 			rewards: [
@@ -1758,13 +1779,13 @@
 		}
 		{
 			title: "Engrenagens"
-			dependencies: [
-				"1000000000007637"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:geariron"
 			}
+			dependencies: [
+				"1000000000007603"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007638"
 			hide_dependency_lines: true
 			rewards: [
@@ -1811,13 +1832,13 @@
 		}
 		{
 			title: "Circuito Básico"
-			dependencies: [
-				"1000000000007610"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:circuitbasic"
 			}
+			dependencies: [
+				"1000000000007603"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007639"
 			hide_dependency_lines: true
 			rewards: [
@@ -1857,13 +1878,13 @@
 		}
 		{
 			title: "Circuito Avançado"
+			icon: {
+				id: "electrodynamics:circuitadvanced"
+			}
 			dependencies: [
 				"1000000000007639"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:circuitadvanced"
-			}
 			id: "1000000000007640"
 			hide_dependency_lines: true
 			rewards: [
@@ -1901,13 +1922,13 @@
 		}
 		{
 			title: "Circuito de Elite"
+			icon: {
+				id: "electrodynamics:circuitelite"
+			}
 			dependencies: [
 				"1000000000007640"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:circuitelite"
-			}
 			id: "1000000000007641"
 			hide_dependency_lines: true
 			rewards: [
@@ -1945,13 +1966,13 @@
 		}
 		{
 			title: "Circuito Supremo"
+			icon: {
+				id: "electrodynamics:circuitultimate"
+			}
 			dependencies: [
 				"1000000000007641"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:circuitultimate"
-			}
 			id: "1000000000007642"
 			hide_dependency_lines: true
 			rewards: [
@@ -1989,13 +2010,14 @@
 		}
 		{
 			title: "Motor"
-			dependencies: [
-				"1000000000007640"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:motor"
 			}
+			dependencies: [
+				"1000000000007603"
+				"1000000000007644"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007643"
 			hide_dependency_lines: true
 			rewards: [
@@ -2033,13 +2055,13 @@
 		}
 		{
 			title: "Bobinas de Cobre"
+			icon: {
+				id: "electrodynamics:coil"
+			}
 			dependencies: [
 				"1000000000007605"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:coil"
-			}
 			id: "1000000000007644"
 			hide_dependency_lines: true
 			rewards: [
@@ -2086,13 +2108,14 @@
 		}
 		{
 			title: "Misturador Químico"
-			dependencies: [
-				"1000000000007640"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:chemicalmixer"
 			}
+			dependencies: [
+				"1000000000007636"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007645"
 			hide_dependency_lines: true
 			rewards: [
@@ -2132,13 +2155,15 @@
 		}
 		{
 			title: "Reator Químico"
-			dependencies: [
-				"1000000000007645"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:chemicalreactor"
 			}
+			dependencies: [
+				"1000000000007643"
+				"1000000000007656"
+				"1000000000007686"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007646"
 			hide_dependency_lines: true
 			rewards: [
@@ -2176,13 +2201,15 @@
 		}
 		{
 			title: "Cristalizador Químico"
-			dependencies: [
-				"1000000000007646"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:chemicalcrystallizer"
 			}
+			dependencies: [
+				"1000000000007636"
+				"1000000000007641"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007647"
 			hide_dependency_lines: true
 			rewards: [
@@ -2220,13 +2247,15 @@
 		}
 		{
 			title: "Forno Químico"
-			dependencies: [
-				"1000000000007645"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:oxidationfurnace"
 			}
+			dependencies: [
+				"1000000000007629"
+				"1000000000007638"
+				"1000000000007640"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007648"
 			hide_dependency_lines: true
 			rewards: [
@@ -2264,13 +2293,14 @@
 		}
 		{
 			title: "Separador Eletrolítico"
-			dependencies: [
-				"1000000000007645"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:electrolyticseparator"
 			}
+			dependencies: [
+				"1000000000007624"
+				"1000000000007656"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007649"
 			hide_dependency_lines: true
 			rewards: [
@@ -2308,14 +2338,14 @@
 		}
 		{
 			title: "Câmara de Eletrólise"
-			dependencies: [
-				"1000000000007646"
-				"1000000000007649"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:electrolosischamber"
 			}
+			dependencies: [
+				"1000000000007649"
+				"1000000000007676"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007650"
 			hide_dependency_lines: true
 			rewards: [
@@ -2356,13 +2386,13 @@
 		}
 		{
 			title: "Canos de Fluidos"
-			dependencies: [
-				"1000000000007645"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:pipecopper"
 			}
+			dependencies: [
+				"1000000000007603"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007651"
 			hide_dependency_lines: true
 			rewards: [
@@ -2411,13 +2441,13 @@
 		}
 		{
 			title: "Bomba Elétrica"
-			dependencies: [
-				"1000000000007651"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:electricpump"
 			}
+			dependencies: [
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007652"
 			hide_dependency_lines: true
 			rewards: [
@@ -2454,13 +2484,16 @@
 		}
 		{
 			title: "Compressores"
-			dependencies: [
-				"1000000000007651"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:compressor"
 			}
+			dependencies: [
+				"1000000000007636"
+				"1000000000007637"
+				"1000000000007638"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007653"
 			hide_dependency_lines: true
 			rewards: [
@@ -2507,13 +2540,15 @@
 		}
 		{
 			title: "Coletor de Gás"
-			dependencies: [
-				"1000000000007653"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:gascollector"
 			}
+			dependencies: [
+				"1000000000007636"
+				"1000000000007638"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007654"
 			hide_dependency_lines: true
 			rewards: [
@@ -2551,13 +2586,13 @@
 		}
 		{
 			title: "Canos de Gás"
-			dependencies: [
-				"1000000000007653"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:gaspipeuninsulatedcopper"
 			}
+			dependencies: [
+				"1000000000007637"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007655"
 			hide_dependency_lines: true
 			rewards: [
@@ -2613,13 +2648,14 @@
 		}
 		{
 			title: "Cilindros de Gás"
-			dependencies: [
-				"1000000000007653"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:gastanksteel"
 			}
+			dependencies: [
+				"1000000000007636"
+				"1000000000007638"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007656"
 			hide_dependency_lines: true
 			rewards: [
@@ -2675,13 +2711,13 @@
 		}
 		{
 			title: "Tanque de Aço"
-			dependencies: [
-				"1000000000007651"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:tanksteel"
 			}
+			dependencies: [
+				"1000000000007603"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007657"
 			hide_dependency_lines: true
 			rewards: [
@@ -2719,13 +2755,13 @@
 		}
 		{
 			title: "Marcadores Sísmicos"
-			dependencies: [
-				"1000000000007643"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:seismicmarker"
 			}
+			dependencies: [
+				"1000000000007603"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007658"
 			hide_dependency_lines: true
 			rewards: [
@@ -2765,13 +2801,14 @@
 		}
 		{
 			title: "Relé Sísmico"
-			dependencies: [
-				"1000000000007658"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:seismicrelay"
 			}
+			dependencies: [
+				"1000000000007642"
+				"1000000000007658"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007659"
 			hide_dependency_lines: true
 			rewards: [
@@ -2809,13 +2846,13 @@
 		}
 		{
 			title: "Pedreira"
-			dependencies: [
-				"1000000000007659"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:quarry"
 			}
+			dependencies: [
+				"1000000000007641"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007660"
 			hide_dependency_lines: true
 			rewards: [
@@ -2852,13 +2889,14 @@
 		}
 		{
 			title: "Reservatório de Refrigeração"
-			dependencies: [
-				"1000000000007660"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:coolantresavoir"
 			}
+			dependencies: [
+				"1000000000007639"
+				"1000000000007657"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007661"
 			hide_dependency_lines: true
 			rewards: [
@@ -2896,14 +2934,15 @@
 		}
 		{
 			title: "Complexo de Motores"
-			dependencies: [
-				"1000000000007660"
-				"1000000000007643"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:motorcomplex"
 			}
+			dependencies: [
+				"1000000000007638"
+				"1000000000007641"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007662"
 			hide_dependency_lines: true
 			rewards: [
@@ -2941,13 +2980,14 @@
 		}
 		{
 			title: "Furadeira Elétrica"
-			dependencies: [
-				"1000000000007643"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:electricdrill"
 			}
+			dependencies: [
+				"1000000000007618"
+				"1000000000007664"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007663"
 			hide_dependency_lines: true
 			rewards: [
@@ -2987,13 +3027,13 @@
 		}
 		{
 			title: "Brocas"
-			dependencies: [
-				"1000000000007663"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:drillheadsteel"
 			}
+			dependencies: [
+				"1000000000007681"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007664"
 			hide_dependency_lines: true
 			rewards: [
@@ -3049,13 +3089,14 @@
 		}
 		{
 			title: "Motosserra Elétrica"
-			dependencies: [
-				"1000000000007663"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:electricchainsaw"
 			}
+			dependencies: [
+				"1000000000007618"
+				"1000000000007643"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007665"
 			hide_dependency_lines: true
 			rewards: [
@@ -3093,13 +3134,14 @@
 		}
 		{
 			title: "Scanner Sônico"
-			dependencies: [
-				"1000000000007640"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:seismicscanner"
 			}
+			dependencies: [
+				"1000000000007618"
+				"1000000000007639"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007666"
 			hide_dependency_lines: true
 			rewards: [
@@ -3137,13 +3179,15 @@
 		}
 		{
 			title: "Canhão Cinético"
-			dependencies: [
-				"1000000000007643"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:railgunkinetic"
 			}
+			dependencies: [
+				"1000000000007620"
+				"1000000000007624"
+				"1000000000007687"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007667"
 			hide_dependency_lines: true
 			rewards: [
@@ -3181,13 +3225,14 @@
 		}
 		{
 			title: "Canhão de Plasma"
-			dependencies: [
-				"1000000000007667"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:railgunplasma"
 			}
+			dependencies: [
+				"1000000000007621"
+				"1000000000007624"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007668"
 			hide_dependency_lines: true
 			rewards: [
@@ -3224,13 +3269,13 @@
 		}
 		{
 			title: "Botas de Borracha"
+			icon: {
+				id: "electrodynamics:rubberboots"
+			}
 			dependencies: [
 				"1000000000007606"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:rubberboots"
-			}
 			id: "1000000000007669"
 			hide_dependency_lines: true
 			rewards: [
@@ -3270,13 +3315,14 @@
 		}
 		{
 			title: "Óculos de Visão Noturna"
-			dependencies: [
-				"1000000000007640"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:nightvisiongoggles"
 			}
+			dependencies: [
+				"1000000000007618"
+				"1000000000007640"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007670"
 			hide_dependency_lines: true
 			rewards: [
@@ -3314,13 +3360,13 @@
 		}
 		{
 			title: "Armadura Composta"
-			dependencies: [
-				"1000000000007637"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:compositearmorhelmet"
 			}
+			dependencies: [
+				"1000000000007603"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007671"
 			hide_dependency_lines: true
 			rewards: [
@@ -3385,13 +3431,16 @@
 		}
 		{
 			title: "Armadura de Combate"
-			dependencies: [
-				"1000000000007671"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:combatarmorhelmet"
 			}
+			dependencies: [
+				"1000000000007643"
+				"1000000000007670"
+				"1000000000007671"
+				"1000000000007673"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007672"
 			hide_dependency_lines: true
 			rewards: [
@@ -3456,13 +3505,14 @@
 		}
 		{
 			title: "Jetpack"
-			dependencies: [
-				"1000000000007649"
-			]
-			dependency_requirement: "all_completed"
 			icon: {
 				id: "electrodynamics:jetpack"
 			}
+			dependencies: [
+				"1000000000007655"
+				"1000000000007656"
+			]
+			dependency_requirement: "all_completed"
 			id: "1000000000007673"
 			hide_dependency_lines: true
 			rewards: [
@@ -3500,13 +3550,13 @@
 		}
 		{
 			title: "Alumínio"
+			icon: {
+				id: "electrodynamics:ingotaluminum"
+			}
 			dependencies: [
 				"1000000000007628"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotaluminum"
-			}
 			id: "1000000000007674"
 			hide_dependency_lines: true
 			rewards: [
@@ -3545,13 +3595,13 @@
 		}
 		{
 			title: "Titânio"
+			icon: {
+				id: "electrodynamics:ingottitanium"
+			}
 			dependencies: [
 				"1000000000007628"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingottitanium"
-			}
 			id: "1000000000007675"
 			hide_dependency_lines: true
 			rewards: [
@@ -3589,13 +3639,13 @@
 		}
 		{
 			title: "Cromo"
+			icon: {
+				id: "electrodynamics:ingotchromium"
+			}
 			dependencies: [
 				"1000000000007628"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotchromium"
-			}
 			id: "1000000000007676"
 			hide_dependency_lines: true
 			rewards: [
@@ -3632,13 +3682,13 @@
 		}
 		{
 			title: "Vanádio"
+			icon: {
+				id: "electrodynamics:ingotvanadium"
+			}
 			dependencies: [
 				"1000000000007628"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotvanadium"
-			}
 			id: "1000000000007677"
 			hide_dependency_lines: true
 			rewards: [
@@ -3676,13 +3726,13 @@
 		}
 		{
 			title: "Aço de Vanádio"
+			icon: {
+				id: "electrodynamics:ingotvanadiumsteel"
+			}
 			dependencies: [
 				"1000000000007677"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotvanadiumsteel"
-			}
 			id: "1000000000007678"
 			hide_dependency_lines: true
 			rewards: [
@@ -3720,13 +3770,13 @@
 		}
 		{
 			title: "Aço HSLA"
+			icon: {
+				id: "electrodynamics:ingothslasteel"
+			}
 			dependencies: [
 				"1000000000007677"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingothslasteel"
-			}
 			id: "1000000000007679"
 			hide_dependency_lines: true
 			rewards: [
@@ -3764,13 +3814,13 @@
 		}
 		{
 			title: "Aço Inoxidável"
+			icon: {
+				id: "electrodynamics:ingotstainlesssteel"
+			}
 			dependencies: [
 				"1000000000007676"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotstainlesssteel"
-			}
 			id: "1000000000007680"
 			hide_dependency_lines: true
 			rewards: [
@@ -3808,13 +3858,13 @@
 		}
 		{
 			title: "Carboneto de Titânio"
+			icon: {
+				id: "electrodynamics:ingottitaniumcarbide"
+			}
 			dependencies: [
 				"1000000000007675"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingottitaniumcarbide"
-			}
 			id: "1000000000007681"
 			hide_dependency_lines: true
 			rewards: [
@@ -3852,13 +3902,13 @@
 		}
 		{
 			title: "Supercondutor"
+			icon: {
+				id: "electrodynamics:ingotsuperconductive"
+			}
 			dependencies: [
 				"1000000000007675"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:ingotsuperconductive"
-			}
 			id: "1000000000007682"
 			hide_dependency_lines: true
 			rewards: [
@@ -3895,13 +3945,13 @@
 		}
 		{
 			title: "Minérios Radioativos"
+			icon: {
+				id: "electrodynamics:raworeuranium"
+			}
 			dependencies: [
 				"1000000000007602"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:raworeuranium"
-			}
 			id: "1000000000007683"
 			hide_dependency_lines: true
 			rewards: [
@@ -3950,13 +4000,13 @@
 		}
 		{
 			title: "Isolamento de Cerâmica"
+			icon: {
+				id: "electrodynamics:insulationceramic"
+			}
 			dependencies: [
 				"1000000000007607"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:insulationceramic"
-			}
 			id: "1000000000007684"
 			hide_dependency_lines: true
 			rewards: [
@@ -4003,13 +4053,13 @@
 		}
 		{
 			title: "Fio Logístico"
+			icon: {
+				id: "electrodynamics:wirelogisticscopperblack"
+			}
 			dependencies: [
 				"1000000000007607"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:wirelogisticscopperblack"
-			}
 			id: "1000000000007685"
 			hide_dependency_lines: true
 			rewards: [
@@ -4047,13 +4097,13 @@
 		}
 		{
 			title: "Fios de Prata e Ouro"
+			icon: {
+				id: "electrodynamics:wiresilver"
+			}
 			dependencies: [
 				"1000000000007602"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:wiresilver"
-			}
 			id: "1000000000007686"
 			hide_dependency_lines: true
 			rewards: [
@@ -4100,14 +4150,14 @@
 		}
 		{
 			title: "Fio Supercondutor"
+			icon: {
+				id: "electrodynamics:wiresuperconductive"
+			}
 			dependencies: [
 				"1000000000007682"
 				"1000000000007686"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:wiresuperconductive"
-			}
 			id: "1000000000007687"
 			hide_dependency_lines: true
 			rewards: [
@@ -4145,13 +4195,13 @@
 		}
 		{
 			title: "Andaime de Aço"
+			icon: {
+				id: "electrodynamics:steelscaffold"
+			}
 			dependencies: [
 				"1000000000007603"
 			]
 			dependency_requirement: "all_completed"
-			icon: {
-				id: "electrodynamics:steelscaffold"
-			}
 			id: "1000000000007688"
 			hide_dependency_lines: true
 			rewards: [
