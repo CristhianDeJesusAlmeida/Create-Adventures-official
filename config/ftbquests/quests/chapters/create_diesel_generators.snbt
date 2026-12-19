@@ -1,0 +1,1329 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "create_diesel_generators"
+	title: "Create Diesel Generators"
+	group: "0000000000000002"
+	icon: {
+		id: "createdieselgenerators:diesel_engine"
+	}
+	id: "1000000000008400"
+	images: [ ]
+	order_index: 11
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Lasca de Madeira"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:wood_chip"
+			}
+			id: "2000000000840001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100001"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Serre ou triture madeira para obter lascas. Elas viram combustível sólido e material de construção."
+			]
+			tasks: [
+				{
+					id: "3000000084000000"
+					item: {
+						count: 1
+						id: "createdieselgenerators:wood_chip"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Galão"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:canister"
+			}
+			id: "2000000000840002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 2.5d
+			description: [
+				"Guarda fluidos e combustível para levar na mão."
+			]
+			tasks: [
+				{
+					id: "3000000084000001"
+					item: {
+						count: 1
+						id: "createdieselgenerators:canister"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Martelo"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:hammer"
+			}
+			id: "2000000000840003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Ferramenta para trabalhos com chapas de metal."
+			]
+			tasks: [
+				{
+					id: "3000000084000002"
+					item: {
+						count: 1
+						id: "createdieselgenerators:hammer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Alicate de Corte"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:wire_cutters"
+			}
+			id: "2000000000840004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 7.5d
+			description: [
+				"Corta fios e cabos."
+			]
+			tasks: [
+				{
+					id: "3000000084000003"
+					item: {
+						count: 1
+						id: "createdieselgenerators:wire_cutters"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Isqueiro"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:lighter"
+			}
+			id: "2000000000840005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 10.0d
+			description: [
+				"Acende fogo e combustível."
+			]
+			tasks: [
+				{
+					id: "3000000084000004"
+					item: {
+						count: 1
+						id: "createdieselgenerators:lighter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Molde"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:mold"
+			}
+			id: "2000000000840006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 12.5d
+			description: [
+				"Cortado de uma chapa. Dá forma a peças prensadas."
+			]
+			tasks: [
+				{
+					id: "3000000084000005"
+					item: {
+						count: 1
+						id: "createdieselgenerators:mold"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Painel de Chapa de Metal"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:sheet_metal_panel"
+			}
+			id: "2000000000840007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 15.0d
+			description: [
+				"Painel de construção feito por moldagem."
+			]
+			tasks: [
+				{
+					id: "3000000084000006"
+					item: {
+						count: 1
+						id: "createdieselgenerators:sheet_metal_panel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fermentador em Massa"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003010"
+				"2000000000003011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:bulk_fermenter"
+			}
+			id: "2000000000840008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000084100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 17.5d
+			description: [
+				"Fermenta plantas em grande escala para produzir etanol."
+			]
+			tasks: [
+				{
+					id: "3000000084000007"
+					item: {
+						count: 1
+						id: "createdieselgenerators:bulk_fermenter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tampa da Bacia"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:basin_lid"
+			}
+			id: "2000000000840009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 20.0d
+			description: [
+				"Tampa a bacia para fermentar etanol dentro dela."
+			]
+			tasks: [
+				{
+					id: "3000000084000008"
+					item: {
+						count: 1
+						id: "createdieselgenerators:basin_lid"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Queimador"
+			dependencies: [
+				"2000000000003002"
+				"2000000000003001"
+				"2000000000003012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:burner"
+			}
+			id: "2000000000840010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 22.5d
+			description: [
+				"Queima combustível líquido para gerar calor."
+			]
+			tasks: [
+				{
+					id: "3000000084000009"
+					item: {
+						count: 1
+						id: "createdieselgenerators:burner"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escâner de Petróleo"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:oil_scanner"
+			}
+			id: "2000000000840011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000084100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100021"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 25.0d
+			description: [
+				"Mostra onde há petróleo no subsolo."
+			]
+			tasks: [
+				{
+					id: "3000000084000010"
+					item: {
+						count: 1
+						id: "createdieselgenerators:oil_scanner"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Furo de Bomba de Petróleo"
+			dependencies: [
+				"2000000000003025"
+				"2000000000003050"
+				"2000000000840011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:pumpjack_hole"
+			}
+			id: "2000000000840012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Fura o solo até o petróleo."
+			]
+			tasks: [
+				{
+					id: "3000000084000011"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_hole"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Rolamento da Bomba"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003068"
+				"2000000000840012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:pumpjack_bearing"
+			}
+			id: "2000000000840013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Gira o braço da bomba."
+			]
+			tasks: [
+				{
+					id: "3000000084000012"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_bearing"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Manivela da Bomba"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003002"
+				"2000000000840013"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:pumpjack_crank"
+			}
+			id: "2000000000840014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Transforma rotação em movimento de vaivém."
+			]
+			tasks: [
+				{
+					id: "3000000084000013"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_crank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cabeça da Bomba"
+			dependencies: [
+				"2000000000003001"
+				"2000000000840014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:pumpjack_head"
+			}
+			id: "2000000000840015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 0.0d
+			description: [
+				"Parte móvel que puxa o petróleo."
+			]
+			tasks: [
+				{
+					id: "3000000084000014"
+					item: {
+						count: 1
+						id: "createdieselgenerators:pumpjack_head"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barril de Petróleo"
+			dependencies: [
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:oil_barrel"
+			}
+			id: "2000000000840016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 27.5d
+			description: [
+				"Guarda petróleo bruto."
+			]
+			tasks: [
+				{
+					id: "3000000084000015"
+					item: {
+						count: 1
+						id: "createdieselgenerators:oil_barrel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador de Destilação"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003050"
+				"2000000000840016"
+				"2000000000840015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:distillation_controller"
+			}
+			id: "2000000000840017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000084100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100033"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 12.5d
+			y: 0.0d
+			description: [
+				"Separa o petróleo em diesel, gasolina e outros combustíveis."
+			]
+			tasks: [
+				{
+					id: "3000000084000016"
+					item: {
+						count: 1
+						id: "createdieselgenerators:distillation_controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pistão do Motor"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:engine_piston"
+			}
+			id: "2000000000840018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 30.0d
+			description: [
+				"Peça de todos os motores a diesel."
+			]
+			tasks: [
+				{
+					id: "3000000084000017"
+					item: {
+						count: 1
+						id: "createdieselgenerators:engine_piston"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Silenciador do Motor"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003050"
+				"2000000000840021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:engine_silencer"
+			}
+			id: "2000000000840019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 0.0d
+			description: [
+				"Reduz o ruído do motor."
+			]
+			tasks: [
+				{
+					id: "3000000084000018"
+					item: {
+						count: 1
+						id: "createdieselgenerators:engine_silencer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Turbocompressor"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003050"
+				"2000000000840021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:engine_turbocharger"
+			}
+			id: "2000000000840020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 2.5d
+			description: [
+				"Aumenta a potência do motor."
+			]
+			tasks: [
+				{
+					id: "3000000084000019"
+					item: {
+						count: 1
+						id: "createdieselgenerators:engine_turbocharger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor a Diesel"
+			dependencies: [
+				"2000000000840018"
+				"2000000000003046"
+				"2000000000840017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:diesel_engine"
+			}
+			id: "2000000000840021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000084100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100041"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 15.0d
+			y: 0.0d
+			description: [
+				"Queima combustível líquido para gerar força rotacional."
+			]
+			tasks: [
+				{
+					id: "3000000084000020"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor a Diesel Modular"
+			dependencies: [
+				"2000000000003001"
+				"2000000000840021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:large_diesel_engine"
+			}
+			id: "2000000000840022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000084100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100043"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 17.5d
+			y: 5.0d
+			description: [
+				"Motor maior, feito de módulos."
+			]
+			tasks: [
+				{
+					id: "3000000084000021"
+					item: {
+						count: 1
+						id: "createdieselgenerators:large_diesel_engine"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor a Diesel Gigante"
+			dependencies: [
+				"2000000000003046"
+				"2000000000003001"
+				"2000000000003050"
+				"2000000000840022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:huge_diesel_engine"
+			}
+			id: "2000000000840023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000084100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100045"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 20.0d
+			y: 0.0d
+			description: [
+				"O motor mais potente."
+			]
+			tasks: [
+				{
+					id: "3000000084000022"
+					item: {
+						count: 1
+						id: "createdieselgenerators:huge_diesel_engine"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pulverizador Químico"
+			dependencies: [
+				"2000000000003062"
+				"2000000000003050"
+				"2000000000840002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:chemical_sprayer"
+			}
+			id: "2000000000840024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Espalha fluidos à distância."
+			]
+			tasks: [
+				{
+					id: "3000000084000023"
+					item: {
+						count: 1
+						id: "createdieselgenerators:chemical_sprayer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pulverizador com Isqueiro"
+			dependencies: [
+				"2000000000840024"
+				"2000000000840005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:chemical_sprayer_lighter"
+			}
+			id: "2000000000840025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Vira um lança-chamas com combustível."
+			]
+			tasks: [
+				{
+					id: "3000000084000024"
+					item: {
+						count: 1
+						id: "createdieselgenerators:chemical_sprayer_lighter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Torre Química"
+			dependencies: [
+				"2000000000003043"
+				"2000000000840025"
+				"2000000000003025"
+				"2000000000003062"
+				"2000000000840024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:chemical_turret"
+			}
+			id: "2000000000840026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 2.5d
+			description: [
+				"Torre que dispara fluidos em inimigos."
+			]
+			tasks: [
+				{
+					id: "3000000084000025"
+					item: {
+						count: 1
+						id: "createdieselgenerators:chemical_turret"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Asfalto"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:asphalt_block"
+			}
+			id: "2000000000840027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 32.5d
+			description: [
+				"Estrada rápida feita com asfalto."
+			]
+			tasks: [
+				{
+					id: "3000000084000026"
+					item: {
+						count: 1
+						id: "createdieselgenerators:asphalt_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Viga de Andesito"
+			dependencies: [
+				"2000000000003002"
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:andesite_girder"
+			}
+			id: "2000000000840028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 35.0d
+			description: [
+				"Viga de construção."
+			]
+			tasks: [
+				{
+					id: "3000000084000027"
+					item: {
+						count: 1
+						id: "createdieselgenerators:andesite_girder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa do Colocador de Trilhos"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdieselgenerators:track_layers_bag"
+			}
+			id: "2000000000840029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000084100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000084100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 37.5d
+			description: [
+				"Guarda trilhos e os coloca sozinha."
+			]
+			tasks: [
+				{
+					id: "3000000084000028"
+					item: {
+						count: 1
+						id: "createdieselgenerators:track_layers_bag"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
