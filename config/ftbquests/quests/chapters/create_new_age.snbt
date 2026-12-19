@@ -1,0 +1,1936 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "create_new_age"
+	title: "Create New Age"
+	group: "0000000000000002"
+	icon: {
+		id: "create_new_age:basic_motor"
+	}
+	id: "1000000000008000"
+	images: [ ]
+	order_index: 7
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Tório"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:thorium"
+			}
+			id: "2000000000800001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100001"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -13.8d
+			description: [
+				"O tório é um minério radioativo. Ele é a base da energia nuclear do Create New Age."
+			]
+			tasks: [
+				{
+					id: "3000000080000000"
+					item: {
+						count: 1
+						id: "create_new_age:thorium"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Magnetita"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:magnetite_block"
+			}
+			id: "2000000000800002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -11.3d
+			description: [
+				"A magnetita é o ímã natural das máquinas elétricas. Procure o minério no subsolo."
+			]
+			tasks: [
+				{
+					id: "3000000080000001"
+					item: {
+						count: 1
+						id: "create_new_age:magnetite_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Cobre"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:copper_wire"
+			}
+			id: "2000000000800003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -8.8d
+			description: [
+				"Corte uma placa de cobre na serra para fazer fios de cobre."
+			]
+			tasks: [
+				{
+					id: "3000000080000002"
+					item: {
+						count: 1
+						id: "create_new_age:copper_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Circuito em Branco"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:blank_circuit"
+			}
+			id: "2000000000800004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -6.3d
+			description: [
+				"Compactado com calor superaquecido, é a base de todos os circuitos."
+			]
+			tasks: [
+				{
+					id: "3000000080000003"
+					item: {
+						count: 1
+						id: "create_new_age:blank_circuit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Circuito de Cobre"
+			dependencies: [
+				"2000000000800004"
+				"2000000000800003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:copper_circuit"
+			}
+			id: "2000000000800005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: -15.0d
+			description: [
+				"Use o implantador para colocar fios de cobre no circuito em branco."
+			]
+			tasks: [
+				{
+					id: "3000000080000004"
+					item: {
+						count: 1
+						id: "create_new_age:copper_circuit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Conector Elétrico"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:electrical_connector"
+			}
+			id: "2000000000800006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -3.8d
+			description: [
+				"Os conectores ligam a sua rede elétrica com fios."
+			]
+			tasks: [
+				{
+					id: "3000000080000005"
+					item: {
+						count: 1
+						id: "create_new_age:electrical_connector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escovas de Carbono"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:carbon_brushes"
+			}
+			id: "2000000000800007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -1.3d
+			description: [
+				"Peça dos motores e geradores que conduz a corrente."
+			]
+			tasks: [
+				{
+					id: "3000000080000006"
+					item: {
+						count: 1
+						id: "create_new_age:carbon_brushes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bobina Geradora"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:generator_coil"
+			}
+			id: "2000000000800008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 1.3d
+			description: [
+				"A bobina transforma movimento em eletricidade."
+			]
+			tasks: [
+				{
+					id: "3000000080000007"
+					item: {
+						count: 1
+						id: "create_new_age:generator_coil"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Energizador Básico"
+			dependencies: [
+				"2000000000003058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:basic_energiser"
+			}
+			id: "2000000000800009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 3.8d
+			description: [
+				"Carrega itens com energia. Precisa de um para-raios e de um casing de andesito."
+			]
+			tasks: [
+				{
+					id: "3000000080000008"
+					item: {
+						count: 1
+						id: "create_new_age:basic_energiser"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ferro Supercarregado"
+			dependencies: [
+				"2000000000800009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_iron"
+			}
+			id: "2000000000800010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: -12.5d
+			description: [
+				"Ferro energizado: o primeiro material avançado da cadeia."
+			]
+			tasks: [
+				{
+					id: "3000000080000009"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_iron"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chapa de Ferro Supercarregado"
+			dependencies: [
+				"2000000000800010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_iron_sheet"
+			}
+			id: "2000000000800011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -15.0d
+			description: [
+				"Prense o ferro supercarregado para obter a chapa."
+			]
+			tasks: [
+				{
+					id: "3000000080000010"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_iron_sheet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Ferro Supercarregado"
+			dependencies: [
+				"2000000000800011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_iron_wire"
+			}
+			id: "2000000000800012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: -5.0d
+			description: [
+				"Corte a chapa de ferro supercarregado em fios."
+			]
+			tasks: [
+				{
+					id: "3000000080000011"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_iron_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ouro Supercarregado"
+			dependencies: [
+				"2000000000800009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_gold"
+			}
+			id: "2000000000800013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: -10.0d
+			description: [
+				"Ouro energizado, usado em ímãs e motores melhores."
+			]
+			tasks: [
+				{
+					id: "3000000080000012"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_gold"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chapa de Ouro Supercarregado"
+			dependencies: [
+				"2000000000800013"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_golden_sheet"
+			}
+			id: "2000000000800014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -12.5d
+			description: [
+				"Prense o ouro supercarregado para obter a chapa."
+			]
+			tasks: [
+				{
+					id: "3000000080000013"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_golden_sheet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Ouro Supercarregado"
+			dependencies: [
+				"2000000000800014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_golden_wire"
+			}
+			id: "2000000000800015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: -2.5d
+			description: [
+				"Corte a chapa de ouro supercarregado em fios."
+			]
+			tasks: [
+				{
+					id: "3000000080000014"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_golden_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Energizador Avançado"
+			dependencies: [
+				"2000000000800009"
+				"2000000000800013"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:advanced_energiser"
+			}
+			id: "2000000000800016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -10.0d
+			description: [
+				"Um energizador mais forte, que usa ouro supercarregado."
+			]
+			tasks: [
+				{
+					id: "3000000080000015"
+					item: {
+						count: 1
+						id: "create_new_age:advanced_energiser"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Diamante Supercarregado"
+			dependencies: [
+				"2000000000800009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_diamond"
+			}
+			id: "2000000000800017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: -7.5d
+			description: [
+				"Diamante energizado, usado nos motores mais potentes."
+			]
+			tasks: [
+				{
+					id: "3000000080000016"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_diamond"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Diamante Supercarregado"
+			dependencies: [
+				"2000000000800017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:overcharged_diamond_wire"
+			}
+			id: "2000000000800018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -7.5d
+			description: [
+				"Feito por montagem sequencial a partir do diamante supercarregado."
+			]
+			tasks: [
+				{
+					id: "3000000080000017"
+					item: {
+						count: 1
+						id: "create_new_age:overcharged_diamond_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Energizador Reforçado"
+			dependencies: [
+				"2000000000800017"
+				"2000000000800016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:reinforced_energiser"
+			}
+			id: "2000000000800019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"O energizador mais forte, com diamante supercarregado."
+			]
+			tasks: [
+				{
+					id: "3000000080000018"
+					item: {
+						count: 1
+						id: "create_new_age:reinforced_energiser"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ímã de Redstone"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:redstone_magnet"
+			}
+			id: "2000000000800020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 6.3d
+			description: [
+				"Ímã simples feito com bloco de redstone e pepitas de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000080000019"
+					item: {
+						count: 1
+						id: "create_new_age:redstone_magnet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ímã em Camadas"
+			dependencies: [
+				"2000000000800013"
+				"2000000000800010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:layered_magnet"
+			}
+			id: "2000000000800021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -5.0d
+			description: [
+				"Combina ferro e ouro supercarregados para um campo mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000080000020"
+					item: {
+						count: 1
+						id: "create_new_age:layered_magnet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ímã de Netherite"
+			dependencies: [
+				"2000000000800017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:netherite_magnet"
+			}
+			id: "2000000000800022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -2.5d
+			description: [
+				"Ímã de alto nível, feito de diamante supercarregado e restos de netherite."
+			]
+			tasks: [
+				{
+					id: "3000000080000021"
+					item: {
+						count: 1
+						id: "create_new_age:netherite_magnet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Magnetita Fluxuada"
+			dependencies: [
+				"2000000000800017"
+				"2000000000800013"
+				"2000000000800002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:fluxuated_magnetite"
+			}
+			id: "2000000000800023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Magnetita reforçada com ouro e diamante supercarregados."
+			]
+			tasks: [
+				{
+					id: "3000000080000022"
+					item: {
+						count: 1
+						id: "create_new_age:fluxuated_magnetite"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor Básico"
+			dependencies: [
+				"2000000000003058"
+				"2000000000800002"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:basic_motor"
+			}
+			id: "2000000000800024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000080100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100047"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: -5.0d
+			description: [
+				"Gera força elétrica a partir de movimento. Ele é a base da energia do Create New Age."
+			]
+			tasks: [
+				{
+					id: "3000000080000023"
+					item: {
+						count: 1
+						id: "create_new_age:basic_motor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Extensão de Motor Básica"
+			dependencies: [
+				"2000000000800005"
+				"2000000000800010"
+				"2000000000800024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:basic_motor_extension"
+			}
+			id: "2000000000800025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Aumenta a potência do motor básico."
+			]
+			tasks: [
+				{
+					id: "3000000080000024"
+					item: {
+						count: 1
+						id: "create_new_age:basic_motor_extension"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor Avançado"
+			dependencies: [
+				"2000000000003061"
+				"2000000000800010"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:advanced_motor"
+			}
+			id: "2000000000800026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000080100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100051"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Motor com mais saída de energia, em casing de latão."
+			]
+			tasks: [
+				{
+					id: "3000000080000025"
+					item: {
+						count: 1
+						id: "create_new_age:advanced_motor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Extensão de Motor Avançada"
+			dependencies: [
+				"2000000000800005"
+				"2000000000800017"
+				"2000000000800028"
+				"2000000000800011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:advanced_motor_extension"
+			}
+			id: "2000000000800027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 2.5d
+			description: [
+				"Aumenta a potência do motor avançado."
+			]
+			tasks: [
+				{
+					id: "3000000080000026"
+					item: {
+						count: 1
+						id: "create_new_age:advanced_motor_extension"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor Reforçado"
+			dependencies: [
+				"2000000000003061"
+				"2000000000800017"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:reinforced_motor"
+			}
+			id: "2000000000800028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000080100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100055"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.0d
+			y: 7.5d
+			description: [
+				"O motor mais potente, feito por crafting mecânico."
+			]
+			tasks: [
+				{
+					id: "3000000080000027"
+					item: {
+						count: 1
+						id: "create_new_age:reinforced_motor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cano de Calor"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:heat_pipe"
+			}
+			id: "2000000000800029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 8.8d
+			description: [
+				"Conduz calor entre os aquecedores e as máquinas."
+			]
+			tasks: [
+				{
+					id: "3000000080000028"
+					item: {
+						count: 1
+						id: "create_new_age:heat_pipe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor Stirling"
+			dependencies: [
+				"2000000000800029"
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:stirling_engine"
+			}
+			id: "2000000000800030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: -2.5d
+			description: [
+				"Converte calor em movimento, sem precisar de combustível elétrico."
+			]
+			tasks: [
+				{
+					id: "3000000080000029"
+					item: {
+						count: 1
+						id: "create_new_age:stirling_engine"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa Solar de Aquecimento Básica"
+			dependencies: [
+				"2000000000800029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:basic_solar_heating_plate"
+			}
+			id: "2000000000800031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Capta a luz do sol e a transforma em calor."
+			]
+			tasks: [
+				{
+					id: "3000000080000030"
+					item: {
+						count: 1
+						id: "create_new_age:basic_solar_heating_plate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa Solar de Aquecimento Avançada"
+			dependencies: [
+				"2000000000800010"
+				"2000000000800029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:advanced_solar_heating_plate"
+			}
+			id: "2000000000800032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 10.0d
+			description: [
+				"Versão melhorada com ferro supercarregado."
+			]
+			tasks: [
+				{
+					id: "3000000080000031"
+					item: {
+						count: 1
+						id: "create_new_age:advanced_solar_heating_plate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aquecedor"
+			dependencies: [
+				"2000000000800010"
+				"2000000000800029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:heater"
+			}
+			id: "2000000000800033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 12.5d
+			description: [
+				"Gera calor a partir de um queimador de blaze vazio."
+			]
+			tasks: [
+				{
+					id: "3000000080000032"
+					item: {
+						count: 1
+						id: "create_new_age:heater"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bomba de Calor"
+			dependencies: [
+				"2000000000800029"
+				"2000000000800001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:heat_pump"
+			}
+			id: "2000000000800034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Move calor entre canos e usa tório."
+			]
+			tasks: [
+				{
+					id: "3000000080000033"
+					item: {
+						count: 1
+						id: "create_new_age:heat_pump"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Poste de Luz"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:lamp_post"
+			}
+			id: "2000000000800035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 11.3d
+			description: [
+				"Poste decorativo para iluminar a sua base."
+			]
+			tasks: [
+				{
+					id: "3000000080000034"
+					item: {
+						count: 1
+						id: "create_new_age:lamp_post"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Luz de Rua"
+			dependencies: [
+				"2000000000800006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:street_light"
+			}
+			id: "2000000000800036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Lâmpada ligada por conector elétrico."
+			]
+			tasks: [
+				{
+					id: "3000000080000035"
+					item: {
+						count: 1
+						id: "create_new_age:street_light"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tório Radioativo"
+			dependencies: [
+				"2000000000800001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:radioactive_thorium"
+			}
+			id: "2000000000800037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 7.5d
+			description: [
+				"Obtido ao triturar o tório. Ele é o material do combustível nuclear."
+			]
+			tasks: [
+				{
+					id: "3000000080000036"
+					item: {
+						count: 1
+						id: "create_new_age:radioactive_thorium"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Combustível Nuclear"
+			dependencies: [
+				"2000000000800037"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:nuclear_fuel"
+			}
+			id: "2000000000800038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000080100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100075"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.0d
+			y: 15.0d
+			description: [
+				"Feito por montagem sequencial a partir do tório radioativo."
+			]
+			tasks: [
+				{
+					id: "3000000080000037"
+					item: {
+						count: 1
+						id: "create_new_age:nuclear_fuel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Carcaça do Reator"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:reactor_casing"
+			}
+			id: "2000000000800039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 13.8d
+			description: [
+				"Feita por montagem sequencial a partir de tijolos."
+			]
+			tasks: [
+				{
+					id: "3000000080000038"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_casing"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vidro do Reator"
+			dependencies: [
+				"2000000000800039"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:reactor_glass"
+			}
+			id: "2000000000800040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 10.0d
+			description: [
+				"Vidro reforçado para ver o núcleo do reator."
+			]
+			tasks: [
+				{
+					id: "3000000080000039"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_glass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aceitador de Combustível"
+			dependencies: [
+				"2000000000003027"
+				"2000000000003028"
+				"2000000000800039"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:reactor_fuel_acceptor"
+			}
+			id: "2000000000800041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 12.5d
+			description: [
+				"Recebe combustível nuclear por funis."
+			]
+			tasks: [
+				{
+					id: "3000000080000040"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_fuel_acceptor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ventilação do Reator"
+			dependencies: [
+				"2000000000800039"
+				"2000000000800029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:reactor_heat_vent"
+			}
+			id: "2000000000800042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000080100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 15.0d
+			description: [
+				"Libera o calor do reator para os canos."
+			]
+			tasks: [
+				{
+					id: "3000000080000041"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_heat_vent"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Haste do Reator"
+			dependencies: [
+				"2000000000800039"
+				"2000000000800038"
+				"2000000000800040"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_new_age:reactor_rod"
+			}
+			id: "2000000000800043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000080100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000080100085"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.5d
+			y: 5.0d
+			description: [
+				"A haste de combustível do reator, feita por crafting mecânico."
+			]
+			tasks: [
+				{
+					id: "3000000080000042"
+					item: {
+						count: 1
+						id: "create_new_age:reactor_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
