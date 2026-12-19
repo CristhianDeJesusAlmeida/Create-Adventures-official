@@ -16,7 +16,7 @@
 		{
 			title: "Pasta Dielétrica"
 			dependencies: [
-				"2000000000002004"
+				"1000000000000007"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094001"

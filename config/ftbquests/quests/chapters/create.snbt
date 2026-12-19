@@ -7,13 +7,13 @@
 	icon: {
 		id: "create:andesite_alloy"
 	}
-	id: "1000000000000003"
+	id: "1000000000000020"
 	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [
 		{
 			id: "2000000000003901"
-			linked_quest: "2000000000002005"
+			linked_quest: "1000000000000003"
 			x: -6.0d
 			y: 0.0d
 		}
@@ -22,7 +22,7 @@
 		{
 			title: "A Base de Tudo: Liga de Andesito"
 			dependencies: [
-				"2000000000002005"
+				"1000000000000003"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1843,7 +1843,7 @@
 		{
 			title: "Conectando Linhas: Correias"
 			dependencies: [
-				"2000000000002005"
+				"1000000000000003"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -2330,7 +2330,7 @@
 		{
 			title: "Lingote de Cobre"
 			dependencies: [
-				"2000000000002005"
+				"1000000000000003"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -2514,7 +2514,7 @@
 		{
 			title: "Chave Inglesa"
 			dependencies: [
-				"2000000000002005"
+				"1000000000000003"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -2560,7 +2560,7 @@
 		{
 			title: "Super Cola"
 			dependencies: [
-				"2000000000002005"
+				"1000000000000003"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -2606,7 +2606,7 @@
 		{
 			title: "Óculos de Engenheiro"
 			dependencies: [
-				"2000000000002005"
+				"1000000000000003"
 			]
 			dependency_requirement: "all_completed"
 			icon: {

@@ -30,7 +30,7 @@ hash = "374f7d610d0049501c4401be98ff444972e3aeef4ee6b40ae50d7b1c45fe9db7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "58857864f9575db7adf0ab256723f9c1ad19f2c3920a1a488fd2fffe36d05122"
+hash = "c9ff3d902e9452deaa22b89d63d53bd47a595024bc909088762f3b04cf93ccf2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electrodynamics.snbt"
@@ -38,7 +38,7 @@ hash = "96adcfed1d95a50166f1c6a02b9abdebf1351d65f5d2eaabaf00d0132206bb69"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "22c41170e9159f7ef9616d5aacd71742fcd4adc53543cfcc63c90154d972b722"
+hash = "17f5b3f2412ce4f55f57485269bb15dce1348386ffc5759555d191cd65df6678"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/introducao.snbt"
@@ -50,7 +50,7 @@ hash = "8b72cbb0464b7eb45ec70dc9c960fc0a65c5dffee418a0e09e59b2c2210654e0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "605a22a01966784ef8a1cdef39c2dd8ccf6004a95f7785a5d4a0574aa6e459c1"
+hash = "644b7cea8ea997cd52e27497622efad3bff22778e5fe43755a8c918d12847103"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nuclearscience.snbt"
@@ -74,7 +74,7 @@ hash = "fd361eabde1212b93139937f168c1c5f068a79594c382a1c410baaddb91835c5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
-hash = "bdceae89890d6917937821f2d79255b93c1e5131d51e735d7d727a4d534a2698"
+hash = "67a1fe255d5f4d275c08c0804bd9f302f2c74d4d856ba95259e48b27983cb74a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

@@ -16,7 +16,7 @@
 		{
 			title: "Minério de Ósmio"
 			dependencies: [
-				"2000000000002004"
+				"1000000000000007"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000097001"
@@ -7973,7 +7973,7 @@
 		}
 		{
 			dependencies: [
-				"2000000000002004"
+				"1000000000000007"
 				"2000000000097007"
 			]
 			dependency_requirement: "all_completed"
