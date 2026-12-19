@@ -1,0 +1,4197 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "actually_additions"
+	title: "Actually Additions"
+	group: "0000000000000002"
+	icon: {
+		id: "actuallyadditions:atomic_reconstructor"
+	}
+	id: "1000000000008600"
+	images: [ ]
+	order_index: 13
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Reconstrutor Atômico"
+			dependencies: [
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:atomic_reconstructor"
+			}
+			id: "2000000000860001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000086100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Transforma itens com lasers e lentes. Ele é o coração do Actually Additions."
+			]
+			tasks: [
+				{
+					id: "3000000086000000"
+					item: {
+						count: 1
+						id: "actuallyadditions:atomic_reconstructor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lente"
+			dependencies: [
+				"2000000000860018"
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:lens"
+			}
+			id: "2000000000860002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Peça que define o que o reconstrutor faz."
+			]
+			tasks: [
+				{
+					id: "3000000086000001"
+					item: {
+						count: 1
+						id: "actuallyadditions:lens"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Restonia"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:restonia_crystal"
+			}
+			id: "2000000000860003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Cristal vermelho, base da energia do mod."
+			]
+			tasks: [
+				{
+					id: "3000000086000002"
+					item: {
+						count: 1
+						id: "actuallyadditions:restonia_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Palis"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:palis_crystal"
+			}
+			id: "2000000000860004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Cristal azul."
+			]
+			tasks: [
+				{
+					id: "3000000086000003"
+					item: {
+						count: 1
+						id: "actuallyadditions:palis_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Diamatine"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:diamatine_crystal"
+			}
+			id: "2000000000860005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Cristal azul-claro."
+			]
+			tasks: [
+				{
+					id: "3000000086000004"
+					item: {
+						count: 1
+						id: "actuallyadditions:diamatine_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal do Vazio"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:void_crystal"
+			}
+			id: "2000000000860006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 7.5d
+			description: [
+				"Cristal preto."
+			]
+			tasks: [
+				{
+					id: "3000000086000005"
+					item: {
+						count: 1
+						id: "actuallyadditions:void_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Emeradic"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:emeradic_crystal"
+			}
+			id: "2000000000860007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 10.0d
+			description: [
+				"Cristal verde."
+			]
+			tasks: [
+				{
+					id: "3000000086000006"
+					item: {
+						count: 1
+						id: "actuallyadditions:emeradic_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Enori"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:enori_crystal"
+			}
+			id: "2000000000860008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 12.5d
+			description: [
+				"Cristal branco."
+			]
+			tasks: [
+				{
+					id: "3000000086000007"
+					item: {
+						count: 1
+						id: "actuallyadditions:enori_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fortalecedor"
+			dependencies: [
+				"2000000000860028"
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empowerer"
+			}
+			id: "2000000000860009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000086100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100017"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 10.0d
+			y: 0.0d
+			description: [
+				"Fortalece cristais e sementes usando energia e itens em pedestais."
+			]
+			tasks: [
+				{
+					id: "3000000086000008"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowerer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Restonia Fortalecido"
+			dependencies: [
+				"2000000000860003"
+				"2000000000860009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empowered_restonia_crystal"
+			}
+			id: "2000000000860010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 0.0d
+			description: [
+				"Versão mais forte do cristal vermelho."
+			]
+			tasks: [
+				{
+					id: "3000000086000009"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_restonia_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Palis Fortalecido"
+			dependencies: [
+				"2000000000860004"
+				"2000000000860009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empowered_palis_crystal"
+			}
+			id: "2000000000860011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 2.5d
+			description: [
+				"Versão mais forte do cristal azul."
+			]
+			tasks: [
+				{
+					id: "3000000086000010"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_palis_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Diamatine Fortalecido"
+			dependencies: [
+				"2000000000860005"
+				"2000000000860009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empowered_diamatine_crystal"
+			}
+			id: "2000000000860012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 5.0d
+			description: [
+				"Versão mais forte do cristal azul-claro."
+			]
+			tasks: [
+				{
+					id: "3000000086000011"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_diamatine_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal do Vazio Fortalecido"
+			dependencies: [
+				"2000000000860006"
+				"2000000000860009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empowered_void_crystal"
+			}
+			id: "2000000000860013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 7.5d
+			description: [
+				"Versão mais forte do cristal preto."
+			]
+			tasks: [
+				{
+					id: "3000000086000012"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_void_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Emeradic Fortalecido"
+			dependencies: [
+				"2000000000860007"
+				"2000000000860009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empowered_emeradic_crystal"
+			}
+			id: "2000000000860014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 10.0d
+			description: [
+				"Versão mais forte do cristal verde."
+			]
+			tasks: [
+				{
+					id: "3000000086000013"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_emeradic_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal Enori Fortalecido"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empowered_enori_crystal"
+			}
+			id: "2000000000860015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 12.5d
+			description: [
+				"Versão mais forte do cristal branco."
+			]
+			tasks: [
+				{
+					id: "3000000086000014"
+					item: {
+						count: 1
+						id: "actuallyadditions:empowered_enori_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lente de Desencantamento"
+			dependencies: [
+				"2000000000860002"
+				"2000000000093004"
+				"2000000000860012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:lens_of_disenchanting"
+			}
+			id: "2000000000860016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 0.0d
+			description: [
+				"Tira encantamentos dos itens."
+			]
+			tasks: [
+				{
+					id: "3000000086000015"
+					item: {
+						count: 1
+						id: "actuallyadditions:lens_of_disenchanting"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lente do Minerador"
+			dependencies: [
+				"2000000000860018"
+				"2000000000860002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:lens_of_the_miner"
+			}
+			id: "2000000000860017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Faz o reconstrutor minerar minérios do subsolo."
+			]
+			tasks: [
+				{
+					id: "3000000086000016"
+					item: {
+						count: 1
+						id: "actuallyadditions:lens_of_the_miner"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Quartzo Negro"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:black_quartz"
+			}
+			id: "2000000000860018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 15.0d
+			description: [
+				"Quartzo escuro, usado em muitas peças."
+			]
+			tasks: [
+				{
+					id: "3000000086000017"
+					item: {
+						count: 1
+						id: "actuallyadditions:black_quartz"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gerador a Carvão"
+			dependencies: [
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:coal_generator"
+			}
+			id: "2000000000860019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000086100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100037"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.0d
+			y: 20.5d
+			description: [
+				"Queima carvão para gerar energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000018"
+					item: {
+						count: 1
+						id: "actuallyadditions:coal_generator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gerador de Folhas"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:leaf_generator"
+			}
+			id: "2000000000860020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 20.5d
+			description: [
+				"Gera energia comendo folhas."
+			]
+			tasks: [
+				{
+					id: "3000000086000019"
+					item: {
+						count: 1
+						id: "actuallyadditions:leaf_generator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gerador a Óleo"
+			dependencies: [
+				"2000000000860019"
+				"2000000000860025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:oil_generator"
+			}
+			id: "2000000000860021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 20.5d
+			description: [
+				"Queima óleo de canola refinado."
+			]
+			tasks: [
+				{
+					id: "3000000086000020"
+					item: {
+						count: 1
+						id: "actuallyadditions:oil_generator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sementes de Canola"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:canola_seeds"
+			}
+			id: "2000000000860022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 20.5d
+			description: [
+				"Plante para obter canola."
+			]
+			tasks: [
+				{
+					id: "3000000086000021"
+					item: {
+						count: 1
+						id: "actuallyadditions:canola_seeds"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Prensa de Canola"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:canola_press"
+			}
+			id: "2000000000860023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 23.0d
+			description: [
+				"Espreme canola e gera óleo."
+			]
+			tasks: [
+				{
+					id: "3000000086000022"
+					item: {
+						count: 1
+						id: "actuallyadditions:canola_press"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barril de Fermentação"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:fermenting_barrel"
+			}
+			id: "2000000000860024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 23.0d
+			description: [
+				"Refina o óleo de canola."
+			]
+			tasks: [
+				{
+					id: "3000000086000023"
+					item: {
+						count: 1
+						id: "actuallyadditions:fermenting_barrel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Óleo de Canola Refinado"
+			dependencies: [
+				"2000000000860024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:refined_canola_oil"
+			}
+			id: "2000000000860025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 20.5d
+			description: [
+				"Combustível do gerador a óleo."
+			]
+			tasks: [
+				{
+					id: "3000000086000024"
+					item: {
+						count: 1
+						id: "actuallyadditions:refined_canola_oil"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Biorreator"
+			dependencies: [
+				"2000000000860015"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:bio_reactor"
+			}
+			id: "2000000000860026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 20.5d
+			description: [
+				"Gera energia a partir de plantas."
+			]
+			tasks: [
+				{
+					id: "3000000086000025"
+					item: {
+						count: 1
+						id: "actuallyadditions:bio_reactor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bateria Simples"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:single_battery"
+			}
+			id: "2000000000860027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 25.5d
+			description: [
+				"Guarda energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000026"
+					item: {
+						count: 1
+						id: "actuallyadditions:single_battery"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bateria Dupla"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:double_battery"
+			}
+			id: "2000000000860028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 25.5d
+			description: [
+				"Guarda mais energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000027"
+					item: {
+						count: 1
+						id: "actuallyadditions:double_battery"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bateria Tripla"
+			dependencies: [
+				"2000000000860015"
+				"2000000000860028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:triple_battery"
+			}
+			id: "2000000000860029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 23.0d
+			description: [
+				"Guarda mais energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000028"
+					item: {
+						count: 1
+						id: "actuallyadditions:triple_battery"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bateria Quádrupla"
+			dependencies: [
+				"2000000000860015"
+				"2000000000860029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:quadruple_battery"
+			}
+			id: "2000000000860030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 20.5d
+			description: [
+				"Guarda mais energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000029"
+					item: {
+						count: 1
+						id: "actuallyadditions:quadruple_battery"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bateria Quíntupla"
+			dependencies: [
+				"2000000000860012"
+				"2000000000860030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:quintuple_battery"
+			}
+			id: "2000000000860031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.0d
+			y: 20.5d
+			description: [
+				"A maior bateria portátil."
+			]
+			tasks: [
+				{
+					id: "3000000086000030"
+					item: {
+						count: 1
+						id: "actuallyadditions:quintuple_battery"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caixa de Baterias"
+			dependencies: [
+				"2000000000860039"
+				"2000000000860040"
+				"2000000000860027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:battery_box"
+			}
+			id: "2000000000860032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 23.0d
+			description: [
+				"Guarda e carrega baterias."
+			]
+			tasks: [
+				{
+					id: "3000000086000031"
+					item: {
+						count: 1
+						id: "actuallyadditions:battery_box"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Retransmissor de Energia"
+			dependencies: [
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:laser_relay"
+			}
+			id: "2000000000860033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000086100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100065"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.0d
+			y: 28.0d
+			description: [
+				"Leva energia por lasers."
+			]
+			tasks: [
+				{
+					id: "3000000086000032"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_relay"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Retransmissor de Energia Avançado"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860033"
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:laser_relay_advanced"
+			}
+			id: "2000000000860034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 28.0d
+			description: [
+				"Retransmissor mais potente."
+			]
+			tasks: [
+				{
+					id: "3000000086000033"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_relay_advanced"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Retransmissor de Energia Extremo"
+			dependencies: [
+				"2000000000860012"
+				"2000000000860034"
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:laser_relay_extreme"
+			}
+			id: "2000000000860035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 25.5d
+			description: [
+				"O retransmissor mais potente."
+			]
+			tasks: [
+				{
+					id: "3000000086000034"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_relay_extreme"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Retransmissor de Itens"
+			dependencies: [
+				"2000000000860037"
+				"2000000000860033"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:laser_relay_item"
+			}
+			id: "2000000000860036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 23.0d
+			description: [
+				"Leva itens por lasers."
+			]
+			tasks: [
+				{
+					id: "3000000086000035"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_relay_item"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Retransmissor de Fluidos"
+			dependencies: [
+				"2000000000860033"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:laser_relay_fluids"
+			}
+			id: "2000000000860037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 30.5d
+			description: [
+				"Leva fluidos por lasers."
+			]
+			tasks: [
+				{
+					id: "3000000086000036"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_relay_fluids"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chave de Laser"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860033"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:laser_wrench"
+			}
+			id: "2000000000860038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 33.0d
+			description: [
+				"Liga os retransmissores entre si."
+			]
+			tasks: [
+				{
+					id: "3000000086000037"
+					item: {
+						count: 1
+						id: "actuallyadditions:laser_wrench"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Energizador"
+			dependencies: [
+				"2000000000860003"
+				"2000000000860027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:energizer"
+			}
+			id: "2000000000860039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 35.5d
+			description: [
+				"Carrega itens com energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000038"
+					item: {
+						count: 1
+						id: "actuallyadditions:energizer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Esgotador"
+			dependencies: [
+				"2000000000860003"
+				"2000000000860039"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:enervator"
+			}
+			id: "2000000000860040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 25.5d
+			description: [
+				"Tira a energia de itens."
+			]
+			tasks: [
+				{
+					id: "3000000086000039"
+					item: {
+						count: 1
+						id: "actuallyadditions:enervator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Coletor de Calor"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:heat_collector"
+			}
+			id: "2000000000860041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 38.0d
+			description: [
+				"Gera energia com lava."
+			]
+			tasks: [
+				{
+					id: "3000000086000040"
+					item: {
+						count: 1
+						id: "actuallyadditions:heat_collector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Triturador"
+			dependencies: [
+				"2000000000860003"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:crusher"
+			}
+			id: "2000000000860042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000086100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100083"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.5d
+			y: 43.5d
+			description: [
+				"Tritura minérios em pó, dobrando o rendimento."
+			]
+			tasks: [
+				{
+					id: "3000000086000041"
+					item: {
+						count: 1
+						id: "actuallyadditions:crusher"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Triturador Duplo"
+			dependencies: [
+				"2000000000860042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:crusher_double"
+			}
+			id: "2000000000860043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 43.5d
+			description: [
+				"Duas trituradoras em uma."
+			]
+			tasks: [
+				{
+					id: "3000000086000042"
+					item: {
+						count: 1
+						id: "actuallyadditions:crusher_double"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fornalha Elétrica"
+			dependencies: [
+				"2000000000860008"
+				"1000000000000006"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:powered_furnace"
+			}
+			id: "2000000000860044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 46.0d
+			description: [
+				"Funde itens com energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000043"
+					item: {
+						count: 1
+						id: "actuallyadditions:powered_furnace"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fazendeiro"
+			dependencies: [
+				"2000000000860044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:farmer"
+			}
+			id: "2000000000860045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 46.0d
+			description: [
+				"Planta e colhe sozinho."
+			]
+			tasks: [
+				{
+					id: "3000000086000044"
+					item: {
+						count: 1
+						id: "actuallyadditions:farmer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Colocador Automático"
+			dependencies: [
+				"2000000000860004"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:placer"
+			}
+			id: "2000000000860046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 48.5d
+			description: [
+				"Coloca blocos à frente."
+			]
+			tasks: [
+				{
+					id: "3000000086000045"
+					item: {
+						count: 1
+						id: "actuallyadditions:placer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Quebrador Automático"
+			dependencies: [
+				"2000000000860006"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:breaker"
+			}
+			id: "2000000000860047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 51.0d
+			description: [
+				"Quebra blocos à frente."
+			]
+			tasks: [
+				{
+					id: "3000000086000046"
+					item: {
+						count: 1
+						id: "actuallyadditions:breaker"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Largador de Precisão"
+			dependencies: [
+				"2000000000860004"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:dropper"
+			}
+			id: "2000000000860048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 53.5d
+			description: [
+				"Larga itens com precisão."
+			]
+			tasks: [
+				{
+					id: "3000000086000047"
+					item: {
+						count: 1
+						id: "actuallyadditions:dropper"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Alimentador Automático"
+			dependencies: [
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:feeder"
+			}
+			id: "2000000000860049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 56.0d
+			description: [
+				"Alimenta animais por perto."
+			]
+			tasks: [
+				{
+					id: "3000000086000048"
+					item: {
+						count: 1
+						id: "actuallyadditions:feeder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Coletor de Fluidos"
+			dependencies: [
+				"2000000000093001"
+				"2000000000860047"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:fluid_collector"
+			}
+			id: "2000000000860050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 48.5d
+			description: [
+				"Coleta fluidos do mundo."
+			]
+			tasks: [
+				{
+					id: "3000000086000049"
+					item: {
+						count: 1
+						id: "actuallyadditions:fluid_collector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Colocador de Fluidos"
+			dependencies: [
+				"2000000000093001"
+				"2000000000860046"
+				"2000000000860050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:fluid_placer"
+			}
+			id: "2000000000860051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 43.5d
+			description: [
+				"Coloca fluidos no mundo."
+			]
+			tasks: [
+				{
+					id: "3000000086000050"
+					item: {
+						count: 1
+						id: "actuallyadditions:fluid_placer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escavador Vertical"
+			dependencies: [
+				"2000000000860013"
+				"2000000000860047"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:vertical_digger"
+			}
+			id: "2000000000860052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 43.5d
+			description: [
+				"Escava para baixo."
+			]
+			tasks: [
+				{
+					id: "3000000086000051"
+					item: {
+						count: 1
+						id: "actuallyadditions:vertical_digger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Quebrador de Longo Alcance"
+			dependencies: [
+				"2000000000860047"
+				"2000000000860006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:long_range_breaker"
+			}
+			id: "2000000000860053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 51.0d
+			description: [
+				"Quebra blocos mais longe."
+			]
+			tasks: [
+				{
+					id: "3000000086000052"
+					item: {
+						count: 1
+						id: "actuallyadditions:long_range_breaker"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Coletor de Longo Alcance"
+			dependencies: [
+				"2000000000860006"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:ranged_collector"
+			}
+			id: "2000000000860054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 58.5d
+			description: [
+				"Coleta itens num raio."
+			]
+			tasks: [
+				{
+					id: "3000000086000053"
+					item: {
+						count: 1
+						id: "actuallyadditions:ranged_collector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Solidificador de Experiência"
+			dependencies: [
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:xp_solidifier"
+			}
+			id: "2000000000860055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 61.0d
+			description: [
+				"Transforma experiência em itens."
+			]
+			tasks: [
+				{
+					id: "3000000086000054"
+					item: {
+						count: 1
+						id: "actuallyadditions:xp_solidifier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador da Fábrica de Lava"
+			dependencies: [
+				"2000000000860050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:lava_factory_controller"
+			}
+			id: "2000000000860056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 46.0d
+			description: [
+				"Fabrica lava com energia."
+			]
+			tasks: [
+				{
+					id: "3000000086000055"
+					item: {
+						count: 1
+						id: "actuallyadditions:lava_factory_controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Interface de Itens"
+			dependencies: [
+				"2000000000860003"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:item_interface"
+			}
+			id: "2000000000860057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 63.5d
+			description: [
+				"Dá acesso a inventários."
+			]
+			tasks: [
+				{
+					id: "3000000086000056"
+					item: {
+						count: 1
+						id: "actuallyadditions:item_interface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Filtro de Itens"
+			dependencies: [
+				"2000000000860018"
+				"2000000000860057"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:filter"
+			}
+			id: "2000000000860058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 53.5d
+			description: [
+				"Filtra itens nas máquinas."
+			]
+			tasks: [
+				{
+					id: "3000000086000057"
+					item: {
+						count: 1
+						id: "actuallyadditions:filter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Absorvedor de Choque"
+			dependencies: [
+				"2000000000860013"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:shock_suppressor"
+			}
+			id: "2000000000860059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 46.0d
+			description: [
+				"Evita explosões em cadeia."
+			]
+			tasks: [
+				{
+					id: "3000000086000058"
+					item: {
+						count: 1
+						id: "actuallyadditions:shock_suppressor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Interface do Jogador"
+			dependencies: [
+				"2000000000860012"
+				"2000000000860057"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:player_interface"
+			}
+			id: "2000000000860060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 48.5d
+			description: [
+				"Dá acesso ao inventário de um jogador."
+			]
+			tasks: [
+				{
+					id: "3000000086000059"
+					item: {
+						count: 1
+						id: "actuallyadditions:player_interface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Controlador de Lâmpadas"
+			dependencies: [
+				"2000000000860003"
+				"2000000000860019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:lamp_controller"
+			}
+			id: "2000000000860061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 66.0d
+			description: [
+				"Liga lâmpadas coloridas."
+			]
+			tasks: [
+				{
+					id: "3000000086000060"
+					item: {
+						count: 1
+						id: "actuallyadditions:lamp_controller"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "AIOT de Madeira"
+			dependencies: [
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:wooden_aiot"
+			}
+			id: "2000000000860062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 71.5d
+			description: [
+				"Ferramenta tudo em um de madeira."
+			]
+			tasks: [
+				{
+					id: "3000000086000061"
+					item: {
+						count: 1
+						id: "actuallyadditions:wooden_aiot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "AIOT de Pedra"
+			dependencies: [
+				"1000000000000005"
+				"2000000000860062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:stone_aiot"
+			}
+			id: "2000000000860063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 71.5d
+			description: [
+				"Ferramenta tudo em um de pedra."
+			]
+			tasks: [
+				{
+					id: "3000000086000062"
+					item: {
+						count: 1
+						id: "actuallyadditions:stone_aiot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "AIOT de Ferro"
+			dependencies: [
+				"2000000000860063"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:iron_aiot"
+			}
+			id: "2000000000860064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 71.5d
+			description: [
+				"Ferramenta tudo em um de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000086000063"
+					item: {
+						count: 1
+						id: "actuallyadditions:iron_aiot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "AIOT de Ouro"
+			dependencies: [
+				"2000000000860064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:gold_aiot"
+			}
+			id: "2000000000860065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100128"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100129"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 71.5d
+			description: [
+				"Ferramenta tudo em um de ouro."
+			]
+			tasks: [
+				{
+					id: "3000000086000064"
+					item: {
+						count: 1
+						id: "actuallyadditions:gold_aiot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "AIOT de Diamante"
+			dependencies: [
+				"2000000000093003"
+				"2000000000860065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:diamond_aiot"
+			}
+			id: "2000000000860066"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100130"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 71.5d
+			description: [
+				"Ferramenta tudo em um de diamante."
+			]
+			tasks: [
+				{
+					id: "3000000086000065"
+					item: {
+						count: 1
+						id: "actuallyadditions:diamond_aiot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "AIOT de Netherite"
+			dependencies: [
+				"2000000000860066"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:netherite_aiot"
+			}
+			id: "2000000000860067"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100132"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100133"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 71.5d
+			description: [
+				"A melhor ferramenta tudo em um."
+			]
+			tasks: [
+				{
+					id: "3000000086000066"
+					item: {
+						count: 1
+						id: "actuallyadditions:netherite_aiot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Núcleo da Furadeira"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860003"
+				"2000000000860009"
+				"2000000000860005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_core"
+			}
+			id: "2000000000860068"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000086100134"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100135"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 12.5d
+			y: 74.0d
+			description: [
+				"Peça central da furadeira."
+			]
+			tasks: [
+				{
+					id: "3000000086000067"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_core"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumento de Velocidade I"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860003"
+				"2000000000860068"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_upgrade_speed"
+			}
+			id: "2000000000860069"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100136"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100137"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 74.0d
+			description: [
+				"Furadeira mais rápida."
+			]
+			tasks: [
+				{
+					id: "3000000086000068"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_speed"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumento de Velocidade II"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860069"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_upgrade_speed_ii"
+			}
+			id: "2000000000860070"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100138"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 74.0d
+			description: [
+				"Furadeira mais rápida."
+			]
+			tasks: [
+				{
+					id: "3000000086000069"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_speed_ii"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumento de Velocidade III"
+			dependencies: [
+				"2000000000860015"
+				"2000000000860012"
+				"2000000000860070"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_upgrade_speed_iii"
+			}
+			id: "2000000000860071"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100140"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100141"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.0d
+			y: 71.5d
+			description: [
+				"Furadeira mais rápida."
+			]
+			tasks: [
+				{
+					id: "3000000086000070"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_speed_iii"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumento de Área I"
+			dependencies: [
+				"2000000000860005"
+				"2000000000860008"
+				"2000000000860068"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_upgrade_three_by_three"
+			}
+			id: "2000000000860072"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100142"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100143"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 76.5d
+			description: [
+				"Fura 3x3."
+			]
+			tasks: [
+				{
+					id: "3000000086000071"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_three_by_three"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumento de Área II"
+			dependencies: [
+				"2000000000860005"
+				"2000000000860015"
+				"2000000000860072"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_upgrade_five_by_five"
+			}
+			id: "2000000000860073"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100144"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100145"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 76.5d
+			description: [
+				"Fura 5x5."
+			]
+			tasks: [
+				{
+					id: "3000000086000072"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_five_by_five"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumento de Fortuna I"
+			dependencies: [
+				"2000000000860068"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_upgrade_fortune"
+			}
+			id: "2000000000860074"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100146"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100147"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 79.0d
+			description: [
+				"Dá fortuna à furadeira."
+			]
+			tasks: [
+				{
+					id: "3000000086000073"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_fortune"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumento de Toque Suave"
+			dependencies: [
+				"2000000000860007"
+				"2000000000860005"
+				"2000000000860068"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:drill_upgrade_silk_touch"
+			}
+			id: "2000000000860075"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100148"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100149"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 81.5d
+			description: [
+				"Dá toque suave à furadeira."
+			]
+			tasks: [
+				{
+					id: "3000000086000074"
+					item: {
+						count: 1
+						id: "actuallyadditions:drill_upgrade_silk_touch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Óculos do Engenheiro"
+			dependencies: [
+				"2000000000860003"
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:engineers_goggles"
+			}
+			id: "2000000000860076"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100150"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100151"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 74.0d
+			description: [
+				"Mostram informações das máquinas."
+			]
+			tasks: [
+				{
+					id: "3000000086000075"
+					item: {
+						count: 1
+						id: "actuallyadditions:engineers_goggles"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Anel"
+			dependencies: [
+				"2000000000860015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:ring"
+			}
+			id: "2000000000860077"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100152"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100153"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 84.0d
+			description: [
+				"Base dos anéis mágicos."
+			]
+			tasks: [
+				{
+					id: "3000000086000076"
+					item: {
+						count: 1
+						id: "actuallyadditions:ring"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Anel do Crescimento"
+			dependencies: [
+				"2000000000860015"
+				"2000000000860077"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:ring_of_growth"
+			}
+			id: "2000000000860078"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100154"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100155"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 79.0d
+			description: [
+				"Acelera plantas por perto."
+			]
+			tasks: [
+				{
+					id: "3000000086000077"
+					item: {
+						count: 1
+						id: "actuallyadditions:ring_of_growth"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Anel de Magnetismo"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860077"
+				"2000000000860003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:ring_of_magnetizing"
+			}
+			id: "2000000000860079"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100156"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100157"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 81.5d
+			description: [
+				"Atrai itens."
+			]
+			tasks: [
+				{
+					id: "3000000086000078"
+					item: {
+						count: 1
+						id: "actuallyadditions:ring_of_magnetizing"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado de Teleporte"
+			dependencies: [
+				"2000000000860027"
+				"2000000000860012"
+				"2000000000860015"
+				"2000000000860032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:teleport_staff"
+			}
+			id: "2000000000860080"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100158"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100159"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 86.5d
+			description: [
+				"Teleporta você para onde olha."
+			]
+			tasks: [
+				{
+					id: "3000000086000079"
+					item: {
+						count: 1
+						id: "actuallyadditions:teleport_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Saco do Viajante"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:travelers_sack"
+			}
+			id: "2000000000860081"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100160"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100161"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 71.5d
+			description: [
+				"Mochila que guarda itens."
+			]
+			tasks: [
+				{
+					id: "3000000086000080"
+					item: {
+						count: 1
+						id: "actuallyadditions:travelers_sack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Saco do Vazio"
+			dependencies: [
+				"2000000000860081"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:void_sack"
+			}
+			id: "2000000000860082"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100162"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100163"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 76.5d
+			description: [
+				"Saco que descarta o que entra."
+			]
+			tasks: [
+				{
+					id: "3000000086000081"
+					item: {
+						count: 1
+						id: "actuallyadditions:void_sack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Soprador de Folhas"
+			dependencies: [
+				"2000000000860008"
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:leaf_blower"
+			}
+			id: "2000000000860083"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100164"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100165"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 79.0d
+			description: [
+				"Corta folhas ao redor."
+			]
+			tasks: [
+				{
+					id: "3000000086000082"
+					item: {
+						count: 1
+						id: "actuallyadditions:leaf_blower"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Conector Fantasma"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_connector"
+			}
+			id: "2000000000860084"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100166"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100167"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 74.0d
+			description: [
+				"Liga blocos distantes."
+			]
+			tasks: [
+				{
+					id: "3000000086000083"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_connector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Face de Itens Fantasma"
+			dependencies: [
+				"2000000000860084"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_itemface"
+			}
+			id: "2000000000860085"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100168"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100169"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 81.5d
+			description: [
+				"Acessa inventários à distância."
+			]
+			tasks: [
+				{
+					id: "3000000086000084"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_itemface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Face de Líquidos Fantasma"
+			dependencies: [
+				"2000000000093001"
+				"2000000000860085"
+				"2000000000860084"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_liquiface"
+			}
+			id: "2000000000860086"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100170"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100171"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 74.0d
+			description: [
+				"Acessa tanques à distância."
+			]
+			tasks: [
+				{
+					id: "3000000086000085"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_liquiface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Face de Energia Fantasma"
+			dependencies: [
+				"2000000000860085"
+				"2000000000860010"
+				"2000000000860084"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_energyface"
+			}
+			id: "2000000000860087"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100172"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100173"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 89.0d
+			description: [
+				"Liga energia à distância."
+			]
+			tasks: [
+				{
+					id: "3000000086000086"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_energyface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Face de Redstone Fantasma"
+			dependencies: [
+				"2000000000860085"
+				"2000000000860010"
+				"2000000000860084"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_redstoneface"
+			}
+			id: "2000000000860088"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100174"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100175"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 91.5d
+			description: [
+				"Liga sinal à distância."
+			]
+			tasks: [
+				{
+					id: "3000000086000087"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_redstoneface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Quebrador Fantasma"
+			dependencies: [
+				"2000000000860047"
+				"2000000000860085"
+				"2000000000860084"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_breaker"
+			}
+			id: "2000000000860089"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100176"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100177"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 74.0d
+			description: [
+				"Quebra blocos à distância."
+			]
+			tasks: [
+				{
+					id: "3000000086000088"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_breaker"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Colocador Fantasma"
+			dependencies: [
+				"2000000000860046"
+				"2000000000860085"
+				"2000000000860084"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_placer"
+			}
+			id: "2000000000860090"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100178"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100179"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 76.5d
+			description: [
+				"Coloca blocos à distância."
+			]
+			tasks: [
+				{
+					id: "3000000086000089"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_placer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amplificador de Alcance"
+			dependencies: [
+				"2000000000860005"
+				"2000000000860003"
+				"2000000000860084"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:phantom_booster"
+			}
+			id: "2000000000860091"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100180"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100181"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 84.0d
+			description: [
+				"Aumenta o alcance dos fantasmas."
+			]
+			tasks: [
+				{
+					id: "3000000086000090"
+					item: {
+						count: 1
+						id: "actuallyadditions:phantom_booster"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Copo Vazio"
+			dependencies: [
+				"2000000000860001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:empty_cup"
+			}
+			id: "2000000000860092"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100182"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100183"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 76.5d
+			description: [
+				"Base das bebidas de café."
+			]
+			tasks: [
+				{
+					id: "3000000086000091"
+					item: {
+						count: 1
+						id: "actuallyadditions:empty_cup"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cafeteira"
+			dependencies: [
+				"2000000000860006"
+				"2000000000860019"
+				"2000000000860092"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "actuallyadditions:coffee_machine"
+			}
+			id: "2000000000860093"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000086100184"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000086100185"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 76.5d
+			description: [
+				"Faz café com bônus."
+			]
+			tasks: [
+				{
+					id: "3000000086000092"
+					item: {
+						count: 1
+						id: "actuallyadditions:coffee_machine"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

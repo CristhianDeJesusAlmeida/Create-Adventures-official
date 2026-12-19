@@ -5,6 +5,10 @@ file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/actually_additions.snbt"
+hash = "f2b508a11dbdaa2f1366236f4323a9cc1a0a264432d6c2e84f193688a29b50df"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
 hash = "a8fa3ea95cb335e4d66d2153cc036547b7cd4434f76779aa4769f0bc42bcf612"
 
