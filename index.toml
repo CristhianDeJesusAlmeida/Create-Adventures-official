@@ -90,7 +90,7 @@ hash = "5a0634b5d78a26431d3c80eaf1a4f76a4fe7266b3f13fe9cccf8427852fc50c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/introducao.snbt"
-hash = "b0f378a04562ec32554454d4a35460c5e47ab1d002ff72c3bfc147d9884ae7bc"
+hash = "a2e245905ac68e47130e8190a220fe5800e6588540868e292a21881deb93f5ef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spellbooks.snbt"

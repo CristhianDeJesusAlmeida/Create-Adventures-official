@@ -196,7 +196,7 @@
 			x: 4.0d
 			y: 2.0d
 			description: [
-				"O §6Storage Drawers§r e o §6Functional Storage§r guardam muito mais itens em menos espaço. As mochilas do §6Backpacked§r e o §6Carry On§r ajudam a carregar coisas pelo caminho."
+				"O §6Storage Drawers§r e o §6Functional Storage§r guardam muito mais itens em menos espaço. As mochilas do §6Sophisticated Backpacks§r levam muitos itens com você, e o §6Carry On§r deixa carregar blocos e criaturas nas mãos."
 			]
 			tasks: [
 				{
