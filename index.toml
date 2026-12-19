@@ -33,6 +33,10 @@ file = "config/ftbquests/quests/chapters/create.snbt"
 hash = "c9ff3d902e9452deaa22b89d63d53bd47a595024bc909088762f3b04cf93ccf2"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/create_enchantment_industry.snbt"
+hash = "e59c3d55e905d7226af669781d1017314f7a8015ca158c2881cd7a42f618dac1"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/create_new_age.snbt"
 hash = "e1daeec46150c8cda5a0808769e0015667ac313c84e5d816917a478322da3e3a"
 

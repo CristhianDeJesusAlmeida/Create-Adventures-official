@@ -1,0 +1,1047 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "create_enchantment_industry"
+	title: "Create Enchantment Industry"
+	group: "0000000000000002"
+	icon: {
+		id: "create_enchantment_industry:blaze_enchanter"
+	}
+	id: "1000000000008100"
+	images: [ ]
+	order_index: 8
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Rebolo Mecânico"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003002"
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			id: "2000000000810001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100001"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -12.5d
+			description: [
+				"Gira com força cinética e tritura itens com experiência, transformando-os em experiência líquida."
+			]
+			tasks: [
+				{
+					id: "3000000081000000"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Experiência"
+			dependencies: [
+				"2000000000810001"
+				"2000000000003011"
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create:experience_block"
+			}
+			id: "2000000000810002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: -5.0d
+			description: [
+				"Comprima experiência líquida numa bacia com a prensa para obter o bloco sólido."
+			]
+			tasks: [
+				{
+					id: "3000000081000001"
+					item: {
+						count: 1
+						id: "create:experience_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Base de Bolo de Experiência"
+			dependencies: [
+				"2000000000003011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_cake_base"
+			}
+			id: "2000000000810003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -10.0d
+			description: [
+				"Ovos, açúcar e lápis-lazúli compactados na bacia."
+			]
+			tasks: [
+				{
+					id: "3000000081000002"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake_base"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolo de Experiência"
+			dependencies: [
+				"2000000000810003"
+				"2000000000003037"
+				"2000000000810001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_cake"
+			}
+			id: "2000000000810004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: -2.5d
+			description: [
+				"Encha a base com experiência líquida usando o bico dosador."
+			]
+			tasks: [
+				{
+					id: "3000000081000003"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fatia de Bolo de Experiência"
+			dependencies: [
+				"2000000000810004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_cake_slice"
+			}
+			id: "2000000000810005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -5.0d
+			description: [
+				"Corte o bolo em fatias. Cada uma devolve experiência ao ser comida."
+			]
+			tasks: [
+				{
+					id: "3000000081000004"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake_slice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Impressora"
+			dependencies: [
+				"2000000000003037"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:printer"
+			}
+			id: "2000000000810006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -7.5d
+			description: [
+				"Copia o encantamento de um livro para outro item. Precisa de um bico dosador."
+			]
+			tasks: [
+				{
+					id: "3000000081000005"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Encantador de Blaze"
+			dependencies: [
+				"2000000000093004"
+				"2000000000003012"
+				"2000000000810001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "2000000000810007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100013"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Um queimador de blaze com mesa de encantamento: encanta itens com experiência líquida."
+			]
+			tasks: [
+				{
+					id: "3000000081000006"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Forjador de Blaze"
+			dependencies: [
+				"2000000000003012"
+				"2000000000810001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:blaze_forger"
+			}
+			id: "2000000000810008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Um queimador de blaze com bigorna: conserta e combina itens com experiência líquida."
+			]
+			tasks: [
+				{
+					id: "3000000081000007"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lanterna de Experiência"
+			dependencies: [
+				"2000000000810002"
+				"2000000000003025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_lantern"
+			}
+			id: "2000000000810009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: -2.5d
+			description: [
+				"Uma lanterna que guarda experiência líquida."
+			]
+			tasks: [
+				{
+					id: "3000000081000008"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escotilha de Experiência"
+			dependencies: [
+				"2000000000810002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			id: "2000000000810010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Escotilha de fluido usada para ligar a experiência às máquinas."
+			]
+			tasks: [
+				{
+					id: "3000000081000009"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_hatch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Molde de Encantamento"
+			dependencies: [
+				"2000000000810002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:enchanting_template"
+			}
+			id: "2000000000810011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Prense um bloco de experiência para obter o molde usado na impressora."
+			]
+			tasks: [
+				{
+					id: "3000000081000010"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:enchanting_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Super Experiência"
+			dependencies: [
+				"2000000000810002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:super_experience_block"
+			}
+			id: "2000000000810012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Bloco raro de experiência concentrada, usado em moldes avançados."
+			]
+			tasks: [
+				{
+					id: "3000000081000011"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pepita de Super Experiência"
+			dependencies: [
+				"2000000000810012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:super_experience_nugget"
+			}
+			id: "2000000000810013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: -1.3d
+			description: [
+				"Cada bloco de super experiência vira 9 pepitas."
+			]
+			tasks: [
+				{
+					id: "3000000081000012"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_nugget"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Molde de Super Encantamento"
+			dependencies: [
+				"2000000000810012"
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:super_enchanting_template"
+			}
+			id: "2000000000810014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 1.3d
+			description: [
+				"Prense um bloco de super experiência para obter o molde."
+			]
+			tasks: [
+				{
+					id: "3000000081000013"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_enchanting_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Infusor"
+			dependencies: [
+				"2000000000003037"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:infuser"
+			}
+			id: "2000000000810015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: -5.0d
+			description: [
+				"Infunde fluidos nos itens do Apothic Enchanting."
+			]
+			tasks: [
+				{
+					id: "3000000081000014"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:infuser"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estante de Latão"
+			dependencies: [
+				"2000000000090034"
+				"2000000000003062"
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:brass_bookshelf"
+			}
+			id: "2000000000810016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100031"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: -2.5d
+			description: [
+				"Montagem sequencial a partir da estante do Fim com pérola."
+			]
+			tasks: [
+				{
+					id: "3000000081000015"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:brass_bookshelf"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa Tecida do Ender"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003062"
+				"2000000000090013"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:ender_woven_bag"
+			}
+			id: "2000000000810017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Bolsa que guarda itens e se liga ao Apothic Enchanting."
+			]
+			tasks: [
+				{
+					id: "3000000081000016"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:ender_woven_bag"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aumentador de Afixos"
+			dependencies: [
+				"1000000000001102"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:affix_augmentor"
+			}
+			id: "2000000000810018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 2.5d
+			description: [
+				"Peça central das máquinas de afixos do Apotheosis."
+			]
+			tasks: [
+				{
+					id: "3000000081000017"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:affix_augmentor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Compositor de Blaze"
+			dependencies: [
+				"2000000000810018"
+				"2000000000003012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:blaze_composer"
+			}
+			id: "2000000000810019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100037"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Melhoria do queimador de blaze para trabalhar afixos do Apotheosis."
+			]
+			tasks: [
+				{
+					id: "3000000081000018"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_composer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lapidador de Gemas"
+			dependencies: [
+				"1000000000001091"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:gem_cutter"
+			}
+			id: "2000000000810020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Corta gemas do Apotheosis usando poeira cristalina."
+			]
+			tasks: [
+				{
+					id: "3000000081000019"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:gem_cutter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Molde de Afixo de Latão"
+			dependencies: [
+				"1000000000001094"
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:brass_affix_template"
+			}
+			id: "2000000000810021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 7.5d
+			description: [
+				"Montagem sequencial para o primeiro nível de afixos."
+			]
+			tasks: [
+				{
+					id: "3000000081000020"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:brass_affix_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Molde de Afixo de Cristal"
+			dependencies: [
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:crystal_affix_template"
+			}
+			id: "2000000000810022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 10.0d
+			description: [
+				"Montagem sequencial para o nível intermediário de afixos."
+			]
+			tasks: [
+				{
+					id: "3000000081000021"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:crystal_affix_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Molde de Afixo Apoteótico"
+			dependencies: [
+				"1000000000001102"
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:apotheotic_affix_template"
+			}
+			id: "2000000000810023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 12.5d
+			description: [
+				"Montagem sequencial para o nível mais alto de afixos."
+			]
+			tasks: [
+				{
+					id: "3000000081000022"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:apotheotic_affix_template"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
