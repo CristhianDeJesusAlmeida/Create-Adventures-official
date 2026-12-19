@@ -1,0 +1,3090 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "kaleidoscope_cookery"
+	title: "Kaleidoscope Cookery"
+	group: "0000000000000002"
+	icon: {
+		id: "kaleidoscope_cookery:pot"
+	}
+	id: "1000000000008700"
+	images: [ ]
+	order_index: 14
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Tábua de Cortar"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:chopping_board"
+			}
+			id: "2000000000870001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000087100000"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Corte ingredientes com a faca de cozinha sobre a tábua."
+			]
+			tasks: [
+				{
+					id: "3000000087000000"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:chopping_board"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Cozinha de Ferro"
+			dependencies: [
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:iron_kitchen_knife"
+			}
+			id: "2000000000870002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100002"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Faca para cortar carnes e legumes."
+			]
+			tasks: [
+				{
+					id: "3000000087000001"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:iron_kitchen_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Cozinha de Ouro"
+			dependencies: [
+				"2000000000870002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:gold_kitchen_knife"
+			}
+			id: "2000000000870003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100004"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Corta rápido, mas desgasta depressa."
+			]
+			tasks: [
+				{
+					id: "3000000087000002"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:gold_kitchen_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Cozinha de Diamante"
+			dependencies: [
+				"2000000000870002"
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:diamond_kitchen_knife"
+			}
+			id: "2000000000870004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100006"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Faca durável e afiada."
+			]
+			tasks: [
+				{
+					id: "3000000087000003"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:diamond_kitchen_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pá de Cozinha"
+			dependencies: [
+				"2000000000870007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:kitchen_shovel"
+			}
+			id: "2000000000870005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100008"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Mexe a comida no wok."
+			]
+			tasks: [
+				{
+					id: "3000000087000004"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:kitchen_shovel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fogão"
+			dependencies: [
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:stove"
+			}
+			id: "2000000000870006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000087100010"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100011"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 2.5d
+			description: [
+				"Fonte de calor para wok e panelas."
+			]
+			tasks: [
+				{
+					id: "3000000087000005"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stove"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Wok"
+			dependencies: [
+				"2000000000870006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:pot"
+			}
+			id: "2000000000870007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000087100012"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100013"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Frita e refoga pratos."
+			]
+			tasks: [
+				{
+					id: "3000000087000006"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:pot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Panela de Caldo"
+			dependencies: [
+				"2000000000870006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:stockpot"
+			}
+			id: "2000000000870008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100014"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Cozinha sopas e caldos."
+			]
+			tasks: [
+				{
+					id: "3000000087000007"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stockpot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tampa da Panela"
+			dependencies: [
+				"2000000000870008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:stockpot_lid"
+			}
+			id: "2000000000870009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100016"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 7.5d
+			description: [
+				"Tampa a panela de caldo."
+			]
+			tasks: [
+				{
+					id: "3000000087000008"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stockpot_lid"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cesto de Vapor"
+			dependencies: [
+				"2000000000870006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:steamer"
+			}
+			id: "2000000000870010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100018"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 7.5d
+			description: [
+				"Cozinha pratos no vapor, como pãezinhos e bolinhos."
+			]
+			tasks: [
+				{
+					id: "3000000087000009"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:steamer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pedra de Moer"
+			dependencies: [
+				"1000000000000005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:millstone"
+			}
+			id: "2000000000870011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100020"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Mói grãos e transforma em farinha."
+			]
+			tasks: [
+				{
+					id: "3000000087000010"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:millstone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lata de Óleo"
+			dependencies: [
+				"2000000000093001"
+				"2000000000870007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:oil_pot"
+			}
+			id: "2000000000870012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100022"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 10.0d
+			description: [
+				"Guarda óleo de cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000087000011"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:oil_pot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bacia de Gordura"
+			dependencies: [
+				"2000000000093001"
+				"2000000000870012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:enamel_basin"
+			}
+			id: "2000000000870013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100024"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Guarda gordura para cozinhar."
+			]
+			tasks: [
+				{
+					id: "3000000087000012"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:enamel_basin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espeto de Shawarma"
+			dependencies: [
+				"2000000000870006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:shawarma_spit"
+			}
+			id: "2000000000870014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100026"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 10.0d
+			description: [
+				"Assa carne girando."
+			]
+			tasks: [
+				{
+					id: "3000000087000013"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:shawarma_spit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Suporte de Utensílios"
+			dependencies: [
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:kitchenware_racks"
+			}
+			id: "2000000000870015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100028"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 12.5d
+			description: [
+				"Pendura facas e pás."
+			]
+			tasks: [
+				{
+					id: "3000000087000014"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:kitchenware_racks"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bule"
+			dependencies: [
+				"2000000000093001"
+				"2000000000870006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:teapot"
+			}
+			id: "2000000000870016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100030"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 15.0d
+			description: [
+				"Prepara chás."
+			]
+			tasks: [
+				{
+					id: "3000000087000015"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:teapot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Xícara Vazia"
+			dependencies: [
+				"2000000000870016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:empty_cup"
+			}
+			id: "2000000000870017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100032"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 12.5d
+			description: [
+				"Para servir chás."
+			]
+			tasks: [
+				{
+					id: "3000000087000016"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:empty_cup"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foice"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:sickle"
+			}
+			id: "2000000000870018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100034"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 7.5d
+			description: [
+				"Colhe plantas de uma vez."
+			]
+			tasks: [
+				{
+					id: "3000000087000017"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:sickle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espantalho"
+			dependencies: [
+				"2000000000870018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:scarecrow"
+			}
+			id: "2000000000870019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100036"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 17.5d
+			description: [
+				"Protege a plantação."
+			]
+			tasks: [
+				{
+					id: "3000000087000018"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:scarecrow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chapéu de Palha"
+			dependencies: [
+				"2000000000870018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:straw_hat"
+			}
+			id: "2000000000870020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100038"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 20.0d
+			description: [
+				"Chapéu do fazendeiro."
+			]
+			tasks: [
+				{
+					id: "3000000087000019"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:straw_hat"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Macacão do Fazendeiro"
+			dependencies: [
+				"2000000000870020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:farmer_chest_plate"
+			}
+			id: "2000000000870021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100040"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 15.0d
+			description: [
+				"Roupa do fazendeiro."
+			]
+			tasks: [
+				{
+					id: "3000000087000020"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:farmer_chest_plate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lixeira"
+			dependencies: [
+				"1000000000007705"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:trash_can"
+			}
+			id: "2000000000870022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100042"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 10.0d
+			description: [
+				"Descarta itens que você não quer."
+			]
+			tasks: [
+				{
+					id: "3000000087000021"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:trash_can"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Farinha"
+			dependencies: [
+				"2000000000870011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:flour"
+			}
+			id: "2000000000870023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100044"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 25.5d
+			description: [
+				"Moída na pedra de moer."
+			]
+			tasks: [
+				{
+					id: "3000000087000022"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:flour"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Macarrão Cru"
+			dependencies: [
+				"2000000000870023"
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:raw_noodles"
+			}
+			id: "2000000000870024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100046"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 25.5d
+			description: [
+				"Massa de farinha cortada."
+			]
+			tasks: [
+				{
+					id: "3000000087000023"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:raw_noodles"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Semente de Arroz"
+			dependencies: [
+				"2000000000870018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:rice"
+			}
+			id: "2000000000870025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100048"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 28.0d
+			description: [
+				"Plante em água rasa."
+			]
+			tasks: [
+				{
+					id: "3000000087000024"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:rice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arroz Cozido"
+			dependencies: [
+				"2000000000870025"
+				"2000000000870007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:cooked_rice"
+			}
+			id: "2000000000870026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100050"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 28.0d
+			description: [
+				"Base de muitos pratos."
+			]
+			tasks: [
+				{
+					id: "3000000087000025"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:cooked_rice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Semente de Tomate"
+			dependencies: [
+				"2000000000870018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:tomato_seed"
+			}
+			id: "2000000000870027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100052"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 30.5d
+			description: [
+				"Plante para colher tomates."
+			]
+			tasks: [
+				{
+					id: "3000000087000026"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:tomato_seed"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Folhas de Chá Frescas"
+			dependencies: [
+				"2000000000870018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:fresh_tea_leaves"
+			}
+			id: "2000000000870028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100054"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 33.0d
+			description: [
+				"Colhidas do arbusto de chá."
+			]
+			tasks: [
+				{
+					id: "3000000087000027"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:fresh_tea_leaves"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Folhas de Chá Secas"
+			dependencies: [
+				"2000000000870028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:dried_tea_leaves"
+			}
+			id: "2000000000870029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100056"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 30.5d
+			description: [
+				"Secas para fazer chá."
+			]
+			tasks: [
+				{
+					id: "3000000087000028"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:dried_tea_leaves"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Óleo"
+			dependencies: [
+				"2000000000870012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:oil"
+			}
+			id: "2000000000870030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100058"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 25.5d
+			description: [
+				"Óleo de cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000087000029"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:oil"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Almôndega Crua"
+			dependencies: [
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:raw_meatball"
+			}
+			id: "2000000000870031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100060"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 35.5d
+			description: [
+				"Carne moída em bolinhas."
+			]
+			tasks: [
+				{
+					id: "3000000087000030"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:raw_meatball"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barriga de Porco Crua"
+			dependencies: [
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:raw_pork_belly"
+			}
+			id: "2000000000870032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100062"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 38.0d
+			description: [
+				"Corte de porco."
+			]
+			tasks: [
+				{
+					id: "3000000087000031"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:raw_pork_belly"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Costeletas de Cordeiro Cruas"
+			dependencies: [
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:raw_lamb_chops"
+			}
+			id: "2000000000870033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100064"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 40.5d
+			description: [
+				"Costeletas de ovelha."
+			]
+			tasks: [
+				{
+					id: "3000000087000032"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:raw_lamb_chops"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Massa Recheada"
+			dependencies: [
+				"2000000000870023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:stuffed_dough_food"
+			}
+			id: "2000000000870034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100066"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 33.0d
+			description: [
+				"Massa para pães e bolinhos."
+			]
+			tasks: [
+				{
+					id: "3000000087000033"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stuffed_dough_food"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baozi"
+			dependencies: [
+				"2000000000870034"
+				"2000000000870010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:baozi"
+			}
+			id: "2000000000870035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100068"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 46.0d
+			description: [
+				"Pãozinho recheado no vapor."
+			]
+			tasks: [
+				{
+					id: "3000000087000034"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:baozi"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mantou"
+			dependencies: [
+				"2000000000870010"
+				"2000000000870023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:mantou"
+			}
+			id: "2000000000870036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100070"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 46.0d
+			description: [
+				"Pãozinho no vapor."
+			]
+			tasks: [
+				{
+					id: "3000000087000035"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:mantou"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolinho"
+			dependencies: [
+				"2000000000870034"
+				"2000000000870010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:dumpling"
+			}
+			id: "2000000000870037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100072"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 48.5d
+			description: [
+				"Bolinho cozido no vapor."
+			]
+			tasks: [
+				{
+					id: "3000000087000036"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:dumpling"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Zongzi"
+			dependencies: [
+				"2000000000870010"
+				"2000000000870026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:zongzi"
+			}
+			id: "2000000000870038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100074"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 51.0d
+			description: [
+				"Bolinho de arroz embrulhado."
+			]
+			tasks: [
+				{
+					id: "3000000087000037"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:zongzi"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Qingtuan"
+			dependencies: [
+				"2000000000870010"
+				"2000000000870026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:qingtuan"
+			}
+			id: "2000000000870039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100076"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 53.5d
+			description: [
+				"Bolinho de arroz verde."
+			]
+			tasks: [
+				{
+					id: "3000000087000038"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:qingtuan"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolo de Arroz Pegajoso"
+			dependencies: [
+				"2000000000870026"
+				"2000000000870010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:sticky_rice_cake"
+			}
+			id: "2000000000870040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100078"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 56.0d
+			description: [
+				"Doce de arroz."
+			]
+			tasks: [
+				{
+					id: "3000000087000039"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:sticky_rice_cake"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arroz Frito com Ovo"
+			dependencies: [
+				"2000000000870007"
+				"2000000000870026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:egg_fried_rice"
+			}
+			id: "2000000000870041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100080"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 58.5d
+			description: [
+				"Arroz frito no wok."
+			]
+			tasks: [
+				{
+					id: "3000000087000040"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:egg_fried_rice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ovos Mexidos com Tomate"
+			dependencies: [
+				"2000000000870007"
+				"2000000000870027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:scramble_egg_with_tomatoes"
+			}
+			id: "2000000000870042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100082"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 48.5d
+			description: [
+				"Prato rápido no wok."
+			]
+			tasks: [
+				{
+					id: "3000000087000041"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:scramble_egg_with_tomatoes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Carne Bovina Braseada"
+			dependencies: [
+				"2000000000870007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:braised_beef"
+			}
+			id: "2000000000870043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100084"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 51.0d
+			description: [
+				"Carne cozida lentamente."
+			]
+			tasks: [
+				{
+					id: "3000000087000042"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:braised_beef"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Porco Dongpo"
+			dependencies: [
+				"2000000000870007"
+				"2000000000870032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:dongpo_pork"
+			}
+			id: "2000000000870044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100086"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 53.5d
+			description: [
+				"Barriga de porco braseada."
+			]
+			tasks: [
+				{
+					id: "3000000087000043"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:dongpo_pork"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Porco Agridoce"
+			dependencies: [
+				"2000000000870007"
+				"2000000000870030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:sweet_and_sour_pork"
+			}
+			id: "2000000000870045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100088"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 46.0d
+			description: [
+				"Porco com molho agridoce."
+			]
+			tasks: [
+				{
+					id: "3000000087000044"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:sweet_and_sour_pork"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Frango Apimentado"
+			dependencies: [
+				"2000000000870007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:numbing_spicy_chicken"
+			}
+			id: "2000000000870046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100090"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 56.0d
+			description: [
+				"Frango picante."
+			]
+			tasks: [
+				{
+					id: "3000000087000045"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:numbing_spicy_chicken"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Macarrão Seco Picante"
+			dependencies: [
+				"2000000000870024"
+				"2000000000870007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:hot_dry_noodles"
+			}
+			id: "2000000000870047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100092"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 61.0d
+			description: [
+				"Macarrão temperado."
+			]
+			tasks: [
+				{
+					id: "3000000087000046"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:hot_dry_noodles"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Macarrão com Carne"
+			dependencies: [
+				"2000000000870024"
+				"2000000000870008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:beef_noodle"
+			}
+			id: "2000000000870048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100094"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 63.5d
+			description: [
+				"Sopa de macarrão com carne."
+			]
+			tasks: [
+				{
+					id: "3000000087000047"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:beef_noodle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Macarrão Udon"
+			dependencies: [
+				"2000000000870024"
+				"2000000000870008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:udon_noodle"
+			}
+			id: "2000000000870049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100096"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 66.0d
+			description: [
+				"Macarrão grosso em caldo."
+			]
+			tasks: [
+				{
+					id: "3000000087000048"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:udon_noodle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sopa de Osso de Porco"
+			dependencies: [
+				"2000000000870008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:pork_bone_soup"
+			}
+			id: "2000000000870050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100098"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 58.5d
+			description: [
+				"Caldo de osso de porco."
+			]
+			tasks: [
+				{
+					id: "3000000087000049"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:pork_bone_soup"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Borscht"
+			dependencies: [
+				"2000000000870008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:borscht"
+			}
+			id: "2000000000870051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100100"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 61.0d
+			description: [
+				"Sopa de beterraba."
+			]
+			tasks: [
+				{
+					id: "3000000087000050"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:borscht"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mingau Laba"
+			dependencies: [
+				"2000000000870008"
+				"2000000000870026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:laba_congee"
+			}
+			id: "2000000000870052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100102"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 68.5d
+			description: [
+				"Mingau de grãos."
+			]
+			tasks: [
+				{
+					id: "3000000087000051"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:laba_congee"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sashimi"
+			dependencies: [
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:sashimi"
+			}
+			id: "2000000000870053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100104"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 46.0d
+			description: [
+				"Peixe cru fatiado."
+			]
+			tasks: [
+				{
+					id: "3000000087000052"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:sashimi"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ovo de Chá"
+			dependencies: [
+				"2000000000870029"
+				"2000000000870016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:tea_egg"
+			}
+			id: "2000000000870054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100106"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 71.0d
+			description: [
+				"Ovo cozido em chá."
+			]
+			tasks: [
+				{
+					id: "3000000087000053"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:tea_egg"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Rolinho Primavera Frito"
+			dependencies: [
+				"2000000000870030"
+				"2000000000870007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:fried_spring_roll"
+			}
+			id: "2000000000870055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100108"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 48.5d
+			description: [
+				"Rolinho crocante."
+			]
+			tasks: [
+				{
+					id: "3000000087000054"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:fried_spring_roll"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Torta de Carne"
+			dependencies: [
+				"2000000000870034"
+				"2000000000870023"
+				"2000000000870006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:meat_pie"
+			}
+			id: "2000000000870056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100110"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 73.5d
+			description: [
+				"Torta salgada."
+			]
+			tasks: [
+				{
+					id: "3000000087000055"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:meat_pie"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Torta Stargazy"
+			dependencies: [
+				"2000000000870056"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:stargazy_pie"
+			}
+			id: "2000000000870057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100112"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 51.0d
+			description: [
+				"Torta de peixe."
+			]
+			tasks: [
+				{
+					id: "3000000087000056"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:stargazy_pie"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Torta de Fondant"
+			dependencies: [
+				"2000000000870056"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:fondant_pie"
+			}
+			id: "2000000000870058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100114"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 53.5d
+			description: [
+				"Torta doce."
+			]
+			tasks: [
+				{
+					id: "3000000087000057"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:fondant_pie"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Buda Pula o Muro"
+			dependencies: [
+				"2000000000870009"
+				"2000000000870044"
+				"2000000000870043"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:buddha_jumps_over_the_wall"
+			}
+			id: "2000000000870059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000087100116"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100117"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.5d
+			y: 76.0d
+			description: [
+				"Prato elaborado que leva muitos ingredientes."
+			]
+			tasks: [
+				{
+					id: "3000000087000058"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:buddha_jumps_over_the_wall"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chá Oolong"
+			dependencies: [
+				"2000000000870016"
+				"2000000000870029"
+				"2000000000870017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:oolong"
+			}
+			id: "2000000000870060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100118"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 81.5d
+			description: [
+				"Chá de folhas secas."
+			]
+			tasks: [
+				{
+					id: "3000000087000059"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:oolong"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chá Tieguanyin"
+			dependencies: [
+				"2000000000870016"
+				"2000000000870029"
+				"2000000000870017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:tieguanyin"
+			}
+			id: "2000000000870061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100120"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 84.0d
+			description: [
+				"Chá de folhas secas."
+			]
+			tasks: [
+				{
+					id: "3000000087000060"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:tieguanyin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chá Biluochun"
+			dependencies: [
+				"2000000000870016"
+				"2000000000870029"
+				"2000000000870017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:biluochun"
+			}
+			id: "2000000000870062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100122"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 86.5d
+			description: [
+				"Chá de folhas secas."
+			]
+			tasks: [
+				{
+					id: "3000000087000061"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:biluochun"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chá de Flores"
+			dependencies: [
+				"2000000000870016"
+				"2000000000870029"
+				"2000000000870017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:flower_tea"
+			}
+			id: "2000000000870063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100124"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 89.0d
+			description: [
+				"Chá de flores."
+			]
+			tasks: [
+				{
+					id: "3000000087000062"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:flower_tea"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chá de Manteiga"
+			dependencies: [
+				"2000000000870016"
+				"2000000000870029"
+				"2000000000870017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:butter_tea"
+			}
+			id: "2000000000870064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100126"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 91.5d
+			description: [
+				"Chá com manteiga."
+			]
+			tasks: [
+				{
+					id: "3000000087000063"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:butter_tea"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mesa de Carvalho"
+			dependencies: [
+				"2000000000870001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:table_oak"
+			}
+			id: "2000000000870065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100128"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100129"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 81.5d
+			description: [
+				"Mesa para o salão."
+			]
+			tasks: [
+				{
+					id: "3000000087000064"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:table_oak"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cadeira de Carvalho"
+			dependencies: [
+				"2000000000870065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:chair_oak"
+			}
+			id: "2000000000870066"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100130"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 81.5d
+			description: [
+				"Cadeira para sentar."
+			]
+			tasks: [
+				{
+					id: "3000000087000065"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:chair_oak"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Banco do Cozinheiro de Carvalho"
+			dependencies: [
+				"2000000000870065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:cook_stool_oak"
+			}
+			id: "2000000000870067"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100132"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100133"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 84.0d
+			description: [
+				"Banco para trabalhar na cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000087000066"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:cook_stool_oak"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Banco Longo"
+			dependencies: [
+				"2000000000870065"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:long_bench"
+			}
+			id: "2000000000870068"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000087100134"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100135"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 86.5d
+			description: [
+				"Banco para várias pessoas."
+			]
+			tasks: [
+				{
+					id: "3000000087000067"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:long_bench"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolsa de Lanche de Transmutação"
+			dependencies: [
+				"2000000000870059"
+				"2000000000870021"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "kaleidoscope_cookery:transmutation_lunch_bag"
+			}
+			id: "2000000000870069"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000087100136"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000087100137"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 10.0d
+			y: 81.5d
+			description: [
+				"Guarda comida e reabastece sozinha."
+			]
+			tasks: [
+				{
+					id: "3000000087000068"
+					item: {
+						count: 1
+						id: "kaleidoscope_cookery:transmutation_lunch_bag"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

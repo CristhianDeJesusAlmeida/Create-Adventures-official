@@ -77,6 +77,10 @@ file = "config/ftbquests/quests/chapters/irons_spellbooks.snbt"
 hash = "8b72cbb0464b7eb45ec70dc9c960fc0a65c5dffee418a0e09e59b2c2210654e0"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/kaleidoscope_cookery.snbt"
+hash = "2715ffd0d62214f17d1fafed7a62f8a50cb4a52a6783b7db3d5ee47ce1215c78"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
 hash = "644b7cea8ea997cd52e27497622efad3bff22778e5fe43755a8c918d12847103"
 
