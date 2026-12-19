@@ -56,7 +56,7 @@
 		{
 			title: "Carcaça Dielétrica"
 			dependencies: [
-				"2000000000094001"
+				"2000000000094003"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094002"
@@ -88,7 +88,7 @@
 		{
 			title: "Hastes Dielétricas"
 			dependencies: [
-				"2000000000094002"
+				"2000000000094001"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094003"
@@ -125,7 +125,7 @@
 		{
 			title: "Haste de Energização"
 			dependencies: [
-				"2000000000094003"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094004"
@@ -157,7 +157,6 @@
 		{
 			title: "Orbe de Energização"
 			dependencies: [
-				"2000000000094004"
 				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
@@ -197,6 +196,7 @@
 		{
 			title: "Aço Energizado"
 			dependencies: [
+				"2000000000094004"
 				"2000000000094005"
 			]
 			dependency_requirement: "all_completed"
@@ -304,7 +304,8 @@
 		{
 			title: "Gelo Seco"
 			dependencies: [
-				"2000000000094001"
+				"2000000000094004"
+				"2000000000094005"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094009"
@@ -337,8 +338,8 @@
 		{
 			title: "Uraninita"
 			dependencies: [
+				"2000000000094004"
 				"2000000000094005"
-				"2000000000094008"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094010"
@@ -375,11 +376,12 @@
 		}
 		{
 			title: "Cristal Blazing"
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094006"
+				"2000000000094004"
+				"2000000000094005"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094011"
 			rewards: [
 				{
@@ -408,7 +410,8 @@
 		{
 			title: "Cristal Niotic"
 			dependencies: [
-				"2000000000094011"
+				"2000000000094004"
+				"2000000000094005"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094012"
@@ -440,7 +443,8 @@
 		{
 			title: "Cristal Spirited"
 			dependencies: [
-				"2000000000094012"
+				"2000000000094004"
+				"2000000000094005"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094013"
@@ -472,7 +476,7 @@
 		{
 			title: "Cristal Nitro"
 			dependencies: [
-				"2000000000094013"
+				"2000000000094011"
 			]
 			dependency_requirement: "all_completed"
 			id: "2000000000094014"
@@ -502,11 +506,11 @@
 			y: -3.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094015"
 			rewards: [
 				{
@@ -535,11 +539,11 @@
 			y: 0.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094015"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094016"
 			rewards: [
 				{
@@ -568,11 +572,12 @@
 			y: 0.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094016"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094017"
 			rewards: [
 				{
@@ -600,12 +605,12 @@
 			y: 0.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094017"
 				"2000000000094011"
+				"2000000000094017"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094018"
 			rewards: [
 				{
@@ -634,12 +639,12 @@
 			y: 0.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094018"
 				"2000000000094012"
+				"2000000000094018"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094019"
 			rewards: [
 				{
@@ -668,12 +673,12 @@
 			y: 0.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094019"
 				"2000000000094013"
+				"2000000000094019"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094020"
 			rewards: [
 				{
@@ -702,12 +707,12 @@
 			y: 0.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094020"
 				"2000000000094014"
+				"2000000000094020"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094021"
 			rewards: [
 				{
@@ -735,11 +740,11 @@
 			y: 0.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094022"
 			rewards: [
 				{
@@ -768,11 +773,11 @@
 			y: 2.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094022"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094023"
 			rewards: [
 				{
@@ -801,11 +806,12 @@
 			y: 2.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094023"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094024"
 			rewards: [
 				{
@@ -833,12 +839,12 @@
 			y: 2.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094024"
 				"2000000000094011"
+				"2000000000094024"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094025"
 			rewards: [
 				{
@@ -867,12 +873,12 @@
 			y: 2.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094025"
 				"2000000000094012"
+				"2000000000094025"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094026"
 			rewards: [
 				{
@@ -901,12 +907,12 @@
 			y: 2.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094026"
 				"2000000000094013"
+				"2000000000094026"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094027"
 			rewards: [
 				{
@@ -935,12 +941,12 @@
 			y: 2.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094027"
 				"2000000000094014"
+				"2000000000094027"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094028"
 			rewards: [
 				{
@@ -968,11 +974,11 @@
 			y: 2.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094006"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094029"
 			rewards: [
 				{
@@ -1001,11 +1007,11 @@
 			y: 4.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094029"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094030"
 			rewards: [
 				{
@@ -1034,11 +1040,12 @@
 			y: 4.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094030"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094031"
 			rewards: [
 				{
@@ -1066,12 +1073,12 @@
 			y: 4.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094031"
 				"2000000000094011"
+				"2000000000094031"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094032"
 			rewards: [
 				{
@@ -1100,12 +1107,12 @@
 			y: 4.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094032"
 				"2000000000094012"
+				"2000000000094032"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094033"
 			rewards: [
 				{
@@ -1134,12 +1141,12 @@
 			y: 4.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094033"
 				"2000000000094013"
+				"2000000000094033"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094034"
 			rewards: [
 				{
@@ -1168,12 +1175,12 @@
 			y: 4.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094034"
 				"2000000000094014"
+				"2000000000094034"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094035"
 			rewards: [
 				{
@@ -1201,11 +1208,11 @@
 			y: 4.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094006"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094036"
 			rewards: [
 				{
@@ -1234,11 +1241,11 @@
 			y: 6.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094036"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094037"
 			rewards: [
 				{
@@ -1267,11 +1274,12 @@
 			y: 6.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094037"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094038"
 			rewards: [
 				{
@@ -1299,12 +1307,12 @@
 			y: 6.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094038"
 				"2000000000094011"
+				"2000000000094038"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094039"
 			rewards: [
 				{
@@ -1333,12 +1341,12 @@
 			y: 6.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094039"
 				"2000000000094012"
+				"2000000000094039"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094040"
 			rewards: [
 				{
@@ -1367,12 +1375,12 @@
 			y: 6.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094040"
 				"2000000000094013"
+				"2000000000094040"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094041"
 			rewards: [
 				{
@@ -1401,12 +1409,12 @@
 			y: 6.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094041"
 				"2000000000094014"
+				"2000000000094041"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094042"
 			rewards: [
 				{
@@ -1434,12 +1442,11 @@
 			y: 6.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094010"
-				"2000000000094015"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094043"
 			rewards: [
 				{
@@ -1468,11 +1475,11 @@
 			y: 8.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094043"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094044"
 			rewards: [
 				{
@@ -1501,11 +1508,12 @@
 			y: 8.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094044"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094045"
 			rewards: [
 				{
@@ -1533,12 +1541,12 @@
 			y: 8.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094045"
 				"2000000000094011"
+				"2000000000094045"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094046"
 			rewards: [
 				{
@@ -1567,12 +1575,12 @@
 			y: 8.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094046"
 				"2000000000094012"
+				"2000000000094046"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094047"
 			rewards: [
 				{
@@ -1601,12 +1609,12 @@
 			y: 8.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094047"
 				"2000000000094013"
+				"2000000000094047"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094048"
 			rewards: [
 				{
@@ -1635,12 +1643,12 @@
 			y: 8.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094048"
 				"2000000000094014"
+				"2000000000094048"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094049"
 			rewards: [
 				{
@@ -1668,11 +1676,11 @@
 			y: 8.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094071"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094050"
 			rewards: [
 				{
@@ -1701,11 +1709,11 @@
 			y: 11.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094050"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094051"
 			rewards: [
 				{
@@ -1734,11 +1742,12 @@
 			y: 11.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094051"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094052"
 			rewards: [
 				{
@@ -1766,12 +1775,12 @@
 			y: 11.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094052"
 				"2000000000094011"
+				"2000000000094052"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094053"
 			rewards: [
 				{
@@ -1800,12 +1809,12 @@
 			y: 11.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094053"
 				"2000000000094012"
+				"2000000000094053"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094054"
 			rewards: [
 				{
@@ -1834,12 +1843,12 @@
 			y: 11.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094054"
 				"2000000000094013"
+				"2000000000094054"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094055"
 			rewards: [
 				{
@@ -1868,12 +1877,12 @@
 			y: 11.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094055"
 				"2000000000094014"
+				"2000000000094055"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094056"
 			rewards: [
 				{
@@ -1901,11 +1910,11 @@
 			y: 11.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094050"
+				"2000000000094001"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094057"
 			rewards: [
 				{
@@ -1934,11 +1943,11 @@
 			y: 13.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094057"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094058"
 			rewards: [
 				{
@@ -1967,11 +1976,12 @@
 			y: 13.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094058"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094059"
 			rewards: [
 				{
@@ -1999,12 +2009,12 @@
 			y: 13.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094059"
 				"2000000000094011"
+				"2000000000094059"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094060"
 			rewards: [
 				{
@@ -2033,12 +2043,12 @@
 			y: 13.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094060"
 				"2000000000094012"
+				"2000000000094060"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094061"
 			rewards: [
 				{
@@ -2067,12 +2077,12 @@
 			y: 13.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094061"
 				"2000000000094013"
+				"2000000000094061"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094062"
 			rewards: [
 				{
@@ -2101,12 +2111,12 @@
 			y: 13.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094062"
 				"2000000000094014"
+				"2000000000094062"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094063"
 			rewards: [
 				{
@@ -2134,12 +2144,12 @@
 			y: 13.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094006"
-				"2000000000094050"
+				"2000000000094004"
+				"2000000000094005"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094064"
 			rewards: [
 				{
@@ -2168,11 +2178,12 @@
 			y: 15.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094064"
+				"2000000000094004"
+				"2000000000094005"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094065"
 			rewards: [
 				{
@@ -2201,11 +2212,11 @@
 			y: 15.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094065"
+				"2000000000094006"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094066"
 			rewards: [
 				{
@@ -2233,12 +2244,11 @@
 			y: 15.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094066"
 				"2000000000094011"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094067"
 			rewards: [
 				{
@@ -2267,12 +2277,11 @@
 			y: 15.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094067"
 				"2000000000094012"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094068"
 			rewards: [
 				{
@@ -2301,12 +2310,11 @@
 			y: 15.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094068"
 				"2000000000094013"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094069"
 			rewards: [
 				{
@@ -2335,12 +2343,11 @@
 			y: 15.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094069"
 				"2000000000094014"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094070"
 			rewards: [
 				{
@@ -2368,11 +2375,11 @@
 			y: 15.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094003"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094071"
 			rewards: [
 				{
@@ -2401,11 +2408,11 @@
 			y: 18.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094071"
+				"2000000000094003"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094072"
 			rewards: [
 				{
@@ -2434,11 +2441,11 @@
 			y: 18.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094072"
+				"2000000000094006"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094073"
 			rewards: [
 				{
@@ -2466,12 +2473,11 @@
 			y: 18.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094073"
 				"2000000000094011"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094074"
 			rewards: [
 				{
@@ -2500,12 +2506,11 @@
 			y: 18.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094074"
 				"2000000000094012"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094075"
 			rewards: [
 				{
@@ -2534,12 +2539,11 @@
 			y: 18.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094075"
 				"2000000000094013"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094076"
 			rewards: [
 				{
@@ -2568,12 +2572,11 @@
 			y: 18.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094076"
 				"2000000000094014"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094077"
 			rewards: [
 				{
@@ -2601,11 +2604,13 @@
 			y: 18.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094064"
+				"2000000000094004"
+				"2000000000094005"
+				"2000000000094071"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094078"
 			rewards: [
 				{
@@ -2634,11 +2639,13 @@
 			y: 20.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094078"
+				"2000000000094004"
+				"2000000000094005"
+				"2000000000094072"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094079"
 			rewards: [
 				{
@@ -2667,11 +2674,11 @@
 			y: 20.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094079"
+				"2000000000094073"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094080"
 			rewards: [
 				{
@@ -2699,12 +2706,11 @@
 			y: 20.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094080"
-				"2000000000094011"
+				"2000000000094074"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094081"
 			rewards: [
 				{
@@ -2733,12 +2739,11 @@
 			y: 20.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094081"
-				"2000000000094012"
+				"2000000000094075"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094082"
 			rewards: [
 				{
@@ -2767,12 +2772,11 @@
 			y: 20.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094082"
-				"2000000000094013"
+				"2000000000094076"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094083"
 			rewards: [
 				{
@@ -2801,12 +2805,11 @@
 			y: 20.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094083"
-				"2000000000094014"
+				"2000000000094077"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094084"
 			rewards: [
 				{
@@ -2834,11 +2837,11 @@
 			y: 20.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094006"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094085"
 			rewards: [
 				{
@@ -2867,11 +2870,11 @@
 			y: 22.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094085"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094086"
 			rewards: [
 				{
@@ -2900,11 +2903,12 @@
 			y: 22.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094086"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094087"
 			rewards: [
 				{
@@ -2932,12 +2936,12 @@
 			y: 22.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094087"
 				"2000000000094011"
+				"2000000000094087"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094088"
 			rewards: [
 				{
@@ -2966,12 +2970,12 @@
 			y: 22.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094088"
 				"2000000000094012"
+				"2000000000094088"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094089"
 			rewards: [
 				{
@@ -3000,12 +3004,12 @@
 			y: 22.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094089"
 				"2000000000094013"
+				"2000000000094089"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094090"
 			rewards: [
 				{
@@ -3034,12 +3038,12 @@
 			y: 22.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094090"
 				"2000000000094014"
+				"2000000000094090"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094091"
 			rewards: [
 				{
@@ -3067,11 +3071,11 @@
 			y: 22.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094006"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094092"
 			rewards: [
 				{
@@ -3100,11 +3104,11 @@
 			y: 24.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094092"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094093"
 			rewards: [
 				{
@@ -3133,11 +3137,11 @@
 			y: 24.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094093"
+				"2000000000094006"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094094"
 			rewards: [
 				{
@@ -3165,12 +3169,11 @@
 			y: 24.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094094"
 				"2000000000094011"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094095"
 			rewards: [
 				{
@@ -3199,12 +3202,11 @@
 			y: 24.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094095"
 				"2000000000094012"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094096"
 			rewards: [
 				{
@@ -3233,12 +3235,11 @@
 			y: 24.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094096"
 				"2000000000094013"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094097"
 			rewards: [
 				{
@@ -3267,12 +3268,11 @@
 			y: 24.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094097"
 				"2000000000094014"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094098"
 			rewards: [
 				{
@@ -3300,11 +3300,11 @@
 			y: 24.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094006"
+				"2000000000094002"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094099"
 			rewards: [
 				{
@@ -3333,11 +3333,11 @@
 			y: 26.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094099"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094100"
 			rewards: [
 				{
@@ -3366,11 +3366,12 @@
 			y: 26.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
+				"2000000000094006"
 				"2000000000094100"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094101"
 			rewards: [
 				{
@@ -3398,12 +3399,12 @@
 			y: 26.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094101"
 				"2000000000094011"
+				"2000000000094101"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094102"
 			rewards: [
 				{
@@ -3432,12 +3433,12 @@
 			y: 26.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094102"
 				"2000000000094012"
+				"2000000000094102"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094103"
 			rewards: [
 				{
@@ -3466,12 +3467,12 @@
 			y: 26.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094103"
 				"2000000000094013"
+				"2000000000094103"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094104"
 			rewards: [
 				{
@@ -3500,12 +3501,12 @@
 			y: 26.0d
 		}
 		{
+			hide_dependency_lines: true
 			dependencies: [
-				"2000000000094104"
 				"2000000000094014"
+				"2000000000094104"
 			]
 			dependency_requirement: "all_completed"
-			hide_dependency_lines: true
 			id: "2000000000094105"
 			rewards: [
 				{

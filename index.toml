@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = ".claude/settings.json"
-hash = "19faac27959234364424cc9ef7795dbe359bcaba1a88f2b7dbf2ab86950ddddb"
-
-[[files]]
 file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 
@@ -78,7 +74,7 @@ hash = "fd361eabde1212b93139937f168c1c5f068a79594c382a1c410baaddb91835c5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
-hash = "11aa61aa4429de46ce0c26dfd5f731a802dd42918ff506360528baf5fa5452ec"
+hash = "bdceae89890d6917937821f2d79255b93c1e5131d51e735d7d727a4d534a2698"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -86,7 +82,7 @@ hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
 [[files]]
 file = "config/iris.properties"
-hash = "d40569c223121c556c8a41bb7184b6401bd94b70e7cbe79da4ec7b960185304b"
+hash = "b0c0e48b178a2128172d6ac757f2777e36510be92c096e73fc84492ae0da3a4d"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
