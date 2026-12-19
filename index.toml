@@ -77,6 +77,10 @@ file = "config/ftbquests/quests/chapters/create_new_age.snbt"
 hash = "6949493414850f9277870c6f430a92a654763ea0f821d973c17af048ce5d19a3"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/create_ore_excavation.snbt"
+hash = "2048db622087b9471f7e1cbe4a69f3298e55dd33731c3f4ecd2ef028daf71d3a"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/culinaria.snbt"
 hash = "0eaf5b4c4ba67630ab2cb6e183cd12f19817809f76544f0a3cdc6086a9c96b98"
 

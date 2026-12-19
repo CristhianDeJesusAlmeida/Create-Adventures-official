@@ -1,0 +1,518 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "create_ore_excavation"
+	title: "Create Ore Excavation"
+	group: "0000000000000002"
+	icon: {
+		id: "createoreexcavation:drilling_machine"
+	}
+	id: "1000000000009900"
+	images: [ ]
+	order_index: 23
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Localizador de Veios"
+			dependencies: [
+				"2000000000092003"
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:vein_finder"
+			}
+			id: "20000000990001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000099100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 1.1d
+			description: [
+				"Aponta a direção do veio de minério mais próximo. Ele é o primeiro passo para escavar."
+			]
+			tasks: [
+				{
+					id: "3000000099000000"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_finder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Atlas de Veios"
+			dependencies: [
+				"20000000990001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:vein_atlas"
+			}
+			id: "20000000990002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Guarda os veios que você já encontrou, para consultar depois."
+			]
+			tasks: [
+				{
+					id: "3000000099000001"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_atlas"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Broca de Amostra"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003020"
+				"2000000000003062"
+				"20000000990001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:sample_drill"
+			}
+			id: "20000000990003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Mostra o que existe em um veio e quanto ainda resta nele. Funciona com força de rotação."
+			]
+			tasks: [
+				{
+					id: "3000000099000002"
+					item: {
+						count: 1
+						id: "createoreexcavation:sample_drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Broca de Ferro"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:drill"
+			}
+			id: "20000000990004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 1.1d
+			description: [
+				"A broca básica da máquina de perfuração. Serve para a maioria dos veios."
+			]
+			tasks: [
+				{
+					id: "3000000099000003"
+					item: {
+						count: 1
+						id: "createoreexcavation:drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Máquina de Perfuração"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003020"
+				"2000000000003030"
+				"2000000000003037"
+				"2000000000003062"
+				"2000000000003025"
+				"20000000990004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:drilling_machine"
+			}
+			id: "20000000990005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000099100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100009"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 9.8d
+			y: 0.0d
+			description: [
+				"Multibloco que perfura um veio e entrega os minérios. Precisa de uma broca e de bastante força."
+			]
+			tasks: [
+				{
+					id: "3000000099000004"
+					item: {
+						count: 1
+						id: "createoreexcavation:drilling_machine"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Broca de Diamante"
+			dependencies: [
+				"20000000990004"
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:diamond_drill"
+			}
+			id: "20000000990006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 2.3d
+			description: [
+				"Broca mais forte, para os veios mais difíceis."
+			]
+			tasks: [
+				{
+					id: "3000000099000005"
+					item: {
+						count: 1
+						id: "createoreexcavation:diamond_drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Broca de Netherita"
+			dependencies: [
+				"20000000990006"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:netherite_drill"
+			}
+			id: "20000000990007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 1.1d
+			description: [
+				"A melhor broca. Os veios de netherita e os endurecidos exigem lava junto com ela."
+			]
+			tasks: [
+				{
+					id: "3000000099000006"
+					item: {
+						count: 1
+						id: "createoreexcavation:netherite_drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Extrator de Fluidos"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003020"
+				"2000000000003038"
+				"2000000000003054"
+				"2000000000003062"
+				"20000000990004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:extractor"
+			}
+			id: "20000000990008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000099100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 7.1d
+			description: [
+				"Multibloco que bombeia fluidos de veios subterrâneos, como água."
+			]
+			tasks: [
+				{
+					id: "3000000099000007"
+					item: {
+						count: 1
+						id: "createoreexcavation:extractor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Redstone Bruta"
+			dependencies: [
+				"20000000990005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:raw_redstone"
+			}
+			id: "20000000990009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 7.1d
+			description: [
+				"Sai dos veios de redstone da máquina de perfuração."
+			]
+			tasks: [
+				{
+					id: "3000000099000008"
+					item: {
+						count: 1
+						id: "createoreexcavation:raw_redstone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Diamante Bruto"
+			dependencies: [
+				"20000000990006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:raw_diamond"
+			}
+			id: "20000000990010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 9.4d
+			description: [
+				"Sai dos veios de diamante. Precisa ser processado para virar diamante."
+			]
+			tasks: [
+				{
+					id: "3000000099000009"
+					item: {
+						count: 1
+						id: "createoreexcavation:raw_diamond"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Esmeralda Bruta"
+			dependencies: [
+				"20000000990006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:raw_emerald"
+			}
+			id: "20000000990011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 11.7d
+			description: [
+				"Sai dos veios de esmeralda. Precisa ser processada para virar esmeralda."
+			]
+			tasks: [
+				{
+					id: "3000000099000010"
+					item: {
+						count: 1
+						id: "createoreexcavation:raw_emerald"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
