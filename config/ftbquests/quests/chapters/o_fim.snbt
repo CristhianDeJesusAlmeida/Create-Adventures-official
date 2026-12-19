@@ -406,5 +406,171 @@
 			x: 14.0d
 			y: 1.0d
 		}
+		{
+			title: "Cristal do Fim"
+			dependencies: [
+				"2000000000092007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "1000000000960001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000096000011"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+			description: [
+				"Cristais de vidro, olho de ender e lágrima de ghast dão o cristal do Fim."
+			]
+			tasks: [
+				{
+					id: "3000000096000010"
+					item: {
+						count: 1
+						id: "minecraft:end_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "O Fim... Outra Vez"
+			dependencies: [
+				"1000000000960001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "1000000000960002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000096000021"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+			description: [
+				"Quatro cristais ao redor do portal chamam o dragão de novo. Dá para repetir a luta quantas vezes quiser."
+			]
+			tasks: [
+				{
+					advancement: "minecraft:end/respawn_dragon"
+					criterion: ""
+					id: "3000000096000020"
+					type: "advancement"
+				}
+			]
+		}
+		{
+			title: "Concha de Shulker"
+			dependencies: [
+				"2000000000092009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "1000000000960003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000096000031"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+			description: [
+				"Os shulkers das cidades do Fim soltam conchas. Elas levitam e dão a base da caixa de shulker."
+			]
+			tasks: [
+				{
+					id: "3000000096000030"
+					item: {
+						count: 1
+						id: "minecraft:shulker_shell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caixa de Shulker"
+			dependencies: [
+				"1000000000960003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:shulker_box"
+			}
+			id: "1000000000960004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000096000041"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+			description: [
+				"A caixa de shulker guarda itens e mantém o conteúdo ao ser quebrada. É o melhor armazenamento portátil do jogo base."
+			]
+			tasks: [
+				{
+					id: "3000000096000040"
+					item: {
+						count: 1
+						id: "minecraft:shulker_box"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Levitação"
+			dependencies: [
+				"2000000000092009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "1000000000960005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000096000051"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 16.0d
+			y: 3.0d
+			description: [
+				"Tome um tiro de shulker e levite. Cuidado com a queda no final."
+			]
+			tasks: [
+				{
+					advancement: "minecraft:end/levitate"
+					criterion: ""
+					id: "3000000096000050"
+					type: "advancement"
+				}
+			]
+		}
 	]
 }

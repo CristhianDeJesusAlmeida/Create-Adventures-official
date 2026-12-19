@@ -161,8 +161,8 @@
 					xp_levels: 1
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 6.0d
+			y: 2.0d
 			description: [
 				"O pack tem o §aFTB Chunks§r para reivindicar chunks e proteger a sua base, e o §aJourneyMap§r para mapear o mundo e marcar locais importantes."
 				""
@@ -193,8 +193,8 @@
 					xp_levels: 1
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 4.0d
+			y: 2.0d
 			description: [
 				"O §6Storage Drawers§r e o §6Functional Storage§r guardam muito mais itens em menos espaço. As mochilas do §6Backpacked§r e o §6Carry On§r ajudam a carregar coisas pelo caminho."
 			]
@@ -223,16 +223,80 @@
 					xp_levels: 1
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 0.0d
+			y: 2.0d
 			description: [
-				"Depois d'§aO Começo§r, escolha um caminho. Engenharia e indústria: §2Create§r, §eMekanism§r, §6Oritech§r, §bApplied Energistics 2§r e §3Electrodynamics§r. Céus: §2Aeronáutica§r. Equipamento mágico: §6Apotheosis§r e §6Apothic Enchanting§r."
+				"Depois d'§aO Começo§r, escolha um caminho. Engenharia: §2Create§r (e os addons New Age, Enchantment Industry, Diesel Generators e Steam 'n' Rails), §eMekanism§r, §6Oritech§r, §6Immersive Engineering§r, §3Electrodynamics§r, §bApplied Energistics 2§r e §bNuclear Science§r. Céus: §2Aeronáutica§r."
 				""
 				"Cada um tem o seu próprio capítulo no livro de quests."
 			]
 			tasks: [
 				{
 					id: "2000000000020027"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			title: "Desempenho e Shaders"
+			dependencies: [
+				"1000000000007805"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "1000000000097001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000097000011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+			description: [
+				"O pack usa o §aSodium§r, o §aIris§r e o §aImmediatelyFast§r para o jogo rodar bem."
+				""
+				"Para usar shaders, abra Opções > Configurações de Vídeo > Shader Packs. Se a taxa de quadros cair, reduza a distância de renderização antes de mexer em outras opções."
+			]
+			tasks: [
+				{
+					id: "3000000097000010"
+					type: "checkmark"
+				}
+			]
+		}
+		{
+			title: "Capítulos em Construção"
+			dependencies: [
+				"1000000000007806"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "1000000000097003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000097000021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+			description: [
+				"O livro de quests ainda está sendo escrito. Os capítulos do §2Create§r e da §2Aeronáutica§r são os mais completos."
+				""
+				"Os outros capítulos dos mods foram montados a partir das receitas e ainda estão em teste. Se uma quest parecer fora de ordem, o jogo continua funcionando, e vale confiar no JEI."
+			]
+			tasks: [
+				{
+					id: "3000000097000020"
 					type: "checkmark"
 				}
 			]

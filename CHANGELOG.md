@@ -9,6 +9,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 
 ### Adicionado
 - Livro de quests em construção, um capítulo por commit. Completos: Create e Aeronautics. Capítulos novos, gerados das receitas dos mods e ainda sem teste no jogo: Create New Age, Create Enchantment Industry, Armazenamento (Sophisticated, Storage Drawers, Functional Storage e Ender Storage), Addons do AE2 (Advanced AE e ExtendedAE), Create Diesel Generators, Culinária (Farmer's Delight e Cooking for Blockheads), Actually Additions, Kaleidoscope Cookery, Occultism e Create Steam 'n' Rails. Em andamento (ordem e conteúdo ainda por revisar): Introdução, O Começo, O Nether, O Fim, Mekanism, Oritech, AE2, Electrodynamics, Nuclear Science, Ars Nouveau, Iron's Spells, Apotheosis, Apotheosis Gear, Apothic Enchanting, Powah! e Immersive Engineering.
+- Quests do jogo base ampliadas: O Começo (+14), O Nether (+8) e O Fim (+5), e a Introdução ganhou desempenho/shaders e um aviso de capítulos em construção.
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Smooth Loading Screen.
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
 - Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.

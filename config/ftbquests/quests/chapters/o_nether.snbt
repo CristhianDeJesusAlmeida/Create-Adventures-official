@@ -424,5 +424,273 @@
 			x: 4.0d
 			y: 4.0d
 		}
+		{
+			title: "Areia de Almas"
+			dependencies: [
+				"2000000000091004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:soul_sand"
+			}
+			id: "1000000000950001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+			description: [
+				"A areia de almas atrasa quem anda nela e dá a base de várias construções. Procure nos vales de almas."
+			]
+			tasks: [
+				{
+					id: "3000000095000010"
+					item: {
+						count: 1
+						id: "minecraft:soul_sand"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Quartzo do Nether"
+			dependencies: [
+				"2000000000091004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:quartz"
+			}
+			id: "1000000000950002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+			description: [
+				"O quartzo do Nether aparece no minério das paredes e é usado em redstone e em blocos de construção."
+			]
+			tasks: [
+				{
+					id: "3000000095000020"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Glowstone"
+			dependencies: [
+				"2000000000091004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "1000000000950003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+			description: [
+				"O pó de glowstone amplifica poções e ilumina bem. Ele cai das pedras brilhantes penduradas no teto."
+			]
+			tasks: [
+				{
+					id: "3000000095000030"
+					item: {
+						count: 1
+						id: "minecraft:glowstone_dust"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ouro"
+			dependencies: [
+				"2000000000091007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "1000000000950004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+			description: [
+				"O ouro é a moeda dos piglins e entra em várias receitas. No Nether ele aparece muito."
+			]
+			tasks: [
+				{
+					id: "3000000095000040"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Âncora de Renascimento"
+			dependencies: [
+				"2000000000091007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:respawn_anchor"
+			}
+			id: "1000000000950005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000051"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+			description: [
+				"A âncora define o seu ponto de renascimento no Nether. Obsidiana chorosa, dos baús dos bastiões, é a chave."
+			]
+			tasks: [
+				{
+					id: "3000000095000050"
+					item: {
+						count: 1
+						id: "minecraft:respawn_anchor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Crânio de Wither"
+			dependencies: [
+				"2000000000091005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "1000000000950006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000061"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+			description: [
+				"Os esqueletos do Wither vivem nas fortalezas. Leve uma espada com saque e fique atento: o crânio é raro."
+			]
+			tasks: [
+				{
+					id: "3000000095000060"
+					item: {
+						count: 1
+						id: "minecraft:wither_skeleton_skull"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Convocar o Wither"
+			dependencies: [
+				"1000000000950006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "1000000000950007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000071"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+			description: [
+				"Três crânios e areia de almas chamam o Wither. Faça isso longe da base, em campo aberto, e com armadura boa. Ele destrói blocos ao redor."
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/summon_wither"
+					criterion: ""
+					id: "3000000095000070"
+					type: "advancement"
+				}
+			]
+		}
+		{
+			title: "Farol"
+			dependencies: [
+				"1000000000950007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "1000000000950008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000095000081"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+			description: [
+				"A estrela do Nether, o vidro e a obsidiana dão o farol. Monte uma pirâmide de blocos de ferro, ouro ou diamante para ele funcionar."
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/create_beacon"
+					criterion: ""
+					id: "3000000095000080"
+					type: "advancement"
+				}
+			]
+		}
 	]
 }

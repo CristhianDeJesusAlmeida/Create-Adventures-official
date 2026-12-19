@@ -578,6 +578,491 @@
 			x: 10.0d
 			y: 2.0d
 		}
+		{
+			title: "Luz nas Cavernas"
+			dependencies: [
+				"1000000000000005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "1000000000940001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 4.0d
+			y: -2.0d
+			description: [
+				"Monstros nascem no escuro. Faça tochas com carvão e gravetos e ilumine a sua base e as cavernas."
+				""
+				"Carvão aparece em quase toda caverna. Também dá para fazer carvão vegetal queimando troncos."
+			]
+			tasks: [
+				{
+					id: "3000000094000010"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cobre"
+			dependencies: [
+				"1000000000000005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:copper_ingot"
+			}
+			id: "1000000000940002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 6.0d
+			y: -2.0d
+			description: [
+				"O cobre é comum e muito usado nos mods, principalmente no §2Create§r. Funda o minério bruto na fornalha."
+			]
+			tasks: [
+				{
+					id: "3000000094000020"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pó de Redstone"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:redstone"
+			}
+			id: "1000000000940003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 8.0d
+			y: -2.0d
+			description: [
+				"A redstone leva energia e sinal a mecanismos. Ela fica um pouco abaixo da camada do ferro, em cavernas profundas."
+			]
+			tasks: [
+				{
+					id: "3000000094000030"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lápis-lazúli"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:lapis_lazuli"
+			}
+			id: "1000000000940004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+			description: [
+				"O lápis-lazúli é o combustível dos encantamentos. Junte bastante antes de usar a mesa de encantamento."
+			]
+			tasks: [
+				{
+					id: "3000000094000040"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bússola"
+			dependencies: [
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "1000000000940005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 12.0d
+			y: -2.0d
+			description: [
+				"A bússola aponta para o ponto de nascimento do mundo. Ela ajuda a voltar para casa quando você se perde."
+			]
+			tasks: [
+				{
+					id: "3000000094000050"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pescaria"
+			dependencies: [
+				"1000000000000005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:fishing_rod"
+			}
+			id: "1000000000940006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+			description: [
+				"Uma vara de pesca rende comida, encantamentos e itens raros, e ainda ajuda com a sede e a fome."
+			]
+			tasks: [
+				{
+					id: "3000000094000060"
+					item: {
+						count: 1
+						id: "minecraft:fishing_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Carne Cozida"
+			dependencies: [
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "1000000000940007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+			description: [
+				"Carne crua sacia pouco. Cozinhe na fornalha para recuperar muito mais fome."
+			]
+			tasks: [
+				{
+					id: "3000000094000070"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tesoura"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:shears"
+			}
+			id: "1000000000940008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+			description: [
+				"A tesoura tosquia ovelhas sem machucá-las e colhe folhas, teias e vinhas."
+			]
+			tasks: [
+				{
+					id: "3000000094000080"
+					item: {
+						count: 1
+						id: "minecraft:shears"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arco e Flecha"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "1000000000940009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+			description: [
+				"Um arco permite atacar de longe. Você vai precisar dele contra blazes e para o Fim."
+				""
+				"Flechas pedem sílex, graveto e pena."
+			]
+			tasks: [
+				{
+					id: "3000000094000090"
+					item: {
+						count: 1
+						id: "minecraft:bow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Armadura de Ferro"
+			dependencies: [
+				"1000000000007701"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "1000000000940010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000094000102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000094000101"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+			description: [
+				"O peitoral de ferro é um bom salto de proteção. Complete o conjunto antes de explorar o Nether."
+			]
+			tasks: [
+				{
+					id: "3000000094000100"
+					item: {
+						count: 1
+						id: "minecraft:iron_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Negociando com Aldeões"
+			dependencies: [
+				"1000000000007701"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "1000000000940011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000111"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+			description: [
+				"Os aldeões trocam itens por esmeraldas. Vale a pena montar uma vila de troca para conseguir livros encantados e ferramentas."
+			]
+			tasks: [
+				{
+					advancement: "minecraft:adventure/trade"
+					criterion: ""
+					id: "3000000094000110"
+					type: "advancement"
+				}
+			]
+		}
+		{
+			title: "Primeiro Encantamento"
+			dependencies: [
+				"2000000000093004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "1000000000940012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000121"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+			description: [
+				"Coloque um item e lápis-lazúli na mesa de encantamento e escolha uma opção. Este mundo tem o §6Apothic Enchanting§r, que vai bem além disso."
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/enchant_item"
+					criterion: ""
+					id: "3000000094000120"
+					type: "advancement"
+				}
+			]
+		}
+		{
+			title: "Estantes de Livros"
+			dependencies: [
+				"2000000000093004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:bookshelf"
+			}
+			id: "1000000000940013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 14.0d
+			y: 2.0d
+			description: [
+				"Estantes ao redor da mesa liberam encantamentos mais fortes. Pegue livros de papel e couro e monte um quadrado de estantes."
+			]
+			tasks: [
+				{
+					id: "3000000094000130"
+					item: {
+						count: 1
+						id: "minecraft:bookshelf"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bigorna"
+			dependencies: [
+				"2000000000093004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "minecraft:anvil"
+			}
+			id: "1000000000940014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "3000000094000141"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+			description: [
+				"A bigorna combina encantamentos, conserta itens e renomeia equipamentos. É feita com blocos de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000094000140"
+					item: {
+						count: 1
+						id: "minecraft:anvil"
+					}
+					type: "item"
+				}
+			]
+		}
 	]
 	icon: {
 		id: "minecraft:crafting_table"
