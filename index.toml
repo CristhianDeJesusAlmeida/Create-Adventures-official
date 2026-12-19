@@ -82,7 +82,7 @@ hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
 [[files]]
 file = "config/iris.properties"
-hash = "b0c0e48b178a2128172d6ac757f2777e36510be92c096e73fc84492ae0da3a4d"
+hash = "d40569c223121c556c8a41bb7184b6401bd94b70e7cbe79da4ec7b960185304b"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
