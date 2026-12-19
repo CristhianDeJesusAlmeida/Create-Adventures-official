@@ -9,6 +9,10 @@ file = "config/ftbquests/quests/chapters/ae2.snbt"
 hash = "a8fa3ea95cb335e4d66d2153cc036547b7cd4434f76779aa4769f0bc42bcf612"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/ae2_addons.snbt"
+hash = "be095d11ca36c4d84e05b2bc7c9c7701d4154b2303cf75c7ce0e4fd50522f9b5"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
 hash = "babfa78f9dff8a775785e1bd340cdb95f8d5c4d2ba662413b58ee796642ed404"
 

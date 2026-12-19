@@ -1,0 +1,3262 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "ae2_addons"
+	title: "Addons do AE2"
+	group: "0000000000000002"
+	icon: {
+		id: "advanced_ae:quantum_core"
+	}
+	id: "1000000000008300"
+	images: [ ]
+	order_index: 10
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Liga Quântica"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_alloy"
+			}
+			id: "2000000000830001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000083100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Material base do Advanced AE. Ele abre a computação quântica."
+			]
+			tasks: [
+				{
+					id: "3000000083000000"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_alloy"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pó Infundido Quântico"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_infused_dust"
+			}
+			id: "2000000000830002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 2.5d
+			description: [
+				"Pó feito no inscritor, usado nos processadores quânticos."
+			]
+			tasks: [
+				{
+					id: "3000000083000001"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_infused_dust"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Prensa de Processador Quântico"
+			dependencies: [
+				"1000000000007407"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_processor_press"
+			}
+			id: "2000000000830003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Molde do inscritor para o processador quântico."
+			]
+			tasks: [
+				{
+					id: "3000000083000002"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_processor_press"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Circuito Quântico Impresso"
+			dependencies: [
+				"2000000000830001"
+				"2000000000830003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:printed_quantum_processor"
+			}
+			id: "2000000000830004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Impresso no inscritor com a prensa quântica."
+			]
+			tasks: [
+				{
+					id: "3000000083000003"
+					item: {
+						count: 1
+						id: "advanced_ae:printed_quantum_processor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Processador Quântico"
+			dependencies: [
+				"1000000000007410"
+				"2000000000830004"
+				"1000000000007413"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_processor"
+			}
+			id: "2000000000830005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000083100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100009"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"O processador mais avançado, base das peças da rede quântica."
+			]
+			tasks: [
+				{
+					id: "3000000083000004"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_processor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Câmara de Reação"
+			dependencies: [
+				"2000000000093001"
+				"1000000000007513"
+				"1000000000007415"
+				"1000000000007408"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:reaction_chamber"
+			}
+			id: "2000000000830006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000083100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100011"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 7.5d
+			description: [
+				"Máquina do Advanced AE para reações que usam energia e fluidos."
+			]
+			tasks: [
+				{
+					id: "3000000083000005"
+					item: {
+						count: 1
+						id: "advanced_ae:reaction_chamber"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Componente de Armazenamento Quântico"
+			dependencies: [
+				"1000000000007435"
+				"2000000000830005"
+				"1000000000007471"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_storage_component"
+			}
+			id: "2000000000830007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"Peça usada nos armazenamentos do computador quântico."
+			]
+			tasks: [
+				{
+					id: "3000000083000006"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_storage_component"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Núcleo do Computador Quântico"
+			dependencies: [
+				"2000000000830011"
+				"1000000000007475"
+				"2000000000830014"
+				"2000000000830010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_core"
+			}
+			id: "2000000000830008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000083100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 15.0d
+			y: 0.0d
+			description: [
+				"O núcleo do computador de crafting quântico."
+			]
+			tasks: [
+				{
+					id: "3000000083000007"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_core"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vidro Estrutural Quântico"
+			dependencies: [
+				"1000000000007401"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_structure"
+			}
+			id: "2000000000830009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 10.0d
+			description: [
+				"Parede do computador de crafting quântico."
+			]
+			tasks: [
+				{
+					id: "3000000083000008"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_structure"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Unidade de Crafting Quântica"
+			dependencies: [
+				"1000000000007458"
+				"1000000000007475"
+				"2000000000830042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_unit"
+			}
+			id: "2000000000830010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Aumenta a capacidade do computador quântico."
+			]
+			tasks: [
+				{
+					id: "3000000083000009"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_unit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Acelerador do Computador Quântico"
+			dependencies: [
+				"2000000000830042"
+				"2000000000830010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_accelerator"
+			}
+			id: "2000000000830011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 2.5d
+			description: [
+				"Acelera o crafting do computador quântico."
+			]
+			tasks: [
+				{
+					id: "3000000083000010"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_accelerator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Multi-Threader Quântico"
+			dependencies: [
+				"2000000000830011"
+				"2000000000830008"
+				"2000000000830010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_multi_threader"
+			}
+			id: "2000000000830012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 0.0d
+			description: [
+				"Permite vários crafts ao mesmo tempo."
+			]
+			tasks: [
+				{
+					id: "3000000083000011"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_multi_threader"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Armazenamento Quântico de 128M"
+			dependencies: [
+				"2000000000830007"
+				"2000000000830010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_storage_128"
+			}
+			id: "2000000000830013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 0.0d
+			description: [
+				"Armazenamento de crafting enorme."
+			]
+			tasks: [
+				{
+					id: "3000000083000012"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_storage_128"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Armazenamento Quântico de 256M"
+			dependencies: [
+				"2000000000830013"
+				"2000000000830010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_storage_256"
+			}
+			id: "2000000000830014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 0.0d
+			description: [
+				"O maior armazenamento de crafting."
+			]
+			tasks: [
+				{
+					id: "3000000083000013"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_storage_256"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Emaranhador de Dados Quântico"
+			dependencies: [
+				"2000000000830008"
+				"2000000000830014"
+				"2000000000830010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:data_entangler"
+			}
+			id: "2000000000830015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.5d
+			y: 2.5d
+			description: [
+				"Liga computadores quânticos em rede."
+			]
+			tasks: [
+				{
+					id: "3000000083000014"
+					item: {
+						count: 1
+						id: "advanced_ae:data_entangler"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Crafter Quântico"
+			dependencies: [
+				"2000000000830011"
+				"1000000000007434"
+				"2000000000830010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_crafter"
+			}
+			id: "2000000000830016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 2.5d
+			description: [
+				"Faz crafting direto na rede."
+			]
+			tasks: [
+				{
+					id: "3000000083000015"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_crafter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Terminal do Crafter Quântico"
+			dependencies: [
+				"1000000000007440"
+				"2000000000830005"
+				"2000000000830016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_crafter_terminal"
+			}
+			id: "2000000000830017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 2.5d
+			description: [
+				"Terminal para controlar o crafter quântico."
+			]
+			tasks: [
+				{
+					id: "3000000083000016"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_crafter_terminal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Terminal Sem Fio do Crafter Quântico"
+			dependencies: [
+				"1000000000007418"
+				"2000000000830017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:wireless_quantum_crafter_terminal"
+			}
+			id: "2000000000830018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 2.5d
+			description: [
+				"Versão portátil do terminal."
+			]
+			tasks: [
+				{
+					id: "3000000083000017"
+					item: {
+						count: 1
+						id: "advanced_ae:wireless_quantum_crafter_terminal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Provedor de Padrões Avançado Estendido"
+			dependencies: [
+				"2000000000830020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:adv_pattern_provider"
+			}
+			id: "2000000000830019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Provedor com muito mais slots de padrão."
+			]
+			tasks: [
+				{
+					id: "3000000083000018"
+					item: {
+						count: 1
+						id: "advanced_ae:adv_pattern_provider"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Provedor de Padrões Avançado"
+			dependencies: [
+				"1000000000007411"
+				"1000000000007453"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:small_adv_pattern_provider"
+			}
+			id: "2000000000830020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 12.5d
+			description: [
+				"Versão compacta do provedor avançado."
+			]
+			tasks: [
+				{
+					id: "3000000083000019"
+					item: {
+						count: 1
+						id: "advanced_ae:small_adv_pattern_provider"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria do Provedor Avançado"
+			dependencies: [
+				"1000000000007411"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:adv_pattern_provider_upgrade"
+			}
+			id: "2000000000830021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 15.0d
+			description: [
+				"Melhora um provedor de padrões comum."
+			]
+			tasks: [
+				{
+					id: "3000000083000020"
+					item: {
+						count: 1
+						id: "advanced_ae:adv_pattern_provider_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Capacidade do Provedor"
+			dependencies: [
+				"1000000000007445"
+				"1000000000000004"
+				"2000000000830019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:adv_pattern_provider_capacity_upgrade"
+			}
+			id: "2000000000830022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Aumenta os slots do provedor avançado."
+			]
+			tasks: [
+				{
+					id: "3000000083000021"
+					item: {
+						count: 1
+						id: "advanced_ae:adv_pattern_provider_capacity_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Codificador de Padrões Avançado"
+			dependencies: [
+				"1000000000007413"
+				"1000000000007405"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:adv_pattern_encoder"
+			}
+			id: "2000000000830023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 17.5d
+			description: [
+				"Codifica padrões com mais opções."
+			]
+			tasks: [
+				{
+					id: "3000000083000022"
+					item: {
+						count: 1
+						id: "advanced_ae:adv_pattern_encoder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de E/S Avançado ME"
+			dependencies: [
+				"1000000000007446"
+				"2000000000830025"
+				"2000000000830005"
+				"2000000000830026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:advanced_io_bus_part"
+			}
+			id: "2000000000830024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 5.0d
+			description: [
+				"Barramento com mais velocidade e filtros."
+			]
+			tasks: [
+				{
+					id: "3000000083000023"
+					item: {
+						count: 1
+						id: "advanced_ae:advanced_io_bus_part"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Importação e Exportação ME"
+			dependencies: [
+				"1000000000007443"
+				"1000000000007442"
+				"1000000000007411"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:import_export_bus_part"
+			}
+			id: "2000000000830025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 20.0d
+			description: [
+				"Barramento duplo que importa e exporta."
+			]
+			tasks: [
+				{
+					id: "3000000083000024"
+					item: {
+						count: 1
+						id: "advanced_ae:import_export_bus_part"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Exportação de Estoque ME"
+			dependencies: [
+				"1000000000007412"
+				"1000000000007443"
+				"1000000000007411"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:stock_export_bus_part"
+			}
+			id: "2000000000830026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 22.5d
+			description: [
+				"Exporta só até atingir uma quantidade."
+			]
+			tasks: [
+				{
+					id: "3000000083000025"
+					item: {
+						count: 1
+						id: "advanced_ae:stock_export_bus_part"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Monitor de Vazão ME"
+			dependencies: [
+				"1000000000007412"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:throughput_monitor"
+			}
+			id: "2000000000830027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 25.0d
+			description: [
+				"Mostra quantos itens passam por segundo."
+			]
+			tasks: [
+				{
+					id: "3000000083000026"
+					item: {
+						count: 1
+						id: "advanced_ae:throughput_monitor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Configurador do Monitor de Vazão"
+			dependencies: [
+				"1000000000000007"
+				"1000000000007446"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:throughput_monitor_configurator"
+			}
+			id: "2000000000830028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 27.5d
+			description: [
+				"Ajusta o monitor de vazão."
+			]
+			tasks: [
+				{
+					id: "3000000083000027"
+					item: {
+						count: 1
+						id: "advanced_ae:throughput_monitor_configurator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Base de Melhoria Quântica"
+			dependencies: [
+				"2000000000830005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_upgrade_base"
+			}
+			id: "2000000000830029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 7.5d
+			description: [
+				"Base das placas que dão poderes às armas e armaduras quânticas."
+			]
+			tasks: [
+				{
+					id: "3000000083000028"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_upgrade_base"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa de Recarga ME"
+			dependencies: [
+				"2000000000830029"
+				"1000000000007418"
+				"1000000000007451"
+				"2000000000830005"
+				"1000000000007505"
+				"1000000000007462"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:recharging_card"
+			}
+			id: "2000000000830030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 5.0d
+			description: [
+				"Recarrega itens a partir da rede."
+			]
+			tasks: [
+				{
+					id: "3000000083000029"
+					item: {
+						count: 1
+						id: "advanced_ae:recharging_card"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Capacete Quântico"
+			dependencies: [
+				"2000000000830005"
+				"2000000000830007"
+				"1000000000007462"
+				"2000000000830029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_helmet"
+			}
+			id: "2000000000830031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 7.5d
+			description: [
+				"Armadura que aceita placas de melhoria."
+			]
+			tasks: [
+				{
+					id: "3000000083000030"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_helmet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral Quântico"
+			dependencies: [
+				"2000000000830005"
+				"2000000000830007"
+				"1000000000007462"
+				"2000000000830029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_chestplate"
+			}
+			id: "2000000000830032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 10.0d
+			description: [
+				"Armadura que aceita placas de melhoria."
+			]
+			tasks: [
+				{
+					id: "3000000083000031"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Calças Quânticas"
+			dependencies: [
+				"2000000000830005"
+				"2000000000830007"
+				"1000000000007462"
+				"2000000000830029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_leggings"
+			}
+			id: "2000000000830033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 12.5d
+			description: [
+				"Armadura que aceita placas de melhoria."
+			]
+			tasks: [
+				{
+					id: "3000000083000032"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_leggings"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Botas Quânticas"
+			dependencies: [
+				"2000000000830005"
+				"2000000000830007"
+				"1000000000007462"
+				"2000000000830029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:quantum_boots"
+			}
+			id: "2000000000830034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 15.0d
+			description: [
+				"Armadura que aceita placas de melhoria."
+			]
+			tasks: [
+				{
+					id: "3000000083000033"
+					item: {
+						count: 1
+						id: "advanced_ae:quantum_boots"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa de Voo"
+			dependencies: [
+				"2000000000830029"
+				"2000000000830032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:flight_card"
+			}
+			id: "2000000000830035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 5.0d
+			description: [
+				"Permite voar com a armadura quântica."
+			]
+			tasks: [
+				{
+					id: "3000000083000034"
+					item: {
+						count: 1
+						id: "advanced_ae:flight_card"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa de Ímã"
+			dependencies: [
+				"2000000000830001"
+				"2000000000830029"
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:magnet_card"
+			}
+			id: "2000000000830036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 17.5d
+			description: [
+				"Atrai itens próximos."
+			]
+			tasks: [
+				{
+					id: "3000000083000035"
+					item: {
+						count: 1
+						id: "advanced_ae:magnet_card"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa de Visão Noturna"
+			dependencies: [
+				"2000000000830029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:night_vision_card"
+			}
+			id: "2000000000830037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 20.0d
+			description: [
+				"Enxerga no escuro."
+			]
+			tasks: [
+				{
+					id: "3000000083000036"
+					item: {
+						count: 1
+						id: "advanced_ae:night_vision_card"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa de Bancada Portátil"
+			dependencies: [
+				"2000000000830001"
+				"1000000000007510"
+				"2000000000830029"
+				"2000000000830005"
+				"1000000000007462"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "advanced_ae:portable_workbench_card"
+			}
+			id: "2000000000830038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 22.5d
+			description: [
+				"Uma bancada na armadura."
+			]
+			tasks: [
+				{
+					id: "3000000083000037"
+					item: {
+						count: 1
+						id: "advanced_ae:portable_workbench_card"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Estrutura de Máquina Estendida"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:machine_frame"
+			}
+			id: "2000000000830039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 33.0d
+			description: [
+				"Estrutura usada nas máquinas do ExtendedAE."
+			]
+			tasks: [
+				{
+					id: "3000000083000038"
+					item: {
+						count: 1
+						id: "extendedae:machine_frame"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Silício"
+			dependencies: [
+				"1000000000007409"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:silicon_block"
+			}
+			id: "2000000000830040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 35.5d
+			description: [
+				"Bloco de silício para armazenar e fabricar."
+			]
+			tasks: [
+				{
+					id: "3000000083000039"
+					item: {
+						count: 1
+						id: "extendedae:silicon_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Circuito Concorrente Impresso"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:concurrent_processor_print"
+			}
+			id: "2000000000830041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 38.0d
+			description: [
+				"Impresso no inscritor."
+			]
+			tasks: [
+				{
+					id: "3000000083000040"
+					item: {
+						count: 1
+						id: "extendedae:concurrent_processor_print"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Processador Concorrente"
+			dependencies: [
+				"1000000000007410"
+				"2000000000830041"
+				"1000000000007413"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:concurrent_processor"
+			}
+			id: "2000000000830042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000083100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100083"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 33.0d
+			description: [
+				"Processador usado nas máquinas estendidas."
+			]
+			tasks: [
+				{
+					id: "3000000083000041"
+					item: {
+						count: 1
+						id: "extendedae:concurrent_processor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Montador de Cristal"
+			dependencies: [
+				"1000000000007411"
+				"2000000000830039"
+				"1000000000007438"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:crystal_assembler"
+			}
+			id: "2000000000830043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000083100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100085"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 35.5d
+			description: [
+				"Monta cristais e peças maiores na rede."
+			]
+			tasks: [
+				{
+					id: "3000000083000042"
+					item: {
+						count: 1
+						id: "extendedae:crystal_assembler"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Provedor de Padrões Estendido"
+			dependencies: [
+				"1000000000007453"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:ex_pattern_provider"
+			}
+			id: "2000000000830044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000083100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100087"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 40.5d
+			description: [
+				"Provedor com mais slots de padrão."
+			]
+			tasks: [
+				{
+					id: "3000000083000043"
+					item: {
+						count: 1
+						id: "extendedae:ex_pattern_provider"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Interface Estendida"
+			dependencies: [
+				"1000000000007452"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:ex_interface"
+			}
+			id: "2000000000830045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 43.0d
+			description: [
+				"Interface com mais slots."
+			]
+			tasks: [
+				{
+					id: "3000000083000044"
+					item: {
+						count: 1
+						id: "extendedae:ex_interface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Interface Gigante"
+			dependencies: [
+				"2000000000830045"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:oversize_interface"
+			}
+			id: "2000000000830046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 38.0d
+			description: [
+				"Interface com ainda mais slots."
+			]
+			tasks: [
+				{
+					id: "3000000083000045"
+					item: {
+						count: 1
+						id: "extendedae:oversize_interface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Buffer de Ingredientes"
+			dependencies: [
+				"1000000000007429"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:ingredient_buffer"
+			}
+			id: "2000000000830047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 45.5d
+			description: [
+				"Guarda ingredientes para o crafting."
+			]
+			tasks: [
+				{
+					id: "3000000083000046"
+					item: {
+						count: 1
+						id: "extendedae:ingredient_buffer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Barramento de E/S"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:io_bus_upgrade"
+			}
+			id: "2000000000830048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 48.0d
+			description: [
+				"Melhora barramentos de importação e exportação."
+			]
+			tasks: [
+				{
+					id: "3000000083000047"
+					item: {
+						count: 1
+						id: "extendedae:io_bus_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Drive"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:drive_upgrade"
+			}
+			id: "2000000000830049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 50.5d
+			description: [
+				"Aumenta os slots do drive."
+			]
+			tasks: [
+				{
+					id: "3000000083000048"
+					item: {
+						count: 1
+						id: "extendedae:drive_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria do Terminal de Padrões"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:pattern_terminal_upgrade"
+			}
+			id: "2000000000830050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 53.0d
+			description: [
+				"Melhora o terminal de acesso a padrões."
+			]
+			tasks: [
+				{
+					id: "3000000083000049"
+					item: {
+						count: 1
+						id: "extendedae:pattern_terminal_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Terminal Sem Fio de Padrões Estendido"
+			dependencies: [
+				"1000000000007418"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:wireless_ex_pat"
+			}
+			id: "2000000000830051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 55.5d
+			description: [
+				"Acessa padrões à distância."
+			]
+			tasks: [
+				{
+					id: "3000000083000050"
+					item: {
+						count: 1
+						id: "extendedae:wireless_ex_pat"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Melhoria de Conector Sem Fio"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:wireless_connector_upgrade"
+			}
+			id: "2000000000830052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 58.0d
+			description: [
+				"Liga redes sem fio."
+			]
+			tasks: [
+				{
+					id: "3000000083000051"
+					item: {
+						count: 1
+						id: "extendedae:wireless_connector_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Moldura da Matriz de Montagem"
+			dependencies: [
+				"2000000000830039"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:assembler_matrix_frame"
+			}
+			id: "2000000000830053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 40.5d
+			description: [
+				"Estrutura da matriz de montagem."
+			]
+			tasks: [
+				{
+					id: "3000000083000052"
+					item: {
+						count: 1
+						id: "extendedae:assembler_matrix_frame"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vidro da Matriz de Montagem"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:assembler_matrix_glass"
+			}
+			id: "2000000000830054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 60.5d
+			description: [
+				"Vidro da matriz."
+			]
+			tasks: [
+				{
+					id: "3000000083000053"
+					item: {
+						count: 1
+						id: "extendedae:assembler_matrix_glass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Parede da Matriz de Montagem"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:assembler_matrix_wall"
+			}
+			id: "2000000000830055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 63.0d
+			description: [
+				"Parede da matriz."
+			]
+			tasks: [
+				{
+					id: "3000000083000054"
+					item: {
+						count: 1
+						id: "extendedae:assembler_matrix_wall"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pó de Entro"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:entro_dust"
+			}
+			id: "2000000000830056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 65.5d
+			description: [
+				"Pó que alimenta a linha de cristais Entro."
+			]
+			tasks: [
+				{
+					id: "3000000083000055"
+					item: {
+						count: 1
+						id: "extendedae:entro_dust"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Semente de Entro"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:entro_seed"
+			}
+			id: "2000000000830057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 68.0d
+			description: [
+				"Semente que cresce em cristal."
+			]
+			tasks: [
+				{
+					id: "3000000083000056"
+					item: {
+						count: 1
+						id: "extendedae:entro_seed"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cristal de Entro"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:entro_crystal"
+			}
+			id: "2000000000830058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 70.5d
+			description: [
+				"Cristal usado nas peças avançadas."
+			]
+			tasks: [
+				{
+					id: "3000000083000057"
+					item: {
+						count: 1
+						id: "extendedae:entro_crystal"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra Infundida de Entro"
+			dependencies: [
+				"2000000000830058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:entro_ingot"
+			}
+			id: "2000000000830059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 43.0d
+			description: [
+				"Barra que sai do cristal de Entro."
+			]
+			tasks: [
+				{
+					id: "3000000083000058"
+					item: {
+						count: 1
+						id: "extendedae:entro_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Entro"
+			dependencies: [
+				"2000000000830058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:entro_block"
+			}
+			id: "2000000000830060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 45.5d
+			description: [
+				"Bloco de cristal de Entro."
+			]
+			tasks: [
+				{
+					id: "3000000083000059"
+					item: {
+						count: 1
+						id: "extendedae:entro_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Exportação Preciso ME"
+			dependencies: [
+				"1000000000007412"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:precise_export_bus"
+			}
+			id: "2000000000830061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 73.0d
+			description: [
+				"Exporta quantidades exatas."
+			]
+			tasks: [
+				{
+					id: "3000000083000060"
+					item: {
+						count: 1
+						id: "extendedae:precise_export_bus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Armazenamento Preciso ME"
+			dependencies: [
+				"1000000000007441"
+				"1000000000007412"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:precise_storage_bus"
+			}
+			id: "2000000000830062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 75.5d
+			description: [
+				"Armazenamento com filtro exato."
+			]
+			tasks: [
+				{
+					id: "3000000083000061"
+					item: {
+						count: 1
+						id: "extendedae:precise_storage_bus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Exportação por Tag ME"
+			dependencies: [
+				"1000000000007443"
+				"1000000000007411"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:tag_export_bus"
+			}
+			id: "2000000000830063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 78.0d
+			description: [
+				"Exporta itens por tag."
+			]
+			tasks: [
+				{
+					id: "3000000083000062"
+					item: {
+						count: 1
+						id: "extendedae:tag_export_bus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Armazenamento por Tag ME"
+			dependencies: [
+				"1000000000007441"
+				"1000000000007411"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:tag_storage_bus"
+			}
+			id: "2000000000830064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 80.5d
+			description: [
+				"Filtra armazenamento por tag."
+			]
+			tasks: [
+				{
+					id: "3000000083000063"
+					item: {
+						count: 1
+						id: "extendedae:tag_storage_bus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Exportação por Limite ME"
+			dependencies: [
+				"1000000000007411"
+				"1000000000007443"
+				"1000000000007444"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:threshold_export_bus"
+			}
+			id: "2000000000830065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100128"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100129"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 83.0d
+			description: [
+				"Exporta quando atinge um limite."
+			]
+			tasks: [
+				{
+					id: "3000000083000064"
+					item: {
+						count: 1
+						id: "extendedae:threshold_export_bus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Emissor de Nível por Limite ME"
+			dependencies: [
+				"1000000000007412"
+				"1000000000007444"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:threshold_level_emitter"
+			}
+			id: "2000000000830066"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100130"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 85.5d
+			description: [
+				"Emite sinal por faixa de quantidade."
+			]
+			tasks: [
+				{
+					id: "3000000083000065"
+					item: {
+						count: 1
+						id: "extendedae:threshold_level_emitter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Armazenamento por Mod ME"
+			dependencies: [
+				"1000000000007441"
+				"1000000000007412"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:mod_storage_bus"
+			}
+			id: "2000000000830067"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100132"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100133"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 88.0d
+			description: [
+				"Filtra pelo mod de origem."
+			]
+			tasks: [
+				{
+					id: "3000000083000066"
+					item: {
+						count: 1
+						id: "extendedae:mod_storage_bus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barramento de Exportação por Mod ME"
+			dependencies: [
+				"1000000000007443"
+				"1000000000007412"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:mod_export_bus"
+			}
+			id: "2000000000830068"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100134"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100135"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 90.5d
+			description: [
+				"Exporta tudo de um mod."
+			]
+			tasks: [
+				{
+					id: "3000000083000067"
+					item: {
+						count: 1
+						id: "extendedae:mod_export_bus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Célula de Vazio ME"
+			dependencies: [
+				"1000000000007513"
+				"1000000000007508"
+				"1000000000007433"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:void_cell"
+			}
+			id: "2000000000830069"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100136"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100137"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 93.0d
+			description: [
+				"Destrói o que entra nela."
+			]
+			tasks: [
+				{
+					id: "3000000083000068"
+					item: {
+						count: 1
+						id: "extendedae:void_cell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Modificador de Padrões"
+			dependencies: [
+				"1000000000007411"
+				"1000000000007454"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:pattern_modifier"
+			}
+			id: "2000000000830070"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100138"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 95.5d
+			description: [
+				"Altera padrões em lote."
+			]
+			tasks: [
+				{
+					id: "3000000083000069"
+					item: {
+						count: 1
+						id: "extendedae:pattern_modifier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Modificador de Configuração"
+			dependencies: [
+				"1000000000007413"
+				"1000000000007454"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:config_modifier"
+			}
+			id: "2000000000830071"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100140"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100141"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 98.0d
+			description: [
+				"Copia configurações entre peças."
+			]
+			tasks: [
+				{
+					id: "3000000083000070"
+					item: {
+						count: 1
+						id: "extendedae:config_modifier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fita de Empacotamento ME"
+			dependencies: [
+				"1000000000007425"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "extendedae:me_packing_tape"
+			}
+			id: "2000000000830072"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000083100142"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000083100143"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 100.5d
+			description: [
+				"Move peças da rede sem perder o conteúdo."
+			]
+			tasks: [
+				{
+					id: "3000000083000071"
+					item: {
+						count: 1
+						id: "extendedae:me_packing_tape"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
