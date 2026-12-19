@@ -8,7 +8,7 @@ Versionamento: [SemVer](https://semver.org/lang/pt-BR/) adaptado para modpacks (
 Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para 21.1.265, o que conta como MAJOR na regra do projeto. Confirme antes de criar a tag.
 
 ### Adicionado
-- Livro de quests em construção, um capítulo por commit. Completos: Create e Aeronautics. Em andamento (ordem e conteúdo ainda por revisar): Introdução, O Começo, O Nether, O Fim, Mekanism, Oritech, AE2, Electrodynamics, Nuclear Science, Ars Nouveau, Iron's Spells, Apotheosis, Apotheosis Gear, Apothic Enchanting, Powah! e Immersive Engineering.
+- Livro de quests em construção, um capítulo por commit. Completos: Create e Aeronautics. Capítulo novo, gerado das receitas do mod e ainda sem teste no jogo: Create New Age. Em andamento (ordem e conteúdo ainda por revisar): Introdução, O Começo, O Nether, O Fim, Mekanism, Oritech, AE2, Electrodynamics, Nuclear Science, Ars Nouveau, Iron's Spells, Apotheosis, Apotheosis Gear, Apothic Enchanting, Powah! e Immersive Engineering.
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Smooth Loading Screen.
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
 - Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.
