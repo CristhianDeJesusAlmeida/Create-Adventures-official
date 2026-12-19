@@ -1,0 +1,1658 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "steam_n_rails"
+	title: "Create Steam 'n' Rails"
+	group: "0000000000000002"
+	icon: {
+		id: "railways:locometal_boiler"
+	}
+	id: "1000000000008900"
+	images: [ ]
+	order_index: 16
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Trilho de Carvalho"
+			dependencies: [
+				"2000000000003070"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_oak"
+			}
+			id: "2000000000890001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000089100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Trilho de madeira do Steam 'n' Rails. Existem versões para cada madeira."
+			]
+			tasks: [
+				{
+					id: "3000000089000000"
+					item: {
+						count: 1
+						id: "railways:track_oak"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho Estreito de Carvalho"
+			dependencies: [
+				"2000000000890001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_oak_narrow"
+			}
+			id: "2000000000890002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Bitola estreita, para trens menores."
+			]
+			tasks: [
+				{
+					id: "3000000089000001"
+					item: {
+						count: 1
+						id: "railways:track_oak_narrow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho Largo de Carvalho"
+			dependencies: [
+				"2000000000890001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_oak_wide"
+			}
+			id: "2000000000890003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Bitola larga, para trens maiores."
+			]
+			tasks: [
+				{
+					id: "3000000089000002"
+					item: {
+						count: 1
+						id: "railways:track_oak_wide"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho sem Dormentes"
+			dependencies: [
+				"2000000000890001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_tieless"
+			}
+			id: "2000000000890004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Trilho limpo, sem dormentes."
+			]
+			tasks: [
+				{
+					id: "3000000089000003"
+					item: {
+						count: 1
+						id: "railways:track_tieless"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho sem Dormentes Estreito"
+			dependencies: [
+				"2000000000890004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_tieless_narrow"
+			}
+			id: "2000000000890005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Bitola estreita sem dormentes."
+			]
+			tasks: [
+				{
+					id: "3000000089000004"
+					item: {
+						count: 1
+						id: "railways:track_tieless_narrow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho sem Dormentes Largo"
+			dependencies: [
+				"2000000000890004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_tieless_wide"
+			}
+			id: "2000000000890006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Bitola larga sem dormentes."
+			]
+			tasks: [
+				{
+					id: "3000000089000005"
+					item: {
+						count: 1
+						id: "railways:track_tieless_wide"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho Fantasma"
+			dependencies: [
+				"2000000000890001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_phantom"
+			}
+			id: "2000000000890007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 7.5d
+			description: [
+				"Trilho que aparece só quando o trem passa."
+			]
+			tasks: [
+				{
+					id: "3000000089000006"
+					item: {
+						count: 1
+						id: "railways:track_phantom"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho do Ender"
+			dependencies: [
+				"2000000000890007"
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_ender"
+			}
+			id: "2000000000890008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Trilho que liga pontos distantes."
+			]
+			tasks: [
+				{
+					id: "3000000089000007"
+					item: {
+						count: 1
+						id: "railways:track_ender"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Trilho Monotrilho"
+			dependencies: [
+				"2000000000890001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:track_monorail"
+			}
+			id: "2000000000890009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 10.0d
+			description: [
+				"Trilho único, para monotrilhos."
+			]
+			tasks: [
+				{
+					id: "3000000089000008"
+					item: {
+						count: 1
+						id: "railways:track_monorail"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caldeira de Locometal"
+			dependencies: [
+				"2000000000093001"
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:locometal_boiler"
+			}
+			id: "2000000000890010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 15.5d
+			description: [
+				"Peça visual para a caldeira da locomotiva."
+			]
+			tasks: [
+				{
+					id: "3000000089000009"
+					item: {
+						count: 1
+						id: "railways:locometal_boiler"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caixa de Fumaça de Locometal"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:locometal_smokebox"
+			}
+			id: "2000000000890011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 18.0d
+			description: [
+				"Frente da locomotiva."
+			]
+			tasks: [
+				{
+					id: "3000000089000010"
+					item: {
+						count: 1
+						id: "railways:locometal_smokebox"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Volante de Locometal"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:locometal_flywheel"
+			}
+			id: "2000000000890012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 20.5d
+			description: [
+				"Roda das locomotivas a vapor."
+			]
+			tasks: [
+				{
+					id: "3000000089000011"
+					item: {
+						count: 1
+						id: "railways:locometal_flywheel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pilar de Locometal"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:locometal_pillar"
+			}
+			id: "2000000000890013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 23.0d
+			description: [
+				"Pilar de locometal."
+			]
+			tasks: [
+				{
+					id: "3000000089000012"
+					item: {
+						count: 1
+						id: "railways:locometal_pillar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ventilação de Locometal"
+			dependencies: [
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:locometal_vent"
+			}
+			id: "2000000000890014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 25.5d
+			description: [
+				"Ventilação de locometal."
+			]
+			tasks: [
+				{
+					id: "3000000089000013"
+					item: {
+						count: 1
+						id: "railways:locometal_vent"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chaminé a Lenha"
+			dependencies: [
+				"2000000000890011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:smokestack_woodburner"
+			}
+			id: "2000000000890015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 15.5d
+			description: [
+				"Chaminé para locomotivas a lenha."
+			]
+			tasks: [
+				{
+					id: "3000000089000014"
+					item: {
+						count: 1
+						id: "railways:smokestack_woodburner"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chaminé a Carvão"
+			dependencies: [
+				"2000000000890015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:smokestack_coalburner"
+			}
+			id: "2000000000890016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 15.5d
+			description: [
+				"Chaminé para locomotivas a carvão."
+			]
+			tasks: [
+				{
+					id: "3000000089000015"
+					item: {
+						count: 1
+						id: "railways:smokestack_coalburner"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chaminé a Óleo"
+			dependencies: [
+				"2000000000890016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:smokestack_oilburner"
+			}
+			id: "2000000000890017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 15.5d
+			description: [
+				"Chaminé para locomotivas a óleo."
+			]
+			tasks: [
+				{
+					id: "3000000089000016"
+					item: {
+						count: 1
+						id: "railways:smokestack_oilburner"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chaminé Aerodinâmica"
+			dependencies: [
+				"2000000000890016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:smokestack_streamlined"
+			}
+			id: "2000000000890018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 18.0d
+			description: [
+				"Chaminé de linhas aerodinâmicas."
+			]
+			tasks: [
+				{
+					id: "3000000089000017"
+					item: {
+						count: 1
+						id: "railways:smokestack_streamlined"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chaminé Dupla"
+			dependencies: [
+				"2000000000890016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:smokestack_long"
+			}
+			id: "2000000000890019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 20.5d
+			description: [
+				"Chaminé longa."
+			]
+			tasks: [
+				{
+					id: "3000000089000018"
+					item: {
+						count: 1
+						id: "railways:smokestack_long"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chaminé Estilo Cabine"
+			dependencies: [
+				"2000000000890015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:smokestack_caboosestyle"
+			}
+			id: "2000000000890020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 18.0d
+			description: [
+				"Chaminé estilo cabine."
+			]
+			tasks: [
+				{
+					id: "3000000089000019"
+					item: {
+						count: 1
+						id: "railways:smokestack_caboosestyle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ventilador do Radiador"
+			dependencies: [
+				"2000000000890017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:smokestack_diesel"
+			}
+			id: "2000000000890021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 15.5d
+			description: [
+				"Chaminé das locomotivas a diesel."
+			]
+			tasks: [
+				{
+					id: "3000000089000020"
+					item: {
+						count: 1
+						id: "railways:smokestack_diesel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tanque de Combustível"
+			dependencies: [
+				"2000000000003046"
+				"2000000000890010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:fuel_tank"
+			}
+			id: "2000000000890022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000089100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100043"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 18.0d
+			description: [
+				"Guarda o combustível da locomotiva."
+			]
+			tasks: [
+				{
+					id: "3000000089000021"
+					item: {
+						count: 1
+						id: "railways:fuel_tank"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Interface de Combustível Portátil"
+			dependencies: [
+				"2000000000003064"
+				"2000000000003031"
+				"2000000000890022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:portable_fuel_interface"
+			}
+			id: "2000000000890023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 20.5d
+			description: [
+				"Abastece a locomotiva por fora."
+			]
+			tasks: [
+				{
+					id: "3000000089000022"
+					item: {
+						count: 1
+						id: "railways:portable_fuel_interface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Apito do Condutor"
+			dependencies: [
+				"2000000000003075"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:conductor_whistle"
+			}
+			id: "2000000000890024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 31.0d
+			description: [
+				"Chama os condutores do trem."
+			]
+			tasks: [
+				{
+					id: "3000000089000023"
+					item: {
+						count: 1
+						id: "railways:conductor_whistle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Semáforo"
+			dependencies: [
+				"2000000000003044"
+				"2000000000003073"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:semaphore"
+			}
+			id: "2000000000890025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 33.5d
+			description: [
+				"Sinal de trilho, mostra se a via está livre."
+			]
+			tasks: [
+				{
+					id: "3000000089000024"
+					item: {
+						count: 1
+						id: "railways:semaphore"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lente Remota"
+			dependencies: [
+				"2000000000003062"
+				"2000000000890025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:remote_lens"
+			}
+			id: "2000000000890026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 31.0d
+			description: [
+				"Mostra a via à distância."
+			]
+			tasks: [
+				{
+					id: "3000000089000025"
+					item: {
+						count: 1
+						id: "railways:remote_lens"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Para-choque Pequeno"
+			dependencies: [
+				"2000000000003002"
+				"2000000000003070"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:small_buffer"
+			}
+			id: "2000000000890027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 36.0d
+			description: [
+				"Para-choque no fim da via."
+			]
+			tasks: [
+				{
+					id: "3000000089000026"
+					item: {
+						count: 1
+						id: "railways:small_buffer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Para-choque"
+			dependencies: [
+				"2000000000890027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:buffer"
+			}
+			id: "2000000000890028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 33.5d
+			description: [
+				"Para-choque no fim da via."
+			]
+			tasks: [
+				{
+					id: "3000000089000027"
+					item: {
+						count: 1
+						id: "railways:buffer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Para-choque Grande"
+			dependencies: [
+				"2000000000890027"
+				"2000000000890028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:big_buffer"
+			}
+			id: "2000000000890029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 31.0d
+			description: [
+				"O maior para-choque."
+			]
+			tasks: [
+				{
+					id: "3000000089000028"
+					item: {
+						count: 1
+						id: "railways:big_buffer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Engate Link and Pin"
+			dependencies: [
+				"2000000000003002"
+				"2000000000003071"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:link_and_pin"
+			}
+			id: "2000000000890030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 38.5d
+			description: [
+				"Liga os vagões por engate."
+			]
+			tasks: [
+				{
+					id: "3000000089000029"
+					item: {
+						count: 1
+						id: "railways:link_and_pin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Engate de Madeira"
+			dependencies: [
+				"2000000000890030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:wooden_headstock_link_and_pin"
+			}
+			id: "2000000000890031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 36.0d
+			description: [
+				"Engate de madeira entre os vagões."
+			]
+			tasks: [
+				{
+					id: "3000000089000030"
+					item: {
+						count: 1
+						id: "railways:wooden_headstock_link_and_pin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Engate Copycat"
+			dependencies: [
+				"2000000000890030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:copycat_headstock_link_and_pin"
+			}
+			id: "2000000000890032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 38.5d
+			description: [
+				"Engate que copia o bloco ao lado."
+			]
+			tasks: [
+				{
+					id: "3000000089000031"
+					item: {
+						count: 1
+						id: "railways:copycat_headstock_link_and_pin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Carrinho de Mão"
+			dependencies: [
+				"2000000000003044"
+				"2000000000003001"
+				"2000000000003043"
+				"2000000000003070"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:handcar"
+			}
+			id: "2000000000890033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 41.0d
+			description: [
+				"Carrinho que corre nos trilhos e vai por força humana."
+			]
+			tasks: [
+				{
+					id: "3000000089000032"
+					item: {
+						count: 1
+						id: "railways:handcar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vagonete com Bancada"
+			dependencies: [
+				"2000000000003070"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:benchcart"
+			}
+			id: "2000000000890034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 43.5d
+			description: [
+				"Vagonete com uma bancada."
+			]
+			tasks: [
+				{
+					id: "3000000089000033"
+					item: {
+						count: 1
+						id: "railways:benchcart"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vagonete com Jukebox"
+			dependencies: [
+				"2000000000003070"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:jukeboxcart"
+			}
+			id: "2000000000890035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 46.0d
+			description: [
+				"Vagonete que toca música."
+			]
+			tasks: [
+				{
+					id: "3000000089000034"
+					item: {
+						count: 1
+						id: "railways:jukeboxcart"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pincel"
+			dependencies: [
+				"2000000000890010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:paint_brush"
+			}
+			id: "2000000000890036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 41.0d
+			description: [
+				"Pinta as peças de locometal."
+			]
+			tasks: [
+				{
+					id: "3000000089000035"
+					item: {
+						count: 1
+						id: "railways:paint_brush"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jarra de Tinta Vazia"
+			dependencies: [
+				"2000000000890036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "railways:empty_paint_pitcher"
+			}
+			id: "2000000000890037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000089100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000089100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 33.5d
+			description: [
+				"Guarda tinta."
+			]
+			tasks: [
+				{
+					id: "3000000089000036"
+					item: {
+						count: 1
+						id: "railways:empty_paint_pitcher"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}

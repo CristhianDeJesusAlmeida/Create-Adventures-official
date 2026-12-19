@@ -113,6 +113,10 @@ file = "config/ftbquests/quests/chapters/powah.snbt"
 hash = "67a1fe255d5f4d275c08c0804bd9f302f2c74d4d856ba95259e48b27983cb74a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/steam_n_rails.snbt"
+hash = "72a51fa01a3ce5c6d8926a1d99515eee44d2cda96aff2598279d43ac4eb4b462"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
