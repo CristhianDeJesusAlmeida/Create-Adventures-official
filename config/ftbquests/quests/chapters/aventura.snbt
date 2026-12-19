@@ -1,0 +1,3587 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "aventura"
+	title: "Aventura: Chefes e Criaturas"
+	group: "0000000000000002"
+	icon: {
+		id: "cataclysm:the_incinerator"
+	}
+	id: "1000000000007000"
+	images: [ ]
+	order_index: 22
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Efígie de Netherita"
+			dependencies: [
+				"1000000000950004"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:netherite_effigy"
+			}
+			id: "20000000700001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000070100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 3.4d
+			description: [
+				"Item de invocação que abre o caminho para os chefes do Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000000"
+					item: {
+						count: 1
+						id: "cataclysm:netherite_effigy"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Metal Ancestral"
+			dependencies: [
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ancient_metal_ingot"
+			}
+			id: "20000000700002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 3.4d
+			description: [
+				"Metal tirado do Remanescente Ancestral. Usado em armas e na bigorna de fusão."
+			]
+			tasks: [
+				{
+					id: "3000000070000001"
+					item: {
+						count: 1
+						id: "cataclysm:ancient_metal_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lança Ancestral"
+			dependencies: [
+				"20000000700002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ancient_spear"
+			}
+			id: "20000000700003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 2.3d
+			description: [
+				"Lança de metal ancestral."
+			]
+			tasks: [
+				{
+					id: "3000000070000002"
+					item: {
+						count: 1
+						id: "cataclysm:ancient_spear"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Aço Negro"
+			dependencies: [
+				"20000000700002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:black_steel_ingot"
+			}
+			id: "20000000700004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 4.6d
+			description: [
+				"Liga escura e resistente."
+			]
+			tasks: [
+				{
+					id: "3000000070000003"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada de Aço Negro"
+			dependencies: [
+				"20000000700004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:black_steel_sword"
+			}
+			id: "20000000700005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 0.0d
+			description: [
+				"Ferramenta de aço negro."
+			]
+			tasks: [
+				{
+					id: "3000000070000004"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_sword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Picareta de Aço Negro"
+			dependencies: [
+				"20000000700004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:black_steel_pickaxe"
+			}
+			id: "20000000700006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 2.3d
+			description: [
+				"Ferramenta de aço negro."
+			]
+			tasks: [
+				{
+					id: "3000000070000005"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_pickaxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado de Aço Negro"
+			dependencies: [
+				"20000000700004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:black_steel_axe"
+			}
+			id: "20000000700007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 4.6d
+			description: [
+				"Ferramenta de aço negro."
+			]
+			tasks: [
+				{
+					id: "3000000070000006"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_axe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pá de Aço Negro"
+			dependencies: [
+				"20000000700004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:black_steel_shovel"
+			}
+			id: "20000000700008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 6.9d
+			description: [
+				"Ferramenta de aço negro."
+			]
+			tasks: [
+				{
+					id: "3000000070000007"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_shovel"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Enxada de Aço Negro"
+			dependencies: [
+				"20000000700004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:black_steel_hoe"
+			}
+			id: "20000000700009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 1.1d
+			description: [
+				"Ferramenta de aço negro."
+			]
+			tasks: [
+				{
+					id: "3000000070000008"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_hoe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Escudo Targe de Aço Negro"
+			dependencies: [
+				"20000000700004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:black_steel_targe"
+			}
+			id: "20000000700010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 3.4d
+			description: [
+				"Ferramenta de aço negro."
+			]
+			tasks: [
+				{
+					id: "3000000070000009"
+					item: {
+						count: 1
+						id: "cataclysm:black_steel_targe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bigorna de Fusão Mecânica"
+			dependencies: [
+				"20000000700036"
+				"1000000000940014"
+				"20000000700004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:mechanical_fusion_anvil"
+			}
+			id: "20000000700011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000070100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100021"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 10.4d
+			y: 5.8d
+			description: [
+				"Bigorna que funde itens de chefes em equipamento."
+			]
+			tasks: [
+				{
+					id: "3000000070000010"
+					item: {
+						count: 1
+						id: "cataclysm:mechanical_fusion_anvil"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Forja do Vazio"
+			dependencies: [
+				"20000000700011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:void_forge"
+			}
+			id: "20000000700012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000070100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100023"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 13.0d
+			y: 3.4d
+			description: [
+				"Forja que cria o equipamento mais avançado."
+			]
+			tasks: [
+				{
+					id: "3000000070000011"
+					item: {
+						count: 1
+						id: "cataclysm:void_forge"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Deserto"
+			dependencies: [
+				"1000000000950004"
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:desert_eye"
+			}
+			id: "20000000700013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 0.0d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000012"
+					item: {
+						count: 1
+						id: "cataclysm:desert_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Monstruoso"
+			dependencies: [
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:monstrous_eye"
+			}
+			id: "20000000700014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 2.3d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000013"
+					item: {
+						count: 1
+						id: "cataclysm:monstrous_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Vazio"
+			dependencies: [
+				"1000000000960003"
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:void_eye"
+			}
+			id: "20000000700015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 4.6d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000014"
+					item: {
+						count: 1
+						id: "cataclysm:void_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho da Chama"
+			dependencies: [
+				"2000000000092002"
+				"2000000000092003"
+				"1000000000950001"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:flame_eye"
+			}
+			id: "20000000700016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 6.9d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000015"
+					item: {
+						count: 1
+						id: "cataclysm:flame_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho da Tempestade"
+			dependencies: [
+				"2000000000093002"
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:storm_eye"
+			}
+			id: "20000000700017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 0.0d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000016"
+					item: {
+						count: 1
+						id: "cataclysm:storm_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho Mecânico"
+			dependencies: [
+				"1000000000000007"
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:mech_eye"
+			}
+			id: "20000000700018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 2.3d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000017"
+					item: {
+						count: 1
+						id: "cataclysm:mech_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Abismo"
+			dependencies: [
+				"2000000000091001"
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:abyss_eye"
+			}
+			id: "20000000700019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 4.6d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000018"
+					item: {
+						count: 1
+						id: "cataclysm:abyss_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho Amaldiçoado"
+			dependencies: [
+				"1000000000950004"
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:cursed_eye"
+			}
+			id: "20000000700020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 6.9d
+			description: [
+				"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+			]
+			tasks: [
+				{
+					id: "3000000070000019"
+					item: {
+						count: 1
+						id: "cataclysm:cursed_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Frostmaw"
+			dependencies: [
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowzies_cataclysm:frostmaw_eye"
+			}
+			id: "20000000700021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 0.0d
+			description: [
+				"Item de invocação do Mowzie's Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000020"
+					item: {
+						count: 1
+						id: "mowzies_cataclysm:frostmaw_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Pássaro do Sol"
+			dependencies: [
+				"2000000000092003"
+				"1000000000950004"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowzies_cataclysm:sun_eye"
+			}
+			id: "20000000700022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 2.3d
+			description: [
+				"Item de invocação do Mowzie's Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000021"
+					item: {
+						count: 1
+						id: "mowzies_cataclysm:sun_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Escultor"
+			dependencies: [
+				"2000000000092003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowzies_cataclysm:tongbi_eye"
+			}
+			id: "20000000700023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 4.6d
+			description: [
+				"Item de invocação do Mowzie's Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000022"
+					item: {
+						count: 1
+						id: "mowzies_cataclysm:tongbi_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Olho do Wrought"
+			dependencies: [
+				"2000000000092003"
+				"1000000000000007"
+				"1000000000940003"
+				"20000000700001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowzies_cataclysm:wrought_eye"
+			}
+			id: "20000000700024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 6.9d
+			description: [
+				"Item de invocação do Mowzie's Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000023"
+					item: {
+						count: 1
+						id: "mowzies_cataclysm:wrought_eye"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Cursium"
+			dependencies: [
+				"20000000700020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:cursium_ingot"
+			}
+			id: "20000000700025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 12.8d
+			description: [
+				"Metal amaldiçoado dos chefes do Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000024"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Capacete de Cursium"
+			dependencies: [
+				"20000000700025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:cursium_helmet"
+			}
+			id: "20000000700026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 11.7d
+			description: [
+				"Armadura de cursium."
+			]
+			tasks: [
+				{
+					id: "3000000070000025"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_helmet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Cursium"
+			dependencies: [
+				"20000000700025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:cursium_chestplate"
+			}
+			id: "20000000700027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 14.0d
+			description: [
+				"Armadura de cursium."
+			]
+			tasks: [
+				{
+					id: "3000000070000026"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Calças de Cursium"
+			dependencies: [
+				"20000000700025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:cursium_leggings"
+			}
+			id: "20000000700028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 16.3d
+			description: [
+				"Armadura de cursium."
+			]
+			tasks: [
+				{
+					id: "3000000070000027"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_leggings"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Botas de Cursium"
+			dependencies: [
+				"20000000700025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:cursium_boots"
+			}
+			id: "20000000700029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 18.6d
+			description: [
+				"Armadura de cursium."
+			]
+			tasks: [
+				{
+					id: "3000000070000028"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_boots"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Ignitium"
+			dependencies: [
+				"20000000700016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "20000000700030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 15.1d
+			description: [
+				"Metal de fogo do Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000029"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Capacete de Ignitium"
+			dependencies: [
+				"20000000700030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ignitium_helmet"
+			}
+			id: "20000000700031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 11.7d
+			description: [
+				"Armadura de ignitium."
+			]
+			tasks: [
+				{
+					id: "3000000070000030"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_helmet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Ignitium"
+			dependencies: [
+				"20000000700030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ignitium_chestplate"
+			}
+			id: "20000000700032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 14.0d
+			description: [
+				"Armadura de ignitium."
+			]
+			tasks: [
+				{
+					id: "3000000070000031"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Calças de Ignitium"
+			dependencies: [
+				"20000000700030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ignitium_leggings"
+			}
+			id: "20000000700033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 16.3d
+			description: [
+				"Armadura de ignitium."
+			]
+			tasks: [
+				{
+					id: "3000000070000032"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_leggings"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Botas de Ignitium"
+			dependencies: [
+				"20000000700030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ignitium_boots"
+			}
+			id: "20000000700034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 18.6d
+			description: [
+				"Armadura de ignitium."
+			]
+			tasks: [
+				{
+					id: "3000000070000033"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_boots"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Élitros de Ignitium"
+			dependencies: [
+				"20000000700032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ignitium_elytra_chestplate"
+			}
+			id: "20000000700035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 15.1d
+			description: [
+				"Peitoral de ignitium com élitros."
+			]
+			tasks: [
+				{
+					id: "3000000070000034"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_elytra_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Witherite"
+			dependencies: [
+				"20000000700014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:witherite_ingot"
+			}
+			id: "20000000700036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 17.4d
+			description: [
+				"Metal obscuro do Cataclysm."
+			]
+			tasks: [
+				{
+					id: "3000000070000035"
+					item: {
+						count: 1
+						id: "cataclysm:witherite_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "O Incinerador"
+			dependencies: [
+				"2000000000091006"
+				"20000000700030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:the_incinerator"
+			}
+			id: "20000000700037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 11.7d
+			description: [
+				"Arma de fogo do chefe Ignis."
+			]
+			tasks: [
+				{
+					id: "3000000070000036"
+					item: {
+						count: 1
+						id: "cataclysm:the_incinerator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "O Imolador"
+			dependencies: [
+				"20000000700039"
+				"20000000700030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:the_immolator"
+			}
+			id: "20000000700038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 12.8d
+			description: [
+				"Arma de fogo."
+			]
+			tasks: [
+				{
+					id: "3000000070000037"
+					item: {
+						count: 1
+						id: "cataclysm:the_immolator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "O Aniquilador"
+			dependencies: [
+				"20000000700004"
+				"20000000700025"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:the_annihilator"
+			}
+			id: "20000000700039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 14.0d
+			description: [
+				"Arma de longo alcance."
+			]
+			tasks: [
+				{
+					id: "3000000070000038"
+					item: {
+						count: 1
+						id: "cataclysm:the_annihilator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arco Amaldiçoado"
+			dependencies: [
+				"20000000700004"
+				"20000000700025"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:cursed_bow"
+			}
+			id: "20000000700040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 16.3d
+			description: [
+				"Arco do chefe Amaldiçoado."
+			]
+			tasks: [
+				{
+					id: "3000000070000039"
+					item: {
+						count: 1
+						id: "cataclysm:cursed_bow"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Soul Render"
+			dependencies: [
+				"20000000700004"
+				"20000000700025"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:soul_render"
+			}
+			id: "20000000700041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 18.6d
+			description: [
+				"Espada do Harbinger."
+			]
+			tasks: [
+				{
+					id: "3000000070000040"
+					item: {
+						count: 1
+						id: "cataclysm:soul_render"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Triturador de Carne"
+			dependencies: [
+				"1000000000940003"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:meat_shredder"
+			}
+			id: "20000000700042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 20.9d
+			description: [
+				"Arma de corte."
+			]
+			tasks: [
+				{
+					id: "3000000070000041"
+					item: {
+						count: 1
+						id: "cataclysm:meat_shredder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gatling a Laser"
+			dependencies: [
+				"1000000000940003"
+				"1000000000000007"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:laser_gatling"
+			}
+			id: "20000000700043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 11.7d
+			description: [
+				"Arma elétrica."
+			]
+			tasks: [
+				{
+					id: "3000000070000042"
+					item: {
+						count: 1
+						id: "cataclysm:laser_gatling"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Manopla do Baluarte"
+			dependencies: [
+				"20000000700046"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:gauntlet_of_bulwark"
+			}
+			id: "20000000700044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 15.1d
+			description: [
+				"Manopla de combate."
+			]
+			tasks: [
+				{
+					id: "3000000070000043"
+					item: {
+						count: 1
+						id: "cataclysm:gauntlet_of_bulwark"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Manopla da Voragem"
+			dependencies: [
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:gauntlet_of_maelstrom"
+			}
+			id: "20000000700045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 14.0d
+			description: [
+				"Manopla de combate."
+			]
+			tasks: [
+				{
+					id: "3000000070000044"
+					item: {
+						count: 1
+						id: "cataclysm:gauntlet_of_maelstrom"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Baluarte da Chama"
+			dependencies: [
+				"20000000700030"
+				"2000000000091006"
+				"1000000000007702"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:bulwark_of_the_flame"
+			}
+			id: "20000000700046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 16.3d
+			description: [
+				"Escudo de fogo."
+			]
+			tasks: [
+				{
+					id: "3000000070000045"
+					item: {
+						count: 1
+						id: "cataclysm:bulwark_of_the_flame"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ira do Deserto"
+			dependencies: [
+				"20000000700040"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:wrath_of_the_desert"
+			}
+			id: "20000000700047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 17.4d
+			description: [
+				"Arma do chefe do deserto."
+			]
+			tasks: [
+				{
+					id: "3000000070000046"
+					item: {
+						count: 1
+						id: "cataclysm:wrath_of_the_desert"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Astrape"
+			dependencies: [
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:astrape"
+			}
+			id: "20000000700048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 18.6d
+			description: [
+				"Lança de raios."
+			]
+			tasks: [
+				{
+					id: "3000000070000047"
+					item: {
+						count: 1
+						id: "cataclysm:astrape"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Brontes"
+			dependencies: [
+				"20000000700048"
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:brontes"
+			}
+			id: "20000000700049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 19.8d
+			description: [
+				"Lança de trovões."
+			]
+			tasks: [
+				{
+					id: "3000000070000048"
+					item: {
+						count: 1
+						id: "cataclysm:brontes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ceraunus"
+			dependencies: [
+				"20000000700036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cataclysm:ceraunus"
+			}
+			id: "20000000700050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 20.9d
+			description: [
+				"Lança do raio."
+			]
+			tasks: [
+				{
+					id: "3000000070000049"
+					item: {
+						count: 1
+						id: "cataclysm:ceraunus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Dicionário Animal"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:animal_dictionary"
+			}
+			id: "20000000700051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000070100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100101"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 29.1d
+			description: [
+				"Livro que mostra as criaturas do Alex's Mobs e seus usos."
+			]
+			tasks: [
+				{
+					id: "3000000070000050"
+					item: {
+						count: 1
+						id: "alexsmobs:animal_dictionary"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Luva de Falcoaria"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:falconry_glove"
+			}
+			id: "20000000700052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 25.7d
+			description: [
+				"Luva para usar com um falcão."
+			]
+			tasks: [
+				{
+					id: "3000000070000051"
+					item: {
+						count: 1
+						id: "alexsmobs:falconry_glove"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ecolocalizador"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:echolocator"
+			}
+			id: "20000000700053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 28.0d
+			description: [
+				"Mostra criaturas por perto."
+			]
+			tasks: [
+				{
+					id: "3000000070000052"
+					item: {
+						count: 1
+						id: "alexsmobs:echolocator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Endolocalizador"
+			dependencies: [
+				"20000000700053"
+				"2000000000092001"
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:endolocator"
+			}
+			id: "20000000700054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 26.8d
+			description: [
+				"Localiza coisas no Fim."
+			]
+			tasks: [
+				{
+					id: "3000000070000053"
+					item: {
+						count: 1
+						id: "alexsmobs:endolocator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Buscador de Peixes Estranhos"
+			dependencies: [
+				"20000000700053"
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:pupfish_locator"
+			}
+			id: "20000000700055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 29.1d
+			description: [
+				"Acha peixes raros."
+			]
+			tasks: [
+				{
+					id: "3000000070000054"
+					item: {
+						count: 1
+						id: "alexsmobs:pupfish_locator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Laço de Cipó"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:vine_lasso"
+			}
+			id: "20000000700056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 30.3d
+			description: [
+				"Laço para criaturas."
+			]
+			tasks: [
+				{
+					id: "3000000070000055"
+					item: {
+						count: 1
+						id: "alexsmobs:vine_lasso"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gancho de Lula"
+			dependencies: [
+				"1000000000940002"
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:squid_grapple"
+			}
+			id: "20000000700057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 32.6d
+			description: [
+				"Gancho que arrasta."
+			]
+			tasks: [
+				{
+					id: "3000000070000056"
+					item: {
+						count: 1
+						id: "alexsmobs:squid_grapple"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chicote de Tendão"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:tendon_whip"
+			}
+			id: "20000000700058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 25.7d
+			description: [
+				"Arma de chicote."
+			]
+			tasks: [
+				{
+					id: "3000000070000057"
+					item: {
+						count: 1
+						id: "alexsmobs:tendon_whip"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Entalhador Dimensional"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:dimensional_carver"
+			}
+			id: "20000000700059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 28.0d
+			description: [
+				"Abre portais."
+			]
+			tasks: [
+				{
+					id: "3000000070000058"
+					item: {
+						count: 1
+						id: "alexsmobs:dimensional_carver"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mesa de Transmutação"
+			dependencies: [
+				"2000000000091001"
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:transmutation_table"
+			}
+			id: "20000000700060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 30.3d
+			description: [
+				"Troca itens."
+			]
+			tasks: [
+				{
+					id: "3000000070000059"
+					item: {
+						count: 1
+						id: "alexsmobs:transmutation_table"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lançador de Hemolinfa"
+			dependencies: [
+				"20000000700064"
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:hemolymph_blaster"
+			}
+			id: "20000000700061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 31.4d
+			description: [
+				"Arma de sangue."
+			]
+			tasks: [
+				{
+					id: "3000000070000060"
+					item: {
+						count: 1
+						id: "alexsmobs:hemolymph_blaster"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sculk Boomer"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:sculk_boomer"
+			}
+			id: "20000000700062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 32.6d
+			description: [
+				"Arma sônica."
+			]
+			tasks: [
+				{
+					id: "3000000070000061"
+					item: {
+						count: 1
+						id: "alexsmobs:sculk_boomer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fazedor de Rajadas"
+			dependencies: [
+				"1000000000940003"
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:gustmaker"
+			}
+			id: "20000000700063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 26.8d
+			description: [
+				"Cria vento."
+			]
+			tasks: [
+				{
+					id: "3000000070000062"
+					item: {
+						count: 1
+						id: "alexsmobs:gustmaker"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Borrifador de Sangue"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:blood_sprayer"
+			}
+			id: "20000000700064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 29.1d
+			description: [
+				"Borrifa sangue."
+			]
+			tasks: [
+				{
+					id: "3000000070000063"
+					item: {
+						count: 1
+						id: "alexsmobs:blood_sprayer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Prancha Straddle"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:straddleboard"
+			}
+			id: "20000000700065"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100128"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100129"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 31.4d
+			description: [
+				"Prancha que desliza na lava."
+			]
+			tasks: [
+				{
+					id: "3000000070000064"
+					item: {
+						count: 1
+						id: "alexsmobs:straddleboard"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Botas do Papa-Léguas"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:roadrunner_boots"
+			}
+			id: "20000000700066"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100130"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100131"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 25.7d
+			description: [
+				"Botas que dão velocidade."
+			]
+			tasks: [
+				{
+					id: "3000000070000065"
+					item: {
+						count: 1
+						id: "alexsmobs:roadrunner_boots"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Botas de Peixe Voador"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:flying_fish_boots"
+			}
+			id: "20000000700067"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100132"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100133"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 28.0d
+			description: [
+				"Botas de nadar."
+			]
+			tasks: [
+				{
+					id: "3000000070000066"
+					item: {
+						count: 1
+						id: "alexsmobs:flying_fish_boots"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Crocodilo"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:crocodile_chestplate"
+			}
+			id: "20000000700068"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100134"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100135"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 30.3d
+			description: [
+				"Armadura com bônus na água."
+			]
+			tasks: [
+				{
+					id: "3000000070000067"
+					item: {
+						count: 1
+						id: "alexsmobs:crocodile_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Calças de Centopeia"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:centipede_leggings"
+			}
+			id: "20000000700069"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100136"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100137"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 32.6d
+			description: [
+				"Calças de cavernas."
+			]
+			tasks: [
+				{
+					id: "3000000070000068"
+					item: {
+						count: 1
+						id: "alexsmobs:centipede_leggings"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Calças do Outback"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:emu_leggings"
+			}
+			id: "20000000700070"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100138"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100139"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 25.7d
+			description: [
+				"Calças de emu."
+			]
+			tasks: [
+				{
+					id: "3000000070000069"
+					item: {
+						count: 1
+						id: "alexsmobs:emu_leggings"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chapéu de Explorador"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:frontier_cap"
+			}
+			id: "20000000700071"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100140"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100141"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 28.0d
+			description: [
+				"Chapéu de exploração."
+			]
+			tasks: [
+				{
+					id: "3000000070000070"
+					item: {
+						count: 1
+						id: "alexsmobs:frontier_cap"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chifres de Alce"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:moose_headgear"
+			}
+			id: "20000000700072"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100142"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100143"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 30.3d
+			description: [
+				"Cocar de alce."
+			]
+			tasks: [
+				{
+					id: "3000000070000071"
+					item: {
+						count: 1
+						id: "alexsmobs:moose_headgear"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Peitoral de Pedra"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:rocky_chestplate"
+			}
+			id: "20000000700073"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100144"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100145"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 32.6d
+			description: [
+				"Armadura de pedra."
+			]
+			tasks: [
+				{
+					id: "3000000070000072"
+					item: {
+						count: 1
+						id: "alexsmobs:rocky_chestplate"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Capacete Froststalker"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:froststalker_helmet"
+			}
+			id: "20000000700074"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100146"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100147"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 26.8d
+			description: [
+				"Capacete para o frio."
+			]
+			tasks: [
+				{
+					id: "3000000070000073"
+					item: {
+						count: 1
+						id: "alexsmobs:froststalker_helmet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Élitros de Marimbondo"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:tarantula_hawk_elytra"
+			}
+			id: "20000000700075"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100148"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100149"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 29.1d
+			description: [
+				"Élitros de inseto."
+			]
+			tasks: [
+				{
+					id: "3000000070000074"
+					item: {
+						count: 1
+						id: "alexsmobs:tarantula_hawk_elytra"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Casco de Tartaruga com Espinhos"
+			dependencies: [
+				"20000000700051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "alexsmobs:spiked_turtle_shell"
+			}
+			id: "20000000700076"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100150"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100151"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 31.4d
+			description: [
+				"Casco com espinhos."
+			]
+			tasks: [
+				{
+					id: "3000000070000075"
+					item: {
+						count: 1
+						id: "alexsmobs:spiked_turtle_shell"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Zarabatana"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowziesmobs:blowgun"
+			}
+			id: "20000000700077"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100152"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100153"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 37.4d
+			description: [
+				"Arma de sopro."
+			]
+			tasks: [
+				{
+					id: "3000000070000076"
+					item: {
+						count: 1
+						id: "mowziesmobs:blowgun"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Dardo"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowziesmobs:dart"
+			}
+			id: "20000000700078"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100154"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100155"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 39.7d
+			description: [
+				"Munição da zarabatana."
+			]
+			tasks: [
+				{
+					id: "3000000070000077"
+					item: {
+						count: 1
+						id: "mowziesmobs:dart"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Adaga de Presa de Naga"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowziesmobs:naga_fang_dagger"
+			}
+			id: "20000000700079"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100156"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100157"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 42.0d
+			description: [
+				"Adaga rápida."
+			]
+			tasks: [
+				{
+					id: "3000000070000078"
+					item: {
+						count: 1
+						id: "mowziesmobs:naga_fang_dagger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lança Mowzie"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "mowziesmobs:spear"
+			}
+			id: "20000000700080"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000070100158"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000070100159"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 44.3d
+			description: [
+				"Lança de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000070000079"
+					item: {
+						count: 1
+						id: "mowziesmobs:spear"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
