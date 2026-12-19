@@ -45,6 +45,10 @@ file = "config/ftbquests/quests/chapters/create.snbt"
 hash = "faa146ad317b1fcc59ff88ef5f54f503ce2d4fa8a836d66500549cb1601554ea"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/create_crafts_additions.snbt"
+hash = "84b13b3c7edea944d2b59c9d74a146e03ea35a374d56f2a2324125ca68c1a847"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/create_diesel_generators.snbt"
 hash = "fd0a640b99ec27fc1f59b9e904d7ceab698db5f8287d75fc4eacdf65378d868b"
 

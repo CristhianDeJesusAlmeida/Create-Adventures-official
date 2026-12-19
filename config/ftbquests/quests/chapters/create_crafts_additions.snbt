@@ -1,0 +1,2021 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "create_crafts_additions"
+	title: "Create Crafts & Additions"
+	group: "0000000000000002"
+	icon: {
+		id: "createaddition:electric_motor"
+	}
+	id: "1000000000009000"
+	images: [ ]
+	order_index: 17
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Fio de Cobre"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:copper_wire"
+			}
+			id: "20000000900001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000090100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"O fio de cobre é a base da eletricidade do Crafts & Additions. Faça no laminador ou no cortador."
+			]
+			tasks: [
+				{
+					id: "3000000090000000"
+					item: {
+						count: 1
+						id: "createaddition:copper_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Cobre"
+			dependencies: [
+				"20000000900001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:copper_rod"
+			}
+			id: "20000000900002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 1.1d
+			description: [
+				"Barra fina de cobre para fabricar peças."
+			]
+			tasks: [
+				{
+					id: "3000000090000001"
+					item: {
+						count: 1
+						id: "createaddition:copper_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Ferro"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:iron_rod"
+			}
+			id: "20000000900003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 2.3d
+			description: [
+				"Barra de ferro, usada em peças elétricas."
+			]
+			tasks: [
+				{
+					id: "3000000090000002"
+					item: {
+						count: 1
+						id: "createaddition:iron_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Latão"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:brass_rod"
+			}
+			id: "20000000900004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 4.6d
+			description: [
+				"Barra de latão, para peças mais resistentes."
+			]
+			tasks: [
+				{
+					id: "3000000090000003"
+					item: {
+						count: 1
+						id: "createaddition:brass_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Ouro"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:gold_rod"
+			}
+			id: "20000000900005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 6.9d
+			description: [
+				"Barra de ouro, para bobinas e peças."
+			]
+			tasks: [
+				{
+					id: "3000000090000004"
+					item: {
+						count: 1
+						id: "createaddition:gold_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Ferro"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:iron_wire"
+			}
+			id: "20000000900006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Fio de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000090000005"
+					item: {
+						count: 1
+						id: "createaddition:iron_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Ouro"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:gold_wire"
+			}
+			id: "20000000900007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Fio de ouro, que conduz melhor."
+			]
+			tasks: [
+				{
+					id: "3000000090000006"
+					item: {
+						count: 1
+						id: "createaddition:gold_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Electro"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electrum_ingot"
+			}
+			id: "20000000900008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 4.6d
+			description: [
+				"Liga de ouro e prata (eletro), que resiste a mais corrente."
+			]
+			tasks: [
+				{
+					id: "3000000090000007"
+					item: {
+						count: 1
+						id: "createaddition:electrum_ingot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pepita de Electro"
+			dependencies: [
+				"20000000900008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electrum_nugget"
+			}
+			id: "20000000900009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 1.1d
+			description: [
+				"Pepita de electro."
+			]
+			tasks: [
+				{
+					id: "3000000090000008"
+					item: {
+						count: 1
+						id: "createaddition:electrum_nugget"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chapa de Electro"
+			dependencies: [
+				"20000000900008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electrum_sheet"
+			}
+			id: "20000000900010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 3.4d
+			description: [
+				"Chapa de electro."
+			]
+			tasks: [
+				{
+					id: "3000000090000009"
+					item: {
+						count: 1
+						id: "createaddition:electrum_sheet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Barra de Electro"
+			dependencies: [
+				"20000000900005"
+				"20000000900008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electrum_rod"
+			}
+			id: "20000000900011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 5.8d
+			description: [
+				"Barra de electro."
+			]
+			tasks: [
+				{
+					id: "3000000090000010"
+					item: {
+						count: 1
+						id: "createaddition:electrum_rod"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fio de Electro"
+			dependencies: [
+				"20000000900007"
+				"20000000900008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electrum_wire"
+			}
+			id: "20000000900012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 5.8d
+			description: [
+				"Fio de electro, o mais eficiente."
+			]
+			tasks: [
+				{
+					id: "3000000090000011"
+					item: {
+						count: 1
+						id: "createaddition:electrum_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chapa de Zinco"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:zinc_sheet"
+			}
+			id: "20000000900013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 6.9d
+			description: [
+				"Chapa de zinco."
+			]
+			tasks: [
+				{
+					id: "3000000090000012"
+					item: {
+						count: 1
+						id: "createaddition:zinc_sheet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Laminador"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003044"
+				"2000000000003002"
+				"20000000900001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:rolling_mill"
+			}
+			id: "20000000900014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000090100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100027"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.2d
+			y: 3.4d
+			description: [
+				"Máquina que transforma lingotes em fios e barras."
+			]
+			tasks: [
+				{
+					id: "3000000090000013"
+					item: {
+						count: 1
+						id: "createaddition:rolling_mill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bobina Vazia"
+			dependencies: [
+				"20000000900001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:spool"
+			}
+			id: "20000000900015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 2.3d
+			description: [
+				"Suporte para enrolar fio."
+			]
+			tasks: [
+				{
+					id: "3000000090000014"
+					item: {
+						count: 1
+						id: "createaddition:spool"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bobina de Cobre"
+			dependencies: [
+				"20000000900015"
+				"20000000900001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:copper_spool"
+			}
+			id: "20000000900016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 0.0d
+			description: [
+				"Bobina com fio de cobre, usada em motores."
+			]
+			tasks: [
+				{
+					id: "3000000090000015"
+					item: {
+						count: 1
+						id: "createaddition:copper_spool"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bobina de Ouro"
+			dependencies: [
+				"20000000900015"
+				"20000000900007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:gold_spool"
+			}
+			id: "20000000900017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 2.3d
+			description: [
+				"Bobina com fio de ouro."
+			]
+			tasks: [
+				{
+					id: "3000000090000016"
+					item: {
+						count: 1
+						id: "createaddition:gold_spool"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bobina de Electro"
+			dependencies: [
+				"20000000900015"
+				"20000000900012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electrum_spool"
+			}
+			id: "20000000900018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 4.6d
+			description: [
+				"Bobina com fio de electro."
+			]
+			tasks: [
+				{
+					id: "3000000090000017"
+					item: {
+						count: 1
+						id: "createaddition:electrum_spool"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Motor Elétrico"
+			dependencies: [
+				"2000000000003001"
+				"20000000900022"
+				"20000000900016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electric_motor"
+			}
+			id: "20000000900019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000090100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100037"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.2d
+			y: 11.7d
+			description: [
+				"Gira usando eletricidade. Substitui o motor de manivela em várias máquinas."
+			]
+			tasks: [
+				{
+					id: "3000000090000018"
+					item: {
+						count: 1
+						id: "createaddition:electric_motor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Alternador"
+			dependencies: [
+				"2000000000003001"
+				"20000000900016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:alternator"
+			}
+			id: "20000000900020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000090100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100039"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.2d
+			y: 14.0d
+			description: [
+				"Gera eletricidade a partir da rotação do Create."
+			]
+			tasks: [
+				{
+					id: "3000000090000019"
+					item: {
+						count: 1
+						id: "createaddition:alternator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Servomotor"
+			dependencies: [
+				"2000000000003068"
+				"20000000900019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:servo_motor"
+			}
+			id: "20000000900021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 12.8d
+			description: [
+				"Motor de precisão, que controla a velocidade e o sentido."
+			]
+			tasks: [
+				{
+					id: "3000000090000020"
+					item: {
+						count: 1
+						id: "createaddition:servo_motor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Capacitor"
+			dependencies: [
+				"20000000900001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:capacitor"
+			}
+			id: "20000000900022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 12.8d
+			description: [
+				"Guarda um pouco de energia."
+			]
+			tasks: [
+				{
+					id: "3000000090000021"
+					item: {
+						count: 1
+						id: "createaddition:capacitor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Acumulador"
+			dependencies: [
+				"2000000000003061"
+				"20000000900022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:modular_accumulator"
+			}
+			id: "20000000900023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000090100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100045"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.6d
+			y: 12.8d
+			description: [
+				"Banco de energia em várias camadas."
+			]
+			tasks: [
+				{
+					id: "3000000090000022"
+					item: {
+						count: 1
+						id: "createaddition:modular_accumulator"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Conector Pequeno"
+			dependencies: [
+				"2000000000003001"
+				"20000000900001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:connector"
+			}
+			id: "20000000900024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 15.1d
+			description: [
+				"Liga os blocos elétricos com cabos."
+			]
+			tasks: [
+				{
+					id: "3000000090000023"
+					item: {
+						count: 1
+						id: "createaddition:connector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Conector Grande"
+			dependencies: [
+				"2000000000003001"
+				"20000000900024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:large_connector"
+			}
+			id: "20000000900025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 11.7d
+			description: [
+				"Conector para correntes maiores."
+			]
+			tasks: [
+				{
+					id: "3000000090000024"
+					item: {
+						count: 1
+						id: "createaddition:large_connector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Conector Pequeno com Luz"
+			dependencies: [
+				"20000000900024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:small_light_connector"
+			}
+			id: "20000000900026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 14.0d
+			description: [
+				"Conector com luz."
+			]
+			tasks: [
+				{
+					id: "3000000090000025"
+					item: {
+						count: 1
+						id: "createaddition:small_light_connector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Relé de Redstone"
+			dependencies: [
+				"20000000900024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:redstone_relay"
+			}
+			id: "20000000900027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 16.3d
+			description: [
+				"Liga ou desliga a energia com um sinal."
+			]
+			tasks: [
+				{
+					id: "3000000090000026"
+					item: {
+						count: 1
+						id: "createaddition:redstone_relay"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Adaptador Digital"
+			dependencies: [
+				"20000000900024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:digital_adapter"
+			}
+			id: "20000000900028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 18.6d
+			description: [
+				"Controla máquinas Create por computador."
+			]
+			tasks: [
+				{
+					id: "3000000090000027"
+					item: {
+						count: 1
+						id: "createaddition:digital_adapter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Interface de Energia Portátil"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003031"
+				"20000000900016"
+				"20000000900024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:portable_energy_interface"
+			}
+			id: "20000000900029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 14.0d
+			description: [
+				"Carrega itens em vagões e engenhocas."
+			]
+			tasks: [
+				{
+					id: "3000000090000028"
+					item: {
+						count: 1
+						id: "createaddition:portable_energy_interface"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bobina de Tesla"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003061"
+				"20000000900022"
+				"20000000900016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:tesla_coil"
+			}
+			id: "20000000900030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 16.3d
+			description: [
+				"Dá choque em criaturas e carrega itens."
+			]
+			tasks: [
+				{
+					id: "3000000090000029"
+					item: {
+						count: 1
+						id: "createaddition:tesla_coil"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bomba Elétrica"
+			dependencies: [
+				"20000000900022"
+				"2000000000003054"
+				"20000000900016"
+				"20000000900019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electric_pump"
+			}
+			id: "20000000900031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 15.1d
+			description: [
+				"Bomba que usa eletricidade."
+			]
+			tasks: [
+				{
+					id: "3000000090000030"
+					item: {
+						count: 1
+						id: "createaddition:electric_pump"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pó de Diamante"
+			dependencies: [
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:diamond_grit"
+			}
+			id: "20000000900032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 23.4d
+			description: [
+				"Pó para lixar e polir."
+			]
+			tasks: [
+				{
+					id: "3000000090000031"
+					item: {
+						count: 1
+						id: "createaddition:diamond_grit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lixa de Diamante"
+			dependencies: [
+				"20000000900032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:diamond_grit_sandpaper"
+			}
+			id: "20000000900033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 25.7d
+			description: [
+				"Lixa que acelera o polimento."
+			]
+			tasks: [
+				{
+					id: "3000000090000032"
+					item: {
+						count: 1
+						id: "createaddition:diamond_grit_sandpaper"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arame Farpado"
+			dependencies: [
+				"20000000900006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:barbed_wire"
+			}
+			id: "20000000900034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 28.0d
+			description: [
+				"Fere quem encosta."
+			]
+			tasks: [
+				{
+					id: "3000000090000033"
+					item: {
+						count: 1
+						id: "createaddition:barbed_wire"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Biomassa"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:biomass"
+			}
+			id: "20000000900035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 25.7d
+			description: [
+				"Resto de plantas, prensado pela máquina. Serve de combustível."
+			]
+			tasks: [
+				{
+					id: "3000000090000034"
+					item: {
+						count: 1
+						id: "createaddition:biomass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pelota de Biomassa"
+			dependencies: [
+				"20000000900035"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:biomass_pellet"
+			}
+			id: "20000000900036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 30.3d
+			description: [
+				"Biomassa prensada."
+			]
+			tasks: [
+				{
+					id: "3000000090000035"
+					item: {
+						count: 1
+						id: "createaddition:biomass_pellet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bloco de Biomassa"
+			dependencies: [
+				"20000000900036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:biomass_pellet_block"
+			}
+			id: "20000000900037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 30.3d
+			description: [
+				"Combustível compacto."
+			]
+			tasks: [
+				{
+					id: "3000000090000036"
+					item: {
+						count: 1
+						id: "createaddition:biomass_pellet_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bioetanol"
+			dependencies: [
+				"20000000900035"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:bioethanol"
+			}
+			id: "20000000900038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 25.7d
+			description: [
+				"Combustível líquido feito de plantas."
+			]
+			tasks: [
+				{
+					id: "3000000090000037"
+					item: {
+						count: 1
+						id: "createaddition:bioethanol"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Óleo de Semente"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:seed_oil"
+			}
+			id: "20000000900039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 28.0d
+			description: [
+				"Óleo extraído de sementes."
+			]
+			tasks: [
+				{
+					id: "3000000090000038"
+					item: {
+						count: 1
+						id: "createaddition:seed_oil"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Canudo"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:straw"
+			}
+			id: "20000000900040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 30.3d
+			description: [
+				"Canudo para beber."
+			]
+			tasks: [
+				{
+					id: "3000000090000039"
+					item: {
+						count: 1
+						id: "createaddition:straw"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Base de Bolo"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:cake_base"
+			}
+			id: "20000000900041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 32.6d
+			description: [
+				"Massa de bolo, para a receita da máquina."
+			]
+			tasks: [
+				{
+					id: "3000000090000040"
+					item: {
+						count: 1
+						id: "createaddition:cake_base"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Base de Bolo Assada"
+			dependencies: [
+				"20000000900041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:cake_base_baked"
+			}
+			id: "20000000900042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 28.0d
+			description: [
+				"Base de bolo pronta."
+			]
+			tasks: [
+				{
+					id: "3000000090000041"
+					item: {
+						count: 1
+						id: "createaddition:cake_base_baked"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolo de Chocolate"
+			dependencies: [
+				"20000000900042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:chocolate_cake"
+			}
+			id: "20000000900043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 25.7d
+			description: [
+				"Bolo de chocolate, feito no esquema de bolos."
+			]
+			tasks: [
+				{
+					id: "3000000090000042"
+					item: {
+						count: 1
+						id: "createaddition:chocolate_cake"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bolo de Mel"
+			dependencies: [
+				"20000000900042"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:honey_cake"
+			}
+			id: "20000000900044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 28.0d
+			description: [
+				"Bolo de mel."
+			]
+			tasks: [
+				{
+					id: "3000000090000043"
+					item: {
+						count: 1
+						id: "createaddition:honey_cake"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Amuleto de Ouro Pálido"
+			dependencies: [
+				"20000000900008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createaddition:electrum_amulet"
+			}
+			id: "20000000900045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000090100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000090100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 30.3d
+			description: [
+				"Amuleto de electro."
+			]
+			tasks: [
+				{
+					id: "3000000090000044"
+					item: {
+						count: 1
+						id: "createaddition:electrum_amulet"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
