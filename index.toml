@@ -33,6 +33,10 @@ file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
 hash = "9e5d7e8a015a5af0b1477664af0caf8efd750d1a67d6cf6fab263b9795139f42"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/armas.snbt"
+hash = "f4b45a4ee2bfbbb44144460d50fb38d65feb722b2f8f259d7b97d74907d0bc9d"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/armazenamento.snbt"
 hash = "25ab17948e3eb99e35a69415e2180b627d637fe9013b86f454098443d7018a8a"
 

@@ -1,0 +1,2877 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "armas"
+	title: "Armas: Simply Swords e Miracles"
+	group: "0000000000000002"
+	icon: {
+		id: "simplyswords:iron_longsword"
+	}
+	id: "1000000000009200"
+	images: [ ]
+	order_index: 19
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Chakram de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_chakram"
+			}
+			id: "20000000920001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100001"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"Arma de arremesso que volta para a mão. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000000"
+					item: {
+						count: 1
+						id: "simplyswords:iron_chakram"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Claymore de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_claymore"
+			}
+			id: "20000000920002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 2.3d
+			description: [
+				"Espada pesada de duas mãos. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000001"
+					item: {
+						count: 1
+						id: "simplyswords:iron_claymore"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sabre de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_cutlass"
+			}
+			id: "20000000920003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 4.6d
+			description: [
+				"Sabre curvo e rápido. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000002"
+					item: {
+						count: 1
+						id: "simplyswords:iron_cutlass"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Glaive de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_glaive"
+			}
+			id: "20000000920004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 6.9d
+			description: [
+				"Lâmina longa de haste. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000003"
+					item: {
+						count: 1
+						id: "simplyswords:iron_glaive"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_greataxe"
+			}
+			id: "20000000920005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 9.2d
+			description: [
+				"Machado enorme, lento e muito forte. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000004"
+					item: {
+						count: 1
+						id: "simplyswords:iron_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Martelo Grande de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_greathammer"
+			}
+			id: "20000000920006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Martelo pesado que atordoa. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000005"
+					item: {
+						count: 1
+						id: "simplyswords:iron_greathammer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Alabarda de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_halberd"
+			}
+			id: "20000000920007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Alabarda, com alcance e dano. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000006"
+					item: {
+						count: 1
+						id: "simplyswords:iron_halberd"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Katana de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_katana"
+			}
+			id: "20000000920008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 4.6d
+			description: [
+				"Lâmina fina e rápida. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000007"
+					item: {
+						count: 1
+						id: "simplyswords:iron_katana"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_longsword"
+			}
+			id: "20000000920009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000092100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100017"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.6d
+			y: 6.9d
+			description: [
+				"Espada longa, equilibrada. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000008"
+					item: {
+						count: 1
+						id: "simplyswords:iron_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Florete de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_rapier"
+			}
+			id: "20000000920010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 9.2d
+			description: [
+				"Florete, ágil e preciso. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000009"
+					item: {
+						count: 1
+						id: "simplyswords:iron_rapier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sai de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_sai"
+			}
+			id: "20000000920011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 0.0d
+			description: [
+				"Par de adagas curtas. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000010"
+					item: {
+						count: 1
+						id: "simplyswords:iron_sai"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foice de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_scythe"
+			}
+			id: "20000000920012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 2.3d
+			description: [
+				"Foice de ceifar, com alcance. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000011"
+					item: {
+						count: 1
+						id: "simplyswords:iron_scythe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lança de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_spear"
+			}
+			id: "20000000920013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 4.6d
+			description: [
+				"Lança com bom alcance. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000012"
+					item: {
+						count: 1
+						id: "simplyswords:iron_spear"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lâmina Dupla de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_twinblade"
+			}
+			id: "20000000920014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 6.9d
+			description: [
+				"Lâmina dupla, para ataques rápidos. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000013"
+					item: {
+						count: 1
+						id: "simplyswords:iron_twinblade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Glaive de Guerra de Ferro"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:iron_warglaive"
+			}
+			id: "20000000920015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 9.2d
+			description: [
+				"Glaive de guerra, rápida e leve. Faça com ferro e uma barra."
+			]
+			tasks: [
+				{
+					id: "3000000092000014"
+					item: {
+						count: 1
+						id: "simplyswords:iron_warglaive"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa de Ouro"
+			dependencies: [
+				"1000000000950004"
+				"20000000920009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:gold_longsword"
+			}
+			id: "20000000920016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000092100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100031"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 9.8d
+			y: 0.0d
+			description: [
+				"Versão de ouro desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000015"
+					item: {
+						count: 1
+						id: "simplyswords:gold_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Claymore de Ouro"
+			dependencies: [
+				"1000000000950004"
+				"20000000920002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:gold_claymore"
+			}
+			id: "20000000920017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 2.3d
+			description: [
+				"Versão de ouro desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000016"
+					item: {
+						count: 1
+						id: "simplyswords:gold_claymore"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Katana de Ouro"
+			dependencies: [
+				"1000000000950004"
+				"20000000920008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:gold_katana"
+			}
+			id: "20000000920018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 4.6d
+			description: [
+				"Versão de ouro desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000017"
+					item: {
+						count: 1
+						id: "simplyswords:gold_katana"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Ouro"
+			dependencies: [
+				"1000000000950004"
+				"20000000920005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:gold_greataxe"
+			}
+			id: "20000000920019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 6.9d
+			description: [
+				"Versão de ouro desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000018"
+					item: {
+						count: 1
+						id: "simplyswords:gold_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Florete de Ouro"
+			dependencies: [
+				"1000000000950004"
+				"20000000920010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:gold_rapier"
+			}
+			id: "20000000920020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 9.2d
+			description: [
+				"Versão de ouro desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000019"
+					item: {
+						count: 1
+						id: "simplyswords:gold_rapier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000920016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:diamond_longsword"
+			}
+			id: "20000000920021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000092100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100041"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 14.0d
+			description: [
+				"Versão de diamante desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000020"
+					item: {
+						count: 1
+						id: "simplyswords:diamond_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Claymore de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000920017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:diamond_claymore"
+			}
+			id: "20000000920022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 16.3d
+			description: [
+				"Versão de diamante desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000021"
+					item: {
+						count: 1
+						id: "simplyswords:diamond_claymore"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Katana de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000920018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:diamond_katana"
+			}
+			id: "20000000920023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 18.6d
+			description: [
+				"Versão de diamante desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000022"
+					item: {
+						count: 1
+						id: "simplyswords:diamond_katana"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000920019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:diamond_greataxe"
+			}
+			id: "20000000920024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100046"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 20.9d
+			description: [
+				"Versão de diamante desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000023"
+					item: {
+						count: 1
+						id: "simplyswords:diamond_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Florete de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000920020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:diamond_rapier"
+			}
+			id: "20000000920025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100048"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 23.2d
+			description: [
+				"Versão de diamante desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000024"
+					item: {
+						count: 1
+						id: "simplyswords:diamond_rapier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa de Netherita"
+			dependencies: [
+				"20000000920021"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:netherite_longsword"
+			}
+			id: "20000000920026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000092100050"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100051"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.2d
+			y: 14.0d
+			description: [
+				"Versão de netherita desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000025"
+					item: {
+						count: 1
+						id: "simplyswords:netherite_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Claymore de Netherita"
+			dependencies: [
+				"20000000920022"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:netherite_claymore"
+			}
+			id: "20000000920027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 16.3d
+			description: [
+				"Versão de netherita desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000026"
+					item: {
+						count: 1
+						id: "simplyswords:netherite_claymore"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Katana de Netherita"
+			dependencies: [
+				"20000000920023"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:netherite_katana"
+			}
+			id: "20000000920028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100054"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 18.6d
+			description: [
+				"Versão de netherita desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000027"
+					item: {
+						count: 1
+						id: "simplyswords:netherite_katana"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Netherita"
+			dependencies: [
+				"20000000920024"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:netherite_greataxe"
+			}
+			id: "20000000920029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100056"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 20.9d
+			description: [
+				"Versão de netherita desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000028"
+					item: {
+						count: 1
+						id: "simplyswords:netherite_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Florete de Netherita"
+			dependencies: [
+				"20000000920025"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:netherite_rapier"
+			}
+			id: "20000000920030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100058"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 23.2d
+			description: [
+				"Versão de netherita desta arma, mais forte."
+			]
+			tasks: [
+				{
+					id: "3000000092000029"
+					item: {
+						count: 1
+						id: "simplyswords:netherite_rapier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gema Fundida no Nether"
+			dependencies: [
+				"20000000920041"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:netherfused_gem"
+			}
+			id: "20000000920031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100060"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 18.6d
+			description: [
+				"Gema usada para melhorar armas para a netherita."
+			]
+			tasks: [
+				{
+					id: "3000000092000030"
+					item: {
+						count: 1
+						id: "simplyswords:netherfused_gem"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gema Fundida em Runas"
+			dependencies: [
+				"20000000920041"
+				"20000000920031"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runefused_gem"
+			}
+			id: "20000000920032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100062"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 30.3d
+			description: [
+				"Gema que concede poderes rúnicos às armas."
+			]
+			tasks: [
+				{
+					id: "3000000092000031"
+					item: {
+						count: 1
+						id: "simplyswords:runefused_gem"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Forja Rúnica"
+			dependencies: [
+				"1000000000950004"
+				"2000000000091001"
+				"20000000920032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runic_forge"
+			}
+			id: "20000000920033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000092100064"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100065"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.6d
+			y: 30.3d
+			description: [
+				"Bancada para forjar armas rúnicas."
+			]
+			tasks: [
+				{
+					id: "3000000092000032"
+					item: {
+						count: 1
+						id: "simplyswords:runic_forge"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada Longa Rúnica"
+			dependencies: [
+				"2000000000093002"
+				"20000000920033"
+				"20000000920026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runic_longsword"
+			}
+			id: "20000000920034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100066"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 28.0d
+			description: [
+				"Arma rúnica, com habilidade especial."
+			]
+			tasks: [
+				{
+					id: "3000000092000033"
+					item: {
+						count: 1
+						id: "simplyswords:runic_longsword"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Claymore Rúnica"
+			dependencies: [
+				"2000000000093002"
+				"20000000920033"
+				"20000000920027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runic_claymore"
+			}
+			id: "20000000920035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100068"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 30.3d
+			description: [
+				"Arma rúnica, com habilidade especial."
+			]
+			tasks: [
+				{
+					id: "3000000092000034"
+					item: {
+						count: 1
+						id: "simplyswords:runic_claymore"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Katana Rúnica"
+			dependencies: [
+				"2000000000093002"
+				"20000000920033"
+				"20000000920028"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runic_katana"
+			}
+			id: "20000000920036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100070"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 32.6d
+			description: [
+				"Arma rúnica, com habilidade especial."
+			]
+			tasks: [
+				{
+					id: "3000000092000035"
+					item: {
+						count: 1
+						id: "simplyswords:runic_katana"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande Rúnica"
+			dependencies: [
+				"2000000000093002"
+				"20000000920033"
+				"20000000920029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runic_greataxe"
+			}
+			id: "20000000920037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100072"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 28.0d
+			description: [
+				"Arma rúnica, com habilidade especial."
+			]
+			tasks: [
+				{
+					id: "3000000092000036"
+					item: {
+						count: 1
+						id: "simplyswords:runic_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Florete Rúnica"
+			dependencies: [
+				"2000000000093002"
+				"20000000920033"
+				"20000000920030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runic_rapier"
+			}
+			id: "20000000920038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100074"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 30.3d
+			description: [
+				"Arma rúnica, com habilidade especial."
+			]
+			tasks: [
+				{
+					id: "3000000092000037"
+					item: {
+						count: 1
+						id: "simplyswords:runic_rapier"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Foice Rúnica"
+			dependencies: [
+				"2000000000093002"
+				"20000000920033"
+				"20000000920026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:runic_scythe"
+			}
+			id: "20000000920039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100076"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 32.6d
+			description: [
+				"Arma rúnica, com habilidade especial."
+			]
+			tasks: [
+				{
+					id: "3000000092000038"
+					item: {
+						count: 1
+						id: "simplyswords:runic_scythe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Resquício Contido"
+			dependencies: [
+				"1000000000000007"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:contained_remnant"
+			}
+			id: "20000000920040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100078"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 29.1d
+			description: [
+				"Resquício de um mundo antigo, base de armas únicas."
+			]
+			tasks: [
+				{
+					id: "3000000092000039"
+					item: {
+						count: 1
+						id: "simplyswords:contained_remnant"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Resquício Fortalecido"
+			dependencies: [
+				"20000000920040"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:empowered_remnant"
+			}
+			id: "20000000920041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100080"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 28.0d
+			description: [
+				"Resquício melhorado."
+			]
+			tasks: [
+				{
+					id: "3000000092000040"
+					item: {
+						count: 1
+						id: "simplyswords:empowered_remnant"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Dreadtide"
+			dependencies: [
+				"20000000920041"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:dreadtide"
+			}
+			id: "20000000920042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000092100082"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100083"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 17.6d
+			y: 29.1d
+			description: [
+				"Arma única, que invoca a maré."
+			]
+			tasks: [
+				{
+					id: "3000000092000041"
+					item: {
+						count: 1
+						id: "simplyswords:dreadtide"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Espada em um Palito"
+			dependencies: [
+				"20000000920009"
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplyswords:sword_on_a_stick"
+			}
+			id: "20000000920043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100084"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 15.0d
+			y: 30.3d
+			description: [
+				"Uma espada em um palito. Sim."
+			]
+			tasks: [
+				{
+					id: "3000000092000042"
+					item: {
+						count: 1
+						id: "simplyswords:sword_on_a_stick"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado de Madeira"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:wooden_staff"
+			}
+			id: "20000000920044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100086"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 37.4d
+			description: [
+				"Cajado simples do Weapons of Miracles."
+			]
+			tasks: [
+				{
+					id: "3000000092000043"
+					item: {
+						count: 1
+						id: "wom:wooden_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado de Pedra"
+			dependencies: [
+				"20000000920044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:stone_staff"
+			}
+			id: "20000000920045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100088"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 37.4d
+			description: [
+				"Cajado de pedra."
+			]
+			tasks: [
+				{
+					id: "3000000092000044"
+					item: {
+						count: 1
+						id: "wom:stone_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado de Ferro"
+			dependencies: [
+				"1000000000000007"
+				"20000000920045"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:iron_staff"
+			}
+			id: "20000000920046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100090"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 37.4d
+			description: [
+				"Cajado de ferro."
+			]
+			tasks: [
+				{
+					id: "3000000092000045"
+					item: {
+						count: 1
+						id: "wom:iron_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado de Ouro"
+			dependencies: [
+				"1000000000950004"
+				"20000000920046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:golden_staff"
+			}
+			id: "20000000920047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100092"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 37.4d
+			description: [
+				"Cajado de ouro."
+			]
+			tasks: [
+				{
+					id: "3000000092000046"
+					item: {
+						count: 1
+						id: "wom:golden_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"20000000920047"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:diamond_staff"
+			}
+			id: "20000000920048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100094"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 37.4d
+			description: [
+				"Cajado de diamante."
+			]
+			tasks: [
+				{
+					id: "3000000092000047"
+					item: {
+						count: 1
+						id: "wom:diamond_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cajado de Netherita"
+			dependencies: [
+				"2000000000091011"
+				"20000000920048"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:netherite_staff"
+			}
+			id: "20000000920049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100096"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 13.0d
+			y: 37.4d
+			description: [
+				"Cajado de netherita."
+			]
+			tasks: [
+				{
+					id: "3000000092000048"
+					item: {
+						count: 1
+						id: "wom:netherite_staff"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Ferro (Miracles)"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:iron_greataxe"
+			}
+			id: "20000000920050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100098"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 37.4d
+			description: [
+				"Machado pesado."
+			]
+			tasks: [
+				{
+					id: "3000000092000049"
+					item: {
+						count: 1
+						id: "wom:iron_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Ouro (Miracles)"
+			dependencies: [
+				"1000000000950004"
+				"20000000920050"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:golden_greataxe"
+			}
+			id: "20000000920051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 20.2d
+			y: 37.4d
+			description: [
+				"Machado de ouro."
+			]
+			tasks: [
+				{
+					id: "3000000092000050"
+					item: {
+						count: 1
+						id: "wom:golden_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Diamante (Miracles)"
+			dependencies: [
+				"2000000000093002"
+				"20000000920051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:diamond_greataxe"
+			}
+			id: "20000000920052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100102"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100103"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 22.8d
+			y: 37.4d
+			description: [
+				"Machado de diamante."
+			]
+			tasks: [
+				{
+					id: "3000000092000051"
+					item: {
+						count: 1
+						id: "wom:diamond_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Machado Grande de Netherita (Miracles)"
+			dependencies: [
+				"2000000000091011"
+				"20000000920052"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:netherite_greataxe"
+			}
+			id: "20000000920053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100104"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 25.4d
+			y: 37.4d
+			description: [
+				"Machado de netherita."
+			]
+			tasks: [
+				{
+					id: "3000000092000052"
+					item: {
+						count: 1
+						id: "wom:netherite_greataxe"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Monóculo Dourado"
+			dependencies: [
+				"1000000000950004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:golden_monocle"
+			}
+			id: "20000000920054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100106"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 42.2d
+			description: [
+				"Acessório de ouro."
+			]
+			tasks: [
+				{
+					id: "3000000092000053"
+					item: {
+						count: 1
+						id: "wom:golden_monocle"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Relógio de Bolso Dourado"
+			dependencies: [
+				"1000000000950004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:golden_chrono"
+			}
+			id: "20000000920055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100108"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 44.5d
+			description: [
+				"Acessório de ouro."
+			]
+			tasks: [
+				{
+					id: "3000000092000054"
+					item: {
+						count: 1
+						id: "wom:golden_chrono"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Brincos de Esmeralda"
+			dependencies: [
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:emerald_earrings"
+			}
+			id: "20000000920056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100110"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 46.8d
+			description: [
+				"Acessório de esmeralda."
+			]
+			tasks: [
+				{
+					id: "3000000092000055"
+					item: {
+						count: 1
+						id: "wom:emerald_earrings"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Coroa de Diamante"
+			dependencies: [
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:diamond_crown"
+			}
+			id: "20000000920057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100112"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 49.1d
+			description: [
+				"Coroa, acessório de diamante."
+			]
+			tasks: [
+				{
+					id: "3000000092000056"
+					item: {
+						count: 1
+						id: "wom:diamond_crown"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Máscara de Netherita"
+			dependencies: [
+				"2000000000091011"
+				"20000000920057"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:netherite_mask"
+			}
+			id: "20000000920058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100114"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 46.8d
+			description: [
+				"Acessório de netherita."
+			]
+			tasks: [
+				{
+					id: "3000000092000057"
+					item: {
+						count: 1
+						id: "wom:netherite_mask"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cinto de Netherita"
+			dependencies: [
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:netherite_belt"
+			}
+			id: "20000000920059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100116"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 51.4d
+			description: [
+				"Acessório de netherita."
+			]
+			tasks: [
+				{
+					id: "3000000092000058"
+					item: {
+						count: 1
+						id: "wom:netherite_belt"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Antitheus"
+			dependencies: [
+				"20000000920049"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:antitheus"
+			}
+			id: "20000000920060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100118"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 42.2d
+			description: [
+				"Arma única do Weapons of Miracles."
+			]
+			tasks: [
+				{
+					id: "3000000092000059"
+					item: {
+						count: 1
+						id: "wom:antitheus"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jabberwocky"
+			dependencies: [
+				"1000000000000007"
+				"20000000920049"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:jabberwocky"
+			}
+			id: "20000000920061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100120"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 44.5d
+			description: [
+				"Manoplas com garras."
+			]
+			tasks: [
+				{
+					id: "3000000092000060"
+					item: {
+						count: 1
+						id: "wom:jabberwocky"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Napoleon"
+			dependencies: [
+				"2000000000091011"
+				"20000000920049"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:napoleon"
+			}
+			id: "20000000920062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100122"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 46.8d
+			description: [
+				"Arma única."
+			]
+			tasks: [
+				{
+					id: "3000000092000061"
+					item: {
+						count: 1
+						id: "wom:napoleon"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Satsujin"
+			dependencies: [
+				"20000000920049"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:satsujin"
+			}
+			id: "20000000920063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100124"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 49.1d
+			description: [
+				"Arma única."
+			]
+			tasks: [
+				{
+					id: "3000000092000062"
+					item: {
+						count: 1
+						id: "wom:satsujin"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Solar"
+			dependencies: [
+				"2000000000091011"
+				"20000000920049"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "wom:solar"
+			}
+			id: "20000000920064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000092100126"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000092100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 51.4d
+			description: [
+				"Arma única, de luz."
+			]
+			tasks: [
+				{
+					id: "3000000092000063"
+					item: {
+						count: 1
+						id: "wom:solar"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
