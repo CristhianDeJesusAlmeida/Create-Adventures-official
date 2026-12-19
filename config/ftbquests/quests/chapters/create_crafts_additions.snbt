@@ -1672,7 +1672,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:bioethanol"
+				id: "createaddition:bioethanol_bucket"
 			}
 			id: "20000000900038"
 			hide_dependency_lines: true
@@ -1703,7 +1703,7 @@
 					id: "3000000090000037"
 					item: {
 						count: 1
-						id: "createaddition:bioethanol"
+						id: "createaddition:bioethanol_bucket"
 					}
 					type: "item"
 				}
@@ -1716,7 +1716,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:seed_oil"
+				id: "createaddition:seed_oil_bucket"
 			}
 			id: "20000000900039"
 			hide_dependency_lines: true
@@ -1747,7 +1747,7 @@
 					id: "3000000090000038"
 					item: {
 						count: 1
-						id: "createaddition:seed_oil"
+						id: "createaddition:seed_oil_bucket"
 					}
 					type: "item"
 				}

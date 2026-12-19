@@ -1091,7 +1091,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "actuallyadditions:refined_canola_oil"
+				id: "actuallyadditions:refined_canola_oil_bucket"
 			}
 			id: "2000000000860025"
 			hide_dependency_lines: true
@@ -1122,7 +1122,7 @@
 					id: "3000000086000024"
 					item: {
 						count: 1
-						id: "actuallyadditions:refined_canola_oil"
+						id: "actuallyadditions:refined_canola_oil_bucket"
 					}
 					type: "item"
 				}
