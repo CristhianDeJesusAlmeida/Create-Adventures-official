@@ -53,6 +53,10 @@ file = "config/ftbquests/quests/chapters/create_new_age.snbt"
 hash = "e1daeec46150c8cda5a0808769e0015667ac313c84e5d816917a478322da3e3a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/culinaria.snbt"
+hash = "0797258ff60ebc3bb6a2b00776a901404ce95df74dce23ed5e4511cee94143bd"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/electrodynamics.snbt"
 hash = "96adcfed1d95a50166f1c6a02b9abdebf1351d65f5d2eaabaf00d0132206bb69"
 

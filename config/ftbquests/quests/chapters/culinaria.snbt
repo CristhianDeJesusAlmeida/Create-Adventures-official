@@ -1,0 +1,2844 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "culinaria"
+	title: "Culinária"
+	group: "0000000000000002"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "1000000000008500"
+	images: [ ]
+	order_index: 12
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Faca de Pederneira"
+			dependencies: [
+				"1000000000000004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "2000000000850001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100000"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100001"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 0.0d
+			description: [
+				"A primeira faca: corta ingredientes e colhe palha."
+			]
+			tasks: [
+				{
+					id: "3000000085000000"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Ferro"
+			dependencies: [
+				"2000000000850001"
+				"1000000000000007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:iron_knife"
+			}
+			id: "2000000000850002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100002"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 0.0d
+			description: [
+				"Faca resistente para a cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000085000001"
+					item: {
+						count: 1
+						id: "farmersdelight:iron_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Ouro"
+			dependencies: [
+				"2000000000850002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:golden_knife"
+			}
+			id: "2000000000850003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100004"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 0.0d
+			description: [
+				"Corta rápido, mas desgasta depressa."
+			]
+			tasks: [
+				{
+					id: "3000000085000002"
+					item: {
+						count: 1
+						id: "farmersdelight:golden_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Diamante"
+			dependencies: [
+				"2000000000093002"
+				"2000000000850002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:diamond_knife"
+			}
+			id: "2000000000850004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100006"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 2.5d
+			description: [
+				"Faca durável e afiada."
+			]
+			tasks: [
+				{
+					id: "3000000085000003"
+					item: {
+						count: 1
+						id: "farmersdelight:diamond_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Faca de Netherite"
+			dependencies: [
+				"2000000000850004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:netherite_knife"
+			}
+			id: "2000000000850005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100008"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 0.0d
+			description: [
+				"A melhor faca de cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000085000004"
+					item: {
+						count: 1
+						id: "farmersdelight:netherite_knife"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tábua de Corte"
+			dependencies: [
+				"2000000000850001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "2000000000850006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000085100010"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100011"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 2.5d
+			description: [
+				"Corte ingredientes com a faca sobre a tábua."
+			]
+			tasks: [
+				{
+					id: "3000000085000005"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Panela"
+			dependencies: [
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "2000000000850007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000085100012"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100013"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 2.5d
+			description: [
+				"Cozinha refeições com vários ingredientes."
+			]
+			tasks: [
+				{
+					id: "3000000085000006"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Frigideira"
+			dependencies: [
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "2000000000850008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100014"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100015"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 5.0d
+			description: [
+				"Frita alimentos sobre uma fonte de calor."
+			]
+			tasks: [
+				{
+					id: "3000000085000007"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fogão"
+			dependencies: [
+				"1000000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "2000000000850009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000085100016"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100017"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 7.5d
+			description: [
+				"Cozinha com panelas e frigideiras em cima."
+			]
+			tasks: [
+				{
+					id: "3000000085000008"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Corda"
+			dependencies: [
+				"2000000000850011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:rope"
+			}
+			id: "2000000000850010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100018"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 5.0d
+			description: [
+				"Corda trançada de palha, boa para a lavoura e para a construção."
+			]
+			tasks: [
+				{
+					id: "3000000085000009"
+					item: {
+						count: 1
+						id: "farmersdelight:rope"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Palha"
+			dependencies: [
+				"2000000000850001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:straw"
+			}
+			id: "2000000000850011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100020"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 5.0d
+			description: [
+				"Obtida ao cortar plantas com a faca."
+			]
+			tasks: [
+				{
+					id: "3000000085000010"
+					item: {
+						count: 1
+						id: "farmersdelight:straw"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Composto Orgânico"
+			dependencies: [
+				"2000000000850011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			id: "2000000000850012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100022"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 7.5d
+			description: [
+				"Fertiliza o solo e acelera as plantações."
+			]
+			tasks: [
+				{
+					id: "3000000085000011"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Lona"
+			dependencies: [
+				"2000000000850011"
+				"2000000000850010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:canvas"
+			}
+			id: "2000000000850013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100024"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 2.5d
+			description: [
+				"Tecido de corda e palha para tendas e placas."
+			]
+			tasks: [
+				{
+					id: "3000000085000012"
+					item: {
+						count: 1
+						id: "farmersdelight:canvas"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cesta de Madeira"
+			dependencies: [
+				"2000000000850013"
+				"2000000000850011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:wooden_basket"
+			}
+			id: "2000000000850014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100026"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 0.0d
+			description: [
+				"Guarda alimentos e itens soltos."
+			]
+			tasks: [
+				{
+					id: "3000000085000013"
+					item: {
+						count: 1
+						id: "farmersdelight:wooden_basket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Massa de Trigo"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:wheat_dough"
+			}
+			id: "2000000000850015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100028"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 13.0d
+			description: [
+				"Base para massas, pães e tortas."
+			]
+			tasks: [
+				{
+					id: "3000000085000014"
+					item: {
+						count: 1
+						id: "farmersdelight:wheat_dough"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Massa de Torta"
+			dependencies: [
+				"2000000000850015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:pie_crust"
+			}
+			id: "2000000000850016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100030"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100031"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 13.0d
+			description: [
+				"Casca para tortas e bolos."
+			]
+			tasks: [
+				{
+					id: "3000000085000015"
+					item: {
+						count: 1
+						id: "farmersdelight:pie_crust"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sementes de Tomate"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:tomato_seeds"
+			}
+			id: "2000000000850017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100032"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 15.5d
+			description: [
+				"Plante em solo fértil para colher tomates."
+			]
+			tasks: [
+				{
+					id: "3000000085000016"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_seeds"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Tomate"
+			dependencies: [
+				"2000000000850017"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:tomato"
+			}
+			id: "2000000000850018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100034"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 15.5d
+			description: [
+				"Ingrediente de molhos e saladas."
+			]
+			tasks: [
+				{
+					id: "3000000085000017"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Molho de Tomate"
+			dependencies: [
+				"2000000000850018"
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:tomato_sauce"
+			}
+			id: "2000000000850019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100036"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100037"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 13.0d
+			description: [
+				"Base de massas e ensopados."
+			]
+			tasks: [
+				{
+					id: "3000000085000018"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_sauce"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sementes de Repolho"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:cabbage_seeds"
+			}
+			id: "2000000000850020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100038"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 18.0d
+			description: [
+				"Plante para colher repolhos."
+			]
+			tasks: [
+				{
+					id: "3000000085000019"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage_seeds"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Repolho"
+			dependencies: [
+				"2000000000850020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:cabbage"
+			}
+			id: "2000000000850021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100040"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 18.0d
+			description: [
+				"Ingrediente de saladas e rolinhos."
+			]
+			tasks: [
+				{
+					id: "3000000085000020"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cebola"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:onion"
+			}
+			id: "2000000000850022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100042"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 20.5d
+			description: [
+				"Tempera quase tudo na cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000085000021"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arroz"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:rice"
+			}
+			id: "2000000000850023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100044"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 23.0d
+			description: [
+				"Cultivado na água rasa."
+			]
+			tasks: [
+				{
+					id: "3000000085000022"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Arroz Cozido"
+			dependencies: [
+				"2000000000850023"
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:cooked_rice"
+			}
+			id: "2000000000850024"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100046"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100047"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 20.5d
+			description: [
+				"Cozido na panela, acompanha muitos pratos."
+			]
+			tasks: [
+				{
+					id: "3000000085000023"
+					item: {
+						count: 1
+						id: "farmersdelight:cooked_rice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ovo Frito"
+			dependencies: [
+				"2000000000850008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:fried_egg"
+			}
+			id: "2000000000850025"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100048"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100049"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 13.0d
+			description: [
+				"Ovo feito na frigideira."
+			]
+			tasks: [
+				{
+					id: "3000000085000024"
+					item: {
+						count: 1
+						id: "farmersdelight:fried_egg"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Hambúrguer de Carne"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:beef_patty"
+			}
+			id: "2000000000850026"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100050"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 25.5d
+			description: [
+				"Carne moída pronta para grelhar."
+			]
+			tasks: [
+				{
+					id: "3000000085000025"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_patty"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bacon Cozido"
+			dependencies: [
+				"2000000000850008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:cooked_bacon"
+			}
+			id: "2000000000850027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100052"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 15.5d
+			description: [
+				"Bacon crocante."
+			]
+			tasks: [
+				{
+					id: "3000000085000026"
+					item: {
+						count: 1
+						id: "farmersdelight:cooked_bacon"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Hambúrguer"
+			dependencies: [
+				"2000000000850026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:hamburger"
+			}
+			id: "2000000000850028"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100054"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100055"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 31.0d
+			description: [
+				"Pão, carne e vegetais."
+			]
+			tasks: [
+				{
+					id: "3000000085000027"
+					item: {
+						count: 1
+						id: "farmersdelight:hamburger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sanduíche de Bacon"
+			dependencies: [
+				"2000000000850027"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:bacon_sandwich"
+			}
+			id: "2000000000850029"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100056"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100057"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 31.0d
+			description: [
+				"Bacon, pão e vegetais."
+			]
+			tasks: [
+				{
+					id: "3000000085000028"
+					item: {
+						count: 1
+						id: "farmersdelight:bacon_sandwich"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sanduíche de Frango"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:chicken_sandwich"
+			}
+			id: "2000000000850030"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100058"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100059"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 33.5d
+			description: [
+				"Frango, pão e vegetais."
+			]
+			tasks: [
+				{
+					id: "3000000085000029"
+					item: {
+						count: 1
+						id: "farmersdelight:chicken_sandwich"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Salada Mista"
+			dependencies: [
+				"2000000000850021"
+				"2000000000850018"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:mixed_salad"
+			}
+			id: "2000000000850031"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100060"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100061"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 31.0d
+			description: [
+				"Salada de verduras e legumes."
+			]
+			tasks: [
+				{
+					id: "3000000085000030"
+					item: {
+						count: 1
+						id: "farmersdelight:mixed_salad"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Salada de Frutas"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:fruit_salad"
+			}
+			id: "2000000000850032"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100062"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100063"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 36.0d
+			description: [
+				"Frutas picadas."
+			]
+			tasks: [
+				{
+					id: "3000000085000031"
+					item: {
+						count: 1
+						id: "farmersdelight:fruit_salad"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sopa de Legumes"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:vegetable_soup"
+			}
+			id: "2000000000850033"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100064"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100065"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 31.0d
+			description: [
+				"Legumes cozidos na panela."
+			]
+			tasks: [
+				{
+					id: "3000000085000032"
+					item: {
+						count: 1
+						id: "farmersdelight:vegetable_soup"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ensopado de Carne"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "2000000000850034"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100066"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100067"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 33.5d
+			description: [
+				"Carne e legumes na panela."
+			]
+			tasks: [
+				{
+					id: "3000000085000033"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sopa de Frango"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:chicken_soup"
+			}
+			id: "2000000000850035"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100068"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100069"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 36.0d
+			description: [
+				"Frango e legumes na panela."
+			]
+			tasks: [
+				{
+					id: "3000000085000034"
+					item: {
+						count: 1
+						id: "farmersdelight:chicken_soup"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ensopado de Peixe"
+			dependencies: [
+				"2000000000850019"
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:fish_stew"
+			}
+			id: "2000000000850036"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100070"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100071"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 31.0d
+			description: [
+				"Peixe e legumes na panela."
+			]
+			tasks: [
+				{
+					id: "3000000085000035"
+					item: {
+						count: 1
+						id: "farmersdelight:fish_stew"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Caldo de Osso"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:bone_broth"
+			}
+			id: "2000000000850037"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100072"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100073"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 38.5d
+			description: [
+				"Caldo de osso na panela."
+			]
+			tasks: [
+				{
+					id: "3000000085000036"
+					item: {
+						count: 1
+						id: "farmersdelight:bone_broth"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sopa de Macarrão"
+			dependencies: [
+				"2000000000850037"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:noodle_soup"
+			}
+			id: "2000000000850038"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100074"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100075"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 38.5d
+			description: [
+				"Caldo com massa."
+			]
+			tasks: [
+				{
+					id: "3000000085000037"
+					item: {
+						count: 1
+						id: "farmersdelight:noodle_soup"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Macarrão com Almôndegas"
+			dependencies: [
+				"2000000000850019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:pasta_with_meatballs"
+			}
+			id: "2000000000850039"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100076"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100077"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 33.5d
+			description: [
+				"Massa com carne e molho."
+			]
+			tasks: [
+				{
+					id: "3000000085000038"
+					item: {
+						count: 1
+						id: "farmersdelight:pasta_with_meatballs"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ratatouille"
+			dependencies: [
+				"2000000000850007"
+				"2000000000850022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:ratatouille"
+			}
+			id: "2000000000850040"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100078"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100079"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 33.5d
+			description: [
+				"Legumes refogados."
+			]
+			tasks: [
+				{
+					id: "3000000085000039"
+					item: {
+						count: 1
+						id: "farmersdelight:ratatouille"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Batata Recheada"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:stuffed_potato"
+			}
+			id: "2000000000850041"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100080"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100081"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 41.0d
+			description: [
+				"Batata assada recheada."
+			]
+			tasks: [
+				{
+					id: "3000000085000040"
+					item: {
+						count: 1
+						id: "farmersdelight:stuffed_potato"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Bife com Batatas"
+			dependencies: [
+				"2000000000850024"
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:steak_and_potatoes"
+			}
+			id: "2000000000850042"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100082"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 33.5d
+			description: [
+				"Prato forte."
+			]
+			tasks: [
+				{
+					id: "3000000085000041"
+					item: {
+						count: 1
+						id: "farmersdelight:steak_and_potatoes"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pastéis Cozidos"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:dumplings"
+			}
+			id: "2000000000850043"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100084"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100085"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 43.5d
+			description: [
+				"Massa recheada."
+			]
+			tasks: [
+				{
+					id: "3000000085000042"
+					item: {
+						count: 1
+						id: "farmersdelight:dumplings"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Rolinho de Alga"
+			dependencies: [
+				"2000000000850024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:kelp_roll"
+			}
+			id: "2000000000850044"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100086"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100087"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 36.0d
+			description: [
+				"Alga, arroz e recheio."
+			]
+			tasks: [
+				{
+					id: "3000000085000043"
+					item: {
+						count: 1
+						id: "farmersdelight:kelp_roll"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Rolinho de Salmão"
+			dependencies: [
+				"2000000000850024"
+				"2000000000850044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:salmon_roll"
+			}
+			id: "2000000000850045"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100088"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100089"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 36.0d
+			description: [
+				"Rolinho com salmão."
+			]
+			tasks: [
+				{
+					id: "3000000085000044"
+					item: {
+						count: 1
+						id: "farmersdelight:salmon_roll"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cidra de Maçã"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:apple_cider"
+			}
+			id: "2000000000850046"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100090"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100091"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 46.0d
+			description: [
+				"Bebida de maçã."
+			]
+			tasks: [
+				{
+					id: "3000000085000045"
+					item: {
+						count: 1
+						id: "farmersdelight:apple_cider"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Chocolate Quente"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:hot_cocoa"
+			}
+			id: "2000000000850047"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100092"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100093"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.5d
+			y: 48.5d
+			description: [
+				"Bebida quente que dá bônus."
+			]
+			tasks: [
+				{
+					id: "3000000085000046"
+					item: {
+						count: 1
+						id: "farmersdelight:hot_cocoa"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Suco de Melancia"
+			dependencies: [
+				"2000000000850006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:melon_juice"
+			}
+			id: "2000000000850048"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100094"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100095"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.0d
+			y: 41.0d
+			description: [
+				"Suco refrescante."
+			]
+			tasks: [
+				{
+					id: "3000000085000047"
+					item: {
+						count: 1
+						id: "farmersdelight:melon_juice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cheesecake de Frutas Vermelhas"
+			dependencies: [
+				"2000000000850016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:sweet_berry_cheesecake"
+			}
+			id: "2000000000850049"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100096"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100097"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 38.5d
+			description: [
+				"Torta doce de frutas vermelhas."
+			]
+			tasks: [
+				{
+					id: "3000000085000048"
+					item: {
+						count: 1
+						id: "farmersdelight:sweet_berry_cheesecake"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Biscoito de Mel"
+			dependencies: [
+				"2000000000850015"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "farmersdelight:honey_cookie"
+			}
+			id: "2000000000850050"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100098"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100099"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 36.0d
+			description: [
+				"Doce de mel."
+			]
+			tasks: [
+				{
+					id: "3000000085000049"
+					item: {
+						count: 1
+						id: "farmersdelight:honey_cookie"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Livro de Receitas"
+			dependencies: [
+				"2000000000850007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:recipe_book"
+			}
+			id: "2000000000850051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000085100100"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100101"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.5d
+			y: 54.0d
+			description: [
+				"Livro que mostra o que dá para fazer com o que está na cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000085000050"
+					item: {
+						count: 1
+						id: "cookingforblockheads:recipe_book"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mesa de Cozinha"
+			dependencies: [
+				"2000000000850051"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:cooking_table"
+			}
+			id: "2000000000850052"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000085100102"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100103"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 5.0d
+			y: 54.0d
+			description: [
+				"Fabrica pratos usando itens dos baús ao redor."
+			]
+			tasks: [
+				{
+					id: "3000000085000051"
+					item: {
+						count: 1
+						id: "cookingforblockheads:cooking_table"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Balcão de Cozinha"
+			dependencies: [
+				"2000000000850052"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:counter"
+			}
+			id: "2000000000850053"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100104"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100105"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.5d
+			y: 54.0d
+			description: [
+				"Balcão que guarda ingredientes."
+			]
+			tasks: [
+				{
+					id: "3000000085000052"
+					item: {
+						count: 1
+						id: "cookingforblockheads:counter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Armário de Cozinha"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:cabinet"
+			}
+			id: "2000000000850054"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100106"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100107"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 54.0d
+			description: [
+				"Armário que guarda ingredientes."
+			]
+			tasks: [
+				{
+					id: "3000000085000053"
+					item: {
+						count: 1
+						id: "cookingforblockheads:cabinet"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Conector de Cozinha"
+			dependencies: [
+				"2000000000850054"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:connector"
+			}
+			id: "2000000000850055"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100108"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100109"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 54.0d
+			description: [
+				"Liga móveis de cozinha à mesa."
+			]
+			tasks: [
+				{
+					id: "3000000085000054"
+					item: {
+						count: 1
+						id: "cookingforblockheads:connector"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Pia"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:sink"
+			}
+			id: "2000000000850056"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100110"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100111"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 56.5d
+			description: [
+				"Fornece água para a cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000085000055"
+					item: {
+						count: 1
+						id: "cookingforblockheads:sink"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Unidade de Aquecimento"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:heating_unit"
+			}
+			id: "2000000000850057"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100112"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100113"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 59.0d
+			description: [
+				"Esquenta os pratos que vão ao forno."
+			]
+			tasks: [
+				{
+					id: "3000000085000056"
+					item: {
+						count: 1
+						id: "cookingforblockheads:heating_unit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Unidade de Gelo"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:ice_unit"
+			}
+			id: "2000000000850058"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100114"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100115"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 61.5d
+			description: [
+				"Resfria ingredientes."
+			]
+			tasks: [
+				{
+					id: "3000000085000057"
+					item: {
+						count: 1
+						id: "cookingforblockheads:ice_unit"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Jarra de Leite"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:milk_jar"
+			}
+			id: "2000000000850059"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100116"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100117"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 64.0d
+			description: [
+				"Guarda leite."
+			]
+			tasks: [
+				{
+					id: "3000000085000058"
+					item: {
+						count: 1
+						id: "cookingforblockheads:milk_jar"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Cesta de Frutas"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:fruit_basket"
+			}
+			id: "2000000000850060"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100118"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100119"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 66.5d
+			description: [
+				"Guarda frutas."
+			]
+			tasks: [
+				{
+					id: "3000000085000059"
+					item: {
+						count: 1
+						id: "cookingforblockheads:fruit_basket"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Porta-Temperos"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:spice_rack"
+			}
+			id: "2000000000850061"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100120"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100121"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 69.0d
+			description: [
+				"Guarda temperos."
+			]
+			tasks: [
+				{
+					id: "3000000085000060"
+					item: {
+						count: 1
+						id: "cookingforblockheads:spice_rack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Porta-Ferramentas"
+			dependencies: [
+				"2000000000850053"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:tool_rack"
+			}
+			id: "2000000000850062"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100122"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100123"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.0d
+			y: 71.5d
+			description: [
+				"Guarda ferramentas de cozinha."
+			]
+			tasks: [
+				{
+					id: "3000000085000061"
+					item: {
+						count: 1
+						id: "cookingforblockheads:tool_rack"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Torradeira"
+			dependencies: [
+				"2000000000850057"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:toaster"
+			}
+			id: "2000000000850063"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100124"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100125"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 56.5d
+			description: [
+				"Faz torradas."
+			]
+			tasks: [
+				{
+					id: "3000000085000062"
+					item: {
+						count: 1
+						id: "cookingforblockheads:toaster"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Câmara de Conservação"
+			dependencies: [
+				"2000000000850058"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "cookingforblockheads:preservation_chamber"
+			}
+			id: "2000000000850064"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000085100126"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000085100127"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.5d
+			y: 59.0d
+			description: [
+				"Guarda alimentos por mais tempo."
+			]
+			tasks: [
+				{
+					id: "3000000085000063"
+					item: {
+						count: 1
+						id: "cookingforblockheads:preservation_chamber"
+					}
+					type: "item"
+				}
+			]
+		}
+	]
+}
