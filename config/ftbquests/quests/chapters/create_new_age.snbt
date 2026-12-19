@@ -42,7 +42,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -13.8d
+			y: 0.0d
 			description: [
 				"O tório é um minério radioativo. Ele é a base da energia nuclear do Create New Age."
 			]
@@ -86,7 +86,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -11.3d
+			y: 2.3d
 			description: [
 				"A magnetita é o ímã natural das máquinas elétricas. Procure o minério no subsolo."
 			]
@@ -130,7 +130,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -8.8d
+			y: 4.6d
 			description: [
 				"Corte uma placa de cobre na serra para fazer fios de cobre."
 			]
@@ -174,7 +174,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -6.3d
+			y: 6.9d
 			description: [
 				"Compactado com calor superaquecido, é a base de todos os circuitos."
 			]
@@ -218,8 +218,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: -15.0d
+			x: 10.4d
+			y: 6.9d
 			description: [
 				"Use o implantador para colocar fios de cobre no circuito em branco."
 			]
@@ -263,7 +263,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -3.8d
+			y: 9.2d
 			description: [
 				"Os conectores ligam a sua rede elétrica com fios."
 			]
@@ -282,7 +282,7 @@
 			title: "Escovas de Carbono"
 			dependencies: [
 				"2000000000003001"
-				"2000000000003046"
+				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -307,8 +307,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: -1.3d
+			x: 2.6d
+			y: 0.0d
 			description: [
 				"Peça dos motores e geradores que conduz a corrente."
 			]
@@ -351,8 +351,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 1.3d
+			x: 2.6d
+			y: 2.3d
 			description: [
 				"A bobina transforma movimento em eletricidade."
 			]
@@ -370,7 +370,7 @@
 		{
 			title: "Energizador Básico"
 			dependencies: [
-				"2000000000003058"
+				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -395,8 +395,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 3.8d
+			x: 2.6d
+			y: 4.6d
 			description: [
 				"Carrega itens com energia. Precisa de um para-raios e de um casing de andesito."
 			]
@@ -439,8 +439,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: -12.5d
+			x: 10.4d
+			y: 0.0d
 			description: [
 				"Ferro energizado: o primeiro material avançado da cadeia."
 			]
@@ -458,7 +458,7 @@
 		{
 			title: "Chapa de Ferro Supercarregado"
 			dependencies: [
-				"2000000000800010"
+				"2000000000003001"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -483,8 +483,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -15.0d
+			x: 2.6d
+			y: 6.9d
 			description: [
 				"Prense o ferro supercarregado para obter a chapa."
 			]
@@ -527,8 +527,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: -5.0d
+			x: 13.0d
+			y: 0.0d
 			description: [
 				"Corte a chapa de ferro supercarregado em fios."
 			]
@@ -571,8 +571,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: -10.0d
+			x: 10.4d
+			y: 2.3d
 			description: [
 				"Ouro energizado, usado em ímãs e motores melhores."
 			]
@@ -590,7 +590,7 @@
 		{
 			title: "Chapa de Ouro Supercarregado"
 			dependencies: [
-				"2000000000800013"
+				"2000000000003001"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -615,8 +615,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -12.5d
+			x: 2.6d
+			y: 9.2d
 			description: [
 				"Prense o ouro supercarregado para obter a chapa."
 			]
@@ -659,8 +659,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: -2.5d
+			x: 13.0d
+			y: 6.9d
 			description: [
 				"Corte a chapa de ouro supercarregado em fios."
 			]
@@ -704,8 +704,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -10.0d
+			x: 18.2d
+			y: 5.8d
 			description: [
 				"Um energizador mais forte, que usa ouro supercarregado."
 			]
@@ -748,8 +748,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: -7.5d
+			x: 10.4d
+			y: 4.6d
 			description: [
 				"Diamante energizado, usado nos motores mais potentes."
 			]
@@ -792,8 +792,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -7.5d
+			x: 20.8d
+			y: 2.3d
 			description: [
 				"Feito por montagem sequencial a partir do diamante supercarregado."
 			]
@@ -837,8 +837,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 23.4d
+			y: 4.6d
 			description: [
 				"O energizador mais forte, com diamante supercarregado."
 			]
@@ -881,8 +881,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 6.3d
+			x: 5.2d
+			y: 1.1d
 			description: [
 				"Ímã simples feito com bloco de redstone e pepitas de ferro."
 			]
@@ -926,8 +926,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -5.0d
+			x: 15.6d
+			y: 5.8d
 			description: [
 				"Combina ferro e ouro supercarregados para um campo mais forte."
 			]
@@ -970,8 +970,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -2.5d
+			x: 20.8d
+			y: 4.6d
 			description: [
 				"Ímã de alto nível, feito de diamante supercarregado e restos de netherite."
 			]
@@ -1016,8 +1016,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 0.0d
+			x: 18.2d
+			y: 3.4d
 			description: [
 				"Magnetita reforçada com ouro e diamante supercarregados."
 			]
@@ -1035,9 +1035,9 @@
 		{
 			title: "Motor Básico"
 			dependencies: [
-				"2000000000003058"
+				"2000000000003044"
 				"2000000000800002"
-				"2000000000003046"
+				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1062,8 +1062,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: -5.0d
+			x: 7.8d
+			y: 4.6d
 			description: [
 				"Gera força elétrica a partir de movimento. Ele é a base da energia do Create New Age."
 			]
@@ -1108,8 +1108,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 18.2d
+			y: 8.0d
 			description: [
 				"Aumenta a potência do motor básico."
 			]
@@ -1129,7 +1129,7 @@
 			dependencies: [
 				"2000000000003061"
 				"2000000000800010"
-				"2000000000003046"
+				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1154,8 +1154,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.0d
-			y: 5.0d
+			x: 15.6d
+			y: 1.1d
 			description: [
 				"Motor com mais saída de energia, em casing de latão."
 			]
@@ -1201,8 +1201,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 2.5d
+			x: 23.4d
+			y: 6.9d
 			description: [
 				"Aumenta a potência do motor avançado."
 			]
@@ -1222,7 +1222,7 @@
 			dependencies: [
 				"2000000000003061"
 				"2000000000800017"
-				"2000000000003046"
+				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1247,8 +1247,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.0d
-			y: 7.5d
+			x: 20.8d
+			y: 6.9d
 			description: [
 				"O motor mais potente, feito por crafting mecânico."
 			]
@@ -1291,8 +1291,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 8.8d
+			x: 5.2d
+			y: 3.4d
 			description: [
 				"Conduz calor entre os aquecedores e as máquinas."
 			]
@@ -1311,7 +1311,7 @@
 			title: "Motor Stirling"
 			dependencies: [
 				"2000000000800029"
-				"2000000000003046"
+				"2000000000003002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1336,8 +1336,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: -2.5d
+			x: 7.8d
+			y: 6.9d
 			description: [
 				"Converte calor em movimento, sem precisar de combustível elétrico."
 			]
@@ -1380,8 +1380,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 0.0d
+			x: 7.8d
+			y: 9.2d
 			description: [
 				"Capta a luz do sol e a transforma em calor."
 			]
@@ -1425,8 +1425,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 10.0d
+			x: 15.6d
+			y: 8.0d
 			description: [
 				"Versão melhorada com ferro supercarregado."
 			]
@@ -1470,8 +1470,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 12.5d
+			x: 18.2d
+			y: 1.1d
 			description: [
 				"Gera calor a partir de um queimador de blaze vazio."
 			]
@@ -1515,8 +1515,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 2.5d
+			x: 7.8d
+			y: 2.3d
 			description: [
 				"Move calor entre canos e usa tório."
 			]
@@ -1559,8 +1559,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 11.3d
+			x: 5.2d
+			y: 5.8d
 			description: [
 				"Poste decorativo para iluminar a sua base."
 			]
@@ -1603,8 +1603,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 5.0d
+			x: 13.0d
+			y: 9.2d
 			description: [
 				"Lâmpada ligada por conector elétrico."
 			]
@@ -1647,8 +1647,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 7.5d
+			x: 7.8d
+			y: 0.0d
 			description: [
 				"Obtido ao triturar o tório. Ele é o material do combustível nuclear."
 			]
@@ -1691,8 +1691,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.0d
-			y: 15.0d
+			x: 15.6d
+			y: 3.4d
 			description: [
 				"Feito por montagem sequencial a partir do tório radioativo."
 			]
@@ -1735,8 +1735,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 13.8d
+			x: 5.2d
+			y: 8.0d
 			description: [
 				"Feita por montagem sequencial a partir de tijolos."
 			]
@@ -1779,8 +1779,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 10.0d
+			x: 13.0d
+			y: 2.3d
 			description: [
 				"Vidro reforçado para ver o núcleo do reator."
 			]
@@ -1825,8 +1825,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 12.5d
+			x: 13.0d
+			y: 4.6d
 			description: [
 				"Recebe combustível nuclear por funis."
 			]
@@ -1870,8 +1870,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 15.0d
+			x: 10.4d
+			y: 9.2d
 			description: [
 				"Libera o calor do reator para os canos."
 			]
@@ -1916,8 +1916,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.5d
-			y: 5.0d
+			x: 23.4d
+			y: 2.3d
 			description: [
 				"A haste de combustível do reator, feita por crafting mecânico."
 			]

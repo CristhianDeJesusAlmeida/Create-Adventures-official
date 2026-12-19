@@ -87,7 +87,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 2.5d
+			y: 2.3d
 			description: [
 				"Guarda fluidos e combustível para levar na mão."
 			]
@@ -131,7 +131,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 5.0d
+			y: 4.6d
 			description: [
 				"Ferramenta para trabalhos com chapas de metal."
 			]
@@ -175,7 +175,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 7.5d
+			y: 6.9d
 			description: [
 				"Corta fios e cabos."
 			]
@@ -218,8 +218,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 10.0d
+			x: 2.6d
+			y: 0.0d
 			description: [
 				"Acende fogo e combustível."
 			]
@@ -262,8 +262,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 12.5d
+			x: 2.6d
+			y: 2.3d
 			description: [
 				"Cortado de uma chapa. Dá forma a peças prensadas."
 			]
@@ -306,8 +306,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 15.0d
+			x: 2.6d
+			y: 4.6d
 			description: [
 				"Painel de construção feito por moldagem."
 			]
@@ -352,8 +352,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 17.5d
+			x: 2.6d
+			y: 6.9d
 			description: [
 				"Fermenta plantas em grande escala para produzir etanol."
 			]
@@ -397,8 +397,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 20.0d
+			x: 5.2d
+			y: 0.0d
 			description: [
 				"Tampa a bacia para fermentar etanol dentro dela."
 			]
@@ -443,8 +443,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 22.5d
+			x: 5.2d
+			y: 2.3d
 			description: [
 				"Queima combustível líquido para gerar calor."
 			]
@@ -488,8 +488,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 25.0d
+			x: 5.2d
+			y: 4.6d
 			description: [
 				"Mostra onde há petróleo no subsolo."
 			]
@@ -534,8 +534,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 0.0d
+			x: 10.4d
+			y: 4.6d
 			description: [
 				"Fura o solo até o petróleo."
 			]
@@ -580,8 +580,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 0.0d
+			x: 13.0d
+			y: 4.6d
 			description: [
 				"Gira o braço da bomba."
 			]
@@ -626,8 +626,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 15.6d
+			y: 4.6d
 			description: [
 				"Transforma rotação em movimento de vaivém."
 			]
@@ -671,8 +671,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 0.0d
+			x: 18.2d
+			y: 3.4d
 			description: [
 				"Parte móvel que puxa o petróleo."
 			]
@@ -715,8 +715,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 27.5d
+			x: 5.2d
+			y: 6.9d
 			description: [
 				"Guarda petróleo bruto."
 			]
@@ -762,8 +762,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.5d
-			y: 0.0d
+			x: 20.8d
+			y: 3.4d
 			description: [
 				"Separa o petróleo em diesel, gasolina e outros combustíveis."
 			]
@@ -807,8 +807,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 30.0d
+			x: 7.8d
+			y: 0.0d
 			description: [
 				"Peça de todos os motores a diesel."
 			]
@@ -853,8 +853,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 0.0d
+			x: 26.0d
+			y: 1.1d
 			description: [
 				"Reduz o ruído do motor."
 			]
@@ -899,8 +899,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 2.5d
+			x: 26.0d
+			y: 3.4d
 			description: [
 				"Aumenta a potência do motor."
 			]
@@ -945,8 +945,8 @@
 				}
 			]
 			size: 1.5d
-			x: 15.0d
-			y: 0.0d
+			x: 23.4d
+			y: 3.4d
 			description: [
 				"Queima combustível líquido para gerar força rotacional."
 			]
@@ -990,8 +990,8 @@
 				}
 			]
 			size: 1.5d
-			x: 17.5d
-			y: 5.0d
+			x: 26.0d
+			y: 5.8d
 			description: [
 				"Motor maior, feito de módulos."
 			]
@@ -1037,8 +1037,8 @@
 				}
 			]
 			size: 1.5d
-			x: 20.0d
-			y: 0.0d
+			x: 28.6d
+			y: 3.4d
 			description: [
 				"O motor mais potente."
 			]
@@ -1083,8 +1083,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 2.5d
+			x: 10.4d
+			y: 2.3d
 			description: [
 				"Espalha fluidos à distância."
 			]
@@ -1128,8 +1128,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 13.0d
+			y: 2.3d
 			description: [
 				"Vira um lança-chamas com combustível."
 			]
@@ -1176,8 +1176,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 2.5d
+			x: 15.6d
+			y: 2.3d
 			description: [
 				"Torre que dispara fluidos em inimigos."
 			]
@@ -1220,8 +1220,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 32.5d
+			x: 7.8d
+			y: 2.3d
 			description: [
 				"Estrada rápida feita com asfalto."
 			]
@@ -1265,8 +1265,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 35.0d
+			x: 7.8d
+			y: 4.6d
 			description: [
 				"Viga de construção."
 			]
@@ -1309,8 +1309,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 37.5d
+			x: 7.8d
+			y: 6.9d
 			description: [
 				"Guarda trilhos e os coloca sozinha."
 			]

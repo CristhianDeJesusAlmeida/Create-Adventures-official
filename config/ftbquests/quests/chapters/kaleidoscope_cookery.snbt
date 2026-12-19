@@ -85,7 +85,7 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
+			x: 2.6d
 			y: 0.0d
 			description: [
 				"Faca para cortar carnes e legumes."
@@ -129,8 +129,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 0.0d
+			x: 7.8d
+			y: 1.1d
 			description: [
 				"Corta rápido, mas desgasta depressa."
 			]
@@ -174,8 +174,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 7.8d
+			y: 3.4d
 			description: [
 				"Faca durável e afiada."
 			]
@@ -218,8 +218,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 5.0d
+			x: 7.8d
+			y: 8.0d
 			description: [
 				"Mexe a comida no wok."
 			]
@@ -263,7 +263,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 2.5d
+			y: 2.3d
 			description: [
 				"Fonte de calor para wok e panelas."
 			]
@@ -306,8 +306,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 2.5d
+			x: 2.6d
+			y: 4.6d
 			description: [
 				"Frita e refoga pratos."
 			]
@@ -350,8 +350,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 5.0d
+			x: 2.6d
+			y: 6.9d
 			description: [
 				"Cozinha sopas e caldos."
 			]
@@ -394,8 +394,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 7.5d
+			x: 10.4d
+			y: 4.6d
 			description: [
 				"Tampa a panela de caldo."
 			]
@@ -438,8 +438,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 7.5d
+			x: 2.6d
+			y: 9.2d
 			description: [
 				"Cozinha pratos no vapor, como pãezinhos e bolinhos."
 			]
@@ -483,7 +483,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 5.0d
+			y: 4.6d
 			description: [
 				"Mói grãos e transforma em farinha."
 			]
@@ -527,8 +527,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 10.0d
+			x: 10.4d
+			y: 2.3d
 			description: [
 				"Guarda óleo de cozinha."
 			]
@@ -572,8 +572,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 13.0d
+			y: 4.6d
 			description: [
 				"Guarda gordura para cozinhar."
 			]
@@ -616,8 +616,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 10.0d
+			x: 5.2d
+			y: 1.1d
 			description: [
 				"Assa carne girando."
 			]
@@ -660,8 +660,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 12.5d
+			x: 2.6d
+			y: 2.3d
 			description: [
 				"Pendura facas e pás."
 			]
@@ -705,8 +705,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 15.0d
+			x: 5.2d
+			y: 3.4d
 			description: [
 				"Prepara chás."
 			]
@@ -749,8 +749,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 12.5d
+			x: 7.8d
+			y: 5.8d
 			description: [
 				"Para servir chás."
 			]
@@ -794,7 +794,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 7.5d
+			y: 6.9d
 			description: [
 				"Colhe plantas de uma vez."
 			]
@@ -837,8 +837,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 17.5d
+			x: 5.2d
+			y: 5.8d
 			description: [
 				"Protege a plantação."
 			]
@@ -881,8 +881,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 20.0d
+			x: 5.2d
+			y: 8.0d
 			description: [
 				"Chapéu do fazendeiro."
 			]
@@ -925,8 +925,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 15.0d
+			x: 10.4d
+			y: 6.9d
 			description: [
 				"Roupa do fazendeiro."
 			]
@@ -970,7 +970,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 10.0d
+			y: 9.2d
 			description: [
 				"Descarta itens que você não quer."
 			]
@@ -1013,8 +1013,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 25.5d
+			x: 17.6d
+			y: 0.0d
 			description: [
 				"Moída na pedra de moer."
 			]
@@ -1058,8 +1058,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 25.5d
+			x: 22.8d
+			y: 0.0d
 			description: [
 				"Massa de farinha cortada."
 			]
@@ -1102,8 +1102,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 28.0d
+			x: 17.6d
+			y: 2.3d
 			description: [
 				"Plante em água rasa."
 			]
@@ -1147,8 +1147,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 28.0d
+			x: 22.8d
+			y: 4.6d
 			description: [
 				"Base de muitos pratos."
 			]
@@ -1191,8 +1191,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 30.5d
+			x: 17.6d
+			y: 4.6d
 			description: [
 				"Plante para colher tomates."
 			]
@@ -1235,8 +1235,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 33.0d
+			x: 17.6d
+			y: 6.9d
 			description: [
 				"Colhidas do arbusto de chá."
 			]
@@ -1279,8 +1279,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 30.5d
+			x: 22.8d
+			y: 6.9d
 			description: [
 				"Secas para fazer chá."
 			]
@@ -1323,8 +1323,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 25.5d
+			x: 25.4d
+			y: 3.4d
 			description: [
 				"Óleo de cozinha."
 			]
@@ -1367,8 +1367,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 35.5d
+			x: 20.2d
+			y: 1.1d
 			description: [
 				"Carne moída em bolinhas."
 			]
@@ -1411,8 +1411,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 38.0d
+			x: 20.2d
+			y: 3.4d
 			description: [
 				"Corte de porco."
 			]
@@ -1455,8 +1455,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 40.5d
+			x: 20.2d
+			y: 5.8d
 			description: [
 				"Costeletas de ovelha."
 			]
@@ -1499,8 +1499,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 33.0d
+			x: 22.8d
+			y: 2.3d
 			description: [
 				"Massa para pães e bolinhos."
 			]
@@ -1544,8 +1544,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 46.0d
+			x: 7.8d
+			y: 14.0d
 			description: [
 				"Pãozinho recheado no vapor."
 			]
@@ -1589,8 +1589,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 46.0d
+			x: 2.6d
+			y: 15.2d
 			description: [
 				"Pãozinho no vapor."
 			]
@@ -1634,8 +1634,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 48.5d
+			x: 7.8d
+			y: 16.3d
 			description: [
 				"Bolinho cozido no vapor."
 			]
@@ -1679,8 +1679,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 51.0d
+			x: 7.8d
+			y: 18.6d
 			description: [
 				"Bolinho de arroz embrulhado."
 			]
@@ -1724,8 +1724,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 53.5d
+			x: 7.8d
+			y: 20.9d
 			description: [
 				"Bolinho de arroz verde."
 			]
@@ -1769,8 +1769,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 56.0d
+			x: 7.8d
+			y: 23.2d
 			description: [
 				"Doce de arroz."
 			]
@@ -1814,8 +1814,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 58.5d
+			x: 10.4d
+			y: 14.0d
 			description: [
 				"Arroz frito no wok."
 			]
@@ -1859,8 +1859,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 48.5d
+			x: 2.6d
+			y: 17.4d
 			description: [
 				"Prato rápido no wok."
 			]
@@ -1903,8 +1903,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 51.0d
+			x: 2.6d
+			y: 19.8d
 			description: [
 				"Carne cozida lentamente."
 			]
@@ -1948,8 +1948,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 53.5d
+			x: 2.6d
+			y: 22.0d
 			description: [
 				"Barriga de porco braseada."
 			]
@@ -1993,8 +1993,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 46.0d
+			x: 15.6d
+			y: 15.2d
 			description: [
 				"Porco com molho agridoce."
 			]
@@ -2037,8 +2037,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 56.0d
+			x: 5.2d
+			y: 16.3d
 			description: [
 				"Frango picante."
 			]
@@ -2082,8 +2082,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 61.0d
+			x: 10.4d
+			y: 16.3d
 			description: [
 				"Macarrão temperado."
 			]
@@ -2127,8 +2127,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 63.5d
+			x: 10.4d
+			y: 18.6d
 			description: [
 				"Sopa de macarrão com carne."
 			]
@@ -2172,8 +2172,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 66.0d
+			x: 10.4d
+			y: 20.9d
 			description: [
 				"Macarrão grosso em caldo."
 			]
@@ -2216,8 +2216,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 58.5d
+			x: 5.2d
+			y: 18.6d
 			description: [
 				"Caldo de osso de porco."
 			]
@@ -2260,8 +2260,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 61.0d
+			x: 5.2d
+			y: 20.9d
 			description: [
 				"Sopa de beterraba."
 			]
@@ -2305,8 +2305,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 68.5d
+			x: 10.4d
+			y: 23.2d
 			description: [
 				"Mingau de grãos."
 			]
@@ -2349,8 +2349,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 46.0d
+			x: 0.0d
+			y: 18.6d
 			description: [
 				"Peixe cru fatiado."
 			]
@@ -2394,8 +2394,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 71.0d
+			x: 13.0d
+			y: 16.3d
 			description: [
 				"Ovo cozido em chá."
 			]
@@ -2439,8 +2439,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 48.5d
+			x: 15.6d
+			y: 17.4d
 			description: [
 				"Rolinho crocante."
 			]
@@ -2485,8 +2485,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 73.5d
+			x: 13.0d
+			y: 18.6d
 			description: [
 				"Torta salgada."
 			]
@@ -2529,8 +2529,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 51.0d
+			x: 15.6d
+			y: 19.8d
 			description: [
 				"Torta de peixe."
 			]
@@ -2573,8 +2573,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 53.5d
+			x: 15.6d
+			y: 22.0d
 			description: [
 				"Torta doce."
 			]
@@ -2619,8 +2619,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.5d
-			y: 76.0d
+			x: 13.0d
+			y: 20.9d
 			description: [
 				"Prato elaborado que leva muitos ingredientes."
 			]
@@ -2665,8 +2665,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 81.5d
+			x: 25.4d
+			y: 14.0d
 			description: [
 				"Chá de folhas secas."
 			]
@@ -2711,8 +2711,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 84.0d
+			x: 25.4d
+			y: 16.3d
 			description: [
 				"Chá de folhas secas."
 			]
@@ -2757,8 +2757,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 86.5d
+			x: 25.4d
+			y: 18.6d
 			description: [
 				"Chá de folhas secas."
 			]
@@ -2803,8 +2803,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 89.0d
+			x: 25.4d
+			y: 20.9d
 			description: [
 				"Chá de flores."
 			]
@@ -2849,8 +2849,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 91.5d
+			x: 25.4d
+			y: 23.2d
 			description: [
 				"Chá com manteiga."
 			]
@@ -2893,8 +2893,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 81.5d
+			x: 20.2d
+			y: 18.6d
 			description: [
 				"Mesa para o salão."
 			]
@@ -2937,8 +2937,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 81.5d
+			x: 22.8d
+			y: 16.3d
 			description: [
 				"Cadeira para sentar."
 			]
@@ -2981,8 +2981,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 84.0d
+			x: 22.8d
+			y: 18.6d
 			description: [
 				"Banco para trabalhar na cozinha."
 			]
@@ -3025,8 +3025,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 86.5d
+			x: 22.8d
+			y: 20.9d
 			description: [
 				"Banco para várias pessoas."
 			]
@@ -3070,8 +3070,8 @@
 				}
 			]
 			size: 1.5d
-			x: 10.0d
-			y: 81.5d
+			x: 28.0d
+			y: 18.6d
 			description: [
 				"Guarda comida e reabastece sozinha."
 			]

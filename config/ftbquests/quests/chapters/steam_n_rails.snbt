@@ -42,7 +42,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 0.0d
+			y: 4.6d
 			description: [
 				"Trilho de madeira do Steam 'n' Rails. Existem versões para cada madeira."
 			]
@@ -85,7 +85,7 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
+			x: 2.6d
 			y: 0.0d
 			description: [
 				"Bitola estreita, para trens menores."
@@ -129,8 +129,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 2.5d
+			x: 2.6d
+			y: 2.3d
 			description: [
 				"Bitola larga, para trens maiores."
 			]
@@ -173,8 +173,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 5.0d
+			x: 2.6d
+			y: 4.6d
 			description: [
 				"Trilho limpo, sem dormentes."
 			]
@@ -217,8 +217,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 0.0d
+			x: 5.2d
+			y: 2.3d
 			description: [
 				"Bitola estreita sem dormentes."
 			]
@@ -261,8 +261,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 5.2d
+			y: 4.6d
 			description: [
 				"Bitola larga sem dormentes."
 			]
@@ -305,8 +305,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 7.5d
+			x: 2.6d
+			y: 6.9d
 			description: [
 				"Trilho que aparece só quando o trem passa."
 			]
@@ -350,8 +350,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 5.0d
+			x: 5.2d
+			y: 6.9d
 			description: [
 				"Trilho que liga pontos distantes."
 			]
@@ -394,8 +394,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 10.0d
+			x: 2.6d
+			y: 9.2d
 			description: [
 				"Trilho único, para monotrilhos."
 			]
@@ -439,8 +439,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 15.5d
+			x: 9.8d
+			y: 0.0d
 			description: [
 				"Peça visual para a caldeira da locomotiva."
 			]
@@ -483,8 +483,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 18.0d
+			x: 9.8d
+			y: 2.3d
 			description: [
 				"Frente da locomotiva."
 			]
@@ -527,8 +527,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 20.5d
+			x: 9.8d
+			y: 4.6d
 			description: [
 				"Roda das locomotivas a vapor."
 			]
@@ -571,8 +571,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 23.0d
+			x: 9.8d
+			y: 6.9d
 			description: [
 				"Pilar de locometal."
 			]
@@ -615,8 +615,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 25.5d
+			x: 9.8d
+			y: 9.2d
 			description: [
 				"Ventilação de locometal."
 			]
@@ -659,8 +659,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 15.5d
+			x: 12.4d
+			y: 5.8d
 			description: [
 				"Chaminé para locomotivas a lenha."
 			]
@@ -703,8 +703,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 15.5d
+			x: 15.0d
+			y: 4.6d
 			description: [
 				"Chaminé para locomotivas a carvão."
 			]
@@ -747,8 +747,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 15.5d
+			x: 17.6d
+			y: 2.3d
 			description: [
 				"Chaminé para locomotivas a óleo."
 			]
@@ -791,8 +791,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 18.0d
+			x: 17.6d
+			y: 4.6d
 			description: [
 				"Chaminé de linhas aerodinâmicas."
 			]
@@ -835,8 +835,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 20.5d
+			x: 17.6d
+			y: 6.9d
 			description: [
 				"Chaminé longa."
 			]
@@ -879,8 +879,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 18.0d
+			x: 15.0d
+			y: 6.9d
 			description: [
 				"Chaminé estilo cabine."
 			]
@@ -923,8 +923,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 15.5d
+			x: 20.2d
+			y: 4.6d
 			description: [
 				"Chaminé das locomotivas a diesel."
 			]
@@ -968,8 +968,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 18.0d
+			x: 12.4d
+			y: 3.4d
 			description: [
 				"Guarda o combustível da locomotiva."
 			]
@@ -1014,8 +1014,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 20.5d
+			x: 15.0d
+			y: 2.3d
 			description: [
 				"Abastece a locomotiva por fora."
 			]
@@ -1059,7 +1059,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 31.0d
+			y: 15.2d
 			description: [
 				"Chama os condutores do trem."
 			]
@@ -1104,7 +1104,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 33.5d
+			y: 17.4d
 			description: [
 				"Sinal de trilho, mostra se a via está livre."
 			]
@@ -1148,8 +1148,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 31.0d
+			x: 5.2d
+			y: 14.0d
 			description: [
 				"Mostra a via à distância."
 			]
@@ -1194,7 +1194,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 36.0d
+			y: 19.8d
 			description: [
 				"Para-choque no fim da via."
 			]
@@ -1237,8 +1237,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 33.5d
+			x: 5.2d
+			y: 16.3d
 			description: [
 				"Para-choque no fim da via."
 			]
@@ -1282,8 +1282,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 31.0d
+			x: 7.8d
+			y: 17.4d
 			description: [
 				"O maior para-choque."
 			]
@@ -1328,7 +1328,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 38.5d
+			y: 22.0d
 			description: [
 				"Liga os vagões por engate."
 			]
@@ -1371,8 +1371,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 36.0d
+			x: 5.2d
+			y: 18.6d
 			description: [
 				"Engate de madeira entre os vagões."
 			]
@@ -1415,8 +1415,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 38.5d
+			x: 5.2d
+			y: 20.9d
 			description: [
 				"Engate que copia o bloco ao lado."
 			]
@@ -1462,8 +1462,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 41.0d
+			x: 2.6d
+			y: 16.3d
 			description: [
 				"Carrinho que corre nos trilhos e vai por força humana."
 			]
@@ -1506,8 +1506,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 43.5d
+			x: 2.6d
+			y: 18.6d
 			description: [
 				"Vagonete com uma bancada."
 			]
@@ -1550,8 +1550,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 46.0d
+			x: 2.6d
+			y: 20.9d
 			description: [
 				"Vagonete que toca música."
 			]
@@ -1594,8 +1594,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 41.0d
+			x: 5.2d
+			y: 23.2d
 			description: [
 				"Pinta as peças de locometal."
 			]
@@ -1638,8 +1638,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 33.5d
+			x: 7.8d
+			y: 19.8d
 			description: [
 				"Guarda tinta."
 			]

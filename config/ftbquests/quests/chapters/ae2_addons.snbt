@@ -42,7 +42,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 0.0d
+			y: 1.1d
 			description: [
 				"Material base do Advanced AE. Ele abre a computação quântica."
 			]
@@ -86,7 +86,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 2.5d
+			y: 3.4d
 			description: [
 				"Pó feito no inscritor, usado nos processadores quânticos."
 			]
@@ -130,7 +130,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 5.0d
+			y: 5.8d
 			description: [
 				"Molde do inscritor para o processador quântico."
 			]
@@ -174,8 +174,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 0.0d
+			x: 7.8d
+			y: 3.4d
 			description: [
 				"Impresso no inscritor com a prensa quântica."
 			]
@@ -220,8 +220,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.0d
-			y: 0.0d
+			x: 10.4d
+			y: 2.3d
 			description: [
 				"O processador mais avançado, base das peças da rede quântica."
 			]
@@ -268,7 +268,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 7.5d
+			y: 8.0d
 			description: [
 				"Máquina do Advanced AE para reações que usam energia e fluidos."
 			]
@@ -313,8 +313,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 13.0d
+			y: 1.1d
 			description: [
 				"Peça usada nos armazenamentos do computador quântico."
 			]
@@ -360,8 +360,8 @@
 				}
 			]
 			size: 1.5d
-			x: 15.0d
-			y: 0.0d
+			x: 23.4d
+			y: 3.4d
 			description: [
 				"O núcleo do computador de crafting quântico."
 			]
@@ -404,8 +404,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 10.0d
+			x: 2.6d
+			y: 1.1d
 			description: [
 				"Parede do computador de crafting quântico."
 			]
@@ -450,8 +450,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 10.4d
+			y: 4.6d
 			description: [
 				"Aumenta a capacidade do computador quântico."
 			]
@@ -495,8 +495,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 2.5d
+			x: 13.0d
+			y: 8.0d
 			description: [
 				"Acelera o crafting do computador quântico."
 			]
@@ -541,8 +541,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 0.0d
+			x: 26.0d
+			y: 5.8d
 			description: [
 				"Permite vários crafts ao mesmo tempo."
 			]
@@ -586,7 +586,7 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
+			x: 18.2d
 			y: 0.0d
 			description: [
 				"Armazenamento de crafting enorme."
@@ -631,8 +631,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 0.0d
+			x: 20.8d
+			y: 2.3d
 			description: [
 				"O maior armazenamento de crafting."
 			]
@@ -677,8 +677,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 2.5d
+			x: 26.0d
+			y: 3.4d
 			description: [
 				"Liga computadores quânticos em rede."
 			]
@@ -723,8 +723,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 2.5d
+			x: 18.2d
+			y: 9.2d
 			description: [
 				"Faz crafting direto na rede."
 			]
@@ -769,8 +769,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 2.5d
+			x: 20.8d
+			y: 6.9d
 			description: [
 				"Terminal para controlar o crafter quântico."
 			]
@@ -814,8 +814,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 2.5d
+			x: 23.4d
+			y: 5.8d
 			description: [
 				"Versão portátil do terminal."
 			]
@@ -858,8 +858,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 2.5d
+			x: 7.8d
+			y: 5.8d
 			description: [
 				"Provedor com muito mais slots de padrão."
 			]
@@ -903,8 +903,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 12.5d
+			x: 2.6d
+			y: 3.4d
 			description: [
 				"Versão compacta do provedor avançado."
 			]
@@ -947,8 +947,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 15.0d
+			x: 2.6d
+			y: 5.8d
 			description: [
 				"Melhora um provedor de padrões comum."
 			]
@@ -993,8 +993,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 5.0d
+			x: 10.4d
+			y: 6.9d
 			description: [
 				"Aumenta os slots do provedor avançado."
 			]
@@ -1038,8 +1038,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 17.5d
+			x: 2.6d
+			y: 8.0d
 			description: [
 				"Codifica padrões com mais opções."
 			]
@@ -1085,8 +1085,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 5.0d
+			x: 13.0d
+			y: 5.8d
 			description: [
 				"Barramento com mais velocidade e filtros."
 			]
@@ -1131,8 +1131,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 20.0d
+			x: 5.2d
+			y: 1.1d
 			description: [
 				"Barramento duplo que importa e exporta."
 			]
@@ -1177,8 +1177,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 22.5d
+			x: 5.2d
+			y: 3.4d
 			description: [
 				"Exporta só até atingir uma quantidade."
 			]
@@ -1221,8 +1221,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 25.0d
+			x: 5.2d
+			y: 5.8d
 			description: [
 				"Mostra quantos itens passam por segundo."
 			]
@@ -1266,8 +1266,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 27.5d
+			x: 5.2d
+			y: 8.0d
 			description: [
 				"Ajusta o monitor de vazão."
 			]
@@ -1310,8 +1310,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 7.5d
+			x: 13.0d
+			y: 3.4d
 			description: [
 				"Base das placas que dão poderes às armas e armaduras quânticas."
 			]
@@ -1359,8 +1359,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 5.0d
+			x: 18.2d
+			y: 2.3d
 			description: [
 				"Recarrega itens a partir da rede."
 			]
@@ -1406,8 +1406,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 7.5d
+			x: 15.6d
+			y: 0.0d
 			description: [
 				"Armadura que aceita placas de melhoria."
 			]
@@ -1453,8 +1453,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 10.0d
+			x: 15.6d
+			y: 2.3d
 			description: [
 				"Armadura que aceita placas de melhoria."
 			]
@@ -1500,8 +1500,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 12.5d
+			x: 15.6d
+			y: 4.6d
 			description: [
 				"Armadura que aceita placas de melhoria."
 			]
@@ -1547,8 +1547,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 15.0d
+			x: 15.6d
+			y: 6.9d
 			description: [
 				"Armadura que aceita placas de melhoria."
 			]
@@ -1592,8 +1592,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 5.0d
+			x: 20.8d
+			y: 4.6d
 			description: [
 				"Permite voar com a armadura quântica."
 			]
@@ -1638,8 +1638,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 17.5d
+			x: 18.2d
+			y: 4.6d
 			description: [
 				"Atrai itens próximos."
 			]
@@ -1682,8 +1682,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 20.0d
+			x: 18.2d
+			y: 6.9d
 			description: [
 				"Enxerga no escuro."
 			]
@@ -1730,8 +1730,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 22.5d
+			x: 15.6d
+			y: 9.2d
 			description: [
 				"Uma bancada na armadura."
 			]
@@ -1774,8 +1774,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 33.0d
+			x: 30.6d
+			y: 0.0d
 			description: [
 				"Estrutura usada nas máquinas do ExtendedAE."
 			]
@@ -1818,8 +1818,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 35.5d
+			x: 30.6d
+			y: 2.3d
 			description: [
 				"Bloco de silício para armazenar e fabricar."
 			]
@@ -1862,8 +1862,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 38.0d
+			x: 30.6d
+			y: 4.6d
 			description: [
 				"Impresso no inscritor."
 			]
@@ -1908,8 +1908,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 33.0d
+			x: 48.8d
+			y: 4.6d
 			description: [
 				"Processador usado nas máquinas estendidas."
 			]
@@ -1954,8 +1954,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 35.5d
+			x: 46.2d
+			y: 2.3d
 			description: [
 				"Monta cristais e peças maiores na rede."
 			]
@@ -1998,8 +1998,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 40.5d
+			x: 30.6d
+			y: 6.9d
 			description: [
 				"Provedor com mais slots de padrão."
 			]
@@ -2042,8 +2042,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 43.0d
+			x: 30.6d
+			y: 9.2d
 			description: [
 				"Interface com mais slots."
 			]
@@ -2086,8 +2086,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 38.0d
+			x: 48.8d
+			y: 6.9d
 			description: [
 				"Interface com ainda mais slots."
 			]
@@ -2130,8 +2130,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 45.5d
+			x: 33.2d
+			y: 0.0d
 			description: [
 				"Guarda ingredientes para o crafting."
 			]
@@ -2174,8 +2174,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 48.0d
+			x: 33.2d
+			y: 2.3d
 			description: [
 				"Melhora barramentos de importação e exportação."
 			]
@@ -2218,8 +2218,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 50.5d
+			x: 33.2d
+			y: 4.6d
 			description: [
 				"Aumenta os slots do drive."
 			]
@@ -2262,8 +2262,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 53.0d
+			x: 33.2d
+			y: 6.9d
 			description: [
 				"Melhora o terminal de acesso a padrões."
 			]
@@ -2306,8 +2306,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 55.5d
+			x: 33.2d
+			y: 9.2d
 			description: [
 				"Acessa padrões à distância."
 			]
@@ -2350,8 +2350,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 58.0d
+			x: 35.8d
+			y: 0.0d
 			description: [
 				"Liga redes sem fio."
 			]
@@ -2394,8 +2394,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 40.5d
+			x: 46.2d
+			y: 4.6d
 			description: [
 				"Estrutura da matriz de montagem."
 			]
@@ -2438,8 +2438,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 60.5d
+			x: 35.8d
+			y: 2.3d
 			description: [
 				"Vidro da matriz."
 			]
@@ -2482,8 +2482,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 63.0d
+			x: 35.8d
+			y: 4.6d
 			description: [
 				"Parede da matriz."
 			]
@@ -2526,8 +2526,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 65.5d
+			x: 35.8d
+			y: 6.9d
 			description: [
 				"Pó que alimenta a linha de cristais Entro."
 			]
@@ -2570,8 +2570,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 68.0d
+			x: 35.8d
+			y: 9.2d
 			description: [
 				"Semente que cresce em cristal."
 			]
@@ -2614,8 +2614,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 70.5d
+			x: 38.4d
+			y: 0.0d
 			description: [
 				"Cristal usado nas peças avançadas."
 			]
@@ -2658,8 +2658,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 43.0d
+			x: 46.2d
+			y: 6.9d
 			description: [
 				"Barra que sai do cristal de Entro."
 			]
@@ -2702,8 +2702,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 45.5d
+			x: 48.8d
+			y: 2.3d
 			description: [
 				"Bloco de cristal de Entro."
 			]
@@ -2746,8 +2746,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 73.0d
+			x: 38.4d
+			y: 2.3d
 			description: [
 				"Exporta quantidades exatas."
 			]
@@ -2791,8 +2791,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 75.5d
+			x: 38.4d
+			y: 4.6d
 			description: [
 				"Armazenamento com filtro exato."
 			]
@@ -2836,8 +2836,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 78.0d
+			x: 38.4d
+			y: 6.9d
 			description: [
 				"Exporta itens por tag."
 			]
@@ -2881,8 +2881,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 80.5d
+			x: 38.4d
+			y: 9.2d
 			description: [
 				"Filtra armazenamento por tag."
 			]
@@ -2927,8 +2927,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 83.0d
+			x: 41.0d
+			y: 0.0d
 			description: [
 				"Exporta quando atinge um limite."
 			]
@@ -2972,8 +2972,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 85.5d
+			x: 41.0d
+			y: 2.3d
 			description: [
 				"Emite sinal por faixa de quantidade."
 			]
@@ -3017,8 +3017,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 88.0d
+			x: 41.0d
+			y: 4.6d
 			description: [
 				"Filtra pelo mod de origem."
 			]
@@ -3062,8 +3062,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 90.5d
+			x: 41.0d
+			y: 6.9d
 			description: [
 				"Exporta tudo de um mod."
 			]
@@ -3108,8 +3108,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 93.0d
+			x: 41.0d
+			y: 9.2d
 			description: [
 				"Destrói o que entra nela."
 			]
@@ -3153,8 +3153,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 95.5d
+			x: 43.6d
+			y: 2.3d
 			description: [
 				"Altera padrões em lote."
 			]
@@ -3198,8 +3198,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 98.0d
+			x: 43.6d
+			y: 4.6d
 			description: [
 				"Copia configurações entre peças."
 			]
@@ -3242,8 +3242,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 100.5d
+			x: 43.6d
+			y: 6.9d
 			description: [
 				"Move peças da rede sem perder o conteúdo."
 			]

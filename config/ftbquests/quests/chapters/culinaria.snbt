@@ -86,8 +86,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 0.0d
+			x: 2.6d
+			y: 1.1d
 			description: [
 				"Faca resistente para a cozinha."
 			]
@@ -130,7 +130,7 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
+			x: 5.2d
 			y: 0.0d
 			description: [
 				"Corta rápido, mas desgasta depressa."
@@ -175,8 +175,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 5.2d
+			y: 2.3d
 			description: [
 				"Faca durável e afiada."
 			]
@@ -219,8 +219,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 7.8d
+			y: 2.3d
 			description: [
 				"A melhor faca de cozinha."
 			]
@@ -263,8 +263,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 2.5d
+			x: 2.6d
+			y: 3.4d
 			description: [
 				"Corte ingredientes com a faca sobre a tábua."
 			]
@@ -308,7 +308,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 2.5d
+			y: 2.3d
 			description: [
 				"Cozinha refeições com vários ingredientes."
 			]
@@ -352,7 +352,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 5.0d
+			y: 4.6d
 			description: [
 				"Frita alimentos sobre uma fonte de calor."
 			]
@@ -396,7 +396,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 7.5d
+			y: 6.9d
 			description: [
 				"Cozinha com panelas e frigideiras em cima."
 			]
@@ -439,8 +439,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 5.0d
+			x: 5.2d
+			y: 4.6d
 			description: [
 				"Corda trançada de palha, boa para a lavoura e para a construção."
 			]
@@ -483,8 +483,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 5.0d
+			x: 2.6d
+			y: 5.8d
 			description: [
 				"Obtida ao cortar plantas com a faca."
 			]
@@ -527,8 +527,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 7.5d
+			x: 5.2d
+			y: 6.9d
 			description: [
 				"Fertiliza o solo e acelera as plantações."
 			]
@@ -572,8 +572,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 2.5d
+			x: 7.8d
+			y: 4.6d
 			description: [
 				"Tecido de corda e palha para tendas e placas."
 			]
@@ -617,8 +617,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 0.0d
+			x: 10.4d
+			y: 3.4d
 			description: [
 				"Guarda alimentos e itens soltos."
 			]
@@ -661,8 +661,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 13.0d
+			x: 17.6d
+			y: 1.1d
 			description: [
 				"Base para massas, pães e tortas."
 			]
@@ -705,8 +705,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 13.0d
+			x: 22.8d
+			y: 0.0d
 			description: [
 				"Casca para tortas e bolos."
 			]
@@ -749,8 +749,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 15.5d
+			x: 17.6d
+			y: 3.4d
 			description: [
 				"Plante em solo fértil para colher tomates."
 			]
@@ -793,8 +793,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 15.5d
+			x: 22.8d
+			y: 2.3d
 			description: [
 				"Ingrediente de molhos e saladas."
 			]
@@ -838,8 +838,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 13.0d
+			x: 25.4d
+			y: 3.4d
 			description: [
 				"Base de massas e ensopados."
 			]
@@ -882,8 +882,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 18.0d
+			x: 17.6d
+			y: 5.8d
 			description: [
 				"Plante para colher repolhos."
 			]
@@ -926,8 +926,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 18.0d
+			x: 22.8d
+			y: 6.9d
 			description: [
 				"Ingrediente de saladas e rolinhos."
 			]
@@ -970,8 +970,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 20.5d
+			x: 20.2d
+			y: 1.1d
 			description: [
 				"Tempera quase tudo na cozinha."
 			]
@@ -1014,8 +1014,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 23.0d
+			x: 20.2d
+			y: 3.4d
 			description: [
 				"Cultivado na água rasa."
 			]
@@ -1059,8 +1059,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 20.5d
+			x: 22.8d
+			y: 4.6d
 			description: [
 				"Cozido na panela, acompanha muitos pratos."
 			]
@@ -1103,8 +1103,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 13.0d
+			x: 15.0d
+			y: 2.3d
 			description: [
 				"Ovo feito na frigideira."
 			]
@@ -1147,8 +1147,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 25.5d
+			x: 20.2d
+			y: 5.8d
 			description: [
 				"Carne moída pronta para grelhar."
 			]
@@ -1191,8 +1191,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 15.5d
+			x: 15.0d
+			y: 4.6d
 			description: [
 				"Bacon crocante."
 			]
@@ -1235,8 +1235,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 31.0d
+			x: 7.8d
+			y: 14.0d
 			description: [
 				"Pão, carne e vegetais."
 			]
@@ -1279,8 +1279,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 31.0d
+			x: 5.2d
+			y: 11.7d
 			description: [
 				"Bacon, pão e vegetais."
 			]
@@ -1323,8 +1323,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 33.5d
+			x: 5.2d
+			y: 14.0d
 			description: [
 				"Frango, pão e vegetais."
 			]
@@ -1368,8 +1368,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 31.0d
+			x: 10.4d
+			y: 12.8d
 			description: [
 				"Salada de verduras e legumes."
 			]
@@ -1412,8 +1412,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 36.0d
+			x: 5.2d
+			y: 16.3d
 			description: [
 				"Frutas picadas."
 			]
@@ -1456,8 +1456,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 31.0d
+			x: 0.0d
+			y: 12.8d
 			description: [
 				"Legumes cozidos na panela."
 			]
@@ -1500,8 +1500,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 33.5d
+			x: 0.0d
+			y: 15.1d
 			description: [
 				"Carne e legumes na panela."
 			]
@@ -1544,8 +1544,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 36.0d
+			x: 0.0d
+			y: 17.4d
 			description: [
 				"Frango e legumes na panela."
 			]
@@ -1589,8 +1589,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 31.0d
+			x: 13.0d
+			y: 14.0d
 			description: [
 				"Peixe e legumes na panela."
 			]
@@ -1633,8 +1633,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 38.5d
+			x: 0.0d
+			y: 19.8d
 			description: [
 				"Caldo de osso na panela."
 			]
@@ -1677,8 +1677,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 38.5d
+			x: 5.2d
+			y: 18.6d
 			description: [
 				"Caldo com massa."
 			]
@@ -1721,8 +1721,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 33.5d
+			x: 13.0d
+			y: 16.3d
 			description: [
 				"Massa com carne e molho."
 			]
@@ -1766,8 +1766,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 33.5d
+			x: 7.8d
+			y: 16.3d
 			description: [
 				"Legumes refogados."
 			]
@@ -1810,8 +1810,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 41.0d
+			x: 2.6d
+			y: 12.8d
 			description: [
 				"Batata assada recheada."
 			]
@@ -1855,8 +1855,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 33.5d
+			x: 10.4d
+			y: 15.1d
 			description: [
 				"Prato forte."
 			]
@@ -1899,8 +1899,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 43.5d
+			x: 2.6d
+			y: 15.1d
 			description: [
 				"Massa recheada."
 			]
@@ -1943,8 +1943,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 36.0d
+			x: 10.4d
+			y: 17.4d
 			description: [
 				"Alga, arroz e recheio."
 			]
@@ -1988,8 +1988,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 36.0d
+			x: 13.0d
+			y: 18.6d
 			description: [
 				"Rolinho com salmão."
 			]
@@ -2032,8 +2032,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 46.0d
+			x: 2.6d
+			y: 17.4d
 			description: [
 				"Bebida de maçã."
 			]
@@ -2076,8 +2076,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 48.5d
+			x: 2.6d
+			y: 19.8d
 			description: [
 				"Bebida quente que dá bônus."
 			]
@@ -2120,8 +2120,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 41.0d
+			x: 5.2d
+			y: 20.9d
 			description: [
 				"Suco refrescante."
 			]
@@ -2164,8 +2164,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 38.5d
+			x: 10.4d
+			y: 19.8d
 			description: [
 				"Torta doce de frutas vermelhas."
 			]
@@ -2208,8 +2208,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 36.0d
+			x: 7.8d
+			y: 18.6d
 			description: [
 				"Doce de mel."
 			]
@@ -2252,8 +2252,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 54.0d
+			x: 17.6d
+			y: 15.1d
 			description: [
 				"Livro que mostra o que dá para fazer com o que está na cozinha."
 			]
@@ -2296,8 +2296,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.0d
-			y: 54.0d
+			x: 20.2d
+			y: 15.1d
 			description: [
 				"Fabrica pratos usando itens dos baús ao redor."
 			]
@@ -2340,8 +2340,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 54.0d
+			x: 22.8d
+			y: 15.1d
 			description: [
 				"Balcão que guarda ingredientes."
 			]
@@ -2384,8 +2384,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 54.0d
+			x: 25.4d
+			y: 11.7d
 			description: [
 				"Armário que guarda ingredientes."
 			]
@@ -2428,8 +2428,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 54.0d
+			x: 30.6d
+			y: 12.8d
 			description: [
 				"Liga móveis de cozinha à mesa."
 			]
@@ -2472,8 +2472,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 56.5d
+			x: 25.4d
+			y: 14.0d
 			description: [
 				"Fornece água para a cozinha."
 			]
@@ -2516,8 +2516,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 59.0d
+			x: 25.4d
+			y: 16.3d
 			description: [
 				"Esquenta os pratos que vão ao forno."
 			]
@@ -2560,8 +2560,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 61.5d
+			x: 25.4d
+			y: 18.6d
 			description: [
 				"Resfria ingredientes."
 			]
@@ -2604,8 +2604,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 64.0d
+			x: 28.0d
+			y: 11.7d
 			description: [
 				"Guarda leite."
 			]
@@ -2648,8 +2648,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 66.5d
+			x: 28.0d
+			y: 14.0d
 			description: [
 				"Guarda frutas."
 			]
@@ -2692,8 +2692,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 69.0d
+			x: 28.0d
+			y: 16.3d
 			description: [
 				"Guarda temperos."
 			]
@@ -2736,8 +2736,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 71.5d
+			x: 28.0d
+			y: 18.6d
 			description: [
 				"Guarda ferramentas de cozinha."
 			]
@@ -2780,8 +2780,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 56.5d
+			x: 30.6d
+			y: 15.1d
 			description: [
 				"Faz torradas."
 			]
@@ -2824,8 +2824,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 59.0d
+			x: 30.6d
+			y: 17.4d
 			description: [
 				"Guarda alimentos por mais tempo."
 			]

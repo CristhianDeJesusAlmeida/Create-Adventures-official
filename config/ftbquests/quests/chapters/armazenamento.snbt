@@ -42,7 +42,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 0.0d
+			y: 4.6d
 			description: [
 				"O baú de madeira que aceita melhorias. Ele é o começo de tudo no Sophisticated Storage."
 			]
@@ -85,8 +85,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 0.0d
+			x: 2.6d
+			y: 2.3d
 			description: [
 				"Versão em barril, que guarda itens e aceita as mesmas melhorias."
 			]
@@ -129,8 +129,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 2.5d
+			x: 2.6d
+			y: 4.6d
 			description: [
 				"Peça usada para fabricar todas as melhorias dos baús e barris."
 			]
@@ -173,8 +173,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 0.0d
+			x: 7.8d
+			y: 2.3d
 			description: [
 				"Multiplica o tamanho das pilhas guardadas."
 			]
@@ -217,8 +217,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 7.8d
+			y: 4.6d
 			description: [
 				"Descarta o excesso de itens em vez de travar o baú."
 			]
@@ -261,8 +261,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 5.0d
+			x: 7.8d
+			y: 6.9d
 			description: [
 				"Move itens de e para o baú sozinho."
 			]
@@ -305,8 +305,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 7.5d
+			x: 7.8d
+			y: 9.2d
 			description: [
 				"Comprime itens em blocos para guardar mais."
 			]
@@ -349,8 +349,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 10.0d
+			x: 10.4d
+			y: 0.0d
 			description: [
 				"Aumenta a capacidade do baú para o nível de cobre."
 			]
@@ -393,8 +393,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 5.0d
+			x: 2.6d
+			y: 6.9d
 			description: [
 				"Primeiro tier metálico, com mais espaço que o de madeira."
 			]
@@ -437,8 +437,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 12.5d
+			x: 10.4d
+			y: 4.6d
 			description: [
 				"Mais espaço que o de cobre."
 			]
@@ -481,8 +481,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 13.0d
+			y: 4.6d
 			description: [
 				"Mais espaço que o de ferro."
 			]
@@ -525,8 +525,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 0.0d
+			x: 15.6d
+			y: 4.6d
 			description: [
 				"Tier avançado, com muito espaço."
 			]
@@ -569,8 +569,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.5d
-			y: 0.0d
+			x: 18.2d
+			y: 4.6d
 			description: [
 				"O maior tier de baú."
 			]
@@ -613,8 +613,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 7.5d
+			x: 5.2d
+			y: 2.3d
 			description: [
 				"Caixa de shulker que aceita melhorias e guarda o conteúdo ao ser quebrada."
 			]
@@ -657,8 +657,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 10.0d
+			x: 5.2d
+			y: 4.6d
 			description: [
 				"Guarda fluidos em grande quantidade."
 			]
@@ -701,8 +701,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 15.0d
+			x: 7.8d
+			y: 0.0d
 			description: [
 				"Barril que limita quantos itens cada espaço aceita."
 			]
@@ -745,8 +745,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 17.5d
+			x: 10.4d
+			y: 2.3d
 			description: [
 				"Pinta e personaliza baús e barris."
 			]
@@ -789,8 +789,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 12.5d
+			x: 5.2d
+			y: 6.9d
 			description: [
 				"Liga baús e barris próximos numa rede única."
 			]
@@ -833,8 +833,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 20.0d
+			x: 10.4d
+			y: 6.9d
 			description: [
 				"Liga um baú ao controlador, mesmo longe."
 			]
@@ -877,8 +877,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 22.5d
+			x: 10.4d
+			y: 9.2d
 			description: [
 				"Porta de entrada e saída da rede do controlador."
 			]
@@ -921,8 +921,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 28.0d
+			x: 22.8d
+			y: 4.6d
 			description: [
 				"A mochila básica, com espaço e espaço para melhorias."
 			]
@@ -965,8 +965,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 28.0d
+			x: 25.4d
+			y: 3.4d
 			description: [
 				"Peça usada para fabricar as melhorias da mochila."
 			]
@@ -1009,8 +1009,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 30.5d
+			x: 25.4d
+			y: 5.8d
 			description: [
 				"Mais espaço que a mochila básica."
 			]
@@ -1053,8 +1053,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 28.0d
+			x: 33.2d
+			y: 9.2d
 			description: [
 				"Mais espaço e mais slots de melhoria."
 			]
@@ -1097,8 +1097,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 28.0d
+			x: 35.8d
+			y: 6.9d
 			description: [
 				"Mais espaço que a de ferro."
 			]
@@ -1141,8 +1141,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 28.0d
+			x: 38.4d
+			y: 6.9d
 			description: [
 				"Tier avançado."
 			]
@@ -1185,8 +1185,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.5d
-			y: 28.0d
+			x: 41.0d
+			y: 5.8d
 			description: [
 				"O maior tier de mochila."
 			]
@@ -1229,8 +1229,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 30.5d
+			x: 28.0d
+			y: 0.0d
 			description: [
 				"Aumenta o tamanho das pilhas na mochila."
 			]
@@ -1273,8 +1273,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 30.5d
+			x: 35.8d
+			y: 2.3d
 			description: [
 				"Aumenta ainda mais as pilhas."
 			]
@@ -1317,8 +1317,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 30.5d
+			x: 38.4d
+			y: 2.3d
 			description: [
 				"Pilhas ainda maiores."
 			]
@@ -1361,8 +1361,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 30.5d
+			x: 41.0d
+			y: 3.4d
 			description: [
 				"O maior multiplicador de pilha."
 			]
@@ -1405,8 +1405,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 33.0d
+			x: 28.0d
+			y: 2.3d
 			description: [
 				"Pega itens do chão automaticamente."
 			]
@@ -1449,8 +1449,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 33.0d
+			x: 35.8d
+			y: 4.6d
 			description: [
 				"Atrai itens próximos para a mochila."
 			]
@@ -1493,8 +1493,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 33.0d
+			x: 38.4d
+			y: 4.6d
 			description: [
 				"Ímã com filtro e alcance maior."
 			]
@@ -1537,8 +1537,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 35.5d
+			x: 28.0d
+			y: 4.6d
 			description: [
 				"Define o que a mochila aceita ou recusa."
 			]
@@ -1581,8 +1581,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 38.0d
+			x: 28.0d
+			y: 6.9d
 			description: [
 				"Come sozinho quando você está com fome."
 			]
@@ -1625,8 +1625,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 40.5d
+			x: 28.0d
+			y: 9.2d
 			description: [
 				"Repõe pilhas da mão a partir da mochila."
 			]
@@ -1669,8 +1669,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 43.0d
+			x: 30.6d
+			y: 0.0d
 			description: [
 				"Deposita itens em baús próximos."
 			]
@@ -1713,8 +1713,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 45.5d
+			x: 30.6d
+			y: 2.3d
 			description: [
 				"Descarta o que você não quer."
 			]
@@ -1758,8 +1758,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 48.0d
+			x: 30.6d
+			y: 4.6d
 			description: [
 				"Uma bancada de fabricação dentro da mochila."
 			]
@@ -1803,8 +1803,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 50.5d
+			x: 30.6d
+			y: 6.9d
 			description: [
 				"Uma fornalha dentro da mochila."
 			]
@@ -1847,8 +1847,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 53.0d
+			x: 30.6d
+			y: 9.2d
 			description: [
 				"Guarda fluidos na mochila."
 			]
@@ -1892,8 +1892,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 55.5d
+			x: 33.2d
+			y: 0.0d
 			description: [
 				"Enche e esvazia fluidos do mundo."
 			]
@@ -1936,8 +1936,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 58.0d
+			x: 33.2d
+			y: 2.3d
 			description: [
 				"Guarda energia na mochila."
 			]
@@ -1980,8 +1980,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 60.5d
+			x: 33.2d
+			y: 4.6d
 			description: [
 				"A mochila não some ao cair no vazio ou no fogo."
 			]
@@ -2024,8 +2024,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 63.0d
+			x: 33.2d
+			y: 6.9d
 			description: [
 				"Permite guardar outras mochilas dentro dela."
 			]
@@ -2069,7 +2069,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 68.5d
+			y: 17.4d
 			description: [
 				"Uma gaveta que guarda uma pilha enorme de um item."
 			]
@@ -2112,8 +2112,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 68.5d
+			x: 2.6d
+			y: 14.0d
 			description: [
 				"Duas gavetas lado a lado."
 			]
@@ -2156,8 +2156,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 68.5d
+			x: 5.2d
+			y: 14.0d
 			description: [
 				"Quatro gavetas na mesma caixa."
 			]
@@ -2200,8 +2200,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 71.0d
+			x: 2.6d
+			y: 16.3d
 			description: [
 				"A primeira melhoria de capacidade das gavetas."
 			]
@@ -2244,8 +2244,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 71.0d
+			x: 5.2d
+			y: 16.3d
 			description: [
 				"Mais capacidade."
 			]
@@ -2288,8 +2288,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 68.5d
+			x: 10.4d
+			y: 17.4d
 			description: [
 				"Mais capacidade."
 			]
@@ -2332,8 +2332,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 68.5d
+			x: 13.0d
+			y: 17.4d
 			description: [
 				"Mais capacidade."
 			]
@@ -2376,8 +2376,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 68.5d
+			x: 15.6d
+			y: 17.4d
 			description: [
 				"Mais capacidade."
 			]
@@ -2420,8 +2420,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 68.5d
+			x: 18.2d
+			y: 17.4d
 			description: [
 				"Mais capacidade."
 			]
@@ -2464,8 +2464,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 68.5d
+			x: 20.8d
+			y: 17.4d
 			description: [
 				"A maior melhoria de capacidade."
 			]
@@ -2508,8 +2508,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 73.5d
+			x: 5.2d
+			y: 18.6d
 			description: [
 				"Descarta o excesso em vez de travar a gaveta."
 			]
@@ -2552,8 +2552,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 76.0d
+			x: 5.2d
+			y: 20.9d
 			description: [
 				"Emite sinal conforme a gaveta enche."
 			]
@@ -2596,8 +2596,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 78.5d
+			x: 7.8d
+			y: 15.2d
 			description: [
 				"Move itens para a gaveta e dela."
 			]
@@ -2640,8 +2640,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 73.5d
+			x: 2.6d
+			y: 18.6d
 			description: [
 				"Guarda um item e seus blocos compactados na mesma gaveta."
 			]
@@ -2684,8 +2684,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 76.0d
+			x: 2.6d
+			y: 20.9d
 			description: [
 				"Liga todas as gavetas próximas numa rede só."
 			]
@@ -2728,8 +2728,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 81.0d
+			x: 7.8d
+			y: 17.4d
 			description: [
 				"Porta de entrada e saída da rede."
 			]
@@ -2772,8 +2772,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 83.5d
+			x: 7.8d
+			y: 19.8d
 			description: [
 				"Trava e destrava o conteúdo das gavetas."
 			]
@@ -2816,8 +2816,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 89.0d
+			x: 25.4d
+			y: 18.6d
 			description: [
 				"A gaveta do Functional Storage, com espaço para melhorias."
 			]
@@ -2860,8 +2860,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 89.0d
+			x: 28.0d
+			y: 14.0d
 			description: [
 				"Liga as gavetas funcionais numa rede."
 			]
@@ -2904,8 +2904,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 89.0d
+			x: 33.2d
+			y: 17.4d
 			description: [
 				"Estende o alcance da rede do controlador."
 			]
@@ -2948,8 +2948,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 91.5d
+			x: 28.0d
+			y: 16.3d
 			description: [
 				"Compacta itens em blocos automaticamente."
 			]
@@ -2992,8 +2992,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 94.0d
+			x: 28.0d
+			y: 18.6d
 			description: [
 				"Versão mais simples da compactadora."
 			]
@@ -3036,8 +3036,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 96.5d
+			x: 28.0d
+			y: 20.9d
 			description: [
 				"Compartilha o conteúdo entre gavetas de mesmo código."
 			]
@@ -3081,8 +3081,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 99.0d
+			x: 28.0d
+			y: 23.2d
 			description: [
 				"Guarda fluidos como uma gaveta."
 			]
@@ -3125,8 +3125,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 101.5d
+			x: 30.6d
+			y: 14.0d
 			description: [
 				"Guarda armas e ferramentas."
 			]
@@ -3170,8 +3170,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 91.5d
+			x: 33.2d
+			y: 19.8d
 			description: [
 				"Liga gavetas a um controlador."
 			]
@@ -3214,8 +3214,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 104.0d
+			x: 30.6d
+			y: 16.3d
 			description: [
 				"Copia e cola ajustes entre gavetas."
 			]
@@ -3258,8 +3258,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 106.5d
+			x: 30.6d
+			y: 18.6d
 			description: [
 				"Puxa itens de blocos vizinhos."
 			]
@@ -3302,8 +3302,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 109.0d
+			x: 30.6d
+			y: 20.9d
 			description: [
 				"Empurra itens para blocos vizinhos."
 			]
@@ -3346,8 +3346,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 111.5d
+			x: 30.6d
+			y: 23.2d
 			description: [
 				"Pega itens do chão."
 			]
@@ -3391,7 +3391,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 117.0d
+			y: 29.1d
 			description: [
 				"Dois baús com a mesma cor compartilham o conteúdo, em qualquer lugar."
 			]
@@ -3434,8 +3434,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 117.0d
+			x: 2.6d
+			y: 28.0d
 			description: [
 				"Tanques de mesma cor compartilham fluidos."
 			]
@@ -3478,8 +3478,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 119.5d
+			x: 2.6d
+			y: 30.3d
 			description: [
 				"Leva um baú do Ender no bolso."
 			]

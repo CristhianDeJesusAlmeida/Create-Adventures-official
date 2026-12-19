@@ -42,7 +42,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 0.0d
+			y: 4.6d
 			description: [
 				"O livro-guia do Occultism. Ele ensina os rituais e os espíritos."
 			]
@@ -85,8 +85,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 0.0d
+			x: 2.6d
+			y: 2.3d
 			description: [
 				"Desenha os círculos mágicos no chão."
 			]
@@ -129,8 +129,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 2.5d
+			x: 2.6d
+			y: 4.6d
 			description: [
 				"Giz dourado para glifos avançados."
 			]
@@ -173,8 +173,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 5.0d
+			x: 2.6d
+			y: 6.9d
 			description: [
 				"Giz roxo para glifos de espíritos."
 			]
@@ -217,8 +217,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 7.5d
+			x: 5.2d
+			y: 2.3d
 			description: [
 				"Giz vermelho para glifos de poder."
 			]
@@ -261,7 +261,7 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
+			x: 7.8d
 			y: 0.0d
 			description: [
 				"Apaga e redesenha glifos."
@@ -305,8 +305,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 10.0d
+			x: 5.2d
+			y: 4.6d
 			description: [
 				"Tigela que recebe os itens do ritual."
 			]
@@ -350,8 +350,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 7.8d
+			y: 2.3d
 			description: [
 				"Tigela mais forte para rituais maiores."
 			]
@@ -395,8 +395,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 5.0d
+			x: 7.8d
+			y: 4.6d
 			description: [
 				"Tigela de prata."
 			]
@@ -439,8 +439,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 7.5d
+			x: 7.8d
+			y: 6.9d
 			description: [
 				"Alimenta os glifos com a luz do ritual."
 			]
@@ -483,8 +483,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 12.5d
+			x: 5.2d
+			y: 6.9d
 			description: [
 				"Gordura usada em velas e tochas."
 			]
@@ -527,8 +527,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 10.0d
+			x: 7.8d
+			y: 9.2d
 			description: [
 				"Tocha que repele espíritos."
 			]
@@ -571,8 +571,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 10.4d
+			y: 4.6d
 			description: [
 				"Lanterna espiritual."
 			]
@@ -615,8 +615,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 0.0d
+			x: 13.0d
+			y: 4.6d
 			description: [
 				"Fogueira que atrai espíritos."
 			]
@@ -660,8 +660,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 18.0d
+			x: 20.2d
+			y: 0.0d
 			description: [
 				"Cinzas feitas no fogo espiritual."
 			]
@@ -704,8 +704,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 18.0d
+			x: 25.4d
+			y: 2.3d
 			description: [
 				"Gema que cria o elo com os espíritos."
 			]
@@ -748,8 +748,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 18.0d
+			x: 17.6d
+			y: 2.3d
 			description: [
 				"Prata do Occultism, usada em ferramentas e tigelas."
 			]
@@ -793,8 +793,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.5d
-			y: 20.5d
+			x: 20.2d
+			y: 2.3d
 			description: [
 				"Metal do Outro Mundo, base das ferramentas avançadas."
 			]
@@ -837,8 +837,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 18.0d
+			x: 28.0d
+			y: 1.1d
 			description: [
 				"Guarda a alma de uma criatura."
 			]
@@ -882,8 +882,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 18.0d
+			x: 30.6d
+			y: 1.1d
 			description: [
 				"Gema de alto nível, feita por ritual."
 			]
@@ -927,8 +927,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 23.0d
+			x: 20.2d
+			y: 4.6d
 			description: [
 				"Pó raro, feito por ritual."
 			]
@@ -971,8 +971,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 25.5d
+			x: 22.8d
+			y: 0.0d
 			description: [
 				"Mel usado em rituais."
 			]
@@ -1015,8 +1015,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 28.0d
+			x: 22.8d
+			y: 2.3d
 			description: [
 				"Pedra do mundo espiritual."
 			]
@@ -1059,8 +1059,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 30.5d
+			x: 22.8d
+			y: 4.6d
 			description: [
 				"Tábuas da madeira do outro mundo."
 			]
@@ -1104,8 +1104,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.0d
-			y: 18.0d
+			x: 35.8d
+			y: 2.3d
 			description: [
 				"Mostram o que é invisível aos olhos."
 			]
@@ -1149,8 +1149,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 20.5d
+			x: 28.0d
+			y: 3.4d
 			description: [
 				"Lentes simples."
 			]
@@ -1193,8 +1193,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 20.5d
+			x: 30.6d
+			y: 3.4d
 			description: [
 				"Moldura para as lentes."
 			]
@@ -1239,8 +1239,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 18.0d
+			x: 33.2d
+			y: 2.3d
 			description: [
 				"Lentes carregadas de energia espiritual."
 			]
@@ -1284,8 +1284,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 36.0d
+			x: 0.0d
+			y: 17.4d
 			description: [
 				"Colhe itens de criaturas."
 			]
@@ -1329,8 +1329,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 36.0d
+			x: 2.6d
+			y: 15.2d
 			description: [
 				"Versão de Iesnium da faca."
 			]
@@ -1373,8 +1373,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 38.5d
+			x: 2.6d
+			y: 17.4d
 			description: [
 				"Picareta forte, boa para minério."
 			]
@@ -1417,8 +1417,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 41.0d
+			x: 2.6d
+			y: 19.8d
 			description: [
 				"Bigorna para consertos mais fortes."
 			]
@@ -1462,8 +1462,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 36.0d
+			x: 5.2d
+			y: 14.0d
 			description: [
 				"Picareta que minera um raio maior."
 			]
@@ -1506,8 +1506,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 38.5d
+			x: 5.2d
+			y: 16.3d
 			description: [
 				"Aponta onde há minério."
 			]
@@ -1551,8 +1551,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 36.0d
+			x: 7.8d
+			y: 15.2d
 			description: [
 				"Livro usado para ligar espíritos."
 			]
@@ -1597,8 +1597,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 36.0d
+			x: 10.4d
+			y: 17.4d
 			description: [
 				"Liga um foliot, o espírito mais simples."
 			]
@@ -1642,8 +1642,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.0d
-			y: 36.0d
+			x: 13.0d
+			y: 16.3d
 			description: [
 				"Liga um djinn."
 			]
@@ -1688,8 +1688,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.5d
-			y: 36.0d
+			x: 15.6d
+			y: 19.8d
 			description: [
 				"Liga um afrit."
 			]
@@ -1733,8 +1733,8 @@
 				}
 			]
 			size: 1.0d
-			x: 25.0d
-			y: 36.0d
+			x: 18.2d
+			y: 18.6d
 			description: [
 				"Liga um marid."
 			]
@@ -1779,8 +1779,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.0d
-			y: 38.5d
+			x: 13.0d
+			y: 18.6d
 			description: [
 				"Minerador espiritual simples."
 			]
@@ -1825,8 +1825,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.5d
-			y: 38.5d
+			x: 15.6d
+			y: 15.2d
 			description: [
 				"Minerador espiritual de minérios."
 			]
@@ -1871,8 +1871,8 @@
 				}
 			]
 			size: 1.0d
-			x: 25.0d
-			y: 38.5d
+			x: 18.2d
+			y: 16.3d
 			description: [
 				"Minera as profundezas."
 			]
@@ -1917,8 +1917,8 @@
 				}
 			]
 			size: 1.0d
-			x: 27.5d
-			y: 36.0d
+			x: 20.8d
+			y: 17.4d
 			description: [
 				"Minerador de alto nível."
 			]
@@ -1962,8 +1962,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.0d
-			y: 36.0d
+			x: 23.4d
+			y: 17.4d
 			description: [
 				"O minerador mais forte."
 			]
@@ -2009,8 +2009,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.5d
-			y: 41.0d
+			x: 15.6d
+			y: 17.4d
 			description: [
 				"Revela o que está oculto."
 			]
@@ -2054,8 +2054,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 38.5d
+			x: 7.8d
+			y: 17.4d
 			description: [
 				"Mostra a vida por perto."
 			]
@@ -2099,8 +2099,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 41.0d
+			x: 5.2d
+			y: 18.6d
 			description: [
 				"Guarda conhecimento de rituais."
 			]
@@ -2143,8 +2143,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 43.5d
+			x: 5.2d
+			y: 20.9d
 			description: [
 				"Livro proibido, feito no fogo espiritual."
 			]
@@ -2188,8 +2188,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 41.0d
+			x: 7.8d
+			y: 19.8d
 			description: [
 				"Lâmpada que guarda um gênio."
 			]
@@ -2232,8 +2232,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 49.0d
+			x: 28.0d
+			y: 16.3d
 			description: [
 				"Bolsa grande para o dia a dia."
 			]
@@ -2277,8 +2277,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 49.0d
+			x: 30.6d
+			y: 15.2d
 			description: [
 				"Guarda itens de ritual."
 			]
@@ -2322,8 +2322,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 49.0d
+			x: 33.2d
+			y: 15.2d
 			description: [
 				"Guarda mais itens de ritual."
 			]
@@ -2367,8 +2367,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 51.5d
+			x: 30.6d
+			y: 17.4d
 			description: [
 				"Bolsa com acesso ao baú do Ender."
 			]
@@ -2412,8 +2412,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 51.5d
+			x: 33.2d
+			y: 17.4d
 			description: [
 				"Base do atuador de armazenamento dimensional."
 			]
@@ -2456,8 +2456,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.5d
-			y: 49.0d
+			x: 35.8d
+			y: 16.3d
 			description: [
 				"Liga o armazenamento a outra dimensão."
 			]
@@ -2500,8 +2500,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 49.0d
+			x: 38.4d
+			y: 15.2d
 			description: [
 				"Estabilizador básico."
 			]
@@ -2545,8 +2545,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 49.0d
+			x: 41.0d
+			y: 14.0d
 			description: [
 				"Mais capacidade."
 			]
@@ -2590,8 +2590,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.0d
-			y: 49.0d
+			x: 43.6d
+			y: 15.2d
 			description: [
 				"Mais capacidade."
 			]
@@ -2634,8 +2634,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.5d
-			y: 49.0d
+			x: 46.2d
+			y: 16.3d
 			description: [
 				"Mais capacidade."
 			]
@@ -2678,8 +2678,8 @@
 				}
 			]
 			size: 1.0d
-			x: 25.0d
-			y: 49.0d
+			x: 48.8d
+			y: 16.3d
 			description: [
 				"Mais capacidade."
 			]
@@ -2722,8 +2722,8 @@
 				}
 			]
 			size: 1.0d
-			x: 27.5d
-			y: 49.0d
+			x: 51.4d
+			y: 16.3d
 			description: [
 				"O maior estabilizador."
 			]
@@ -2767,8 +2767,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 51.5d
+			x: 38.4d
+			y: 17.4d
 			description: [
 				"Controle remoto ainda sem energia."
 			]
@@ -2812,8 +2812,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 51.5d
+			x: 41.0d
+			y: 16.3d
 			description: [
 				"Acessa o armazenamento à distância."
 			]
@@ -2856,8 +2856,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 54.0d
+			x: 41.0d
+			y: 18.6d
 			description: [
 				"Liga duas posições de forma estável."
 			]
@@ -2900,8 +2900,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.0d
-			y: 51.5d
+			x: 43.6d
+			y: 17.4d
 			description: [
 				"Transporta entidades."
 			]

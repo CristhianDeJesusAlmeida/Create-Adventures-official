@@ -42,7 +42,7 @@
 			]
 			size: 1.5d
 			x: 0.0d
-			y: 0.0d
+			y: 3.4d
 			description: [
 				"Transforma itens com lasers e lentes. Ele é o coração do Actually Additions."
 			]
@@ -86,8 +86,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 0.0d
+			x: 7.8d
+			y: 3.4d
 			description: [
 				"Peça que define o que o reconstrutor faz."
 			]
@@ -130,7 +130,7 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
+			x: 2.6d
 			y: 0.0d
 			description: [
 				"Cristal vermelho, base da energia do mod."
@@ -174,8 +174,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 2.5d
+			x: 2.6d
+			y: 2.3d
 			description: [
 				"Cristal azul."
 			]
@@ -218,8 +218,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 5.0d
+			x: 2.6d
+			y: 4.6d
 			description: [
 				"Cristal azul-claro."
 			]
@@ -262,8 +262,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 7.5d
+			x: 2.6d
+			y: 6.9d
 			description: [
 				"Cristal preto."
 			]
@@ -306,8 +306,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 10.0d
+			x: 5.2d
+			y: 1.1d
 			description: [
 				"Cristal verde."
 			]
@@ -350,8 +350,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 12.5d
+			x: 5.2d
+			y: 3.4d
 			description: [
 				"Cristal branco."
 			]
@@ -395,8 +395,8 @@
 				}
 			]
 			size: 1.5d
-			x: 10.0d
-			y: 0.0d
+			x: 13.0d
+			y: 3.4d
 			description: [
 				"Fortalece cristais e sementes usando energia e itens em pedestais."
 			]
@@ -440,8 +440,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 0.0d
+			x: 15.6d
+			y: 1.1d
 			description: [
 				"Versão mais forte do cristal vermelho."
 			]
@@ -485,8 +485,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 2.5d
+			x: 15.6d
+			y: 5.8d
 			description: [
 				"Versão mais forte do cristal azul."
 			]
@@ -530,8 +530,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 5.0d
+			x: 18.2d
+			y: 3.4d
 			description: [
 				"Versão mais forte do cristal azul-claro."
 			]
@@ -575,8 +575,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 7.5d
+			x: 18.2d
+			y: 5.8d
 			description: [
 				"Versão mais forte do cristal preto."
 			]
@@ -620,8 +620,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 10.0d
+			x: 15.6d
+			y: 3.4d
 			description: [
 				"Versão mais forte do cristal verde."
 			]
@@ -665,8 +665,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 12.5d
+			x: 18.2d
+			y: 1.1d
 			description: [
 				"Versão mais forte do cristal branco."
 			]
@@ -711,8 +711,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 0.0d
+			x: 20.8d
+			y: 3.4d
 			description: [
 				"Tira encantamentos dos itens."
 			]
@@ -756,8 +756,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 0.0d
+			x: 10.4d
+			y: 3.4d
 			description: [
 				"Faz o reconstrutor minerar minérios do subsolo."
 			]
@@ -800,8 +800,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 15.0d
+			x: 5.2d
+			y: 5.8d
 			description: [
 				"Quartzo escuro, usado em muitas peças."
 			]
@@ -844,8 +844,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.0d
-			y: 20.5d
+			x: 28.0d
+			y: 0.0d
 			description: [
 				"Queima carvão para gerar energia."
 			]
@@ -889,8 +889,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 20.5d
+			x: 30.6d
+			y: 0.0d
 			description: [
 				"Gera energia comendo folhas."
 			]
@@ -934,8 +934,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 20.5d
+			x: 38.4d
+			y: 2.3d
 			description: [
 				"Queima óleo de canola refinado."
 			]
@@ -978,8 +978,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 20.5d
+			x: 25.4d
+			y: 3.4d
 			description: [
 				"Plante para obter canola."
 			]
@@ -1023,8 +1023,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 23.0d
+			x: 28.0d
+			y: 2.3d
 			description: [
 				"Espreme canola e gera óleo."
 			]
@@ -1068,8 +1068,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 23.0d
+			x: 30.6d
+			y: 4.6d
 			description: [
 				"Refina o óleo de canola."
 			]
@@ -1112,8 +1112,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 20.5d
+			x: 35.8d
+			y: 3.4d
 			description: [
 				"Combustível do gerador a óleo."
 			]
@@ -1157,8 +1157,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 20.5d
+			x: 41.0d
+			y: 1.1d
 			description: [
 				"Gera energia a partir de plantas."
 			]
@@ -1202,8 +1202,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 25.5d
+			x: 28.0d
+			y: 4.6d
 			description: [
 				"Guarda energia."
 			]
@@ -1247,8 +1247,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 25.5d
+			x: 30.6d
+			y: 6.9d
 			description: [
 				"Guarda mais energia."
 			]
@@ -1292,8 +1292,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 23.0d
+			x: 41.0d
+			y: 5.8d
 			description: [
 				"Guarda mais energia."
 			]
@@ -1337,8 +1337,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 20.5d
+			x: 43.6d
+			y: 3.4d
 			description: [
 				"Guarda mais energia."
 			]
@@ -1382,8 +1382,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.0d
-			y: 20.5d
+			x: 46.2d
+			y: 3.4d
 			description: [
 				"A maior bateria portátil."
 			]
@@ -1428,8 +1428,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 23.0d
+			x: 38.4d
+			y: 4.6d
 			description: [
 				"Guarda e carrega baterias."
 			]
@@ -1472,8 +1472,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.0d
-			y: 28.0d
+			x: 28.0d
+			y: 6.9d
 			description: [
 				"Leva energia por lasers."
 			]
@@ -1518,8 +1518,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 28.0d
+			x: 33.2d
+			y: 2.3d
 			description: [
 				"Retransmissor mais potente."
 			]
@@ -1564,8 +1564,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 25.5d
+			x: 41.0d
+			y: 3.4d
 			description: [
 				"O retransmissor mais potente."
 			]
@@ -1609,8 +1609,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 23.0d
+			x: 35.8d
+			y: 5.8d
 			description: [
 				"Leva itens por lasers."
 			]
@@ -1653,8 +1653,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 30.5d
+			x: 33.2d
+			y: 4.6d
 			description: [
 				"Leva fluidos por lasers."
 			]
@@ -1698,8 +1698,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 33.0d
+			x: 33.2d
+			y: 6.9d
 			description: [
 				"Liga os retransmissores entre si."
 			]
@@ -1743,8 +1743,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 35.5d
+			x: 33.2d
+			y: 0.0d
 			description: [
 				"Carrega itens com energia."
 			]
@@ -1788,8 +1788,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 25.5d
+			x: 35.8d
+			y: 1.1d
 			description: [
 				"Tira a energia de itens."
 			]
@@ -1833,8 +1833,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 38.0d
+			x: 30.6d
+			y: 2.3d
 			description: [
 				"Gera energia com lava."
 			]
@@ -1878,8 +1878,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.5d
-			y: 43.5d
+			x: 0.0d
+			y: 11.7d
 			description: [
 				"Tritura minérios em pó, dobrando o rendimento."
 			]
@@ -1922,8 +1922,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 43.5d
+			x: 5.2d
+			y: 11.7d
 			description: [
 				"Duas trituradoras em uma."
 			]
@@ -1968,8 +1968,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 46.0d
+			x: 0.0d
+			y: 14.0d
 			description: [
 				"Funde itens com energia."
 			]
@@ -2012,8 +2012,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 46.0d
+			x: 5.2d
+			y: 14.0d
 			description: [
 				"Planta e colhe sozinho."
 			]
@@ -2057,8 +2057,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 48.5d
+			x: 0.0d
+			y: 16.3d
 			description: [
 				"Coloca blocos à frente."
 			]
@@ -2102,8 +2102,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 51.0d
+			x: 0.0d
+			y: 18.6d
 			description: [
 				"Quebra blocos à frente."
 			]
@@ -2147,8 +2147,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 53.5d
+			x: 0.0d
+			y: 20.9d
 			description: [
 				"Larga itens com precisão."
 			]
@@ -2191,8 +2191,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 56.0d
+			x: 2.6d
+			y: 11.7d
 			description: [
 				"Alimenta animais por perto."
 			]
@@ -2237,8 +2237,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 48.5d
+			x: 5.2d
+			y: 16.3d
 			description: [
 				"Coleta fluidos do mundo."
 			]
@@ -2283,8 +2283,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 43.5d
+			x: 7.8d
+			y: 15.1d
 			description: [
 				"Coloca fluidos no mundo."
 			]
@@ -2328,8 +2328,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 43.5d
+			x: 10.4d
+			y: 14.0d
 			description: [
 				"Escava para baixo."
 			]
@@ -2373,8 +2373,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 51.0d
+			x: 5.2d
+			y: 18.6d
 			description: [
 				"Quebra blocos mais longe."
 			]
@@ -2418,8 +2418,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 58.5d
+			x: 2.6d
+			y: 14.0d
 			description: [
 				"Coleta itens num raio."
 			]
@@ -2462,8 +2462,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 61.0d
+			x: 2.6d
+			y: 16.3d
 			description: [
 				"Transforma experiência em itens."
 			]
@@ -2506,8 +2506,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 46.0d
+			x: 7.8d
+			y: 17.4d
 			description: [
 				"Fabrica lava com energia."
 			]
@@ -2551,8 +2551,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 63.5d
+			x: 2.6d
+			y: 18.6d
 			description: [
 				"Dá acesso a inventários."
 			]
@@ -2596,8 +2596,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 53.5d
+			x: 5.2d
+			y: 20.9d
 			description: [
 				"Filtra itens nas máquinas."
 			]
@@ -2641,8 +2641,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 46.0d
+			x: 10.4d
+			y: 16.3d
 			description: [
 				"Evita explosões em cadeia."
 			]
@@ -2686,8 +2686,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 48.5d
+			x: 10.4d
+			y: 18.6d
 			description: [
 				"Dá acesso ao inventário de um jogador."
 			]
@@ -2731,8 +2731,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 66.0d
+			x: 2.6d
+			y: 20.9d
 			description: [
 				"Liga lâmpadas coloridas."
 			]
@@ -2775,8 +2775,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 71.5d
+			x: 17.6d
+			y: 14.0d
 			description: [
 				"Ferramenta tudo em um de madeira."
 			]
@@ -2820,8 +2820,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 71.5d
+			x: 22.8d
+			y: 14.0d
 			description: [
 				"Ferramenta tudo em um de pedra."
 			]
@@ -2864,8 +2864,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 71.5d
+			x: 25.4d
+			y: 14.0d
 			description: [
 				"Ferramenta tudo em um de ferro."
 			]
@@ -2908,8 +2908,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.5d
-			y: 71.5d
+			x: 28.0d
+			y: 15.1d
 			description: [
 				"Ferramenta tudo em um de ouro."
 			]
@@ -2953,8 +2953,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 71.5d
+			x: 30.6d
+			y: 11.7d
 			description: [
 				"Ferramenta tudo em um de diamante."
 			]
@@ -2997,8 +2997,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 71.5d
+			x: 35.8d
+			y: 11.7d
 			description: [
 				"A melhor ferramenta tudo em um."
 			]
@@ -3044,8 +3044,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.5d
-			y: 74.0d
+			x: 28.0d
+			y: 17.4d
 			description: [
 				"Peça central da furadeira."
 			]
@@ -3090,8 +3090,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 74.0d
+			x: 30.6d
+			y: 14.0d
 			description: [
 				"Furadeira mais rápida."
 			]
@@ -3135,8 +3135,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 74.0d
+			x: 35.8d
+			y: 18.6d
 			description: [
 				"Furadeira mais rápida."
 			]
@@ -3181,8 +3181,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.0d
-			y: 71.5d
+			x: 38.4d
+			y: 16.3d
 			description: [
 				"Furadeira mais rápida."
 			]
@@ -3227,8 +3227,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 76.5d
+			x: 30.6d
+			y: 16.3d
 			description: [
 				"Fura 3x3."
 			]
@@ -3273,8 +3273,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 76.5d
+			x: 35.8d
+			y: 20.9d
 			description: [
 				"Fura 5x5."
 			]
@@ -3317,8 +3317,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 79.0d
+			x: 30.6d
+			y: 18.6d
 			description: [
 				"Dá fortuna à furadeira."
 			]
@@ -3363,8 +3363,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 81.5d
+			x: 30.6d
+			y: 20.9d
 			description: [
 				"Dá toque suave à furadeira."
 			]
@@ -3408,8 +3408,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 74.0d
+			x: 17.6d
+			y: 16.3d
 			description: [
 				"Mostram informações das máquinas."
 			]
@@ -3452,8 +3452,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 84.0d
+			x: 33.2d
+			y: 12.8d
 			description: [
 				"Base dos anéis mágicos."
 			]
@@ -3497,8 +3497,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 79.0d
+			x: 35.8d
+			y: 14.0d
 			description: [
 				"Acelera plantas por perto."
 			]
@@ -3543,8 +3543,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.5d
-			y: 81.5d
+			x: 35.8d
+			y: 16.3d
 			description: [
 				"Atrai itens."
 			]
@@ -3590,8 +3590,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 86.5d
+			x: 33.2d
+			y: 15.1d
 			description: [
 				"Teleporta você para onde olha."
 			]
@@ -3634,8 +3634,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 71.5d
+			x: 15.0d
+			y: 14.0d
 			description: [
 				"Mochila que guarda itens."
 			]
@@ -3678,8 +3678,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 76.5d
+			x: 17.6d
+			y: 18.6d
 			description: [
 				"Saco que descarta o que entra."
 			]
@@ -3723,8 +3723,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 79.0d
+			x: 20.2d
+			y: 14.0d
 			description: [
 				"Corta folhas ao redor."
 			]
@@ -3767,8 +3767,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 74.0d
+			x: 15.0d
+			y: 16.3d
 			description: [
 				"Liga blocos distantes."
 			]
@@ -3811,8 +3811,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 81.5d
+			x: 20.2d
+			y: 16.3d
 			description: [
 				"Acessa inventários à distância."
 			]
@@ -3857,8 +3857,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 74.0d
+			x: 22.8d
+			y: 16.3d
 			description: [
 				"Acessa tanques à distância."
 			]
@@ -3903,8 +3903,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 89.0d
+			x: 33.2d
+			y: 17.4d
 			description: [
 				"Liga energia à distância."
 			]
@@ -3949,8 +3949,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 91.5d
+			x: 33.2d
+			y: 19.8d
 			description: [
 				"Liga sinal à distância."
 			]
@@ -3995,8 +3995,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 74.0d
+			x: 25.4d
+			y: 16.3d
 			description: [
 				"Quebra blocos à distância."
 			]
@@ -4041,8 +4041,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.0d
-			y: 76.5d
+			x: 25.4d
+			y: 18.6d
 			description: [
 				"Coloca blocos à distância."
 			]
@@ -4087,8 +4087,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 84.0d
+			x: 20.2d
+			y: 18.6d
 			description: [
 				"Aumenta o alcance dos fantasmas."
 			]
@@ -4131,8 +4131,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: 76.5d
+			x: 15.0d
+			y: 18.6d
 			description: [
 				"Base das bebidas de café."
 			]
@@ -4177,8 +4177,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 76.5d
+			x: 22.8d
+			y: 18.6d
 			description: [
 				"Faz café com bônus."
 			]

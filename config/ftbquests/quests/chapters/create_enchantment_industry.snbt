@@ -44,7 +44,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -12.5d
+			y: 1.1d
 			description: [
 				"Gira com força cinética e tritura itens com experiência, transformando-os em experiência líquida."
 			]
@@ -89,8 +89,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: -5.0d
+			x: 7.8d
+			y: 0.0d
 			description: [
 				"Comprima experiência líquida numa bacia com a prensa para obter o bloco sólido."
 			]
@@ -134,7 +134,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -10.0d
+			y: 3.4d
 			description: [
 				"Ovos, açúcar e lápis-lazúli compactados na bacia."
 			]
@@ -179,8 +179,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.5d
-			y: -2.5d
+			x: 7.8d
+			y: 6.9d
 			description: [
 				"Encha a base com experiência líquida usando o bico dosador."
 			]
@@ -223,8 +223,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -5.0d
+			x: 10.4d
+			y: 9.2d
 			description: [
 				"Corte o bolo em fatias. Cada uma devolve experiência ao ser comida."
 			]
@@ -268,7 +268,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -7.5d
+			y: 5.8d
 			description: [
 				"Copia o encantamento de um livro para outro item. Precisa de um bico dosador."
 			]
@@ -313,8 +313,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 0.0d
+			x: 7.8d
+			y: 2.3d
 			description: [
 				"Um queimador de blaze com mesa de encantamento: encanta itens com experiência líquida."
 			]
@@ -358,8 +358,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 2.5d
+			x: 7.8d
+			y: 4.6d
 			description: [
 				"Um queimador de blaze com bigorna: conserta e combina itens com experiência líquida."
 			]
@@ -403,8 +403,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: -2.5d
+			x: 10.4d
+			y: 0.0d
 			description: [
 				"Uma lanterna que guarda experiência líquida."
 			]
@@ -447,8 +447,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 0.0d
+			x: 10.4d
+			y: 2.3d
 			description: [
 				"Escotilha de fluido usada para ligar a experiência às máquinas."
 			]
@@ -491,8 +491,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 2.5d
+			x: 10.4d
+			y: 4.6d
 			description: [
 				"Prense um bloco de experiência para obter o molde usado na impressora."
 			]
@@ -535,8 +535,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.0d
-			y: 5.0d
+			x: 10.4d
+			y: 6.9d
 			description: [
 				"Bloco raro de experiência concentrada, usado em moldes avançados."
 			]
@@ -579,8 +579,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: -1.3d
+			x: 13.0d
+			y: 3.4d
 			description: [
 				"Cada bloco de super experiência vira 9 pepitas."
 			]
@@ -624,8 +624,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.5d
-			y: 1.3d
+			x: 13.0d
+			y: 5.8d
 			description: [
 				"Prense um bloco de super experiência para obter o molde."
 			]
@@ -669,7 +669,7 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: -5.0d
+			y: 8.0d
 			description: [
 				"Infunde fluidos nos itens do Apothic Enchanting."
 			]
@@ -714,8 +714,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: -2.5d
+			x: 2.6d
+			y: 1.1d
 			description: [
 				"Montagem sequencial a partir da estante do Fim com pérola."
 			]
@@ -760,8 +760,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 0.0d
+			x: 2.6d
+			y: 3.4d
 			description: [
 				"Bolsa que guarda itens e se liga ao Apothic Enchanting."
 			]
@@ -804,8 +804,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 2.5d
+			x: 2.6d
+			y: 5.8d
 			description: [
 				"Peça central das máquinas de afixos do Apotheosis."
 			]
@@ -849,8 +849,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.5d
-			y: 5.0d
+			x: 7.8d
+			y: 9.2d
 			description: [
 				"Melhoria do queimador de blaze para trabalhar afixos do Apotheosis."
 			]
@@ -893,8 +893,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 5.0d
+			x: 2.6d
+			y: 8.0d
 			description: [
 				"Corta gemas do Apotheosis usando poeira cristalina."
 			]
@@ -938,8 +938,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 7.5d
+			x: 5.2d
+			y: 2.3d
 			description: [
 				"Montagem sequencial para o primeiro nível de afixos."
 			]
@@ -982,8 +982,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 10.0d
+			x: 5.2d
+			y: 4.6d
 			description: [
 				"Montagem sequencial para o nível intermediário de afixos."
 			]
@@ -1027,8 +1027,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 12.5d
+			x: 5.2d
+			y: 6.9d
 			description: [
 				"Montagem sequencial para o nível mais alto de afixos."
 			]
