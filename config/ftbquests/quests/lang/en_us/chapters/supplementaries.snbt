@@ -1,206 +1,206 @@
 {
 	quest.20000000930001.quest_desc: [
-		"A corda é a base de várias engenhocas. Pode ser pendurada para subir e descer."
+		"Rope is the base of several contraptions. It can be hung so you can climb up and down."
 	]
-	quest.20000000930001.title: "Corda"
+	quest.20000000930001.title: "Rope"
 	quest.20000000930002.quest_desc: [
-		"Flecha que solta uma corda onde acerta."
+		"An arrow that drops a rope where it lands."
 	]
-	quest.20000000930002.title: "Flecha de Corda"
+	quest.20000000930002.title: "Rope Arrow"
 	quest.20000000930003.quest_desc: [
-		"Sobe e desce blocos presos a uma corda."
+		"Raises and lowers blocks attached to a rope."
 	]
-	quest.20000000930003.title: "Bloco de Polia"
+	quest.20000000930003.title: "Pulley Block"
 	quest.20000000930004.quest_desc: [
-		"Saco que guarda itens e fica na mão."
+		"A sack that stores items and can be carried in hand."
 	]
-	quest.20000000930004.title: "Saco"
+	quest.20000000930004.title: "Sack"
 	quest.20000000930005.quest_desc: [
-		"Cesta que guarda comida."
+		"A basket that stores food."
 	]
-	quest.20000000930005.title: "Cesta de Lanche"
+	quest.20000000930005.title: "Lunch Basket"
 	quest.20000000930006.quest_desc: [
-		"Pote de vidro que guarda líquidos, criaturas pequenas e itens."
+		"A glass jar that holds liquids, small creatures and items."
 	]
-	quest.20000000930006.title: "Pote"
+	quest.20000000930006.title: "Jar"
 	quest.20000000930007.quest_desc: [
-		"Captura criaturas e as carrega."
+		"Captures creatures and lets you carry them."
 	]
-	quest.20000000930007.title: "Gaiola"
+	quest.20000000930007.title: "Cage"
 	quest.20000000930008.quest_desc: [
-		"Chave para abrir portas e baús trancados."
+		"A key to open locked doors and chests."
 	]
-	quest.20000000930008.title: "Chave"
+	quest.20000000930008.title: "Key"
 	quest.20000000930009.quest_desc: [
-		"Trava portas e baús para quem não tem a chave."
+		"Locks doors and chests for anyone without the key."
 	]
-	quest.20000000930009.title: "Bloco de Trava"
+	quest.20000000930009.title: "Lock Block"
 	quest.20000000930010.quest_desc: [
-		"Gira blocos e configura peças."
+		"Rotates blocks and configures parts."
 	]
-	quest.20000000930010.title: "Chave Inglesa"
+	quest.20000000930010.title: "Wrench"
 	quest.20000000930011.quest_desc: [
-		"Engrenagem decorativa de metal."
+		"A decorative metal gear."
 	]
-	quest.20000000930011.title: "Bloco de Engrenagem"
+	quest.20000000930011.title: "Gear Block"
 	quest.20000000930012.quest_desc: [
-		"Gera sinal de redstone ao girar."
+		"Generates a redstone signal when turned."
 	]
-	quest.20000000930012.title: "Manivela"
+	quest.20000000930012.title: "Crank"
 	quest.20000000930013.quest_desc: [
-		"Gira blocos para os lados."
+		"Rotates blocks sideways."
 	]
-	quest.20000000930013.title: "Mesa Giratória"
+	quest.20000000930013.title: "Turn Table"
 	quest.20000000930014.quest_desc: [
-		"Repassa sinais de redstone."
+		"Relays redstone signals."
 	]
-	quest.20000000930014.title: "Relê"
+	quest.20000000930014.title: "Relayer"
 	quest.20000000930015.quest_desc: [
-		"Acende luz conforme a redstone."
+		"Lights up according to redstone."
 	]
-	quest.20000000930015.title: "Iluminador de Redstone"
+	quest.20000000930015.title: "Redstone Illuminator"
 	quest.20000000930016.quest_desc: [
-		"Toca mensagens e sons."
+		"Plays messages and sounds."
 	]
-	quest.20000000930016.title: "Bloco de Som"
+	quest.20000000930016.title: "Speaker Block"
 	quest.20000000930017.quest_desc: [
-		"Lança quem pisa nele para o alto."
+		"Launches anyone who steps on it into the air."
 	]
-	quest.20000000930017.title: "Lançador de Mola"
+	quest.20000000930017.title: "Spring Launcher"
 	quest.20000000930018.quest_desc: [
-		"Bloco que desliza por superfícies."
+		"A block that slides along surfaces."
 	]
-	quest.20000000930018.title: "Bloco Deslizante"
+	quest.20000000930018.title: "Sliding Block"
 	quest.20000000930019.quest_desc: [
-		"Dispara balas de canhão e outros itens."
+		"Fires cannonballs and other items."
 	]
-	quest.20000000930019.title: "Canhão"
+	quest.20000000930019.title: "Cannon"
 	quest.20000000930020.quest_desc: [
-		"Munição do canhão."
+		"Cannon ammunition."
 	]
-	quest.20000000930020.title: "Bala de Canhão"
+	quest.20000000930020.title: "Cannonball"
 	quest.20000000930021.quest_desc: [
-		"Explosivo de arremesso."
+		"A throwable explosive."
 	]
-	quest.20000000930021.title: "Bomba"
+	quest.20000000930021.title: "Bomb"
 	quest.20000000930022.quest_desc: [
-		"Dispara blocos e itens."
+		"Fires blocks and items."
 	]
-	quest.20000000930022.title: "Estilingue"
+	quest.20000000930022.title: "Slingshot"
 	quest.20000000930023.quest_desc: [
-		"Faz bolhas de sabão e dá poder a quem usa."
+		"Makes soap bubbles and empowers whoever uses it."
 	]
-	quest.20000000930023.title: "Soprador de Bolhas"
+	quest.20000000930023.title: "Bubble Blower"
 	quest.20000000930024.quest_desc: [
-		"Sabão, para limpar e para as bolhas."
+		"Soap, for cleaning and for bubbles."
 	]
-	quest.20000000930024.title: "Sabão"
+	quest.20000000930024.title: "Soap"
 	quest.20000000930025.quest_desc: [
-		"Arandela que ilumina."
+		"A sconce that gives light."
 	]
-	quest.20000000930025.title: "Arandela"
+	quest.20000000930025.title: "Sconce"
 	quest.20000000930026.quest_desc: [
-		"Suporte de vela."
+		"A candle holder."
 	]
-	quest.20000000930026.title: "Castiçal"
+	quest.20000000930026.title: "Candle Holder"
 	quest.20000000930027.quest_desc: [
-		"Arandela com tocha de almas, de luz azul."
+		"A sconce with a soul torch, giving blue light."
 	]
-	quest.20000000930027.title: "Arandela de Almas"
+	quest.20000000930027.title: "Soul Sconce"
 	quest.20000000930028.quest_desc: [
-		"Alavanca que liga e desliga a arandela com redstone."
+		"A lever that turns the sconce on and off with redstone."
 	]
-	quest.20000000930028.title: "Alavanca de Arandela"
+	quest.20000000930028.title: "Sconce Lever"
 	quest.20000000930029.quest_desc: [
-		"Lâmpada de pedra."
+		"A stone lamp."
 	]
-	quest.20000000930029.title: "Lâmpada de Pedra"
+	quest.20000000930029.title: "Stone Lamp"
 	quest.20000000930030.quest_desc: [
-		"Lâmpada de blackstone."
+		"A blackstone lamp."
 	]
-	quest.20000000930030.title: "Lâmpada de Blackstone"
+	quest.20000000930030.title: "Blackstone Lamp"
 	quest.20000000930031.quest_desc: [
-		"Lâmpada de pedra do Fim."
+		"An End stone lamp."
 	]
-	quest.20000000930031.title: "Lâmpada de End Stone"
+	quest.20000000930031.title: "End Stone Lamp"
 	quest.20000000930032.quest_desc: [
-		"Lanterna ligada à redstone."
+		"A lantern linked to redstone."
 	]
-	quest.20000000930032.title: "Lanterna de Redstone"
+	quest.20000000930032.title: "Redstone Lantern"
 	quest.20000000930033.quest_desc: [
-		"Mede o tempo."
+		"Measures time."
 	]
-	quest.20000000930033.title: "Ampulheta"
+	quest.20000000930033.title: "Hourglass"
 	quest.20000000930034.quest_desc: [
-		"Mostra a altitude."
+		"Shows your altitude."
 	]
-	quest.20000000930034.title: "Altímetro"
+	quest.20000000930034.title: "Altimeter"
 	quest.20000000930035.quest_desc: [
-		"Mostra um mapa do mundo."
+		"Shows a map of the world."
 	]
-	quest.20000000930035.title: "Globo"
+	quest.20000000930035.title: "Globe"
 	quest.20000000930036.quest_desc: [
-		"Relógio de parede."
+		"A wall clock."
 	]
-	quest.20000000930036.title: "Relógio"
+	quest.20000000930036.title: "Clock"
 	quest.20000000930037.quest_desc: [
-		"Mostra a direção do vento."
+		"Shows the wind direction."
 	]
-	quest.20000000930037.title: "Cata-vento"
+	quest.20000000930037.title: "Wind Vane"
 	quest.20000000930038.quest_desc: [
-		"Prateleira para itens."
+		"A shelf for items."
 	]
-	quest.20000000930038.title: "Prateleira"
+	quest.20000000930038.title: "Shelf"
 	quest.20000000930039.quest_desc: [
-		"Vaso para plantas e cultivos."
+		"A pot for plants and crops."
 	]
-	quest.20000000930039.title: "Vaso de Plantas"
+	quest.20000000930039.title: "Planter"
 	quest.20000000930040.quest_desc: [
-		"Jardineira para flores."
+		"A box for flowers."
 	]
-	quest.20000000930040.title: "Jardineira"
+	quest.20000000930040.title: "Flower Box"
 	quest.20000000930041.quest_desc: [
-		"Lousa para desenhar com giz."
+		"A board to draw on with chalk."
 	]
-	quest.20000000930041.title: "Lousa"
+	quest.20000000930041.title: "Blackboard"
 	quest.20000000930042.quest_desc: [
-		"Quadro de avisos."
+		"A notice board."
 	]
-	quest.20000000930042.title: "Quadro de Avisos"
+	quest.20000000930042.title: "Notice Board"
 	quest.20000000930043.quest_desc: [
-		"Mostra itens."
+		"Displays items."
 	]
 	quest.20000000930043.title: "Pedestal"
 	quest.20000000930044.quest_desc: [
-		"Estátua decorativa."
+		"A decorative statue."
 	]
-	quest.20000000930044.title: "Estátua"
+	quest.20000000930044.title: "Statue"
 	quest.20000000930045.quest_desc: [
-		"Instrumento que chama animais."
+		"An instrument that calls animals."
 	]
-	quest.20000000930045.title: "Flauta"
+	quest.20000000930045.title: "Flute"
 	quest.20000000930046.quest_desc: [
-		"Comida feita na frigideira."
+		"Food made in the skillet."
 	]
-	quest.20000000930046.title: "Panqueca"
+	quest.20000000930046.title: "Pancake"
 	quest.20000000930047.quest_desc: [
-		"Doce simples."
+		"A simple sweet."
 	]
-	quest.20000000930047.title: "Doce"
+	quest.20000000930047.title: "Candy"
 	quest.20000000930048.quest_desc: [
-		"Presente embrulhado."
+		"A wrapped gift."
 	]
-	quest.20000000930048.title: "Presente"
+	quest.20000000930048.title: "Gift"
 	quest.20000000930049.quest_desc: [
-		"Presente que explode."
+		"A gift that explodes."
 	]
-	quest.20000000930049.title: "Presente Armadilha"
+	quest.20000000930049.title: "Trapped Gift"
 	quest.20000000930050.quest_desc: [
-		"Solta confetes."
+		"Releases confetti."
 	]
-	quest.20000000930050.title: "Estalo de Confete"
+	quest.20000000930050.title: "Confetti Popper"
 	quest.20000000930051.quest_desc: [
-		"Despeja líquidos em potes e caldeirões."
+		"Pours liquids into jars and cauldrons."
 	]
-	quest.20000000930051.title: "Torneira"
+	quest.20000000930051.title: "Faucet"
 }

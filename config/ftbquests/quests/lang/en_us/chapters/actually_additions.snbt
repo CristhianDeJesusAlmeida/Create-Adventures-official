@@ -1,374 +1,374 @@
 {
 	quest.2000000000860001.quest_desc: [
-		"Transforma itens com lasers e lentes. Ele é o coração do Actually Additions."
+		"Transforms items with lasers and lenses. It is the heart of Actually Additions."
 	]
-	quest.2000000000860001.title: "Reconstrutor Atômico"
+	quest.2000000000860001.title: "Atomic Reconstructor"
 	quest.2000000000860002.quest_desc: [
-		"Peça que define o que o reconstrutor faz."
+		"The part that defines what the reconstructor does."
 	]
-	quest.2000000000860002.title: "Lente"
+	quest.2000000000860002.title: "Lens"
 	quest.2000000000860003.quest_desc: [
-		"Cristal vermelho, base da energia do mod."
+		"A red crystal, the base of the mod's energy."
 	]
-	quest.2000000000860003.title: "Cristal Restonia"
+	quest.2000000000860003.title: "Restonia Crystal"
 	quest.2000000000860004.quest_desc: [
-		"Cristal azul."
+		"A blue crystal."
 	]
-	quest.2000000000860004.title: "Cristal Palis"
+	quest.2000000000860004.title: "Palis Crystal"
 	quest.2000000000860005.quest_desc: [
-		"Cristal azul-claro."
+		"A light blue crystal."
 	]
-	quest.2000000000860005.title: "Cristal Diamatine"
+	quest.2000000000860005.title: "Diamatine Crystal"
 	quest.2000000000860006.quest_desc: [
-		"Cristal preto."
+		"A black crystal."
 	]
-	quest.2000000000860006.title: "Cristal do Vazio"
+	quest.2000000000860006.title: "Void Crystal"
 	quest.2000000000860007.quest_desc: [
-		"Cristal verde."
+		"A green crystal."
 	]
-	quest.2000000000860007.title: "Cristal Emeradic"
+	quest.2000000000860007.title: "Emeradic Crystal"
 	quest.2000000000860008.quest_desc: [
-		"Cristal branco."
+		"A white crystal."
 	]
-	quest.2000000000860008.title: "Cristal Enori"
+	quest.2000000000860008.title: "Enori Crystal"
 	quest.2000000000860009.quest_desc: [
-		"Fortalece cristais e sementes usando energia e itens em pedestais."
+		"Empowers crystals and seeds using energy and items on pedestals."
 	]
-	quest.2000000000860009.title: "Fortalecedor"
+	quest.2000000000860009.title: "Empowerer"
 	quest.2000000000860010.quest_desc: [
-		"Versão mais forte do cristal vermelho."
+		"A stronger version of the red crystal."
 	]
-	quest.2000000000860010.title: "Cristal Restonia Fortalecido"
+	quest.2000000000860010.title: "Empowered Restonia Crystal"
 	quest.2000000000860011.quest_desc: [
-		"Versão mais forte do cristal azul."
+		"A stronger version of the blue crystal."
 	]
-	quest.2000000000860011.title: "Cristal Palis Fortalecido"
+	quest.2000000000860011.title: "Empowered Palis Crystal"
 	quest.2000000000860012.quest_desc: [
-		"Versão mais forte do cristal azul-claro."
+		"A stronger version of the light blue crystal."
 	]
-	quest.2000000000860012.title: "Cristal Diamatine Fortalecido"
+	quest.2000000000860012.title: "Empowered Diamatine Crystal"
 	quest.2000000000860013.quest_desc: [
-		"Versão mais forte do cristal preto."
+		"A stronger version of the black crystal."
 	]
-	quest.2000000000860013.title: "Cristal do Vazio Fortalecido"
+	quest.2000000000860013.title: "Empowered Void Crystal"
 	quest.2000000000860014.quest_desc: [
-		"Versão mais forte do cristal verde."
+		"A stronger version of the green crystal."
 	]
-	quest.2000000000860014.title: "Cristal Emeradic Fortalecido"
+	quest.2000000000860014.title: "Empowered Emeradic Crystal"
 	quest.2000000000860015.quest_desc: [
-		"Versão mais forte do cristal branco."
+		"A stronger version of the white crystal."
 	]
-	quest.2000000000860015.title: "Cristal Enori Fortalecido"
+	quest.2000000000860015.title: "Empowered Enori Crystal"
 	quest.2000000000860016.quest_desc: [
-		"Tira encantamentos dos itens."
+		"Removes enchantments from items."
 	]
-	quest.2000000000860016.title: "Lente de Desencantamento"
+	quest.2000000000860016.title: "Disenchanting Lens"
 	quest.2000000000860017.quest_desc: [
-		"Faz o reconstrutor minerar minérios do subsolo."
+		"Makes the reconstructor mine ores from underground."
 	]
-	quest.2000000000860017.title: "Lente do Minerador"
+	quest.2000000000860017.title: "Miner's Lens"
 	quest.2000000000860018.quest_desc: [
-		"Quartzo escuro, usado em muitas peças."
+		"Dark quartz, used in many parts."
 	]
-	quest.2000000000860018.title: "Quartzo Negro"
+	quest.2000000000860018.title: "Black Quartz"
 	quest.2000000000860019.quest_desc: [
-		"Queima carvão para gerar energia."
+		"Burns coal to generate power."
 	]
-	quest.2000000000860019.title: "Gerador a Carvão"
+	quest.2000000000860019.title: "Coal Generator"
 	quest.2000000000860020.quest_desc: [
-		"Gera energia comendo folhas."
+		"Generates power by eating leaves."
 	]
-	quest.2000000000860020.title: "Gerador de Folhas"
+	quest.2000000000860020.title: "Leaf Generator"
 	quest.2000000000860021.quest_desc: [
-		"Queima óleo de canola refinado."
+		"Burns refined canola oil."
 	]
-	quest.2000000000860021.title: "Gerador a Óleo"
+	quest.2000000000860021.title: "Oil Generator"
 	quest.2000000000860022.quest_desc: [
-		"Plante para obter canola."
+		"Plant to get canola."
 	]
-	quest.2000000000860022.title: "Sementes de Canola"
+	quest.2000000000860022.title: "Canola Seeds"
 	quest.2000000000860023.quest_desc: [
-		"Espreme canola e gera óleo."
+		"Presses canola into oil."
 	]
-	quest.2000000000860023.title: "Prensa de Canola"
+	quest.2000000000860023.title: "Canola Press"
 	quest.2000000000860024.quest_desc: [
-		"Refina o óleo de canola."
+		"Refines canola oil."
 	]
-	quest.2000000000860024.title: "Barril de Fermentação"
+	quest.2000000000860024.title: "Fermenting Barrel"
 	quest.2000000000860025.quest_desc: [
-		"Combustível do gerador a óleo."
+		"Fuel for the oil generator."
 	]
-	quest.2000000000860025.title: "Óleo de Canola Refinado"
+	quest.2000000000860025.title: "Refined Canola Oil"
 	quest.2000000000860026.quest_desc: [
-		"Gera energia a partir de plantas."
+		"Generates power from plants."
 	]
-	quest.2000000000860026.title: "Biorreator"
+	quest.2000000000860026.title: "Bioreactor"
 	quest.2000000000860027.quest_desc: [
-		"Guarda energia."
+		"Stores power."
 	]
-	quest.2000000000860027.title: "Bateria Simples"
+	quest.2000000000860027.title: "Single Battery"
 	quest.2000000000860028.quest_desc: [
-		"Guarda mais energia."
+		"Stores more power."
 	]
-	quest.2000000000860028.title: "Bateria Dupla"
+	quest.2000000000860028.title: "Double Battery"
 	quest.2000000000860029.quest_desc: [
-		"Guarda mais energia."
+		"Stores more power."
 	]
-	quest.2000000000860029.title: "Bateria Tripla"
+	quest.2000000000860029.title: "Triple Battery"
 	quest.2000000000860030.quest_desc: [
-		"Guarda mais energia."
+		"Stores more power."
 	]
-	quest.2000000000860030.title: "Bateria Quádrupla"
+	quest.2000000000860030.title: "Quadruple Battery"
 	quest.2000000000860031.quest_desc: [
-		"A maior bateria portátil."
+		"The largest portable battery."
 	]
-	quest.2000000000860031.title: "Bateria Quíntupla"
+	quest.2000000000860031.title: "Quintuple Battery"
 	quest.2000000000860032.quest_desc: [
-		"Guarda e carrega baterias."
+		"Stores and charges batteries."
 	]
-	quest.2000000000860032.title: "Caixa de Baterias"
+	quest.2000000000860032.title: "Battery Box"
 	quest.2000000000860033.quest_desc: [
-		"Leva energia por lasers."
+		"Carries power by laser."
 	]
-	quest.2000000000860033.title: "Retransmissor de Energia"
+	quest.2000000000860033.title: "Energy Laser Relay"
 	quest.2000000000860034.quest_desc: [
-		"Retransmissor mais potente."
+		"A more powerful relay."
 	]
-	quest.2000000000860034.title: "Retransmissor de Energia Avançado"
+	quest.2000000000860034.title: "Advanced Energy Laser Relay"
 	quest.2000000000860035.quest_desc: [
-		"O retransmissor mais potente."
+		"The most powerful relay."
 	]
-	quest.2000000000860035.title: "Retransmissor de Energia Extremo"
+	quest.2000000000860035.title: "Extreme Energy Laser Relay"
 	quest.2000000000860036.quest_desc: [
-		"Leva itens por lasers."
+		"Carries items by laser."
 	]
-	quest.2000000000860036.title: "Retransmissor de Itens"
+	quest.2000000000860036.title: "Item Laser Relay"
 	quest.2000000000860037.quest_desc: [
-		"Leva fluidos por lasers."
+		"Carries fluids by laser."
 	]
-	quest.2000000000860037.title: "Retransmissor de Fluidos"
+	quest.2000000000860037.title: "Fluid Laser Relay"
 	quest.2000000000860038.quest_desc: [
-		"Liga os retransmissores entre si."
+		"Links the relays to each other."
 	]
-	quest.2000000000860038.title: "Chave de Laser"
+	quest.2000000000860038.title: "Laser Wrench"
 	quest.2000000000860039.quest_desc: [
-		"Carrega itens com energia."
+		"Charges items with energy."
 	]
-	quest.2000000000860039.title: "Energizador"
+	quest.2000000000860039.title: "Energizer"
 	quest.2000000000860040.quest_desc: [
-		"Tira a energia de itens."
+		"Drains energy from items."
 	]
-	quest.2000000000860040.title: "Esgotador"
+	quest.2000000000860040.title: "Enervator"
 	quest.2000000000860041.quest_desc: [
-		"Gera energia com lava."
+		"Generates power from lava."
 	]
-	quest.2000000000860041.title: "Coletor de Calor"
+	quest.2000000000860041.title: "Heat Collector"
 	quest.2000000000860042.quest_desc: [
-		"Tritura minérios em pó, dobrando o rendimento."
+		"Crushes ores into dust, doubling the yield."
 	]
-	quest.2000000000860042.title: "Triturador"
+	quest.2000000000860042.title: "Crusher"
 	quest.2000000000860043.quest_desc: [
-		"Duas trituradoras em uma."
+		"Two crushers in one."
 	]
-	quest.2000000000860043.title: "Triturador Duplo"
+	quest.2000000000860043.title: "Double Crusher"
 	quest.2000000000860044.quest_desc: [
-		"Funde itens com energia."
+		"Smelts items with power."
 	]
-	quest.2000000000860044.title: "Fornalha Elétrica"
+	quest.2000000000860044.title: "Powered Furnace"
 	quest.2000000000860045.quest_desc: [
-		"Planta e colhe sozinho."
+		"Plants and harvests on its own."
 	]
-	quest.2000000000860045.title: "Fazendeiro"
+	quest.2000000000860045.title: "Farmer"
 	quest.2000000000860046.quest_desc: [
-		"Coloca blocos à frente."
+		"Places blocks in front of it."
 	]
-	quest.2000000000860046.title: "Colocador Automático"
+	quest.2000000000860046.title: "Block Placer"
 	quest.2000000000860047.quest_desc: [
-		"Quebra blocos à frente."
+		"Breaks blocks in front of it."
 	]
-	quest.2000000000860047.title: "Quebrador Automático"
+	quest.2000000000860047.title: "Block Breaker"
 	quest.2000000000860048.quest_desc: [
-		"Larga itens com precisão."
+		"Drops items with precision."
 	]
-	quest.2000000000860048.title: "Largador de Precisão"
+	quest.2000000000860048.title: "Precision Dropper"
 	quest.2000000000860049.quest_desc: [
-		"Alimenta animais por perto."
+		"Feeds nearby animals."
 	]
-	quest.2000000000860049.title: "Alimentador Automático"
+	quest.2000000000860049.title: "Auto Feeder"
 	quest.2000000000860050.quest_desc: [
-		"Coleta fluidos do mundo."
+		"Collects fluids from the world."
 	]
-	quest.2000000000860050.title: "Coletor de Fluidos"
+	quest.2000000000860050.title: "Fluid Collector"
 	quest.2000000000860051.quest_desc: [
-		"Coloca fluidos no mundo."
+		"Places fluids in the world."
 	]
-	quest.2000000000860051.title: "Colocador de Fluidos"
+	quest.2000000000860051.title: "Fluid Placer"
 	quest.2000000000860052.quest_desc: [
-		"Escava para baixo."
+		"Digs downward."
 	]
-	quest.2000000000860052.title: "Escavador Vertical"
+	quest.2000000000860052.title: "Vertical Digger"
 	quest.2000000000860053.quest_desc: [
-		"Quebra blocos mais longe."
+		"Breaks blocks from farther away."
 	]
-	quest.2000000000860053.title: "Quebrador de Longo Alcance"
+	quest.2000000000860053.title: "Long-Range Breaker"
 	quest.2000000000860054.quest_desc: [
-		"Coleta itens num raio."
+		"Collects items in a radius."
 	]
-	quest.2000000000860054.title: "Coletor de Longo Alcance"
+	quest.2000000000860054.title: "Long-Range Collector"
 	quest.2000000000860055.quest_desc: [
-		"Transforma experiência em itens."
+		"Turns experience into items."
 	]
-	quest.2000000000860055.title: "Solidificador de Experiência"
+	quest.2000000000860055.title: "Experience Solidifier"
 	quest.2000000000860056.quest_desc: [
-		"Fabrica lava com energia."
+		"Makes lava using power."
 	]
-	quest.2000000000860056.title: "Controlador da Fábrica de Lava"
+	quest.2000000000860056.title: "Lava Factory Controller"
 	quest.2000000000860057.quest_desc: [
-		"Dá acesso a inventários."
+		"Gives access to inventories."
 	]
-	quest.2000000000860057.title: "Interface de Itens"
+	quest.2000000000860057.title: "Item Interface"
 	quest.2000000000860058.quest_desc: [
-		"Filtra itens nas máquinas."
+		"Filters items in machines."
 	]
-	quest.2000000000860058.title: "Filtro de Itens"
+	quest.2000000000860058.title: "Item Filter"
 	quest.2000000000860059.quest_desc: [
-		"Evita explosões em cadeia."
+		"Prevents chain explosions."
 	]
-	quest.2000000000860059.title: "Absorvedor de Choque"
+	quest.2000000000860059.title: "Shock Suppressor"
 	quest.2000000000860060.quest_desc: [
-		"Dá acesso ao inventário de um jogador."
+		"Gives access to a player's inventory."
 	]
-	quest.2000000000860060.title: "Interface do Jogador"
+	quest.2000000000860060.title: "Player Interface"
 	quest.2000000000860061.quest_desc: [
-		"Liga lâmpadas coloridas."
+		"Switches colored lamps."
 	]
-	quest.2000000000860061.title: "Controlador de Lâmpadas"
+	quest.2000000000860061.title: "Lamp Controller"
 	quest.2000000000860062.quest_desc: [
-		"Ferramenta tudo em um de madeira."
+		"A wooden all-in-one tool."
 	]
-	quest.2000000000860062.title: "AIOT de Madeira"
+	quest.2000000000860062.title: "Wooden AIOT"
 	quest.2000000000860063.quest_desc: [
-		"Ferramenta tudo em um de pedra."
+		"A stone all-in-one tool."
 	]
-	quest.2000000000860063.title: "AIOT de Pedra"
+	quest.2000000000860063.title: "Stone AIOT"
 	quest.2000000000860064.quest_desc: [
-		"Ferramenta tudo em um de ferro."
+		"An iron all-in-one tool."
 	]
-	quest.2000000000860064.title: "AIOT de Ferro"
+	quest.2000000000860064.title: "Iron AIOT"
 	quest.2000000000860065.quest_desc: [
-		"Ferramenta tudo em um de ouro."
+		"A gold all-in-one tool."
 	]
-	quest.2000000000860065.title: "AIOT de Ouro"
+	quest.2000000000860065.title: "Golden AIOT"
 	quest.2000000000860066.quest_desc: [
-		"Ferramenta tudo em um de diamante."
+		"A diamond all-in-one tool."
 	]
-	quest.2000000000860066.title: "AIOT de Diamante"
+	quest.2000000000860066.title: "Diamond AIOT"
 	quest.2000000000860067.quest_desc: [
-		"A melhor ferramenta tudo em um."
+		"The best all-in-one tool."
 	]
-	quest.2000000000860067.title: "AIOT de Netherite"
+	quest.2000000000860067.title: "Netherite AIOT"
 	quest.2000000000860068.quest_desc: [
-		"Peça central da furadeira."
+		"The central part of the drill."
 	]
-	quest.2000000000860068.title: "Núcleo da Furadeira"
+	quest.2000000000860068.title: "Drill Core"
 	quest.2000000000860069.quest_desc: [
-		"Furadeira mais rápida."
+		"A faster drill."
 	]
-	quest.2000000000860069.title: "Aumento de Velocidade I"
+	quest.2000000000860069.title: "Speed Upgrade I"
 	quest.2000000000860070.quest_desc: [
-		"Furadeira mais rápida."
+		"A faster drill."
 	]
-	quest.2000000000860070.title: "Aumento de Velocidade II"
+	quest.2000000000860070.title: "Speed Upgrade II"
 	quest.2000000000860071.quest_desc: [
-		"Furadeira mais rápida."
+		"A faster drill."
 	]
-	quest.2000000000860071.title: "Aumento de Velocidade III"
+	quest.2000000000860071.title: "Speed Upgrade III"
 	quest.2000000000860072.quest_desc: [
-		"Fura 3x3."
+		"Drills 3x3."
 	]
-	quest.2000000000860072.title: "Aumento de Área I"
+	quest.2000000000860072.title: "Area Upgrade I"
 	quest.2000000000860073.quest_desc: [
-		"Fura 5x5."
+		"Drills 5x5."
 	]
-	quest.2000000000860073.title: "Aumento de Área II"
+	quest.2000000000860073.title: "Area Upgrade II"
 	quest.2000000000860074.quest_desc: [
-		"Dá fortuna à furadeira."
+		"Gives the drill Fortune."
 	]
-	quest.2000000000860074.title: "Aumento de Fortuna I"
+	quest.2000000000860074.title: "Fortune Upgrade I"
 	quest.2000000000860075.quest_desc: [
-		"Dá toque suave à furadeira."
+		"Gives the drill Silk Touch."
 	]
-	quest.2000000000860075.title: "Aumento de Toque Suave"
+	quest.2000000000860075.title: "Silk Touch Upgrade"
 	quest.2000000000860076.quest_desc: [
-		"Mostram informações das máquinas."
+		"Show machine information."
 	]
-	quest.2000000000860076.title: "Óculos do Engenheiro"
+	quest.2000000000860076.title: "Engineer's Goggles"
 	quest.2000000000860077.quest_desc: [
-		"Base dos anéis mágicos."
+		"The base of the magic rings."
 	]
-	quest.2000000000860077.title: "Anel"
+	quest.2000000000860077.title: "Ring"
 	quest.2000000000860078.quest_desc: [
-		"Acelera plantas por perto."
+		"Speeds up nearby plants."
 	]
-	quest.2000000000860078.title: "Anel do Crescimento"
+	quest.2000000000860078.title: "Ring of Growth"
 	quest.2000000000860079.quest_desc: [
-		"Atrai itens."
+		"Attracts items."
 	]
-	quest.2000000000860079.title: "Anel de Magnetismo"
+	quest.2000000000860079.title: "Magnetic Ring"
 	quest.2000000000860080.quest_desc: [
-		"Teleporta você para onde olha."
+		"Teleports you to where you look."
 	]
-	quest.2000000000860080.title: "Cajado de Teleporte"
+	quest.2000000000860080.title: "Teleport Staff"
 	quest.2000000000860081.quest_desc: [
-		"Mochila que guarda itens."
+		"A backpack that stores items."
 	]
-	quest.2000000000860081.title: "Saco do Viajante"
+	quest.2000000000860081.title: "Traveler's Sack"
 	quest.2000000000860082.quest_desc: [
-		"Saco que descarta o que entra."
+		"A sack that discards whatever goes in."
 	]
-	quest.2000000000860082.title: "Saco do Vazio"
+	quest.2000000000860082.title: "Void Sack"
 	quest.2000000000860083.quest_desc: [
-		"Corta folhas ao redor."
+		"Cuts leaves around you."
 	]
-	quest.2000000000860083.title: "Soprador de Folhas"
+	quest.2000000000860083.title: "Leaf Blower"
 	quest.2000000000860084.quest_desc: [
-		"Liga blocos distantes."
+		"Links distant blocks."
 	]
-	quest.2000000000860084.title: "Conector Fantasma"
+	quest.2000000000860084.title: "Phantom Connector"
 	quest.2000000000860085.quest_desc: [
-		"Acessa inventários à distância."
+		"Accesses inventories from a distance."
 	]
-	quest.2000000000860085.title: "Face de Itens Fantasma"
+	quest.2000000000860085.title: "Phantom Item Face"
 	quest.2000000000860086.quest_desc: [
-		"Acessa tanques à distância."
+		"Accesses tanks from a distance."
 	]
-	quest.2000000000860086.title: "Face de Líquidos Fantasma"
+	quest.2000000000860086.title: "Phantom Liquiface"
 	quest.2000000000860087.quest_desc: [
-		"Liga energia à distância."
+		"Connects power from a distance."
 	]
-	quest.2000000000860087.title: "Face de Energia Fantasma"
+	quest.2000000000860087.title: "Phantom Energyface"
 	quest.2000000000860088.quest_desc: [
-		"Liga sinal à distância."
+		"Connects a signal from a distance."
 	]
-	quest.2000000000860088.title: "Face de Redstone Fantasma"
+	quest.2000000000860088.title: "Phantom Redstoneface"
 	quest.2000000000860089.quest_desc: [
-		"Quebra blocos à distância."
+		"Breaks blocks from a distance."
 	]
-	quest.2000000000860089.title: "Quebrador Fantasma"
+	quest.2000000000860089.title: "Phantom Breaker"
 	quest.2000000000860090.quest_desc: [
-		"Coloca blocos à distância."
+		"Places blocks from a distance."
 	]
-	quest.2000000000860090.title: "Colocador Fantasma"
+	quest.2000000000860090.title: "Phantom Placer"
 	quest.2000000000860091.quest_desc: [
-		"Aumenta o alcance dos fantasmas."
+		"Increases the range of the phantoms."
 	]
-	quest.2000000000860091.title: "Amplificador de Alcance"
+	quest.2000000000860091.title: "Range Booster"
 	quest.2000000000860092.quest_desc: [
-		"Base das bebidas de café."
+		"The base of coffee drinks."
 	]
-	quest.2000000000860092.title: "Copo Vazio"
+	quest.2000000000860092.title: "Empty Cup"
 	quest.2000000000860093.quest_desc: [
-		"Faz café com bônus."
+		"Makes coffee with bonuses."
 	]
-	quest.2000000000860093.title: "Cafeteira"
+	quest.2000000000860093.title: "Coffee Machine"
 }

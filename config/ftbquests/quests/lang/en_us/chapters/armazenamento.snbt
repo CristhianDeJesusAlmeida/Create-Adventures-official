@@ -1,318 +1,318 @@
 {
 	quest.2000000000820001.quest_desc: [
-		"O baú de madeira que aceita melhorias. Ele é o começo de tudo no Sophisticated Storage."
+		"The wooden chest that accepts upgrades. It is the start of everything in Sophisticated Storage."
 	]
-	quest.2000000000820001.title: "Baú Sofisticado"
+	quest.2000000000820001.title: "Sophisticated Chest"
 	quest.2000000000820002.quest_desc: [
-		"Versão em barril, que guarda itens e aceita as mesmas melhorias."
+		"The barrel version, which stores items and accepts the same upgrades."
 	]
-	quest.2000000000820002.title: "Barril Sofisticado"
+	quest.2000000000820002.title: "Sophisticated Barrel"
 	quest.2000000000820003.quest_desc: [
-		"Peça usada para fabricar todas as melhorias dos baús e barris."
+		"The part used to craft every chest and barrel upgrade."
 	]
-	quest.2000000000820003.title: "Base de Melhoria"
+	quest.2000000000820003.title: "Upgrade Base"
 	quest.2000000000820004.quest_desc: [
-		"Multiplica o tamanho das pilhas guardadas."
+		"Multiplies the size of stored stacks."
 	]
-	quest.2000000000820004.title: "Melhoria de Pilha I"
+	quest.2000000000820004.title: "Stack Upgrade I"
 	quest.2000000000820005.quest_desc: [
-		"Descarta o excesso de itens em vez de travar o baú."
+		"Discards excess items instead of clogging the chest."
 	]
-	quest.2000000000820005.title: "Melhoria de Vazio"
+	quest.2000000000820005.title: "Void Upgrade"
 	quest.2000000000820006.quest_desc: [
-		"Move itens de e para o baú sozinho."
+		"Moves items into and out of the chest on its own."
 	]
-	quest.2000000000820006.title: "Melhoria de Funil"
+	quest.2000000000820006.title: "Hopper Upgrade"
 	quest.2000000000820007.quest_desc: [
-		"Comprime itens em blocos para guardar mais."
+		"Compresses items into blocks to store more."
 	]
-	quest.2000000000820007.title: "Melhoria de Compressão"
+	quest.2000000000820007.title: "Compression Upgrade"
 	quest.2000000000820008.quest_desc: [
-		"Aumenta a capacidade do baú para o nível de cobre."
+		"Raises the chest's capacity to the copper level."
 	]
-	quest.2000000000820008.title: "Tier: de Básico para Cobre"
+	quest.2000000000820008.title: "Tier: Basic to Copper"
 	quest.2000000000820009.quest_desc: [
-		"Primeiro tier metálico, com mais espaço que o de madeira."
+		"The first metal tier, with more room than the wooden one."
 	]
-	quest.2000000000820009.title: "Baú de Cobre"
+	quest.2000000000820009.title: "Copper Chest"
 	quest.2000000000820010.quest_desc: [
-		"Mais espaço que o de cobre."
+		"More room than copper."
 	]
-	quest.2000000000820010.title: "Baú de Ferro"
+	quest.2000000000820010.title: "Iron Chest"
 	quest.2000000000820011.quest_desc: [
-		"Mais espaço que o de ferro."
+		"More room than iron."
 	]
-	quest.2000000000820011.title: "Baú de Ouro"
+	quest.2000000000820011.title: "Gold Chest"
 	quest.2000000000820012.quest_desc: [
-		"Tier avançado, com muito espaço."
+		"An advanced tier with lots of room."
 	]
-	quest.2000000000820012.title: "Baú de Diamante"
+	quest.2000000000820012.title: "Diamond Chest"
 	quest.2000000000820013.quest_desc: [
-		"O maior tier de baú."
+		"The top chest tier."
 	]
-	quest.2000000000820013.title: "Baú de Netherite"
+	quest.2000000000820013.title: "Netherite Chest"
 	quest.2000000000820014.quest_desc: [
-		"Caixa de shulker que aceita melhorias e guarda o conteúdo ao ser quebrada."
+		"A shulker box that accepts upgrades and keeps its contents when broken."
 	]
-	quest.2000000000820014.title: "Caixa de Shulker Sofisticada"
+	quest.2000000000820014.title: "Sophisticated Shulker Box"
 	quest.2000000000820015.quest_desc: [
-		"Guarda fluidos em grande quantidade."
+		"Stores fluids in large quantities."
 	]
-	quest.2000000000820015.title: "Tanque Sofisticado"
+	quest.2000000000820015.title: "Sophisticated Tank"
 	quest.2000000000820016.quest_desc: [
-		"Barril que limita quantos itens cada espaço aceita."
+		"A barrel that limits how many items each slot accepts."
 	]
-	quest.2000000000820016.title: "Barril Limitado"
+	quest.2000000000820016.title: "Limited Barrel"
 	quest.2000000000820017.quest_desc: [
-		"Pinta e personaliza baús e barris."
+		"Paints and customizes chests and barrels."
 	]
-	quest.2000000000820017.title: "Mesa de Decoração"
+	quest.2000000000820017.title: "Decoration Table"
 	quest.2000000000820018.quest_desc: [
-		"Liga baús e barris próximos numa rede única."
+		"Links nearby chests and barrels into a single network."
 	]
-	quest.2000000000820018.title: "Controlador de Armazenamento"
+	quest.2000000000820018.title: "Storage Controller"
 	quest.2000000000820019.quest_desc: [
-		"Liga um baú ao controlador, mesmo longe."
+		"Links a chest to the controller, even from far away."
 	]
-	quest.2000000000820019.title: "Ligação de Armazenamento"
+	quest.2000000000820019.title: "Storage Link"
 	quest.2000000000820020.quest_desc: [
-		"Porta de entrada e saída da rede do controlador."
+		"The input and output port of the controller's network."
 	]
-	quest.2000000000820020.title: "Entrada/Saída de Armazenamento"
+	quest.2000000000820020.title: "Storage Input/Output"
 	quest.2000000000820021.quest_desc: [
-		"A mochila básica, com espaço e espaço para melhorias."
+		"The basic backpack, with room for items and upgrades."
 	]
-	quest.2000000000820021.title: "Mochila Sofisticada"
+	quest.2000000000820021.title: "Sophisticated Backpack"
 	quest.2000000000820022.quest_desc: [
-		"Peça usada para fabricar as melhorias da mochila."
+		"The part used to craft backpack upgrades."
 	]
-	quest.2000000000820022.title: "Base de Melhoria da Mochila"
+	quest.2000000000820022.title: "Backpack Upgrade Base"
 	quest.2000000000820023.quest_desc: [
-		"Mais espaço que a mochila básica."
+		"More room than the basic backpack."
 	]
-	quest.2000000000820023.title: "Mochila de Cobre"
+	quest.2000000000820023.title: "Copper Backpack"
 	quest.2000000000820024.quest_desc: [
-		"Mais espaço e mais slots de melhoria."
+		"More room and more upgrade slots."
 	]
-	quest.2000000000820024.title: "Mochila de Ferro"
+	quest.2000000000820024.title: "Iron Backpack"
 	quest.2000000000820025.quest_desc: [
-		"Mais espaço que a de ferro."
+		"More room than iron."
 	]
-	quest.2000000000820025.title: "Mochila de Ouro"
+	quest.2000000000820025.title: "Gold Backpack"
 	quest.2000000000820026.quest_desc: [
-		"Tier avançado."
+		"An advanced tier."
 	]
-	quest.2000000000820026.title: "Mochila de Diamante"
+	quest.2000000000820026.title: "Diamond Backpack"
 	quest.2000000000820027.quest_desc: [
-		"O maior tier de mochila."
+		"The top backpack tier."
 	]
-	quest.2000000000820027.title: "Mochila de Netherite"
+	quest.2000000000820027.title: "Netherite Backpack"
 	quest.2000000000820028.quest_desc: [
-		"Aumenta o tamanho das pilhas na mochila."
+		"Increases stack size in the backpack."
 	]
-	quest.2000000000820028.title: "Melhoria de Pilha I"
+	quest.2000000000820028.title: "Stack Upgrade I"
 	quest.2000000000820029.quest_desc: [
-		"Aumenta ainda mais as pilhas."
+		"Increases stacks even more."
 	]
-	quest.2000000000820029.title: "Melhoria de Pilha II"
+	quest.2000000000820029.title: "Stack Upgrade II"
 	quest.2000000000820030.quest_desc: [
-		"Pilhas ainda maiores."
+		"Even larger stacks."
 	]
-	quest.2000000000820030.title: "Melhoria de Pilha III"
+	quest.2000000000820030.title: "Stack Upgrade III"
 	quest.2000000000820031.quest_desc: [
-		"O maior multiplicador de pilha."
+		"The largest stack multiplier."
 	]
-	quest.2000000000820031.title: "Melhoria de Pilha IV"
+	quest.2000000000820031.title: "Stack Upgrade IV"
 	quest.2000000000820032.quest_desc: [
-		"Pega itens do chão automaticamente."
+		"Picks up items from the ground automatically."
 	]
-	quest.2000000000820032.title: "Melhoria de Coleta"
+	quest.2000000000820032.title: "Pickup Upgrade"
 	quest.2000000000820033.quest_desc: [
-		"Atrai itens próximos para a mochila."
+		"Attracts nearby items into the backpack."
 	]
-	quest.2000000000820033.title: "Melhoria de Ímã"
+	quest.2000000000820033.title: "Magnet Upgrade"
 	quest.2000000000820034.quest_desc: [
-		"Ímã com filtro e alcance maior."
+		"A magnet with a filter and greater range."
 	]
-	quest.2000000000820034.title: "Melhoria de Ímã Avançada"
+	quest.2000000000820034.title: "Advanced Magnet Upgrade"
 	quest.2000000000820035.quest_desc: [
-		"Define o que a mochila aceita ou recusa."
+		"Sets what the backpack accepts or refuses."
 	]
-	quest.2000000000820035.title: "Melhoria de Filtro"
+	quest.2000000000820035.title: "Filter Upgrade"
 	quest.2000000000820036.quest_desc: [
-		"Come sozinho quando você está com fome."
+		"Eats by itself when you are hungry."
 	]
-	quest.2000000000820036.title: "Melhoria de Alimentação"
+	quest.2000000000820036.title: "Feeding Upgrade"
 	quest.2000000000820037.quest_desc: [
-		"Repõe pilhas da mão a partir da mochila."
+		"Refills stacks in your hand from the backpack."
 	]
-	quest.2000000000820037.title: "Melhoria de Reabastecimento"
+	quest.2000000000820037.title: "Restock Upgrade"
 	quest.2000000000820038.quest_desc: [
-		"Deposita itens em baús próximos."
+		"Deposits items into nearby chests."
 	]
-	quest.2000000000820038.title: "Melhoria de Depósito"
+	quest.2000000000820038.title: "Deposit Upgrade"
 	quest.2000000000820039.quest_desc: [
-		"Descarta o que você não quer."
+		"Discards what you do not want."
 	]
-	quest.2000000000820039.title: "Melhoria de Vazio da Mochila"
+	quest.2000000000820039.title: "Backpack Void Upgrade"
 	quest.2000000000820040.quest_desc: [
-		"Uma bancada de fabricação dentro da mochila."
+		"A crafting table inside the backpack."
 	]
-	quest.2000000000820040.title: "Melhoria de Fabricação"
+	quest.2000000000820040.title: "Crafting Upgrade"
 	quest.2000000000820041.quest_desc: [
-		"Uma fornalha dentro da mochila."
+		"A furnace inside the backpack."
 	]
-	quest.2000000000820041.title: "Melhoria de Fundição"
+	quest.2000000000820041.title: "Smelting Upgrade"
 	quest.2000000000820042.quest_desc: [
-		"Guarda fluidos na mochila."
+		"Stores fluids in the backpack."
 	]
-	quest.2000000000820042.title: "Melhoria de Tanque"
+	quest.2000000000820042.title: "Tank Upgrade"
 	quest.2000000000820043.quest_desc: [
-		"Enche e esvazia fluidos do mundo."
+		"Fills and empties fluids from the world."
 	]
-	quest.2000000000820043.title: "Melhoria de Bomba"
+	quest.2000000000820043.title: "Pump Upgrade"
 	quest.2000000000820044.quest_desc: [
-		"Guarda energia na mochila."
+		"Stores power in the backpack."
 	]
-	quest.2000000000820044.title: "Melhoria de Bateria"
+	quest.2000000000820044.title: "Battery Upgrade"
 	quest.2000000000820045.quest_desc: [
-		"A mochila não some ao cair no vazio ou no fogo."
+		"The backpack does not vanish when it falls into the void or fire."
 	]
-	quest.2000000000820045.title: "Melhoria Eterna"
+	quest.2000000000820045.title: "Everlasting Upgrade"
 	quest.2000000000820046.quest_desc: [
-		"Permite guardar outras mochilas dentro dela."
+		"Lets you store other backpacks inside it."
 	]
-	quest.2000000000820046.title: "Melhoria Inception"
+	quest.2000000000820046.title: "Inception Upgrade"
 	quest.2000000000820047.quest_desc: [
-		"Uma gaveta que guarda uma pilha enorme de um item."
+		"A drawer that holds a huge stack of one item."
 	]
-	quest.2000000000820047.title: "Gaveta 1x1"
+	quest.2000000000820047.title: "1x1 Drawer"
 	quest.2000000000820048.quest_desc: [
-		"Duas gavetas lado a lado."
+		"Two drawers side by side."
 	]
-	quest.2000000000820048.title: "Gaveta 1x2"
+	quest.2000000000820048.title: "1x2 Drawer"
 	quest.2000000000820049.quest_desc: [
-		"Quatro gavetas na mesma caixa."
+		"Four drawers in the same box."
 	]
-	quest.2000000000820049.title: "Gaveta 2x2"
+	quest.2000000000820049.title: "2x2 Drawer"
 	quest.2000000000820050.quest_desc: [
-		"A primeira melhoria de capacidade das gavetas."
+		"The first drawer capacity upgrade."
 	]
-	quest.2000000000820050.title: "Melhoria de Armazenamento I"
+	quest.2000000000820050.title: "Storage Upgrade I"
 	quest.2000000000820051.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000820051.title: "Melhoria de Armazenamento II"
+	quest.2000000000820051.title: "Storage Upgrade II"
 	quest.2000000000820052.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000820052.title: "Melhoria de Armazenamento III"
+	quest.2000000000820052.title: "Storage Upgrade III"
 	quest.2000000000820053.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000820053.title: "Melhoria de Armazenamento IV"
+	quest.2000000000820053.title: "Storage Upgrade IV"
 	quest.2000000000820054.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000820054.title: "Melhoria de Armazenamento V"
+	quest.2000000000820054.title: "Storage Upgrade V"
 	quest.2000000000820055.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000820055.title: "Melhoria de Armazenamento VI"
+	quest.2000000000820055.title: "Storage Upgrade VI"
 	quest.2000000000820056.quest_desc: [
-		"A maior melhoria de capacidade."
+		"The largest capacity upgrade."
 	]
-	quest.2000000000820056.title: "Melhoria de Armazenamento VII"
+	quest.2000000000820056.title: "Storage Upgrade VII"
 	quest.2000000000820057.quest_desc: [
-		"Descarta o excesso em vez de travar a gaveta."
+		"Discards excess instead of clogging the drawer."
 	]
-	quest.2000000000820057.title: "Melhoria de Vazio"
+	quest.2000000000820057.title: "Void Upgrade"
 	quest.2000000000820058.quest_desc: [
-		"Emite sinal conforme a gaveta enche."
+		"Emits a signal as the drawer fills."
 	]
-	quest.2000000000820058.title: "Melhoria de Redstone"
+	quest.2000000000820058.title: "Redstone Upgrade"
 	quest.2000000000820059.quest_desc: [
-		"Move itens para a gaveta e dela."
+		"Moves items into and out of the drawer."
 	]
-	quest.2000000000820059.title: "Melhoria de Funil"
+	quest.2000000000820059.title: "Hopper Upgrade"
 	quest.2000000000820060.quest_desc: [
-		"Guarda um item e seus blocos compactados na mesma gaveta."
+		"Stores an item and its compacted blocks in the same drawer."
 	]
-	quest.2000000000820060.title: "Gaveta Compactadora"
+	quest.2000000000820060.title: "Compacting Drawer"
 	quest.2000000000820061.quest_desc: [
-		"Liga todas as gavetas próximas numa rede só."
+		"Links all nearby drawers into one network."
 	]
-	quest.2000000000820061.title: "Controlador de Gavetas"
+	quest.2000000000820061.title: "Drawer Controller"
 	quest.2000000000820062.quest_desc: [
-		"Porta de entrada e saída da rede."
+		"The network's input and output port."
 	]
-	quest.2000000000820062.title: "Controlador de E/S"
+	quest.2000000000820062.title: "I/O Controller"
 	quest.2000000000820063.quest_desc: [
-		"Trava e destrava o conteúdo das gavetas."
+		"Locks and unlocks the contents of drawers."
 	]
-	quest.2000000000820063.title: "Chave de Gaveta"
+	quest.2000000000820063.title: "Drawer Key"
 	quest.2000000000820064.quest_desc: [
-		"A gaveta do Functional Storage, com espaço para melhorias."
+		"The Functional Storage drawer, with room for upgrades."
 	]
-	quest.2000000000820064.title: "Gaveta Funcional 1x1"
+	quest.2000000000820064.title: "1x1 Functional Drawer"
 	quest.2000000000820065.quest_desc: [
-		"Liga as gavetas funcionais numa rede."
+		"Links the functional drawers into a network."
 	]
-	quest.2000000000820065.title: "Controlador Funcional"
+	quest.2000000000820065.title: "Functional Controller"
 	quest.2000000000820066.quest_desc: [
-		"Estende o alcance da rede do controlador."
+		"Extends the reach of the controller's network."
 	]
-	quest.2000000000820066.title: "Extensão do Controlador"
+	quest.2000000000820066.title: "Controller Extension"
 	quest.2000000000820067.quest_desc: [
-		"Compacta itens em blocos automaticamente."
+		"Compacts items into blocks automatically."
 	]
-	quest.2000000000820067.title: "Gaveta Compactadora Funcional"
+	quest.2000000000820067.title: "Functional Compacting Drawer"
 	quest.2000000000820068.quest_desc: [
-		"Versão mais simples da compactadora."
+		"A simpler version of the compacting drawer."
 	]
-	quest.2000000000820068.title: "Gaveta Compactadora Simples"
+	quest.2000000000820068.title: "Simple Compacting Drawer"
 	quest.2000000000820069.quest_desc: [
-		"Compartilha o conteúdo entre gavetas de mesmo código."
+		"Shares contents between drawers with the same code."
 	]
-	quest.2000000000820069.title: "Gaveta do Ender"
+	quest.2000000000820069.title: "Ender Drawer"
 	quest.2000000000820070.quest_desc: [
-		"Guarda fluidos como uma gaveta."
+		"Stores fluids like a drawer."
 	]
-	quest.2000000000820070.title: "Gaveta de Fluido"
+	quest.2000000000820070.title: "Fluid Drawer"
 	quest.2000000000820071.quest_desc: [
-		"Guarda armas e ferramentas."
+		"Stores weapons and tools."
 	]
-	quest.2000000000820071.title: "Armário de Armas"
+	quest.2000000000820071.title: "Armory Cabinet"
 	quest.2000000000820072.quest_desc: [
-		"Liga gavetas a um controlador."
+		"Links drawers to a controller."
 	]
-	quest.2000000000820072.title: "Ferramenta de Ligação"
+	quest.2000000000820072.title: "Linking Tool"
 	quest.2000000000820073.quest_desc: [
-		"Copia e cola ajustes entre gavetas."
+		"Copies and pastes settings between drawers."
 	]
-	quest.2000000000820073.title: "Ferramenta de Configuração"
+	quest.2000000000820073.title: "Configuration Tool"
 	quest.2000000000820074.quest_desc: [
-		"Puxa itens de blocos vizinhos."
+		"Pulls items from neighboring blocks."
 	]
-	quest.2000000000820074.title: "Melhoria de Puxar"
+	quest.2000000000820074.title: "Pull Upgrade"
 	quest.2000000000820075.quest_desc: [
-		"Empurra itens para blocos vizinhos."
+		"Pushes items into neighboring blocks."
 	]
-	quest.2000000000820075.title: "Melhoria de Empurrar"
+	quest.2000000000820075.title: "Push Upgrade"
 	quest.2000000000820076.quest_desc: [
-		"Pega itens do chão."
+		"Picks up items from the ground."
 	]
-	quest.2000000000820076.title: "Melhoria de Coleta"
+	quest.2000000000820076.title: "Collector Upgrade"
 	quest.2000000000820077.quest_desc: [
-		"Dois baús com a mesma cor compartilham o conteúdo, em qualquer lugar."
+		"Two chests with the same color share their contents, anywhere."
 	]
-	quest.2000000000820077.title: "Baú do Ender (Ender Storage)"
+	quest.2000000000820077.title: "Ender Chest (Ender Storage)"
 	quest.2000000000820078.quest_desc: [
-		"Tanques de mesma cor compartilham fluidos."
+		"Tanks of the same color share fluids."
 	]
-	quest.2000000000820078.title: "Tanque do Ender"
+	quest.2000000000820078.title: "Ender Tank"
 	quest.2000000000820079.quest_desc: [
-		"Leva um baú do Ender no bolso."
+		"Carries an Ender chest in your pocket."
 	]
-	quest.2000000000820079.title: "Bolsa do Ender"
+	quest.2000000000820079.title: "Ender Pouch"
 }

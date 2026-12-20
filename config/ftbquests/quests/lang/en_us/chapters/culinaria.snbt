@@ -1,258 +1,258 @@
 {
 	quest.2000000000850001.quest_desc: [
-		"A primeira faca: corta ingredientes e colhe palha."
+		"The first knife: it cuts ingredients and harvests straw."
 	]
-	quest.2000000000850001.title: "Faca de Pederneira"
+	quest.2000000000850001.title: "Flint Knife"
 	quest.2000000000850002.quest_desc: [
-		"Faca resistente para a cozinha."
+		"A sturdy knife for the kitchen."
 	]
-	quest.2000000000850002.title: "Faca de Ferro"
+	quest.2000000000850002.title: "Iron Knife"
 	quest.2000000000850003.quest_desc: [
-		"Corta rápido, mas desgasta depressa."
+		"Cuts fast, but wears out quickly."
 	]
-	quest.2000000000850003.title: "Faca de Ouro"
+	quest.2000000000850003.title: "Golden Knife"
 	quest.2000000000850004.quest_desc: [
-		"Faca durável e afiada."
+		"A durable, sharp knife."
 	]
-	quest.2000000000850004.title: "Faca de Diamante"
+	quest.2000000000850004.title: "Diamond Knife"
 	quest.2000000000850005.quest_desc: [
-		"A melhor faca de cozinha."
+		"The best kitchen knife."
 	]
-	quest.2000000000850005.title: "Faca de Netherite"
+	quest.2000000000850005.title: "Netherite Knife"
 	quest.2000000000850006.quest_desc: [
-		"Corte ingredientes com a faca sobre a tábua."
+		"Cut ingredients with the knife on the board."
 	]
-	quest.2000000000850006.title: "Tábua de Corte"
+	quest.2000000000850006.title: "Cutting Board"
 	quest.2000000000850007.quest_desc: [
-		"Cozinha refeições com vários ingredientes."
+		"Cooks meals with several ingredients."
 	]
-	quest.2000000000850007.title: "Panela"
+	quest.2000000000850007.title: "Cooking Pot"
 	quest.2000000000850008.quest_desc: [
-		"Frita alimentos sobre uma fonte de calor."
+		"Fries food over a heat source."
 	]
-	quest.2000000000850008.title: "Frigideira"
+	quest.2000000000850008.title: "Skillet"
 	quest.2000000000850009.quest_desc: [
-		"Cozinha com panelas e frigideiras em cima."
+		"Cooks with pots and skillets on top."
 	]
-	quest.2000000000850009.title: "Fogão"
+	quest.2000000000850009.title: "Stove"
 	quest.2000000000850010.quest_desc: [
-		"Corda trançada de palha, boa para a lavoura e para a construção."
+		"Braided straw rope, good for farming and building."
 	]
-	quest.2000000000850010.title: "Corda"
+	quest.2000000000850010.title: "Rope"
 	quest.2000000000850011.quest_desc: [
-		"Obtida ao cortar plantas com a faca."
+		"Obtained by cutting plants with the knife."
 	]
-	quest.2000000000850011.title: "Palha"
+	quest.2000000000850011.title: "Straw"
 	quest.2000000000850012.quest_desc: [
-		"Fertiliza o solo e acelera as plantações."
+		"Fertilizes the soil and speeds up crops."
 	]
-	quest.2000000000850012.title: "Composto Orgânico"
+	quest.2000000000850012.title: "Organic Compost"
 	quest.2000000000850013.quest_desc: [
-		"Tecido de corda e palha para tendas e placas."
+		"Rope and straw fabric for tents and signs."
 	]
-	quest.2000000000850013.title: "Lona"
+	quest.2000000000850013.title: "Canvas"
 	quest.2000000000850014.quest_desc: [
-		"Guarda alimentos e itens soltos."
+		"Holds food and loose items."
 	]
-	quest.2000000000850014.title: "Cesta de Madeira"
+	quest.2000000000850014.title: "Wicker Basket"
 	quest.2000000000850015.quest_desc: [
-		"Base para massas, pães e tortas."
+		"Base for pasta, bread and pies."
 	]
-	quest.2000000000850015.title: "Massa de Trigo"
+	quest.2000000000850015.title: "Wheat Dough"
 	quest.2000000000850016.quest_desc: [
-		"Casca para tortas e bolos."
+		"Crust for pies and cakes."
 	]
-	quest.2000000000850016.title: "Massa de Torta"
+	quest.2000000000850016.title: "Pie Crust"
 	quest.2000000000850017.quest_desc: [
-		"Plante em solo fértil para colher tomates."
+		"Plant in fertile soil to harvest tomatoes."
 	]
-	quest.2000000000850017.title: "Sementes de Tomate"
+	quest.2000000000850017.title: "Tomato Seeds"
 	quest.2000000000850018.quest_desc: [
-		"Ingrediente de molhos e saladas."
+		"An ingredient for sauces and salads."
 	]
-	quest.2000000000850018.title: "Tomate"
+	quest.2000000000850018.title: "Tomato"
 	quest.2000000000850019.quest_desc: [
-		"Base de massas e ensopados."
+		"Base of pasta and stews."
 	]
-	quest.2000000000850019.title: "Molho de Tomate"
+	quest.2000000000850019.title: "Tomato Sauce"
 	quest.2000000000850020.quest_desc: [
-		"Plante para colher repolhos."
+		"Plant to harvest cabbages."
 	]
-	quest.2000000000850020.title: "Sementes de Repolho"
+	quest.2000000000850020.title: "Cabbage Seeds"
 	quest.2000000000850021.quest_desc: [
-		"Ingrediente de saladas e rolinhos."
+		"An ingredient for salads and rolls."
 	]
-	quest.2000000000850021.title: "Repolho"
+	quest.2000000000850021.title: "Cabbage"
 	quest.2000000000850022.quest_desc: [
-		"Tempera quase tudo na cozinha."
+		"Seasons almost everything in the kitchen."
 	]
-	quest.2000000000850022.title: "Cebola"
+	quest.2000000000850022.title: "Onion"
 	quest.2000000000850023.quest_desc: [
-		"Cultivado na água rasa."
+		"Grown in shallow water."
 	]
-	quest.2000000000850023.title: "Arroz"
+	quest.2000000000850023.title: "Rice"
 	quest.2000000000850024.quest_desc: [
-		"Cozido na panela, acompanha muitos pratos."
+		"Cooked in the pot, goes with many dishes."
 	]
-	quest.2000000000850024.title: "Arroz Cozido"
+	quest.2000000000850024.title: "Cooked Rice"
 	quest.2000000000850025.quest_desc: [
-		"Ovo feito na frigideira."
+		"An egg cooked in the skillet."
 	]
-	quest.2000000000850025.title: "Ovo Frito"
+	quest.2000000000850025.title: "Fried Egg"
 	quest.2000000000850026.quest_desc: [
-		"Carne moída pronta para grelhar."
+		"Ground meat ready to grill."
 	]
-	quest.2000000000850026.title: "Hambúrguer de Carne"
+	quest.2000000000850026.title: "Beef Patty"
 	quest.2000000000850027.quest_desc: [
-		"Bacon crocante."
+		"Crispy bacon."
 	]
-	quest.2000000000850027.title: "Bacon Cozido"
+	quest.2000000000850027.title: "Cooked Bacon"
 	quest.2000000000850028.quest_desc: [
-		"Pão, carne e vegetais."
+		"Bread, meat and vegetables."
 	]
-	quest.2000000000850028.title: "Hambúrguer"
+	quest.2000000000850028.title: "Hamburger"
 	quest.2000000000850029.quest_desc: [
-		"Bacon, pão e vegetais."
+		"Bacon, bread and vegetables."
 	]
-	quest.2000000000850029.title: "Sanduíche de Bacon"
+	quest.2000000000850029.title: "Bacon Sandwich"
 	quest.2000000000850030.quest_desc: [
-		"Frango, pão e vegetais."
+		"Chicken, bread and vegetables."
 	]
-	quest.2000000000850030.title: "Sanduíche de Frango"
+	quest.2000000000850030.title: "Chicken Sandwich"
 	quest.2000000000850031.quest_desc: [
-		"Salada de verduras e legumes."
+		"A salad of greens and vegetables."
 	]
-	quest.2000000000850031.title: "Salada Mista"
+	quest.2000000000850031.title: "Mixed Salad"
 	quest.2000000000850032.quest_desc: [
-		"Frutas picadas."
+		"Chopped fruit."
 	]
-	quest.2000000000850032.title: "Salada de Frutas"
+	quest.2000000000850032.title: "Fruit Salad"
 	quest.2000000000850033.quest_desc: [
-		"Legumes cozidos na panela."
+		"Vegetables cooked in the pot."
 	]
-	quest.2000000000850033.title: "Sopa de Legumes"
+	quest.2000000000850033.title: "Vegetable Soup"
 	quest.2000000000850034.quest_desc: [
-		"Carne e legumes na panela."
+		"Beef and vegetables in the pot."
 	]
-	quest.2000000000850034.title: "Ensopado de Carne"
+	quest.2000000000850034.title: "Beef Stew"
 	quest.2000000000850035.quest_desc: [
-		"Frango e legumes na panela."
+		"Chicken and vegetables in the pot."
 	]
-	quest.2000000000850035.title: "Sopa de Frango"
+	quest.2000000000850035.title: "Chicken Soup"
 	quest.2000000000850036.quest_desc: [
-		"Peixe e legumes na panela."
+		"Fish and vegetables in the pot."
 	]
-	quest.2000000000850036.title: "Ensopado de Peixe"
+	quest.2000000000850036.title: "Fish Stew"
 	quest.2000000000850037.quest_desc: [
-		"Caldo de osso na panela."
+		"Bone broth in the pot."
 	]
-	quest.2000000000850037.title: "Caldo de Osso"
+	quest.2000000000850037.title: "Bone Broth"
 	quest.2000000000850038.quest_desc: [
-		"Caldo com massa."
+		"Broth with noodles."
 	]
-	quest.2000000000850038.title: "Sopa de Macarrão"
+	quest.2000000000850038.title: "Noodle Soup"
 	quest.2000000000850039.quest_desc: [
-		"Massa com carne e molho."
+		"Pasta with meat and sauce."
 	]
-	quest.2000000000850039.title: "Macarrão com Almôndegas"
+	quest.2000000000850039.title: "Pasta with Meatballs"
 	quest.2000000000850040.quest_desc: [
-		"Legumes refogados."
+		"Sauteed vegetables."
 	]
 	quest.2000000000850040.title: "Ratatouille"
 	quest.2000000000850041.quest_desc: [
-		"Batata assada recheada."
+		"A baked stuffed potato."
 	]
-	quest.2000000000850041.title: "Batata Recheada"
+	quest.2000000000850041.title: "Stuffed Potato"
 	quest.2000000000850042.quest_desc: [
-		"Prato forte."
+		"A hearty dish."
 	]
-	quest.2000000000850042.title: "Bife com Batatas"
+	quest.2000000000850042.title: "Steak and Potatoes"
 	quest.2000000000850043.quest_desc: [
-		"Massa recheada."
+		"Filled dough."
 	]
-	quest.2000000000850043.title: "Pastéis Cozidos"
+	quest.2000000000850043.title: "Cooked Dumplings"
 	quest.2000000000850044.quest_desc: [
-		"Alga, arroz e recheio."
+		"Kelp, rice and filling."
 	]
-	quest.2000000000850044.title: "Rolinho de Alga"
+	quest.2000000000850044.title: "Kelp Roll"
 	quest.2000000000850045.quest_desc: [
-		"Rolinho com salmão."
+		"A roll with salmon."
 	]
-	quest.2000000000850045.title: "Rolinho de Salmão"
+	quest.2000000000850045.title: "Salmon Roll"
 	quest.2000000000850046.quest_desc: [
-		"Bebida de maçã."
+		"An apple drink."
 	]
-	quest.2000000000850046.title: "Cidra de Maçã"
+	quest.2000000000850046.title: "Apple Cider"
 	quest.2000000000850047.quest_desc: [
-		"Bebida quente que dá bônus."
+		"A hot drink that grants a bonus."
 	]
-	quest.2000000000850047.title: "Chocolate Quente"
+	quest.2000000000850047.title: "Hot Chocolate"
 	quest.2000000000850048.quest_desc: [
-		"Suco refrescante."
+		"A refreshing juice."
 	]
-	quest.2000000000850048.title: "Suco de Melancia"
+	quest.2000000000850048.title: "Melon Juice"
 	quest.2000000000850049.quest_desc: [
-		"Torta doce de frutas vermelhas."
+		"A sweet berry pie."
 	]
-	quest.2000000000850049.title: "Cheesecake de Frutas Vermelhas"
+	quest.2000000000850049.title: "Berry Cheesecake"
 	quest.2000000000850050.quest_desc: [
-		"Doce de mel."
+		"A honey treat."
 	]
-	quest.2000000000850050.title: "Biscoito de Mel"
+	quest.2000000000850050.title: "Honey Cookie"
 	quest.2000000000850051.quest_desc: [
-		"Livro que mostra o que dá para fazer com o que está na cozinha."
+		"A book that shows what you can make with what is in the kitchen."
 	]
-	quest.2000000000850051.title: "Livro de Receitas"
+	quest.2000000000850051.title: "Recipe Book"
 	quest.2000000000850052.quest_desc: [
-		"Fabrica pratos usando itens dos baús ao redor."
+		"Crafts dishes using items from the chests around it."
 	]
-	quest.2000000000850052.title: "Mesa de Cozinha"
+	quest.2000000000850052.title: "Kitchen Table"
 	quest.2000000000850053.quest_desc: [
-		"Balcão que guarda ingredientes."
+		"A counter that stores ingredients."
 	]
-	quest.2000000000850053.title: "Balcão de Cozinha"
+	quest.2000000000850053.title: "Kitchen Counter"
 	quest.2000000000850054.quest_desc: [
-		"Armário que guarda ingredientes."
+		"A cabinet that stores ingredients."
 	]
-	quest.2000000000850054.title: "Armário de Cozinha"
+	quest.2000000000850054.title: "Kitchen Cabinet"
 	quest.2000000000850055.quest_desc: [
-		"Liga móveis de cozinha à mesa."
+		"Links kitchen furniture to the table."
 	]
-	quest.2000000000850055.title: "Conector de Cozinha"
+	quest.2000000000850055.title: "Kitchen Connector"
 	quest.2000000000850056.quest_desc: [
-		"Fornece água para a cozinha."
+		"Supplies water to the kitchen."
 	]
-	quest.2000000000850056.title: "Pia"
+	quest.2000000000850056.title: "Sink"
 	quest.2000000000850057.quest_desc: [
-		"Esquenta os pratos que vão ao forno."
+		"Heats the dishes that go in the oven."
 	]
-	quest.2000000000850057.title: "Unidade de Aquecimento"
+	quest.2000000000850057.title: "Heating Unit"
 	quest.2000000000850058.quest_desc: [
-		"Resfria ingredientes."
+		"Chills ingredients."
 	]
-	quest.2000000000850058.title: "Unidade de Gelo"
+	quest.2000000000850058.title: "Ice Unit"
 	quest.2000000000850059.quest_desc: [
-		"Guarda leite."
+		"Stores milk."
 	]
-	quest.2000000000850059.title: "Jarra de Leite"
+	quest.2000000000850059.title: "Milk Jug"
 	quest.2000000000850060.quest_desc: [
-		"Guarda frutas."
+		"Stores fruit."
 	]
-	quest.2000000000850060.title: "Cesta de Frutas"
+	quest.2000000000850060.title: "Fruit Basket"
 	quest.2000000000850061.quest_desc: [
-		"Guarda temperos."
+		"Stores spices."
 	]
-	quest.2000000000850061.title: "Porta-Temperos"
+	quest.2000000000850061.title: "Spice Rack"
 	quest.2000000000850062.quest_desc: [
-		"Guarda ferramentas de cozinha."
+		"Stores kitchen tools."
 	]
-	quest.2000000000850062.title: "Porta-Ferramentas"
+	quest.2000000000850062.title: "Utensil Rack"
 	quest.2000000000850063.quest_desc: [
-		"Faz torradas."
+		"Makes toast."
 	]
-	quest.2000000000850063.title: "Torradeira"
+	quest.2000000000850063.title: "Toaster"
 	quest.2000000000850064.quest_desc: [
-		"Guarda alimentos por mais tempo."
+		"Keeps food fresh for longer."
 	]
-	quest.2000000000850064.title: "Câmara de Conservação"
+	quest.2000000000850064.title: "Preservation Chamber"
 }

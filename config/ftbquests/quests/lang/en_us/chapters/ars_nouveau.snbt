@@ -1,156 +1,156 @@
 {
 	quest.2000000000013001.quest_desc: [
-		"§eO Guia da Magia§r"
+		"§eThe Guide to Magic§r"
 		""
-		"O §aCaderno Gasto§r é o guia do Ars Nouveau: explica glifos, fontes de Source, rituais e familiares. Consulte-o sempre que tiver dúvidas."
+		"The §aWorn Notebook§r is the Ars Nouveau guide: it explains glyphs, Source sources, rituals and familiars. Consult it whenever you have questions."
 		""
-		"Neste pack o caderno não vem no início do jogo: clique na quest para recebê-lo como recompensa."
+		"In this pack the notebook does not come at the start of the game: click the quest to receive it as a reward."
 	]
-	quest.2000000000013001.title: "Caderno Gasto"
+	quest.2000000000013001.title: "Worn Notebook"
 	quest.2000000000013002.quest_desc: [
-		"A §aGema de Source§r é o material básico do mod: ela paga glifos e várias construções. Veja a receita no JEI."
+		"The §aSource Gem§r is the mod's basic material: it pays for glyphs and several builds. See the recipe in JEI."
 	]
-	quest.2000000000013002.title: "Gema de Source"
+	quest.2000000000013002.title: "Source Gem"
 	quest.2000000000013003.quest_desc: [
-		"§eSeu Primeiro Livro§r"
+		"§eYour First Book§r"
 		""
-		"O §aLivro de Feitiços Novato§r precisa de um livro e de ferramentas de ferro (machado, espada, pá e picareta). É com ele que você monta e lança feitiços."
+		"The §aNovice Spell Book§r needs a book and iron tools (axe, sword, shovel and pickaxe). It is what you use to build and cast spells."
 	]
-	quest.2000000000013003.title: "Livro de Feitiços Novato"
+	quest.2000000000013003.title: "Novice Spell Book"
 	quest.2000000000013004.quest_desc: [
-		"Na §aMesa do Escriba§r você aprende glifos gastando gemas de Source. Um glifo aprendido pode ser usado em qualquer feitiço."
+		"At the §aScribes Table§r you learn glyphs by spending Source gems. A learned glyph can be used in any spell."
 	]
-	quest.2000000000013004.title: "Mesa do Escriba"
+	quest.2000000000013004.title: "Scribes Table"
 	quest.2000000000013005.quest_desc: [
-		"O §aPergaminho de Feitiço§r guarda um feitiço para você copiar em um livro."
+		"The §aSpell Parchment§r holds a spell for you to copy into a book."
 	]
-	quest.2000000000013005.title: "Pergaminho de Feitiço"
+	quest.2000000000013005.title: "Spell Parchment"
 	quest.2000000000013022.quest_desc: [
-		"§eEnergia Mágica§r"
+		"§eMagical Energy§r"
 		""
-		"O §aJarro de Source§r armazena Source, a energia dos feitiços, e abastece construções e feitiços próximos."
+		"The §aSource Jar§r stores Source, the energy of spells, and supplies nearby builds and spells."
 	]
-	quest.2000000000013022.title: "Jarro de Source"
+	quest.2000000000013022.title: "Source Jar"
 	quest.2000000000013023.quest_desc: [
-		"O §aRelé de Source§r transporta Source de um ponto a outro. Ligue-o com a Varinha de Domínio."
+		"The §aSource Relay§r carries Source from one point to another. Link it with the Dominion Wand."
 	]
-	quest.2000000000013023.title: "Relé de Source"
+	quest.2000000000013023.title: "Source Relay"
 	quest.2000000000013024.quest_desc: [
-		"A §aVarinha de Domínio§r liga jarros e relés e também comanda familiares e criaturas aliadas."
+		"The §aDominion Wand§r links jars and relays and also commands familiars and allied creatures."
 	]
-	quest.2000000000013024.title: "Varinha de Domínio"
+	quest.2000000000013024.title: "Dominion Wand"
 	quest.2000000000013025.quest_desc: [
-		"§eFontes de Source§r"
+		"§eSources of Source§r"
 		""
-		"Os §aElos de Source§r transformam uma atividade em Source. O §aAgronômico§r produz Source a partir de plantações."
+		"§aSourcelinks§r turn an activity into Source. The §aAgronomic§r one produces Source from crops."
 	]
-	quest.2000000000013025.title: "Elo de Source Agronômico"
+	quest.2000000000013025.title: "Agronomic Sourcelink"
 	quest.2000000000013026.quest_desc: [
-		"O §aElo Vitálico§r produz Source a partir da vida ao redor. Veja os detalhes no Caderno."
+		"The §aVitalic Sourcelink§r produces Source from life around it. See the details in the Notebook."
 	]
-	quest.2000000000013026.title: "Elo de Source Vitálico"
+	quest.2000000000013026.title: "Vitalic Sourcelink"
 	quest.2000000000013027.quest_desc: [
-		"O §aElo Vulcânico§r produz Source a partir de calor e de itens queimados. Veja os detalhes no Caderno."
+		"The §aVolcanic Sourcelink§r produces Source from heat and burned items. See the details in the Notebook."
 	]
-	quest.2000000000013027.title: "Elo de Source Vulcânico"
+	quest.2000000000013027.title: "Volcanic Sourcelink"
 	quest.2000000000013028.quest_desc: [
-		"O §aElo Alquímico§r produz Source a partir de poções. Veja os detalhes no Caderno."
+		"The §aAlchemical Sourcelink§r produces Source from potions. See the details in the Notebook."
 	]
-	quest.2000000000013028.title: "Elo de Source Alquímico"
+	quest.2000000000013028.title: "Alchemical Sourcelink"
 	quest.2000000000013029.quest_desc: [
-		"O §aElo Micelial§r produz Source a partir de comida. Veja os detalhes no Caderno."
+		"The §aMycelial Sourcelink§r produces Source from food. See the details in the Notebook."
 	]
-	quest.2000000000013029.title: "Elo de Source Micelial"
+	quest.2000000000013029.title: "Mycelial Sourcelink"
 	quest.2000000000013030.quest_desc: [
-		"§eMagia Avançada§r"
+		"§eAdvanced Magic§r"
 		""
-		"O §aAparato de Encantamento§r cria itens mágicos e melhora equipamentos. Ele funciona com itens colocados em §aPedestais Arcanos§r ao redor."
+		"The §aEnchanting Apparatus§r creates magic items and upgrades gear. It works with items placed on surrounding §aArcane Pedestals§r."
 	]
-	quest.2000000000013030.title: "Aparato de Encantamento"
+	quest.2000000000013030.title: "Enchanting Apparatus"
 	quest.2000000000013031.quest_desc: [
-		"Os §aPedestais Arcanos§r seguram os ingredientes do Aparato de Encantamento."
+		"§aArcane Pedestals§r hold the Enchanting Apparatus's ingredients."
 	]
-	quest.2000000000013031.title: "Pedestal Arcano"
+	quest.2000000000013031.title: "Arcane Pedestal"
 	quest.2000000000013032.quest_desc: [
-		"A §aCâmara de Imbuição§r infunde Source em itens para criar materiais mágicos."
+		"The §aImbuement Chamber§r infuses items with Source to create magical materials."
 	]
-	quest.2000000000013032.title: "Câmara de Imbuição"
+	quest.2000000000013032.title: "Imbuement Chamber"
 	quest.2000000000013033.quest_desc: [
-		"O §aNúcleo Arcano§r é um ingrediente de várias construções e do Aparato de Encantamento."
+		"The §aArcane Core§r is an ingredient in several builds and in the Enchanting Apparatus."
 	]
-	quest.2000000000013033.title: "Núcleo Arcano"
+	quest.2000000000013033.title: "Arcane Core"
 	quest.2000000000013034.quest_desc: [
-		"O §aLivro de Feitiços Aprendiz§r é o segundo nível: tem mais espaço e permite glifos de nível maior."
+		"The §aApprentice Spell Book§r is the second level: it has more room and allows higher-tier glyphs."
 	]
-	quest.2000000000013034.title: "Livro de Feitiços Aprendiz"
+	quest.2000000000013034.title: "Apprentice Spell Book"
 	quest.2000000000013035.quest_desc: [
-		"O §aLivro de Feitiços Arquimago§r é o nível máximo, com glifos de tier mais alto e o maior espaço para feitiços."
+		"The §aArchmage Spell Book§r is the top level, with higher-tier glyphs and the most spell room."
 	]
-	quest.2000000000013035.title: "Livro de Feitiços Arquimago"
+	quest.2000000000013035.title: "Archmage Spell Book"
 	quest.2000000000013036.quest_desc: [
-		"A §aMesa de Alteração§r aplica melhorias às armaduras mágicas."
+		"The §aAlteration Table§r applies upgrades to magic armor."
 	]
-	quest.2000000000013036.title: "Mesa de Alteração"
+	quest.2000000000013036.title: "Alteration Table"
 	quest.2000000000013037.quest_desc: [
-		"A §aCoroa do Alquimista§r é um item mágico que aparece nas receitas e no equipamento do mod."
+		"The §aAlchemist's Crown§r is a magic item that appears in the mod's recipes and gear."
 	]
-	quest.2000000000013037.title: "Coroa do Alquimista"
+	quest.2000000000013037.title: "Alchemist's Crown"
 	quest.2000000000013038.quest_desc: [
-		"§eFamiliares e Aliados§r"
+		"§eFamiliars and Allies§r"
 		""
-		"O §aStarbuncle§r é um ajudante que carrega itens. Use o amuleto para convocá-lo e a Varinha de Domínio para dar ordens."
+		"The §aStarbuncle§r is a helper that carries items. Use the charm to summon it and the Dominion Wand to give orders."
 	]
-	quest.2000000000013038.title: "Amuleto de Starbuncle"
+	quest.2000000000013038.title: "Starbuncle Charm"
 	quest.2000000000013039.quest_desc: [
-		"O §aWhirlisprig§r é um ajudante ligado a plantas e a cultivos."
+		"The §aWhirlisprig§r is a helper tied to plants and crops."
 	]
-	quest.2000000000013039.title: "Amuleto de Whirlisprig"
+	quest.2000000000013039.title: "Whirlisprig Charm"
 	quest.2000000000013040.quest_desc: [
-		"O §aDrygmy§r é um ajudante que gera Source ao seu redor."
+		"The §aDrygmy§r is a helper that generates Source around it."
 	]
-	quest.2000000000013040.title: "Amuleto de Drygmy"
+	quest.2000000000013040.title: "Drygmy Charm"
 	quest.2000000000013041.quest_desc: [
-		"O §aWixie§r é um ajudante ligado a poções e a fabricação."
+		"The §aWixie§r is a helper tied to potions and crafting."
 	]
-	quest.2000000000013041.title: "Amuleto de Wixie"
+	quest.2000000000013041.title: "Wixie Charm"
 	quest.2000000000013042.quest_desc: [
-		"O §aGolem de Ametista§r é um ajudante que coleta ametistas e cristais."
+		"The §aAmethyst Golem§r is a helper that collects amethyst and crystals."
 	]
-	quest.2000000000013042.title: "Amuleto de Golem de Ametista"
+	quest.2000000000013042.title: "Amethyst Golem Charm"
 	quest.2000000000013043.quest_desc: [
-		"§eFerramentas§r"
+		"§eTools§r"
 		""
-		"A §aVarinha Rabdomante§r ajuda a encontrar minérios e blocos a distância."
+		"The §aDowsing Rod§r helps find ores and blocks from a distance."
 	]
-	quest.2000000000013043.title: "Varinha Rabdomante"
+	quest.2000000000013043.title: "Dowsing Rod"
 	quest.2000000000013044.quest_desc: [
-		"A §aEspada do Encantador§r é uma arma mágica com bônus ligados a feitiços."
+		"The §aEnchanter's Sword§r is a magic weapon with bonuses tied to spells."
 	]
-	quest.2000000000013044.title: "Espada do Encantador"
+	quest.2000000000013044.title: "Enchanter's Sword"
 	quest.2000000000013045.quest_desc: [
-		"O §aEscudo do Encantador§r é um escudo mágico do Ars Nouveau."
+		"The §aEnchanter's Shield§r is a magic shield from Ars Nouveau."
 	]
-	quest.2000000000013045.title: "Escudo do Encantador"
+	quest.2000000000013045.title: "Enchanter's Shield"
 	quest.2000000000013046.quest_desc: [
-		"O §aPergaminho de Teletransporte§r leva você a um ponto marcado, gastando o pergaminho."
+		"The §aWarp Scroll§r takes you to a marked point, using up the scroll."
 	]
-	quest.2000000000013046.title: "Pergaminho de Teletransporte"
+	quest.2000000000013046.title: "Warp Scroll"
 	quest.2000000000013047.quest_desc: [
-		"O §aJarro de Criaturas§r guarda uma criatura e permite colher o que ela solta sem precisar caçá-la."
+		"The §aMob Jar§r holds a creature and lets you harvest what it drops without hunting it."
 	]
-	quest.2000000000013047.title: "Jarro de Criaturas"
+	quest.2000000000013047.title: "Mob Jar"
 	quest.2000000000013048.quest_desc: [
-		"O §aJarro de Poções§r armazena poções e as guarda para uso em construções do mod."
+		"The §aPotion Jar§r stores potions and keeps them for use in the mod's builds."
 	]
-	quest.2000000000013048.title: "Jarro de Poções"
+	quest.2000000000013048.title: "Potion Jar"
 	quest.2000000000013049.quest_desc: [
-		"O §aMisturador de Poções§r combina poções de dois jarros em uma só."
+		"The §aPotion Melder§r combines potions from two jars into one."
 	]
-	quest.2000000000013049.title: "Mistura de Poções"
+	quest.2000000000013049.title: "Potion Melder"
 	quest.2000000000013050.quest_desc: [
-		"§eRituais§r"
+		"§eRituals§r"
 		""
-		"O §aBraseiro Ritual§r é o centro dos rituais: ele recebe uma tábua de ritual e os itens necessários para realizá-lo."
+		"The §aRitual Brazier§r is the center of rituals: it receives a ritual tablet and the items needed to perform it."
 	]
-	quest.2000000000013050.title: "Braseiro Ritual"
+	quest.2000000000013050.title: "Ritual Brazier"
 }

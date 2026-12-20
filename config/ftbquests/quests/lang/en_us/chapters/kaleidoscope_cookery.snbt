@@ -1,278 +1,278 @@
 {
 	quest.2000000000870001.quest_desc: [
-		"Corte ingredientes com a faca de cozinha sobre a tábua."
+		"Cut ingredients with the kitchen knife on the board."
 	]
-	quest.2000000000870001.title: "Tábua de Cortar"
+	quest.2000000000870001.title: "Chopping Board"
 	quest.2000000000870002.quest_desc: [
-		"Faca para cortar carnes e legumes."
+		"A knife for cutting meat and vegetables."
 	]
-	quest.2000000000870002.title: "Faca de Cozinha de Ferro"
+	quest.2000000000870002.title: "Iron Kitchen Knife"
 	quest.2000000000870003.quest_desc: [
-		"Corta rápido, mas desgasta depressa."
+		"Cuts fast, but wears out quickly."
 	]
-	quest.2000000000870003.title: "Faca de Cozinha de Ouro"
+	quest.2000000000870003.title: "Golden Kitchen Knife"
 	quest.2000000000870004.quest_desc: [
-		"Faca durável e afiada."
+		"A durable, sharp knife."
 	]
-	quest.2000000000870004.title: "Faca de Cozinha de Diamante"
+	quest.2000000000870004.title: "Diamond Kitchen Knife"
 	quest.2000000000870005.quest_desc: [
-		"Mexe a comida no wok."
+		"Stirs the food in the wok."
 	]
-	quest.2000000000870005.title: "Pá de Cozinha"
+	quest.2000000000870005.title: "Cooking Spatula"
 	quest.2000000000870006.quest_desc: [
-		"Fonte de calor para wok e panelas."
+		"A heat source for the wok and pots."
 	]
-	quest.2000000000870006.title: "Fogão"
+	quest.2000000000870006.title: "Stove"
 	quest.2000000000870007.quest_desc: [
-		"Frita e refoga pratos."
+		"Stir-fries and sautes dishes."
 	]
 	quest.2000000000870007.title: "Wok"
 	quest.2000000000870008.quest_desc: [
-		"Cozinha sopas e caldos."
+		"Cooks soups and broths."
 	]
-	quest.2000000000870008.title: "Panela de Caldo"
+	quest.2000000000870008.title: "Stockpot"
 	quest.2000000000870009.quest_desc: [
-		"Tampa a panela de caldo."
+		"Covers the stockpot."
 	]
-	quest.2000000000870009.title: "Tampa da Panela"
+	quest.2000000000870009.title: "Pot Lid"
 	quest.2000000000870010.quest_desc: [
-		"Cozinha pratos no vapor, como pãezinhos e bolinhos."
+		"Steams dishes like buns and dumplings."
 	]
-	quest.2000000000870010.title: "Cesto de Vapor"
+	quest.2000000000870010.title: "Steamer"
 	quest.2000000000870011.quest_desc: [
-		"Mói grãos e transforma em farinha."
+		"Grinds grain into flour."
 	]
-	quest.2000000000870011.title: "Pedra de Moer"
+	quest.2000000000870011.title: "Millstone"
 	quest.2000000000870012.quest_desc: [
-		"Guarda óleo de cozinha."
+		"Stores cooking oil."
 	]
-	quest.2000000000870012.title: "Lata de Óleo"
+	quest.2000000000870012.title: "Oil Can"
 	quest.2000000000870013.quest_desc: [
-		"Guarda gordura para cozinhar."
+		"Stores fat for cooking."
 	]
-	quest.2000000000870013.title: "Bacia de Gordura"
+	quest.2000000000870013.title: "Fat Basin"
 	quest.2000000000870014.quest_desc: [
-		"Assa carne girando."
+		"Roasts meat while turning."
 	]
-	quest.2000000000870014.title: "Espeto de Shawarma"
+	quest.2000000000870014.title: "Shawarma Spit"
 	quest.2000000000870015.quest_desc: [
-		"Pendura facas e pás."
+		"Hangs knives and spatulas."
 	]
-	quest.2000000000870015.title: "Suporte de Utensílios"
+	quest.2000000000870015.title: "Utensil Holder"
 	quest.2000000000870016.quest_desc: [
-		"Prepara chás."
+		"Brews tea."
 	]
-	quest.2000000000870016.title: "Bule"
+	quest.2000000000870016.title: "Teapot"
 	quest.2000000000870017.quest_desc: [
-		"Para servir chás."
+		"For serving tea."
 	]
-	quest.2000000000870017.title: "Xícara Vazia"
+	quest.2000000000870017.title: "Empty Teacup"
 	quest.2000000000870018.quest_desc: [
-		"Colhe plantas de uma vez."
+		"Harvests plants all at once."
 	]
-	quest.2000000000870018.title: "Foice"
+	quest.2000000000870018.title: "Sickle"
 	quest.2000000000870019.quest_desc: [
-		"Protege a plantação."
+		"Protects the crops."
 	]
-	quest.2000000000870019.title: "Espantalho"
+	quest.2000000000870019.title: "Scarecrow"
 	quest.2000000000870020.quest_desc: [
-		"Chapéu do fazendeiro."
+		"The farmer's hat."
 	]
-	quest.2000000000870020.title: "Chapéu de Palha"
+	quest.2000000000870020.title: "Straw Hat"
 	quest.2000000000870021.quest_desc: [
-		"Roupa do fazendeiro."
+		"The farmer's clothes."
 	]
-	quest.2000000000870021.title: "Macacão do Fazendeiro"
+	quest.2000000000870021.title: "Farmer's Overalls"
 	quest.2000000000870022.quest_desc: [
-		"Descarta itens que você não quer."
+		"Discards items you do not want."
 	]
-	quest.2000000000870022.title: "Lixeira"
+	quest.2000000000870022.title: "Trash Can"
 	quest.2000000000870023.quest_desc: [
-		"Moída na pedra de moer."
+		"Ground in the millstone."
 	]
-	quest.2000000000870023.title: "Farinha"
+	quest.2000000000870023.title: "Flour"
 	quest.2000000000870024.quest_desc: [
-		"Massa de farinha cortada."
+		"Cut flour dough."
 	]
-	quest.2000000000870024.title: "Macarrão Cru"
+	quest.2000000000870024.title: "Raw Noodles"
 	quest.2000000000870025.quest_desc: [
-		"Plante em água rasa."
+		"Plant in shallow water."
 	]
-	quest.2000000000870025.title: "Semente de Arroz"
+	quest.2000000000870025.title: "Rice Seeds"
 	quest.2000000000870026.quest_desc: [
-		"Base de muitos pratos."
+		"The base of many dishes."
 	]
-	quest.2000000000870026.title: "Arroz Cozido"
+	quest.2000000000870026.title: "Cooked Rice"
 	quest.2000000000870027.quest_desc: [
-		"Plante para colher tomates."
+		"Plant to harvest tomatoes."
 	]
-	quest.2000000000870027.title: "Semente de Tomate"
+	quest.2000000000870027.title: "Tomato Seeds"
 	quest.2000000000870028.quest_desc: [
-		"Colhidas do arbusto de chá."
+		"Picked from the tea bush."
 	]
-	quest.2000000000870028.title: "Folhas de Chá Frescas"
+	quest.2000000000870028.title: "Fresh Tea Leaves"
 	quest.2000000000870029.quest_desc: [
-		"Secas para fazer chá."
+		"Dried to make tea."
 	]
-	quest.2000000000870029.title: "Folhas de Chá Secas"
+	quest.2000000000870029.title: "Dried Tea Leaves"
 	quest.2000000000870030.quest_desc: [
-		"Óleo de cozinha."
+		"Cooking oil."
 	]
-	quest.2000000000870030.title: "Óleo"
+	quest.2000000000870030.title: "Oil"
 	quest.2000000000870031.quest_desc: [
-		"Carne moída em bolinhas."
+		"Ground meat rolled into balls."
 	]
-	quest.2000000000870031.title: "Almôndega Crua"
+	quest.2000000000870031.title: "Raw Meatball"
 	quest.2000000000870032.quest_desc: [
-		"Corte de porco."
+		"A cut of pork."
 	]
-	quest.2000000000870032.title: "Barriga de Porco Crua"
+	quest.2000000000870032.title: "Raw Pork Belly"
 	quest.2000000000870033.quest_desc: [
-		"Costeletas de ovelha."
+		"Sheep chops."
 	]
-	quest.2000000000870033.title: "Costeletas de Cordeiro Cruas"
+	quest.2000000000870033.title: "Raw Lamb Chops"
 	quest.2000000000870034.quest_desc: [
-		"Massa para pães e bolinhos."
+		"Dough for buns and dumplings."
 	]
-	quest.2000000000870034.title: "Massa Recheada"
+	quest.2000000000870034.title: "Filled Dough"
 	quest.2000000000870035.quest_desc: [
-		"Pãozinho recheado no vapor."
+		"A steamed filled bun."
 	]
 	quest.2000000000870035.title: "Baozi"
 	quest.2000000000870036.quest_desc: [
-		"Pãozinho no vapor."
+		"A steamed bun."
 	]
 	quest.2000000000870036.title: "Mantou"
 	quest.2000000000870037.quest_desc: [
-		"Bolinho cozido no vapor."
+		"A steamed dumpling."
 	]
-	quest.2000000000870037.title: "Bolinho"
+	quest.2000000000870037.title: "Dumpling"
 	quest.2000000000870038.quest_desc: [
-		"Bolinho de arroz embrulhado."
+		"A wrapped rice dumpling."
 	]
 	quest.2000000000870038.title: "Zongzi"
 	quest.2000000000870039.quest_desc: [
-		"Bolinho de arroz verde."
+		"A green rice dumpling."
 	]
 	quest.2000000000870039.title: "Qingtuan"
 	quest.2000000000870040.quest_desc: [
-		"Doce de arroz."
+		"A rice sweet."
 	]
-	quest.2000000000870040.title: "Bolo de Arroz Pegajoso"
+	quest.2000000000870040.title: "Sticky Rice Cake"
 	quest.2000000000870041.quest_desc: [
-		"Arroz frito no wok."
+		"Rice stir-fried in the wok."
 	]
-	quest.2000000000870041.title: "Arroz Frito com Ovo"
+	quest.2000000000870041.title: "Egg Fried Rice"
 	quest.2000000000870042.quest_desc: [
-		"Prato rápido no wok."
+		"A quick wok dish."
 	]
-	quest.2000000000870042.title: "Ovos Mexidos com Tomate"
+	quest.2000000000870042.title: "Scrambled Eggs with Tomato"
 	quest.2000000000870043.quest_desc: [
-		"Carne cozida lentamente."
+		"Slow-cooked beef."
 	]
-	quest.2000000000870043.title: "Carne Bovina Braseada"
+	quest.2000000000870043.title: "Braised Beef"
 	quest.2000000000870044.quest_desc: [
-		"Barriga de porco braseada."
+		"Braised pork belly."
 	]
-	quest.2000000000870044.title: "Porco Dongpo"
+	quest.2000000000870044.title: "Dongpo Pork"
 	quest.2000000000870045.quest_desc: [
-		"Porco com molho agridoce."
+		"Pork in sweet and sour sauce."
 	]
-	quest.2000000000870045.title: "Porco Agridoce"
+	quest.2000000000870045.title: "Sweet and Sour Pork"
 	quest.2000000000870046.quest_desc: [
-		"Frango picante."
+		"Hot, spicy chicken."
 	]
-	quest.2000000000870046.title: "Frango Apimentado"
+	quest.2000000000870046.title: "Spicy Chicken"
 	quest.2000000000870047.quest_desc: [
-		"Macarrão temperado."
+		"Seasoned noodles."
 	]
-	quest.2000000000870047.title: "Macarrão Seco Picante"
+	quest.2000000000870047.title: "Spicy Dry Noodles"
 	quest.2000000000870048.quest_desc: [
-		"Sopa de macarrão com carne."
+		"Noodle soup with beef."
 	]
-	quest.2000000000870048.title: "Macarrão com Carne"
+	quest.2000000000870048.title: "Beef Noodles"
 	quest.2000000000870049.quest_desc: [
-		"Macarrão grosso em caldo."
+		"Thick noodles in broth."
 	]
-	quest.2000000000870049.title: "Macarrão Udon"
+	quest.2000000000870049.title: "Udon Noodles"
 	quest.2000000000870050.quest_desc: [
-		"Caldo de osso de porco."
+		"Pork bone broth."
 	]
-	quest.2000000000870050.title: "Sopa de Osso de Porco"
+	quest.2000000000870050.title: "Pork Bone Soup"
 	quest.2000000000870051.quest_desc: [
-		"Sopa de beterraba."
+		"Beet soup."
 	]
 	quest.2000000000870051.title: "Borscht"
 	quest.2000000000870052.quest_desc: [
-		"Mingau de grãos."
+		"Grain porridge."
 	]
-	quest.2000000000870052.title: "Mingau Laba"
+	quest.2000000000870052.title: "Laba Porridge"
 	quest.2000000000870053.quest_desc: [
-		"Peixe cru fatiado."
+		"Sliced raw fish."
 	]
 	quest.2000000000870053.title: "Sashimi"
 	quest.2000000000870054.quest_desc: [
-		"Ovo cozido em chá."
+		"An egg boiled in tea."
 	]
-	quest.2000000000870054.title: "Ovo de Chá"
+	quest.2000000000870054.title: "Tea Egg"
 	quest.2000000000870055.quest_desc: [
-		"Rolinho crocante."
+		"A crispy roll."
 	]
-	quest.2000000000870055.title: "Rolinho Primavera Frito"
+	quest.2000000000870055.title: "Fried Spring Roll"
 	quest.2000000000870056.quest_desc: [
-		"Torta salgada."
+		"A savory pie."
 	]
-	quest.2000000000870056.title: "Torta de Carne"
+	quest.2000000000870056.title: "Meat Pie"
 	quest.2000000000870057.quest_desc: [
-		"Torta de peixe."
+		"A fish pie."
 	]
-	quest.2000000000870057.title: "Torta Stargazy"
+	quest.2000000000870057.title: "Stargazy Pie"
 	quest.2000000000870058.quest_desc: [
-		"Torta doce."
+		"A sweet pie."
 	]
-	quest.2000000000870058.title: "Torta de Fondant"
+	quest.2000000000870058.title: "Fondant Pie"
 	quest.2000000000870059.quest_desc: [
-		"Prato elaborado que leva muitos ingredientes."
+		"An elaborate dish that takes many ingredients."
 	]
-	quest.2000000000870059.title: "Buda Pula o Muro"
+	quest.2000000000870059.title: "Buddha Jumps Over the Wall"
 	quest.2000000000870060.quest_desc: [
-		"Chá de folhas secas."
+		"Tea from dried leaves."
 	]
-	quest.2000000000870060.title: "Chá Oolong"
+	quest.2000000000870060.title: "Oolong Tea"
 	quest.2000000000870061.quest_desc: [
-		"Chá de folhas secas."
+		"Tea from dried leaves."
 	]
-	quest.2000000000870061.title: "Chá Tieguanyin"
+	quest.2000000000870061.title: "Tieguanyin Tea"
 	quest.2000000000870062.quest_desc: [
-		"Chá de folhas secas."
+		"Tea from dried leaves."
 	]
-	quest.2000000000870062.title: "Chá Biluochun"
+	quest.2000000000870062.title: "Biluochun Tea"
 	quest.2000000000870063.quest_desc: [
-		"Chá de flores."
+		"Tea from flowers."
 	]
-	quest.2000000000870063.title: "Chá de Flores"
+	quest.2000000000870063.title: "Flower Tea"
 	quest.2000000000870064.quest_desc: [
-		"Chá com manteiga."
+		"Tea with butter."
 	]
-	quest.2000000000870064.title: "Chá de Manteiga"
+	quest.2000000000870064.title: "Butter Tea"
 	quest.2000000000870065.quest_desc: [
-		"Mesa para o salão."
+		"A table for the dining room."
 	]
-	quest.2000000000870065.title: "Mesa de Carvalho"
+	quest.2000000000870065.title: "Oak Table"
 	quest.2000000000870066.quest_desc: [
-		"Cadeira para sentar."
+		"A chair to sit on."
 	]
-	quest.2000000000870066.title: "Cadeira de Carvalho"
+	quest.2000000000870066.title: "Oak Chair"
 	quest.2000000000870067.quest_desc: [
-		"Banco para trabalhar na cozinha."
+		"A stool for working in the kitchen."
 	]
-	quest.2000000000870067.title: "Banco do Cozinheiro de Carvalho"
+	quest.2000000000870067.title: "Oak Cook's Stool"
 	quest.2000000000870068.quest_desc: [
-		"Banco para várias pessoas."
+		"A bench for several people."
 	]
-	quest.2000000000870068.title: "Banco Longo"
+	quest.2000000000870068.title: "Long Bench"
 	quest.2000000000870069.quest_desc: [
-		"Guarda comida e reabastece sozinha."
+		"Stores food and refills itself."
 	]
-	quest.2000000000870069.title: "Bolsa de Lanche de Transmutação"
+	quest.2000000000870069.title: "Transmutation Lunch Bag"
 }
