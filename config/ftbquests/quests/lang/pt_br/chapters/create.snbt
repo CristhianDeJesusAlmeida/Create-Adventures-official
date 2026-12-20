@@ -1,0 +1,476 @@
+{
+	quest.2000000000003001.quest_desc: [
+		"§aO Composto Estrutural§r"
+		""
+		"Combinando andesito e minérios, você produz a §aLiga de Andesito§r, essencial para eixos, engrenagens e carcaças cinemáticas."
+	]
+	quest.2000000000003001.title: "A Base de Tudo: Liga de Andesito"
+	quest.2000000000003002.quest_desc: [
+		"§eO Fluxo Cinemático§r"
+		""
+		"Os §aEixos (Shafts)§r transferem a força rotacional de uma máquina para outra sem perdas na rede."
+	]
+	quest.2000000000003002.title: "Transmitindo Movimento: Eixos"
+	quest.2000000000003003.quest_desc: [
+		"§eO Poder do Vento§r"
+		""
+		"O §aVentilador Encapsulado§r empurra itens e, com fogo, lava ou água no caminho do ar, processa o que passa por ele."
+	]
+	quest.2000000000003003.title: "Ventilador Encapsulado"
+	quest.2000000000003004.quest_desc: [
+		"§eDividindo o Movimento§r"
+		""
+		"A §aCaixa de Câmbio§r redireciona a rotação em ângulos retos e leva o movimento para vários lados ao mesmo tempo."
+	]
+	quest.2000000000003004.title: "Caixa de Câmbio"
+	quest.2000000000003005.quest_desc: [
+		"§eControle por Redstone§r"
+		""
+		"A §aEmbreagem§r corta ou liga a passagem do movimento quando recebe um sinal de redstone."
+	]
+	quest.2000000000003005.title: "Embreagem"
+	quest.2000000000003006.quest_desc: [
+		"§eInvertendo o Sentido§r"
+		""
+		"O §aSeletor de Marcha§r inverte o sentido da rotação quando recebe um sinal de redstone."
+	]
+	quest.2000000000003006.title: "Seletor de Marcha"
+	quest.2000000000003007.quest_desc: [
+		"O §aAcionamento por Corrente§r transmite a rotação em linha entre blocos vizinhos, todos girando no mesmo sentido."
+	]
+	quest.2000000000003007.title: "Acionamento por Corrente"
+	quest.2000000000003008.quest_desc: [
+		"O §aCâmbio de Corrente Ajustável§r muda a velocidade das correntes conectadas, de acordo com um sinal de redstone."
+	]
+	quest.2000000000003008.title: "Câmbio de Corrente Ajustável"
+	quest.2000000000003009.quest_desc: [
+		"§cCompactando o Futuro§r"
+		""
+		"A §aPrensa Mecânica§r esmaga lingotes de metal transformando-os em chapas finas, essenciais para o restante da tecnologia."
+	]
+	quest.2000000000003009.title: "A Prensa Mecânica"
+	quest.2000000000003010.quest_desc: [
+		"§5Reações e Ligas§r"
+		""
+		"O §aMisturador Mecânico§r trabalha em conjunto com uma Bacia para processar compostos e criar ligas avançadas."
+	]
+	quest.2000000000003010.title: "O Misturador Mecânico"
+	quest.2000000000003011.quest_desc: [
+		"§eRecebendo Ingredientes§r"
+		""
+		"A §aBacia§r recebe itens e fluidos. Com um misturador ou uma prensa por cima, ela faz receitas de mistura e compactação."
+	]
+	quest.2000000000003011.title: "Bacia"
+	quest.2000000000003012.quest_desc: [
+		"§4Calor Controlado§r"
+		""
+		"Aprisione um Blaze para fornecer o calor intenso necessário nas bacias de mistura e fundição."
+	]
+	quest.2000000000003012.title: "O Queimador de Blaze"
+	quest.2000000000003013.quest_desc: [
+		"§eEstruturas que Deslizam§r"
+		""
+		"O §aPistão Mecânico§r move estruturas em linha reta, com hastes de extensão para aumentar o alcance."
+	]
+	quest.2000000000003013.title: "Pistão Mecânico"
+	quest.2000000000003014.quest_desc: [
+		"O §aVelocímetro§r mostra a velocidade de rotação do eixo ao qual ele está ligado."
+	]
+	quest.2000000000003014.title: "Velocímetro"
+	quest.2000000000003015.quest_desc: [
+		"§eMedindo o Esforço§r"
+		""
+		"O §aEstressômetro§r mostra quanta capacidade de estresse a sua rede tem e quanto já está em uso. Se a rede passar do limite, as máquinas param."
+	]
+	quest.2000000000003015.title: "Estressômetro"
+	quest.2000000000003016.quest_desc: [
+		"O §aMontador de Vagonetes§r prende uma estrutura a um vagonete e a faz andar sobre trilhos comuns."
+	]
+	quest.2000000000003016.title: "Montador de Vagonetes"
+	quest.2000000000003017.quest_desc: [
+		"O §aChassi Linear§r une blocos em linha em estruturas móveis."
+	]
+	quest.2000000000003017.title: "Chassi Linear"
+	quest.2000000000003018.quest_desc: [
+		"O §aChassi Radial§r une os blocos ao redor dele em estruturas móveis."
+	]
+	quest.2000000000003018.title: "Chassi Radial"
+	quest.2000000000003019.quest_desc: [
+		"§eDomando o Vento§r"
+		""
+		"O §aRolamento de Moinho§r gira velas montadas nele e gera energia sem combustível. Quanto mais velas, mais força."
+	]
+	quest.2000000000003019.title: "Moinho de Vento"
+	quest.2000000000003020.quest_desc: [
+		"§eEscavando Sozinha§r"
+		""
+		"A §aBroca Mecânica§r quebra blocos quando recebe rotação. Montada em estruturas móveis, ela minera por você."
+	]
+	quest.2000000000003020.title: "Broca Mecânica"
+	quest.2000000000003021.quest_desc: [
+		"§eCortando Madeira§r"
+		""
+		"A §aSerra Mecânica§r corta troncos e blocos, e acelera a produção de tábuas em linhas automáticas."
+	]
+	quest.2000000000003021.title: "Serra Mecânica"
+	quest.2000000000003022.quest_desc: [
+		"§eA Mão Mecânica§r"
+		""
+		"O §aImplantador§r usa itens, coloca blocos e interage com o mundo como se fosse um jogador. Também aplica itens em outros itens nas linhas de montagem."
+	]
+	quest.2000000000003022.title: "Implantador"
+	quest.2000000000003023.quest_desc: [
+		"§eColheita Automática§r"
+		""
+		"A §aColheitadeira Mecânica§r colhe plantações maduras. Monte-a em uma estrutura móvel e percorra o campo."
+	]
+	quest.2000000000003023.title: "Colheitadeira Mecânica"
+	quest.2000000000003024.quest_desc: [
+		"§eMáquinas em Movimento§r"
+		""
+		"O §aArado Mecânico§r é usado em estruturas móveis para preparar a terra e limpar plantas pelo caminho."
+	]
+	quest.2000000000003024.title: "Arado Mecânico"
+	quest.2000000000003025.quest_desc: [
+		"§eMáquinas de Fluidos§r"
+		""
+		"A §aCarcaça de Cobre§r é usada em várias máquinas de fluidos, como o Bico Dosador e o Ralo de Itens."
+	]
+	quest.2000000000003025.title: "Carcaça de Cobre"
+	quest.2000000000003026.quest_desc: [
+		"§eLogística Robótica§r"
+		""
+		"O §aBraço Mecânico§r move itens entre inventários, depósitos e máquinas, seguindo os pontos de entrada e saída que você define."
+	]
+	quest.2000000000003026.title: "Braço Mecânico"
+	quest.2000000000003027.quest_desc: [
+		"§eFunil Simples§r"
+		""
+		"O §aFunil de Andesito§r move itens entre inventários e correias. É a forma mais simples de automatizar o transporte."
+	]
+	quest.2000000000003027.title: "Funil de Andesito"
+	quest.2000000000003028.quest_desc: [
+		"§eEntregando Itens§r"
+		""
+		"O §aFunil de Latão§r insere ou extrai itens de inventários e aceita filtro para escolher o que passa."
+	]
+	quest.2000000000003028.title: "Funil de Latão"
+	quest.2000000000003029.quest_desc: [
+		"§eItens em Movimento§r"
+		""
+		"O §aTúnel de Andesito§r cobre a correia e protege os itens, com portinholas por onde eles passam."
+	]
+	quest.2000000000003029.title: "Túnel de Andesito"
+	quest.2000000000003030.quest_desc: [
+		"§eDistribuindo Itens§r"
+		""
+		"O §aTúnel de Latão§r divide itens entre várias saídas de uma correia, com filtros e modos de distribuição."
+	]
+	quest.2000000000003030.title: "Túnel de Latão"
+	quest.2000000000003031.quest_desc: [
+		"§eDescendo e Subindo§r"
+		""
+		"A §aCalha§r transporta itens na vertical e liga máquinas em andares diferentes."
+	]
+	quest.2000000000003031.title: "Calha"
+	quest.2000000000003032.quest_desc: [
+		"O §aBolo de Blaze§r é um combustível especial do Queimador de Blaze, que o faz queimar mais forte."
+	]
+	quest.2000000000003032.title: "Bolo de Blaze"
+	quest.2000000000003033.quest_desc: [
+		"§eFabricação Automatizada§r"
+		""
+		"O §aFabricador Mecânico§r monta receitas de fabricação com vários itens em grupo. Com ele dá para automatizar até receitas complexas."
+	]
+	quest.2000000000003033.title: "Fabricador Mecânico"
+	quest.2000000000003034.quest_desc: [
+		"O §aCarro de Pórtico§r desliza ao longo do eixo e leva estruturas inteiras consigo."
+	]
+	quest.2000000000003034.title: "Carro de Pórtico"
+	quest.2000000000003035.quest_desc: [
+		"A §aCalha Inteligente§r tem um filtro e aceita redstone para controlar o fluxo de itens."
+	]
+	quest.2000000000003035.title: "Calha Inteligente"
+	quest.2000000000003036.quest_desc: [
+		"§eSubindo e Descendo§r"
+		""
+		"A §aPolia de Corda§r move estruturas na vertical, como elevadores e guindastes."
+	]
+	quest.2000000000003036.title: "Polia de Corda"
+	quest.2000000000003037.quest_desc: [
+		"§eDosando Líquidos§r"
+		""
+		"O §aBico Dosador§r despeja fluido em itens que passam sob ele, como encher garrafas e baldes."
+	]
+	quest.2000000000003037.title: "Bico Dosador"
+	quest.2000000000003038.quest_desc: [
+		"§eBombeando em Grande Escala§r"
+		""
+		"A §aPolia de Mangueira§r suga ou despeja grandes volumes de fluido em uma área, como lagos de água ou lava."
+	]
+	quest.2000000000003038.title: "Polia de Mangueira"
+	quest.2000000000003039.quest_desc: [
+		"A §aHaste de Extensão§r aumenta o alcance do Pistão Mecânico."
+	]
+	quest.2000000000003039.title: "Haste de Extensão"
+	quest.2000000000003040.quest_desc: [
+		"A §aInterface de Fluidos Portátil§r troca fluidos entre uma estrutura móvel e o mundo."
+	]
+	quest.2000000000003040.title: "Interface de Fluidos Portátil"
+	quest.2000000000003041.quest_desc: [
+		"§bTransporte Flexível§r"
+		""
+		"As §aCorreias§r conectam eixos distantes e transportam itens suavemente por cima delas."
+	]
+	quest.2000000000003041.title: "Conectando Linhas: Correias"
+	quest.2000000000003042.quest_desc: [
+		"§eGirando em Sincronia§r"
+		""
+		"As §aEngrenagens§r mudam a direção do movimento e ligam eixos lado a lado. Engrenagens de tamanhos diferentes também alteram a velocidade."
+	]
+	quest.2000000000003042.title: "Engrenagens"
+	quest.2000000000003043.quest_desc: [
+		"§eMais Força, Menos Giro§r"
+		""
+		"A §aEngrenagem Grande§r, ligada a uma pequena, troca velocidade por força (ou o contrário). Use essa relação para ajustar suas máquinas."
+	]
+	quest.2000000000003043.title: "Engrenagem Grande"
+	quest.2000000000003044.quest_desc: [
+		"§6Proteção e Funcionalidade§r"
+		""
+		"Aplicando a Liga de Andesito em cima de troncos de madeira descascados, você cria a §aCarcaça de Andesito§r."
+		""
+		"Ela serve de base indispensável para montar componentes avançados como a Prensa e o Misturador."
+	]
+	quest.2000000000003044.title: "Encapsulando Mecanismos: Carcaça de Andesito"
+	quest.2000000000003045.quest_desc: [
+		"§eEnergia das Águas§r"
+		""
+		"A roda d'água pequena e a grande giram com a correnteza e são a fonte de energia mais simples do começo. A grande gera mais, mas ocupa mais espaço."
+	]
+	quest.2000000000003045.title: "Rodas d'Água"
+	quest.2000000000003046.quest_desc: [
+		"§eVapor em Movimento§r"
+		""
+		"O §aMotor a Vapor§r transforma o vapor de uma caldeira em rotação. Monte a caldeira com tanques de fluido, água e um queimador de blaze embaixo."
+	]
+	quest.2000000000003046.title: "Motor a Vapor"
+	quest.2000000000003047.quest_desc: [
+		"§eEnergia Manual§r"
+		""
+		"A §aManivela§r gira o eixo na hora quando você segura o botão direito. É uma fonte de rotação manual, útil para testar e para dar partida."
+	]
+	quest.2000000000003047.title: "Manivela"
+	quest.2000000000003048.quest_desc: [
+		"§eEstação de Trabalho§r"
+		""
+		"O §aDepósito§r segura um item sobre ele, e máquinas como a prensa e o implantador trabalham em cima dele."
+	]
+	quest.2000000000003048.title: "Depósito"
+	quest.2000000000003049.quest_desc: [
+		"O §aEjetor Ponderado§r lança itens a distância, na quantidade configurada."
+	]
+	quest.2000000000003049.title: "Ejetor Ponderado"
+	quest.2000000000003050.quest_desc: [
+		"§bCanalizando Líquidos§r"
+		""
+		"Tubulações de cobre essenciais para transportar água, lava e fluidos industriais pela sua fábrica."
+	]
+	quest.2000000000003050.title: "Fluidos: Tubos de Cobre"
+	quest.2000000000003051.quest_desc: [
+		"§eMetal de Base§r"
+		""
+		"O cobre é a base de canos, chapas e vários itens do Create. Derreta o minério na fornalha."
+	]
+	quest.2000000000003051.title: "Lingote de Cobre"
+	quest.2000000000003052.quest_desc: [
+		"§eEsmagamento Pesado§r"
+		""
+		"As §aRodas de Esmagamento§r trituram minérios com mais eficiência que o moinho. Posicione duas rodas girando uma contra a outra e jogue itens entre elas."
+	]
+	quest.2000000000003052.title: "Rodas de Esmagamento"
+	quest.2000000000003053.quest_desc: [
+		"§eMoendo Matérias-Primas§r"
+		""
+		"O §aMoinho de Pedra§r tritura itens usando rotação: trigo vira farinha e minérios viram minério triturado."
+	]
+	quest.2000000000003053.title: "Moinho de Pedra"
+	quest.2000000000003054.quest_desc: [
+		"§bPressão nos Canos§r"
+		""
+		"A §aBomba Mecânica§r acelera e direciona o fluxo de líquidos através das tubulações usando energia rotacional."
+	]
+	quest.2000000000003054.title: "Movimentação Forçada: Bomba Mecânica"
+	quest.2000000000003055.quest_desc: [
+		"§eA Ferramenta Universal§r"
+		""
+		"A §aChave Inglesa§r gira, ajusta e desmonta blocos do Create. Ao desmontar com ela, você recupera o bloco inteiro."
+	]
+	quest.2000000000003055.title: "Chave Inglesa"
+	quest.2000000000003056.quest_desc: [
+		"§eGrudando Estruturas§r"
+		""
+		"A §aSuper Cola§r une blocos em uma só peça para que se movam juntos em estruturas móveis."
+	]
+	quest.2000000000003056.title: "Super Cola"
+	quest.2000000000003057.quest_desc: [
+		"§eOs Olhos do Engenheiro§r"
+		""
+		"Os §aÓculos de Engenheiro§r mostram a velocidade e o estresse das máquinas quando você olha para elas. Use-os sempre que algo não estiver girando como deveria."
+	]
+	quest.2000000000003057.title: "Óculos de Engenheiro"
+	quest.2000000000003058.quest_desc: [
+		"§eMáquinas em Movimento§r"
+		""
+		"Com §aSuper Cola§r e §aCarcaça de Andesito§r você monta estruturas que se movem: rolamentos, pistões, polias, pórticos e chassis. Esta quest abre toda essa área da árvore."
+	]
+	quest.2000000000003058.title: "Estruturas Móveis"
+	quest.2000000000003059.quest_desc: [
+		"§eDetalhes Finais§r"
+		""
+		"O §aCano de Fluido Inteligente§r tem um filtro para escolher qual fluido pode passar."
+	]
+	quest.2000000000003059.title: "Cano de Fluido Inteligente"
+	quest.2000000000003060.quest_desc: [
+		"§eControlando o Fluxo§r"
+		""
+		"A §aVálvula de Fluido§r libera ou bloqueia a passagem do líquido, de acordo com a rotação que recebe."
+	]
+	quest.2000000000003060.title: "Válvula de Fluido"
+	quest.2000000000003061.quest_desc: [
+		"§eA Carcaça Avançada§r"
+		""
+		"A §aCarcaça de Latão§r é a base das máquinas mais avançadas, como funis de latão e braços mecânicos."
+	]
+	quest.2000000000003061.title: "Carcaça de Latão"
+	quest.2000000000003062.quest_desc: [
+		"§eO Coração das Máquinas§r"
+		""
+		"O §aMecanismo de Precisão§r é feito por montagem sequencial: uma chapa de ouro passa por implantadores e prensas, etapa por etapa."
+	]
+	quest.2000000000003062.title: "Mecanismo de Precisão"
+	quest.2000000000003063.quest_desc: [
+		"O §aCâmbio Sequencial§r executa uma sequência de rotações programada: ângulo, velocidade e pausas."
+	]
+	quest.2000000000003063.title: "Câmbio Sequencial"
+	quest.2000000000003064.quest_desc: [
+		"A §aCarcaça Ferroviária§r é usada nos componentes de trens, como estações e sinais."
+	]
+	quest.2000000000003064.title: "Carcaça Ferroviária"
+	quest.2000000000003065.quest_desc: [
+		"A §aCaixa de Câmbio Vertical§r é a versão da caixa de câmbio para quando o movimento precisa mudar de direção na vertical."
+	]
+	quest.2000000000003065.title: "Caixa de Câmbio Vertical"
+	quest.2000000000003066.quest_desc: [
+		"§9Reservatórios Industriais§r"
+		""
+		"Construa tanques de fluidos modulares para armazenar grandes volumes de líquidos e alimentar caldeiras."
+	]
+	quest.2000000000003066.title: "Armazenamento de Líquidos: Tanques"
+	quest.2000000000003067.quest_desc: [
+		"§eEsvaziando Recipientes§r"
+		""
+		"O §aRalo de Itens§r extrai o fluido de itens que passam por ele, como baldes e garrafas."
+	]
+	quest.2000000000003067.title: "Ralo de Itens"
+	quest.2000000000003068.quest_desc: [
+		"§eEstruturas Giratórias§r"
+		""
+		"O §aRolamento Mecânico§r faz uma estrutura inteira girar, útil para moinhos de vento e máquinas móveis."
+	]
+	quest.2000000000003068.title: "Rolamento Mecânico"
+	quest.2000000000003069.quest_desc: [
+		"§eMarcando as Horas§r"
+		""
+		"O §aRolamento de Relógio§r gira estruturas como ponteiros de hora e minuto, o que permite movimentos bem mais complexos."
+	]
+	quest.2000000000003069.title: "Rolamento de Relógio"
+	quest.2000000000003070.quest_desc: [
+		"§6Caminhos de Ferro§r"
+		""
+		"Os §aTrilhos§r do Create permitem traçar caminhos complexos para conectar bases distantes e movimentar trens automáticos."
+	]
+	quest.2000000000003070.title: "Logística Ferroviária: Trilhos"
+	quest.2000000000003071.quest_desc: [
+		"§eControlando Partidas§r"
+		""
+		"A §aEstação de Trem§r gerencia rotas, monta locomotivas e permite programar paradas automáticas para o transporte de cargas."
+	]
+	quest.2000000000003071.title: "Estação de Trem"
+	quest.2000000000003072.quest_desc: [
+		"§aDomando os Trilhos§r"
+		""
+		"Monte sua primeira locomotiva usando controles, carcaças ferroviárias e cola super para cruzar o mundo com toneladas de recursos!"
+	]
+	quest.2000000000003072.title: "O Primeiro Trem"
+	quest.2000000000003073.quest_desc: [
+		"§eEvitando Colisões§r"
+		""
+		"O §aSinal de Trilho§r divide a ferrovia em blocos e impede que dois trens ocupem o mesmo trecho."
+	]
+	quest.2000000000003073.title: "Sinal de Trilho"
+	quest.2000000000003074.quest_desc: [
+		"§eDe Olho nos Trilhos§r"
+		""
+		"O §aObservador de Trilho§r emite um sinal de redstone quando um trem passa por ele."
+	]
+	quest.2000000000003074.title: "Observador de Trilho"
+	quest.2000000000003075.quest_desc: [
+		"O §aHorário de Trem§r diz a um trem para onde ir e o que fazer em cada parada."
+	]
+	quest.2000000000003075.title: "Horário de Trem"
+	quest.2000000000003076.quest_desc: [
+		"Os §aControles do Trem§r ficam no banco do condutor e comandam o trem."
+	]
+	quest.2000000000003076.title: "Controles do Trem"
+	quest.2000000000003077.quest_desc: [
+		"Use §aSuper Cola§r para prender as partes do vagão em uma só estrutura."
+	]
+	quest.2000000000003077.title: "Cola para Vagões"
+	quest.2000000000003078.quest_desc: [
+		"O §aPapelão§r é o material do sistema de logística do Create: ele aparece nas receitas de pacotes e de máquinas de entrega."
+	]
+	quest.2000000000003078.title: "Papelão"
+	quest.2000000000003079.quest_desc: [
+		"O §aTransportador de Corrente§r leva itens e pacotes por longas distâncias, pendurados em correntes."
+	]
+	quest.2000000000003079.title: "Transportador de Corrente"
+	quest.2000000000003080.quest_desc: [
+		"O §aPorto de Sapo§r envia e recebe pacotes à distância, dentro da rede de logística."
+	]
+	quest.2000000000003080.title: "Porto de Sapo"
+	quest.2000000000003081.quest_desc: [
+		"A §aCaixa Postal§r faz parte do sistema de logística do Create: ela recebe e envia pacotes. Veja os detalhes no JEI."
+	]
+	quest.2000000000003081.title: "Caixa Postal"
+	quest.2000000000003082.quest_desc: [
+		"O §aElo de Estoque§r liga inventários e empacotadores à rede de estoque."
+	]
+	quest.2000000000003082.title: "Elo de Estoque"
+	quest.2000000000003083.quest_desc: [
+		"O §aEstoquista§r (Stock Ticker) é o terminal de pedidos: você escolhe itens da rede e eles são entregues."
+	]
+	quest.2000000000003083.title: "Estoquista"
+	quest.2000000000003084.quest_desc: [
+		"§eEntregas e Estoque§r"
+		""
+		"O §aEmpacotador§r junta itens em pacotes, a base do sistema de logística do Create."
+	]
+	quest.2000000000003084.title: "Empacotador"
+	quest.2000000000003085.quest_desc: [
+		"Os §aPacotes§r são o que o Empacotador produz. Eles viajam pela rede de logística até o destino."
+	]
+	quest.2000000000003085.title: "Pacotes"
+	quest.2000000000003086.quest_desc: [
+		"O §aCofre de Itens§r é um armazenamento grande de itens, montado como multibloco."
+	]
+	quest.2000000000003086.title: "Cofre de Itens"
+	quest.2000000000003087.quest_desc: [
+		"As §aToalhas de Mesa§r são usadas para montar lojas no sistema de estoque. Veja os detalhes no JEI."
+	]
+	quest.2000000000003087.title: "Toalhas de Mesa"
+	quest.2000000000003088.quest_desc: [
+		"O §aControlador de Velocidade de Rotação§r permite escolher a velocidade exata do eixo em que ele está."
+	]
+	quest.2000000000003088.title: "Controlador de Velocidade"
+}

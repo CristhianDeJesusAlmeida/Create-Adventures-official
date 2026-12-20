@@ -1,0 +1,124 @@
+{
+	quest.1000000000000003.quest_desc: [
+		"O andesito é a pedra que abre o §2Create§r. Ele aparece em cavernas e também pode ser feito misturando diorito e pedregulho."
+		""
+		"Ao completar esta quest, o capítulo §2Create§r continua a partir daqui."
+	]
+	quest.1000000000000003.title: "Andesito: a Porta do Create"
+	quest.1000000000000004.quest_desc: [
+		"Toda jornada começa com madeira. Reúna troncos de qualquer árvore, faça tábuas e monte a sua bancada de trabalho."
+		""
+		"Os biomas daqui têm árvores bem variadas, e qualquer madeira serve."
+	]
+	quest.1000000000000004.title: "A Primeira Bancada"
+	quest.1000000000000005.quest_desc: [
+		"Com a picareta de madeira, colete pedra e faça uma ferramenta melhor. Ela abre caminho para o carvão e para o ferro."
+	]
+	quest.1000000000000005.title: "Picareta de Pedra"
+	quest.1000000000000006.quest_desc: [
+		"Cozinhe comida, funda minérios e faça vidro. Mais adiante você vai trocar a fornalha por máquinas, mas ela continua útil durante todo o jogo."
+	]
+	quest.1000000000000006.title: "Fornalha"
+	quest.1000000000000007.quest_desc: [
+		"O ferro é a base de ferramentas, armas e de muitas receitas dos mods. Procure em cavernas e nas encostas das montanhas e funda os minérios na fornalha."
+	]
+	quest.1000000000000007.title: "Primeiro Ferro"
+	quest.1000000000007701.quest_desc: [
+		"Este mundo tem criaturas perigosas, e várias são bem mais fortes que as do jogo base. Vista uma armadura antes de se afastar da base."
+		""
+		"O §cEpic Fight§r muda o combate corpo a corpo. Treine os ataques da sua arma antes de encarar chefes."
+	]
+	quest.1000000000007701.title: "Equipamento de Combate"
+	quest.1000000000007702.quest_desc: [
+		"O §aEscudo§r bloqueia flechas e ataques corpo a corpo. Vale muito a pena nos primeiros combates."
+	]
+	quest.1000000000007702.title: "Escudo"
+	quest.1000000000007703.quest_desc: [
+		"Dormir passa a noite e define o seu ponto de renascimento. Faça uma cama com lã e tábuas."
+	]
+	quest.1000000000007703.title: "Uma Cama para Chamar de Sua"
+	quest.1000000000007704.quest_desc: [
+		"Plante trigo e faça pão. Com o §6Farmer's Delight§r no pack, há muitas outras receitas de cozinha para explorar."
+	]
+	quest.1000000000007704.title: "Comida na Mesa"
+	quest.1000000000007705.quest_desc: [
+		"Em pouco tempo você terá itens demais. Comece com um baú e, quando puder, passe para o §6Storage Drawers§r e o §6Functional Storage§r, que guardam muito mais em menos espaço."
+	]
+	quest.1000000000007705.title: "Organização"
+	quest.1000000000940001.quest_desc: [
+		"Monstros nascem no escuro. Faça tochas com carvão e gravetos e ilumine a sua base e as cavernas."
+		""
+		"Carvão aparece em quase toda caverna. Também dá para fazer carvão vegetal queimando troncos."
+	]
+	quest.1000000000940001.title: "Luz nas Cavernas"
+	quest.1000000000940002.quest_desc: [
+		"O cobre é comum e muito usado nos mods, principalmente no §2Create§r. Funda o minério bruto na fornalha."
+	]
+	quest.1000000000940002.title: "Cobre"
+	quest.1000000000940003.quest_desc: [
+		"A redstone leva energia e sinal a mecanismos. Ela fica um pouco abaixo da camada do ferro, em cavernas profundas."
+	]
+	quest.1000000000940003.title: "Pó de Redstone"
+	quest.1000000000940004.quest_desc: [
+		"O lápis-lazúli é o combustível dos encantamentos. Junte bastante antes de usar a mesa de encantamento."
+	]
+	quest.1000000000940004.title: "Lápis-lazúli"
+	quest.1000000000940005.quest_desc: [
+		"A bússola aponta para o ponto de nascimento do mundo. Ela ajuda a voltar para casa quando você se perde."
+	]
+	quest.1000000000940005.title: "Bússola"
+	quest.1000000000940006.quest_desc: [
+		"Uma vara de pesca rende comida, encantamentos e itens raros, e ainda ajuda com a sede e a fome."
+	]
+	quest.1000000000940006.title: "Pescaria"
+	quest.1000000000940007.quest_desc: [
+		"Carne crua sacia pouco. Cozinhe na fornalha para recuperar muito mais fome."
+	]
+	quest.1000000000940007.title: "Carne Cozida"
+	quest.1000000000940008.quest_desc: [
+		"A tesoura tosquia ovelhas sem machucá-las e colhe folhas, teias e vinhas."
+	]
+	quest.1000000000940008.title: "Tesoura"
+	quest.1000000000940009.quest_desc: [
+		"Um arco permite atacar de longe. Você vai precisar dele contra blazes e para o Fim."
+		""
+		"Flechas pedem sílex, graveto e pena."
+	]
+	quest.1000000000940009.title: "Arco e Flecha"
+	quest.1000000000940010.quest_desc: [
+		"O peitoral de ferro é um bom salto de proteção. Complete o conjunto antes de explorar o Nether."
+	]
+	quest.1000000000940010.title: "Armadura de Ferro"
+	quest.1000000000940011.quest_desc: [
+		"Os aldeões trocam itens por esmeraldas. Vale a pena montar uma vila de troca para conseguir livros encantados e ferramentas."
+	]
+	quest.1000000000940011.title: "Negociando com Aldeões"
+	quest.1000000000940012.quest_desc: [
+		"Coloque um item e lápis-lazúli na mesa de encantamento e escolha uma opção. Este mundo tem o §6Apothic Enchanting§r, que vai bem além disso."
+	]
+	quest.1000000000940012.title: "Primeiro Encantamento"
+	quest.1000000000940013.quest_desc: [
+		"Estantes ao redor da mesa liberam encantamentos mais fortes. Pegue livros de papel e couro e monte um quadrado de estantes."
+	]
+	quest.1000000000940013.title: "Estantes de Livros"
+	quest.1000000000940014.quest_desc: [
+		"A bigorna combina encantamentos, conserta itens e renomeia equipamentos. É feita com blocos de ferro."
+	]
+	quest.1000000000940014.title: "Bigorna"
+	quest.2000000000093001.quest_desc: [
+		"Um balde de água salva a sua vida perto de lava e abre caminho para muita coisa. Faça um com três lingotes de ferro."
+	]
+	quest.2000000000093001.title: "Balde"
+	quest.2000000000093002.quest_desc: [
+		"Os diamantes ficam bem fundo, perto da lava. Leve água, tenha cuidado e use a picareta de ferro."
+	]
+	quest.2000000000093002.title: "Diamantes!"
+	quest.2000000000093003.quest_desc: [
+		"Ela é a única que minera obsidiana, a chave do Nether. A próxima etapa da sua jornada começa aqui."
+	]
+	quest.2000000000093003.title: "Picareta de Diamante"
+	quest.2000000000093004.quest_desc: [
+		"Quatro blocos de obsidiana, dois diamantes e um livro formam a mesa de encantamento. Este pack tem o §6Apothic Enchanting§r, que amplia muito esse sistema: o capítulo dele explica as estantes."
+	]
+	quest.2000000000093004.title: "Mesa de Encantamento"
+}

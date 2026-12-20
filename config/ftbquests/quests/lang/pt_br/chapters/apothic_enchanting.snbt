@@ -1,0 +1,158 @@
+{
+	quest.2000000000090001.quest_desc: [
+		"O Apothic Enchanting reformula a mesa de encantamento: o resultado passa a depender das estantes ao redor dela. Comece fabricando a sua mesa."
+	]
+	quest.2000000000090001.title: "A Nova Mesa"
+	quest.2000000000090002.quest_desc: [
+		"Cerque a mesa com estantes de livros. Reúna o suficiente antes de partir para as estantes especiais."
+	]
+	quest.2000000000090002.title: "Estantes ao Redor"
+	quest.2000000000090003.quest_desc: [
+		"Encantar consome lápis-lazúli. Mantenha um bom estoque para não ficar na mão no meio do processo."
+	]
+	quest.2000000000090003.title: "Combustível Azul"
+	quest.2000000000090004.quest_desc: [
+		"A biblioteca guarda livros encantados e deixa a sua coleção de encantamentos sempre à mão."
+	]
+	quest.2000000000090004.title: "A Biblioteca"
+	quest.2000000000090005.quest_desc: [
+		"Uma biblioteca mais avançada, com capacidade maior para a sua coleção."
+	]
+	quest.2000000000090005.title: "Biblioteca do Fim"
+	quest.2000000000090006.quest_desc: [
+		"Os tomos são ferramentas para trabalhar com encantamentos. O tomo rasgado é o mais simples da família."
+	]
+	quest.2000000000090006.title: "Tomo Rasgado"
+	quest.2000000000090007.quest_desc: [
+		"Uma versão melhorada do tomo rasgado."
+	]
+	quest.2000000000090007.title: "Tomo Rasgado Aprimorado"
+	quest.2000000000090008.quest_desc: [
+		"O tomo de extração trabalha com os encantamentos que já estão em um equipamento."
+	]
+	quest.2000000000090008.title: "Tomo de Extração"
+	quest.2000000000090009.quest_desc: [
+		"Tomos feitos sob medida para as peças de armadura."
+	]
+	quest.2000000000090009.title: "Tomos de Armadura"
+	quest.2000000000090010.quest_desc: [
+		"Tomos para armas, arcos, picaretas e varas de pescar."
+	]
+	quest.2000000000090010.title: "Tomos de Combate e Ferramentas"
+	quest.2000000000090011.quest_desc: [
+		"Para tudo o que não cabe nos tomos específicos."
+	]
+	quest.2000000000090011.title: "Tomo Universal"
+	quest.2000000000090012.quest_desc: [
+		"Uma família de coleiras especiais. A mais simples é frágil, e serve de ponto de partida."
+	]
+	quest.2000000000090012.title: "Coleira Frágil"
+	quest.2000000000090013.quest_desc: [
+		"O passo seguinte da família de coleiras."
+	]
+	quest.2000000000090013.title: "Coleira do Fim"
+	quest.2000000000090014.quest_desc: [
+		"A coleira mais refinada da linha."
+	]
+	quest.2000000000090014.title: "Coleira Oculta"
+	quest.2000000000090015.quest_desc: [
+		"Aqui o Apothic Enchanting encontra o sistema de gemas do Apotheosis."
+	]
+	quest.2000000000090015.title: "Estojo de Gemas"
+	quest.2000000000090016.quest_desc: [
+		"A versão do Fim do estojo, para quem já chegou longe."
+	]
+	quest.2000000000090016.title: "Estojo de Gemas do Fim"
+	quest.2000000000090017.quest_desc: [
+		"Algumas estantes simples fogem do padrão: de colmeia, de pedra e de melancia."
+	]
+	quest.2000000000090017.title: "Estantes Curiosas"
+	quest.2000000000090018.quest_desc: [
+		"Feitas com materiais do Nether, as estantes infernais abrem o ramo mais quente da sua mesa."
+	]
+	quest.2000000000090018.title: "Estante Infernal"
+	quest.2000000000090019.quest_desc: [
+		"Uma versão infundida da estante infernal."
+	]
+	quest.2000000000090019.title: "Estante Infernal Infundida"
+	quest.2000000000090020.quest_desc: [
+		"Mais uma variação do ramo infernal."
+	]
+	quest.2000000000090020.title: "Estante Infernal Flamejante"
+	quest.2000000000090021.quest_desc: [
+		"A variação brilhante do ramo infernal."
+	]
+	quest.2000000000090021.title: "Estante Infernal Brilhante"
+	quest.2000000000090022.quest_desc: [
+		"Estantes especiais com um papel próprio na sua mesa."
+	]
+	quest.2000000000090022.title: "Estante da Visão"
+	quest.2000000000090023.quest_desc: [
+		"O ramo do mar começa com a estante marinha."
+	]
+	quest.2000000000090023.title: "Estante Marinha"
+	quest.2000000000090024.quest_desc: [
+		"A versão infundida da estante marinha."
+	]
+	quest.2000000000090024.title: "Estante Marinha Infundida"
+	quest.2000000000090025.quest_desc: [
+		"Uma estante especial do ramo marinho."
+	]
+	quest.2000000000090025.title: "Estante de Filtragem"
+	quest.2000000000090026.quest_desc: [
+		"Mais uma variação do mar."
+	]
+	quest.2000000000090026.title: "Estante Marinha do Coração"
+	quest.2000000000090027.quest_desc: [
+		"A variação de cristal do ramo marinho."
+	]
+	quest.2000000000090027.title: "Estante Marinha de Cristal"
+	quest.2000000000090028.quest_desc: [
+		"O ramo mais sombrio só se abre para quem já domina o Nether e o mar."
+	]
+	quest.2000000000090028.title: "Estante das Profundezas"
+	quest.2000000000090029.quest_desc: [
+		"Uma variação do ramo das profundezas."
+	]
+	quest.2000000000090029.title: "Profundezas Tocadas pela Alma"
+	quest.2000000000090030.quest_desc: [
+		"Outra variação do ramo das profundezas."
+	]
+	quest.2000000000090030.title: "Profundezas Ecoantes"
+	quest.2000000000090031.quest_desc: [
+		"O passo seguinte da linha tocada pela alma."
+	]
+	quest.2000000000090031.title: "Estante de Sculk Tocada pela Alma"
+	quest.2000000000090032.quest_desc: [
+		"O passo seguinte da linha ecoante."
+	]
+	quest.2000000000090032.title: "Estante de Sculk Ecoante"
+	quest.2000000000090033.quest_desc: [
+		"No Fim, as estantes mudam de patamar mais uma vez."
+	]
+	quest.2000000000090033.title: "Estante do Fim"
+	quest.2000000000090034.quest_desc: [
+		"Uma variação do ramo do Fim."
+	]
+	quest.2000000000090034.title: "Estante do Fim com Pérola"
+	quest.2000000000090035.quest_desc: [
+		"A variação dracônica do ramo do Fim."
+	]
+	quest.2000000000090035.title: "Estante Dracônica do Fim"
+	quest.2000000000090036.quest_desc: [
+		"Um material valioso para quem chegou até aqui."
+	]
+	quest.2000000000090036.title: "Sopro Infundido"
+	quest.2000000000090037.quest_desc: [
+		"Reúna as estantes mais raras para fabricar a estante do tesouro."
+	]
+	quest.2000000000090037.title: "Estante do Tesouro"
+	quest.2000000000090038.quest_desc: [
+		"Um item do Apotheosis que marca o auge da jornada."
+	]
+	quest.2000000000090038.title: "Pérola Divina"
+	quest.2000000000090039.quest_desc: [
+		"A mesa final desta linha de progresso."
+	]
+	quest.2000000000090039.title: "A Mesa do Corvo"
+}

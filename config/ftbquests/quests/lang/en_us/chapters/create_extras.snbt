@@ -1,0 +1,274 @@
+{
+	quest.20000000910001.quest_desc: [
+		"Trava um eixo quando recebe um sinal de redstone."
+	]
+	quest.20000000910001.title: "Freio"
+	quest.20000000910002.quest_desc: [
+		"Liga ou desliga conforme a rotação."
+	]
+	quest.20000000910002.title: "Embreagem Centrífuga"
+	quest.20000000910003.quest_desc: [
+		"Só transmite força em um sentido."
+	]
+	quest.20000000910003.title: "Embreagem de Roda Livre"
+	quest.20000000910004.quest_desc: [
+		"Embreagem que liga quando não há sinal."
+	]
+	quest.20000000910004.title: "Embreagem Invertida"
+	quest.20000000910005.quest_desc: [
+		"Inverte o sentido do seletor."
+	]
+	quest.20000000910005.title: "Seletor de Marcha Invertido"
+	quest.20000000910006.quest_desc: [
+		"Desliga sozinha para proteger a máquina."
+	]
+	quest.20000000910006.title: "Embreagem de Sobrecarga"
+	quest.20000000910007.quest_desc: [
+		"Quebra quando a carga passa do limite."
+	]
+	quest.20000000910007.title: "Pino de Cisalhamento"
+	quest.20000000910008.quest_desc: [
+		"Caixa de câmbio de latão."
+	]
+	quest.20000000910008.title: "Caixa de Câmbio de Latão"
+	quest.20000000910009.quest_desc: [
+		"Versão vertical."
+	]
+	quest.20000000910009.title: "Caixa de Câmbio de Latão Vertical"
+	quest.20000000910010.quest_desc: [
+		"Duas saídas paralelas."
+	]
+	quest.20000000910010.title: "Caixa de Câmbio Paralela"
+	quest.20000000910011.quest_desc: [
+		"Versão vertical."
+	]
+	quest.20000000910011.title: "Caixa de Câmbio Paralela Vertical"
+	quest.20000000910012.quest_desc: [
+		"Distribui força em seis lados."
+	]
+	quest.20000000910012.title: "Caixa de Câmbio de 6 Lados"
+	quest.20000000910013.quest_desc: [
+		"Versão vertical."
+	]
+	quest.20000000910013.title: "Caixa de Câmbio de 6 Lados Vertical"
+	quest.20000000910014.quest_desc: [
+		"Cruza dois eixos."
+	]
+	quest.20000000910014.title: "Conector Cruzado"
+	quest.20000000910015.quest_desc: [
+		"Gira à mão."
+	]
+	quest.20000000910015.title: "Roda com Manivela"
+	quest.20000000910016.quest_desc: [
+		"Versão grande da roda."
+	]
+	quest.20000000910016.title: "Roda com Manivela Grande"
+	quest.20000000910017.quest_desc: [
+		"Engrenagem encapsulada para acionamento por corrente."
+	]
+	quest.20000000910017.title: "Engrenagem de Corrente Encapsulada"
+	quest.20000000910018.quest_desc: [
+		"Guarda força de rotação para usar depois."
+	]
+	quest.20000000910018.title: "Bateria Cinética"
+	quest.20000000910019.quest_desc: [
+		"Passa força entre dois pontos."
+	]
+	quest.20000000910019.title: "Ponte Cinética"
+	quest.20000000910020.quest_desc: [
+		"Peça para circuitos de controle."
+	]
+	quest.20000000910020.title: "Chip de Controle"
+	quest.20000000910021.quest_desc: [
+		"Gera pulsos de redstone em sequência."
+	]
+	quest.20000000910021.title: "Gerador de Pulsos Sequenciado"
+	quest.20000000910022.quest_desc: [
+		"Transmite sinal sem fios."
+	]
+	quest.20000000910022.title: "Transmissor Ligado"
+	quest.20000000910023.quest_desc: [
+		"Link que aceita qualquer frequência."
+	]
+	quest.20000000910023.title: "Link de Redstone Curinga"
+	quest.20000000910024.quest_desc: [
+		"Painel com botões, para controlar máquinas."
+	]
+	quest.20000000910024.title: "Painel de Controle"
+	quest.20000000910025.quest_desc: [
+		"Dá acesso ao inventário de um bloco."
+	]
+	quest.20000000910025.title: "Porta de Acesso ao Inventário"
+	quest.20000000910026.quest_desc: [
+		"Liga dois inventários."
+	]
+	quest.20000000910026.title: "Ponte de Inventário"
+	quest.20000000910027.quest_desc: [
+		"Silo para muitos itens."
+	]
+	quest.20000000910027.title: "Silo de Itens"
+	quest.20000000910028.quest_desc: [
+		"Tanque de fluidos de várias camadas."
+	]
+	quest.20000000910028.title: "Vaso de Fluidos"
+	quest.20000000910029.quest_desc: [
+		"Calha de latão."
+	]
+	quest.20000000910029.title: "Calha de Latão"
+	quest.20000000910030.quest_desc: [
+		"Base de todos os catalisadores de ventilador."
+	]
+	quest.20000000910030.title: "Catalisador Vazio"
+	quest.20000000910031.quest_desc: [
+		"Funde itens passando pelo ventilador."
+	]
+	quest.20000000910031.title: "Catalisador de Fundição"
+	quest.20000000910032.quest_desc: [
+		"Defuma itens."
+	]
+	quest.20000000910032.title: "Catalisador de Defumação"
+	quest.20000000910033.quest_desc: [
+		"Lava itens."
+	]
+	quest.20000000910033.title: "Catalisador de Lavagem"
+	quest.20000000910034.quest_desc: [
+		"Assombra itens."
+	]
+	quest.20000000910034.title: "Catalisador de Assombração"
+	quest.20000000910035.quest_desc: [
+		"Congela itens."
+	]
+	quest.20000000910035.title: "Catalisador de Congelamento"
+	quest.20000000910036.quest_desc: [
+		"Lixa itens."
+	]
+	quest.20000000910036.title: "Catalisador de Lixamento"
+	quest.20000000910038.quest_desc: [
+		"Murcha itens."
+	]
+	quest.20000000910038.title: "Catalisador de Murchamento"
+	quest.20000000910039.quest_desc: [
+		"Copia o visual de outro bloco."
+	]
+	quest.20000000910039.title: "Bloco Copycat"
+	quest.20000000910040.quest_desc: [
+		"Rampa que copia outro bloco."
+	]
+	quest.20000000910040.title: "Rampa Copycat"
+	quest.20000000910041.quest_desc: [
+		"Camada fina."
+	]
+	quest.20000000910041.title: "Camada Copycat"
+	quest.20000000910042.quest_desc: [
+		"Fatia fina."
+	]
+	quest.20000000910042.title: "Fatia Copycat"
+	quest.20000000910043.quest_desc: [
+		"Engrenagem que copia outro bloco."
+	]
+	quest.20000000910043.title: "Engrenagem Copycat"
+	quest.20000000910044.quest_desc: [
+		"Eixo que copia outro bloco."
+	]
+	quest.20000000910044.title: "Eixo Copycat"
+	quest.20000000910045.quest_desc: [
+		"Cano de fluidos que copia outro bloco."
+	]
+	quest.20000000910045.title: "Cano Copycat"
+	quest.20000000910046.quest_desc: [
+		"Escada de mão."
+	]
+	quest.20000000910046.title: "Escada de Mão Copycat"
+	quest.20000000910047.quest_desc: [
+		"Ferramenta de latão do Stuff Additions."
+	]
+	quest.20000000910047.title: "Picareta de Latão"
+	quest.20000000910048.quest_desc: [
+		"Espada de latão."
+	]
+	quest.20000000910048.title: "Espada de Latão"
+	quest.20000000910049.quest_desc: [
+		"Armadura de latão."
+	]
+	quest.20000000910049.title: "Peitoral de Latão"
+	quest.20000000910050.quest_desc: [
+		"Ferramenta de zinco."
+	]
+	quest.20000000910050.title: "Picareta de Zinco"
+	quest.20000000910051.quest_desc: [
+		"Armadura de zinco."
+	]
+	quest.20000000910051.title: "Peitoral de Zinco"
+	quest.20000000910052.quest_desc: [
+		"Ferramenta de cobre."
+	]
+	quest.20000000910052.title: "Picareta de Cobre"
+	quest.20000000910053.quest_desc: [
+		"Jetpack básico."
+	]
+	quest.20000000910053.title: "Jetpack de Andesito"
+	quest.20000000910054.quest_desc: [
+		"Jetpack de cobre."
+	]
+	quest.20000000910054.title: "Jetpack de Cobre"
+	quest.20000000910055.quest_desc: [
+		"Jetpack de latão."
+	]
+	quest.20000000910055.title: "Jetpack de Latão"
+	quest.20000000910056.quest_desc: [
+		"Jetpack mais forte."
+	]
+	quest.20000000910056.title: "Jetpack de Netherita"
+	quest.20000000910057.quest_desc: [
+		"Dá força extra ao usuário."
+	]
+	quest.20000000910057.title: "Exoesqueleto de Latão"
+	quest.20000000910058.quest_desc: [
+		"Exoesqueleto mais forte."
+	]
+	quest.20000000910058.title: "Exoesqueleto de Netherita"
+	quest.20000000910059.quest_desc: [
+		"Broca que mina rápido."
+	]
+	quest.20000000910059.title: "Broca Portátil"
+	quest.20000000910060.quest_desc: [
+		"Tanque para jetpacks."
+	]
+	quest.20000000910060.title: "Tanque de Combustível Pequeno"
+	quest.20000000910061.quest_desc: [
+		"Drone que trabalha para você."
+	]
+	quest.20000000910061.title: "Drone de Latão"
+	quest.20000000910062.quest_desc: [
+		"Controle do drone."
+	]
+	quest.20000000910062.title: "Controle de Drone"
+	quest.20000000910063.quest_desc: [
+		"Abelha de máquina, que colhe mel e leva itens."
+	]
+	quest.20000000910063.title: "Abelha Mecânica"
+	quest.20000000910064.quest_desc: [
+		"Colmeia para abelhas mecânicas."
+	]
+	quest.20000000910064.title: "Colmeia Mecânica"
+	quest.20000000910065.quest_desc: [
+		"Apiário automático."
+	]
+	quest.20000000910065.title: "Apiário Mecânico"
+	quest.20000000910066.quest_desc: [
+		"Guarda mel."
+	]
+	quest.20000000910066.title: "Tanque de Mel"
+	quest.20000000910067.quest_desc: [
+		"Colmeia que se carrega."
+	]
+	quest.20000000910067.title: "Colmeia Portátil"
+	quest.20000000910068.quest_desc: [
+		"Porta de carga das abelhas."
+	]
+	quest.20000000910068.title: "Porta de Carga"
+	quest.20000000910069.quest_desc: [
+		"Constrói esquemas com abelhas."
+	]
+	quest.20000000910069.title: "Zapper de Esquemas"
+}

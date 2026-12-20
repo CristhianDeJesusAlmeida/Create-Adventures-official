@@ -1,0 +1,382 @@
+{
+	quest.1000000000007601.quest_desc: [
+		"§eEletricidade de Verdade§r"
+		""
+		"O §aElectrodynamics§r é um mod de eletricidade realista: voltagem, corrente e resistência importam de verdade, então ele funciona de um jeito bem diferente de outros mods de tecnologia."
+		""
+		"Leia o capítulo de Eletricidade do guia do mod e use o JEI para ver as receitas. Este mod também é a base de outros, como o Nuclear Science."
+	]
+	quest.1000000000007601.title: "Bem-vindo ao Electrodynamics"
+	quest.1000000000007602.quest_desc: [
+		"Estanho (cassiterita), chumbo (galena) e prata (acantita) são os primeiros minérios do mod. Cobre e ferro você usa os do jogo base."
+	]
+	quest.1000000000007602.title: "Mineração"
+	quest.1000000000007603.quest_desc: [
+		"Para começar você precisa de §aaço§r e de uma fonte de energia. O aço sai de lingotes de ferro fundidos em um Alto-Forno (Blast Furnace)."
+	]
+	quest.1000000000007603.title: "Aço"
+	quest.1000000000007604.quest_desc: [
+		"É a primeira fonte de energia indicada pelo guia do mod. Coloque uma fonte de calor, como lava, na parte de trás da máquina."
+	]
+	quest.1000000000007604.title: "Gerador Termelétrico"
+	quest.1000000000007605.quest_desc: [
+		"Os fios levam energia entre geradores e máquinas. Neste mod eles não armazenam energia e perdem uma parte dela por resistência."
+	]
+	quest.1000000000007605.title: "Fio de Cobre"
+	quest.1000000000007606.quest_desc: [
+		"O isolamento de lã evita choques e incêndios. Fios sem isolamento suficiente podem eletrocutar você."
+	]
+	quest.1000000000007606.title: "Isolamento"
+	quest.1000000000007607.quest_desc: [
+		"O fio isolado de cobre usa isolamento de lã. Preto é a cor padrão e conecta com qualquer cor; tingir os fios permite passar vários em paralelo sem que se liguem."
+	]
+	quest.1000000000007607.title: "Fio Isolado"
+	quest.1000000000007608.quest_desc: [
+		"O fio grosso de cobre tem isolamento reforçado, para redes mais exigentes."
+	]
+	quest.1000000000007608.title: "Fio Grosso"
+	quest.1000000000007609.quest_desc: [
+		"O Multímetro mostra voltagem, corrente e outros dados de fios e máquinas. É a ferramenta de diagnóstico do mod."
+	]
+	quest.1000000000007609.title: "Multímetro de Mão"
+	quest.1000000000007610.quest_desc: [
+		"O Moinho de Fios produz fios de forma muito mais eficiente do que fabricar à mão."
+	]
+	quest.1000000000007610.title: "Moinho de Fios"
+	quest.1000000000007611.quest_desc: [
+		"O Gerador a Carvão queima carvão e vai esquentando aos poucos para produzir energia. Geradores que queimam combustível podem ser desligados com um sinal de redstone."
+	]
+	quest.1000000000007611.title: "Gerador a Carvão"
+	quest.1000000000007612.quest_desc: [
+		"O Painel Solar gera energia durante o dia. Biomas mais quentes produzem mais, e a chuva reduz a produção."
+	]
+	quest.1000000000007612.title: "Painel Solar"
+	quest.1000000000007613.quest_desc: [
+		"O Painel Solar Avançado é a versão melhorada do painel solar."
+	]
+	quest.1000000000007613.title: "Painel Solar Avançado"
+	quest.1000000000007614.quest_desc: [
+		"O Moinho de Vento gera mais energia quanto mais alto ele estiver."
+	]
+	quest.1000000000007614.title: "Moinho de Vento"
+	quest.1000000000007615.quest_desc: [
+		"O Gerador Hidrelétrico gera energia com a força da água."
+	]
+	quest.1000000000007615.title: "Gerador Hidrelétrico"
+	quest.1000000000007616.quest_desc: [
+		"A Câmara de Combustão queima etanol ou hidrogênio para gerar energia."
+	]
+	quest.1000000000007616.title: "Câmara de Combustão"
+	quest.1000000000007617.quest_desc: [
+		"A Planta de Fermentação processa matéria orgânica em etanol, combustível da Câmara de Combustão."
+	]
+	quest.1000000000007617.title: "Planta de Fermentação"
+	quest.1000000000007618.quest_desc: [
+		"A Bateria guarda energia para itens elétricos. Em muitas ferramentas do mod ela pode ser trocada."
+	]
+	quest.1000000000007618.title: "Bateria"
+	quest.1000000000007619.quest_desc: [
+		"§eGuarde Energia§r"
+		""
+		"A Caixa de Baterias armazena energia na sua rede. O upgrade de capacidade aumenta a capacidade e também a voltagem de saída. Use armazenamento em todas as fases do jogo."
+	]
+	quest.1000000000007619.title: "Caixa de Baterias"
+	quest.1000000000007620.quest_desc: [
+		"A bateria e a Caixa de Baterias de lítio guardam bem mais energia que as comuns."
+	]
+	quest.1000000000007620.title: "Baterias de Lítio"
+	quest.1000000000007621.quest_desc: [
+		"A bateria e a Caixa de Baterias de carbino são o nível mais alto de armazenamento do mod."
+	]
+	quest.1000000000007621.title: "Baterias de Carbino"
+	quest.1000000000007622.quest_desc: [
+		"Os Carregadores (120 V, 240 V e 480 V) recarregam itens. Escolha a voltagem certa: se for menor que a do item, ele carrega só em parte; se for maior, o carregador explode."
+	]
+	quest.1000000000007622.title: "Carregadores"
+	quest.1000000000007623.quest_desc: [
+		"O Disjuntor protege a rede contra sobrecargas."
+	]
+	quest.1000000000007623.title: "Disjuntor"
+	quest.1000000000007624.quest_desc: [
+		"O Transformador Elevador sobe a voltagem (razão de espiras 0,5, ou seja, dobra a voltagem). Transmita energia em voltagem alta e reduza perto das máquinas: dá para usar fios mais simples."
+	]
+	quest.1000000000007624.title: "Transformador Elevador"
+	quest.1000000000007625.quest_desc: [
+		"O Transformador Redutor desce a voltagem (razão de espiras 2, ou seja, divide pela metade) na hora de distribuir a energia."
+	]
+	quest.1000000000007625.title: "Transformador Redutor"
+	quest.1000000000007626.quest_desc: [
+		"§eMultiplicando Minérios§r"
+		""
+		"O Triturador de Minérios transforma minérios e minérios brutos em três poeiras impuras, e também faz placas de metal a partir de lingotes. Funciona a 240 V."
+	]
+	quest.1000000000007626.title: "Triturador de Minérios"
+	quest.1000000000007627.quest_desc: [
+		"O Moedor de Minérios é o passo seguinte do processamento de minérios. Veja as receitas no JEI."
+	]
+	quest.1000000000007627.title: "Moedor de Minérios"
+	quest.1000000000007628.quest_desc: [
+		"O Lavador de Minérios completa a cadeia de processamento, usando água. Juntas, essas máquinas multiplicam o rendimento dos minérios."
+	]
+	quest.1000000000007628.title: "Lavador de Minérios"
+	quest.1000000000007629.quest_desc: [
+		"A Fornalha Elétrica funde itens sem precisar de combustível."
+	]
+	quest.1000000000007629.title: "Fornalha Elétrica"
+	quest.1000000000007630.quest_desc: [
+		"As versões dupla e tripla da Fornalha Elétrica processam mais itens ao mesmo tempo, em voltagens maiores."
+	]
+	quest.1000000000007630.title: "Fornalhas Dupla e Tripla"
+	quest.1000000000007631.quest_desc: [
+		"O Forno a Arco Elétrico é a versão elétrica do alto-forno, ideal para fazer aço."
+	]
+	quest.1000000000007631.title: "Forno a Arco Elétrico"
+	quest.1000000000007632.quest_desc: [
+		"As máquinas duplas usam 480 V e processam 2 itens ao mesmo tempo."
+	]
+	quest.1000000000007632.title: "Processamento Duplo"
+	quest.1000000000007633.quest_desc: [
+		"As máquinas triplas usam 960 V e processam 3 itens ao mesmo tempo."
+	]
+	quest.1000000000007633.title: "Processamento Triplo"
+	quest.1000000000007634.quest_desc: [
+		"O Torno trabalha o metal em peças como hastes, usadas em ferramentas e brocas."
+	]
+	quest.1000000000007634.title: "Torno"
+	quest.1000000000007635.quest_desc: [
+		"O Fundidor de Liga Energizado e o Reforçado criam ligas avançadas."
+	]
+	quest.1000000000007635.title: "Fundidores de Liga"
+	quest.1000000000007636.quest_desc: [
+		"O bronze é uma liga de cobre e estanho. Placas e engrenagens de bronze aparecem em várias máquinas."
+	]
+	quest.1000000000007636.title: "Bronze"
+	quest.1000000000007637.quest_desc: [
+		"As placas, feitas no Triturador de Minérios a partir de lingotes, são a base de muitas máquinas."
+	]
+	quest.1000000000007637.title: "Placas de Metal"
+	quest.1000000000007638.quest_desc: [
+		"Engrenagens de metal fazem parte da receita de várias máquinas."
+	]
+	quest.1000000000007638.title: "Engrenagens"
+	quest.1000000000007639.quest_desc: [
+		"§eEletrônica§r"
+		""
+		"O Circuito Básico é o primeiro componente eletrônico do mod."
+	]
+	quest.1000000000007639.title: "Circuito Básico"
+	quest.1000000000007640.quest_desc: [
+		"O Circuito Avançado é usado em máquinas como o Triturador de Minérios."
+	]
+	quest.1000000000007640.title: "Circuito Avançado"
+	quest.1000000000007641.quest_desc: [
+		"O Circuito de Elite é o passo seguinte da eletrônica do mod."
+	]
+	quest.1000000000007641.title: "Circuito de Elite"
+	quest.1000000000007642.quest_desc: [
+		"O Circuito Supremo é o componente eletrônico mais avançado do mod."
+	]
+	quest.1000000000007642.title: "Circuito Supremo"
+	quest.1000000000007643.quest_desc: [
+		"O Motor é um componente de máquinas e ferramentas."
+	]
+	quest.1000000000007643.title: "Motor"
+	quest.1000000000007644.quest_desc: [
+		"As bobinas de cobre fazem parte de motores e outros componentes elétricos."
+	]
+	quest.1000000000007644.title: "Bobinas de Cobre"
+	quest.1000000000007645.quest_desc: [
+		"§eQuímica§r"
+		""
+		"O Misturador Químico mistura substâncias e produz outras novas. Ele também enche as botas de combate com fluido hidráulico."
+	]
+	quest.1000000000007645.title: "Misturador Químico"
+	quest.1000000000007646.quest_desc: [
+		"O Reator Químico faz reações avançadas, como lavar minérios com água régia e ácido sulfúrico."
+	]
+	quest.1000000000007646.title: "Reator Químico"
+	quest.1000000000007647.quest_desc: [
+		"O Cristalizador Químico forma cristais a partir de soluções."
+	]
+	quest.1000000000007647.title: "Cristalizador Químico"
+	quest.1000000000007648.quest_desc: [
+		"O Forno Químico faz reações em alta temperatura."
+	]
+	quest.1000000000007648.title: "Forno Químico"
+	quest.1000000000007649.quest_desc: [
+		"O Separador Eletrolítico divide substâncias com eletricidade, como água em hidrogênio e oxigênio. O hidrogênio abastece o Jetpack."
+	]
+	quest.1000000000007649.title: "Separador Eletrolítico"
+	quest.1000000000007650.quest_desc: [
+		"§eProcessamento de Fim de Jogo§r"
+		""
+		"A Câmara de Eletrólise é a solução de processamento de minérios para o fim do jogo, limitada só pela eletricidade. É um multibloco 5x5x3."
+		""
+		"Antes, o minério precisa ser lavado com água régia e ácido sulfúrico no Reator Químico."
+	]
+	quest.1000000000007650.title: "Câmara de Eletrólise"
+	quest.1000000000007651.quest_desc: [
+		"§eFluidos e Gases§r"
+		""
+		"Os canos de cobre e de aço levam fluidos entre máquinas. Eles não guardam fluido: só transferem se houver para onde ir."
+	]
+	quest.1000000000007651.title: "Canos de Fluidos"
+	quest.1000000000007652.quest_desc: [
+		"A Bomba Elétrica retira fluidos do mundo, como água."
+	]
+	quest.1000000000007652.title: "Bomba Elétrica"
+	quest.1000000000007653.quest_desc: [
+		"O Compressor e o Descompressor mudam a pressão dos gases. Pressão e temperatura importam muito ao lidar com gases."
+	]
+	quest.1000000000007653.title: "Compressores"
+	quest.1000000000007654.quest_desc: [
+		"O Coletor de Gás coleta gases do ambiente. Os cartões de cromatografia escolhem qual gás coletar."
+	]
+	quest.1000000000007654.title: "Coletor de Gás"
+	quest.1000000000007655.quest_desc: [
+		"Canos de gás não guardam gás e têm pressão máxima. Alguns gases corroem canos de metal; nesses casos, use o de plástico."
+	]
+	quest.1000000000007655.title: "Canos de Gás"
+	quest.1000000000007656.quest_desc: [
+		"Os cilindros de gás armazenam gases sob pressão. Há de aço, reforçado e de aço HSLA."
+	]
+	quest.1000000000007656.title: "Cilindros de Gás"
+	quest.1000000000007657.quest_desc: [
+		"O Tanque de Aço armazena grandes volumes de fluido."
+	]
+	quest.1000000000007657.title: "Tanque de Aço"
+	quest.1000000000007658.quest_desc: [
+		"§eMineração Automática§r"
+		""
+		"Monte um anel com 4 Marcadores Sísmicos, um em cada canto: no mínimo 3x3 e, por padrão, no máximo 66x66. Um sinal de redstone ao lado mostra as linhas-guia."
+	]
+	quest.1000000000007658.title: "Marcadores Sísmicos"
+	quest.1000000000007659.quest_desc: [
+		"Coloque o Relé Sísmico do lado de fora de um dos cantos, ao lado de um marcador. Ao ouvir o som de bigorna, deu certo: ele recolhe os marcadores."
+	]
+	quest.1000000000007659.title: "Relé Sísmico"
+	quest.1000000000007660.quest_desc: [
+		"A Pedreira é a mineração automática do mod. Coloque-a ao lado do Relé, virada para a mesma direção."
+	]
+	quest.1000000000007660.title: "Pedreira"
+	quest.1000000000007661.quest_desc: [
+		"Coloque o Reservatório em cima da Pedreira. Ela precisa de um fornecimento constante de água, e quanto mais rápido trabalha, mais água gasta."
+	]
+	quest.1000000000007661.title: "Reservatório de Refrigeração"
+	quest.1000000000007662.quest_desc: [
+		"O Complexo de Motores fica do lado oposto ao Relé e controla a velocidade da Pedreira, até 1 bloco por tick com upgrades de velocidade. A Pedreira e o Complexo usam 240 V."
+	]
+	quest.1000000000007662.title: "Complexo de Motores"
+	quest.1000000000007663.quest_desc: [
+		"§eFerramentas§r"
+		""
+		"A Furadeira Elétrica dispensa picaretas e aceita upgrades. A bateria pode ser trocada."
+	]
+	quest.1000000000007663.title: "Furadeira Elétrica"
+	quest.1000000000007664.quest_desc: [
+		"Trocar a broca aumenta a velocidade de mineração, e esse bônus não aumenta o consumo de energia."
+	]
+	quest.1000000000007664.title: "Brocas"
+	quest.1000000000007665.quest_desc: [
+		"A Motosserra Elétrica corta madeira usando a energia da bateria."
+	]
+	quest.1000000000007665.title: "Motosserra Elétrica"
+	quest.1000000000007666.quest_desc: [
+		"O Scanner Sônico procura o bloco escolhido em um raio de 16 blocos."
+	]
+	quest.1000000000007666.title: "Scanner Sônico"
+	quest.1000000000007667.quest_desc: [
+		"O Canhão Cinético usa a munição que você segura na outra mão e gera calor a cada tiro."
+	]
+	quest.1000000000007667.title: "Canhão Cinético"
+	quest.1000000000007668.quest_desc: [
+		"O Canhão de Plasma gera calor a cada tiro. Encher o canhão de amônia líquida reduz esse calor."
+	]
+	quest.1000000000007668.title: "Canhão de Plasma"
+	quest.1000000000007669.quest_desc: [
+		"§eEquipamento§r"
+		""
+		"As Botas de Borracha ajudam a se proteger de choques elétricos."
+	]
+	quest.1000000000007669.title: "Botas de Borracha"
+	quest.1000000000007670.quest_desc: [
+		"Os Óculos de Visão Noturna deixam você enxergar no escuro."
+	]
+	quest.1000000000007670.title: "Óculos de Visão Noturna"
+	quest.1000000000007671.quest_desc: [
+		"Clique com uma Placa de Cerâmica no peitoral e vista o conjunto completo: ao sofrer mais de 16 de dano, a placa quebra e protege você."
+	]
+	quest.1000000000007671.title: "Armadura Composta"
+	quest.1000000000007672.quest_desc: [
+		"A Armadura de Combate também usa Placas de Cerâmica. O capacete tem um tanque de oxigênio para respirar debaixo d'água, e as botas usam fluido hidráulico para reduzir o dano de queda."
+	]
+	quest.1000000000007672.title: "Armadura de Combate"
+	quest.1000000000007673.quest_desc: [
+		"O Jetpack usa hidrogênio como combustível e tem quatro modos: normal, pairar, elytra e desligado."
+	]
+	quest.1000000000007673.title: "Jetpack"
+	quest.1000000000007674.quest_desc: [
+		"§eMetais Avançados§r"
+		""
+		"O alumínio vem da bauxita. Ele também leva ao ALON, o vidro avançado do mod."
+	]
+	quest.1000000000007674.title: "Alumínio"
+	quest.1000000000007675.quest_desc: [
+		"O titânio vem do rutilo e é a base de ferramentas e máquinas avançadas."
+	]
+	quest.1000000000007675.title: "Titânio"
+	quest.1000000000007676.quest_desc: [
+		"O cromo vem da cromita e é ingrediente de ligas."
+	]
+	quest.1000000000007676.title: "Cromo"
+	quest.1000000000007677.quest_desc: [
+		"O vanádio vem da vanadinita e é ingrediente de ligas de aço."
+	]
+	quest.1000000000007677.title: "Vanádio"
+	quest.1000000000007678.quest_desc: [
+		"O aço de vanádio é uma liga de aço resistente."
+	]
+	quest.1000000000007678.title: "Aço de Vanádio"
+	quest.1000000000007679.quest_desc: [
+		"O aço HSLA é uma liga de aço de alta resistência, usada em brocas e cilindros de gás."
+	]
+	quest.1000000000007679.title: "Aço HSLA"
+	quest.1000000000007680.quest_desc: [
+		"O aço inoxidável é feito com cromo e resiste à corrosão."
+	]
+	quest.1000000000007680.title: "Aço Inoxidável"
+	quest.1000000000007681.quest_desc: [
+		"O carboneto de titânio é uma das ligas mais duras do mod, usada nas melhores brocas."
+	]
+	quest.1000000000007681.title: "Carboneto de Titânio"
+	quest.1000000000007682.quest_desc: [
+		"O supercondutor é o material dos fios sem resistência."
+	]
+	quest.1000000000007682.title: "Supercondutor"
+	quest.1000000000007683.quest_desc: [
+		"§eRadiação§r"
+		""
+		"O urânio (uraninita) e o tório (torianita) são radioativos, e o mod tem efeitos de radiação. Eles são a base do Nuclear Science."
+	]
+	quest.1000000000007683.title: "Minérios Radioativos"
+	quest.1000000000007684.quest_desc: [
+		"O isolamento de cerâmica é à prova de fogo, bom perto de lava, mas menos eficaz que o de lã. Marrom é a cor padrão dos fios de cerâmica."
+	]
+	quest.1000000000007684.title: "Isolamento de Cerâmica"
+	quest.1000000000007685.quest_desc: [
+		"O fio logístico emite um sinal de redstone quando passa energia por ele."
+	]
+	quest.1000000000007685.title: "Fio Logístico"
+	quest.1000000000007686.quest_desc: [
+		"Prata e ouro conduzem melhor que o cobre."
+	]
+	quest.1000000000007686.title: "Fios de Prata e Ouro"
+	quest.1000000000007687.quest_desc: [
+		"O fio supercondutor transporta energia quase sem perdas."
+	]
+	quest.1000000000007687.title: "Fio Supercondutor"
+	quest.1000000000007688.quest_desc: [
+		"Use o Andaime de Aço para camuflar fios e canos como outros blocos. Ele é devolvido ao quebrar o cabo."
+	]
+	quest.1000000000007688.title: "Andaime de Aço"
+}

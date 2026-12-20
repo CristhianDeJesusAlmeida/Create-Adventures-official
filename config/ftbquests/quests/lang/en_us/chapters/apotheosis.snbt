@@ -1,0 +1,101 @@
+{
+	quest.1000000000001063.quest_desc: [
+		"O §aGerador de Monstros§r é a base das fazendas deste capítulo. Com um item com §bSilk Touch§r você pode coletá-lo, com todas as configurações, e levá-lo para onde quiser."
+	]
+	quest.1000000000001063.title: "O Berço das Almas"
+	quest.1000000000001064.quest_desc: [
+		"A §aCorrente de Spawner§r é um item do módulo de spawners do Apotheosis. Veja a receita no JEI."
+	]
+	quest.1000000000001064.title: "Contenção e Transporte"
+	quest.1000000000001065.quest_desc: [
+		"A §aRuna de Spawner§r é o ingrediente base das runas de melhoria do módulo. As runas abaixo alteram o comportamento do spawner; os modificadores básicos usam itens comuns do jogo."
+	]
+	quest.1000000000001065.title: "Runas Fundamentais"
+	quest.1000000000001066.quest_desc: [
+		"Torna o funcionamento do gerador completamente silencioso, eliminando o som ambiente durante a invocação."
+	]
+	quest.1000000000001066.title: "Operação Silenciosa"
+	quest.1000000000001067.quest_desc: [
+		"A §aRuna da Imolação§r aplica um efeito de fogo às criaturas geradas. Confira o efeito exato no JEI."
+	]
+	quest.1000000000001067.title: "Runa da Imolação"
+	quest.1000000000001068.quest_desc: [
+		"A §aRuna da Debilitação§r altera a vida inicial das criaturas geradas, deixando-as mais fracas."
+	]
+	quest.1000000000001068.title: "Runa da Debilitação"
+	quest.1000000000001069.quest_desc: [
+		"A §aRuna da Juventude§r faz as criaturas nascerem na fase jovem, o que muda os itens que elas soltam."
+	]
+	quest.1000000000001069.title: "Runa da Juventude"
+	quest.1000000000001070.quest_desc: [
+		"A §aRuna do Alcance de Geração§r aumenta o raio em que o spawner tenta gerar criaturas."
+	]
+	quest.1000000000001070.title: "Alcance de Geração"
+	quest.1000000000001071.quest_desc: [
+		"A §aRuna do Crepúsculo Perpétuo§r faz o spawner funcionar independentemente do nível de luz."
+	]
+	quest.1000000000001071.title: "Crepúsculo Perpétuo"
+	quest.1000000000001072.quest_desc: [
+		"O §aAçúcar§r, usado com o botão direito no spawner, reduz o tempo mínimo entre uma geração e outra."
+		""
+		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+	]
+	quest.1000000000001072.title: "Aceleração de Invocação"
+	quest.1000000000001073.quest_desc: [
+		"O §aRelógio§r reduz o tempo máximo de espera entre as gerações do spawner."
+		""
+		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+	]
+	quest.1000000000001073.title: "Teto de Espera"
+	quest.1000000000001074.quest_desc: [
+		"O §aOlho de Aranha Fermentado§r aumenta o número de criaturas geradas a cada ciclo."
+		""
+		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+	]
+	quest.1000000000001074.title: "Mais Criaturas por Ciclo"
+	quest.1000000000001075.quest_desc: [
+		"A §aLágrima de Ghast§r aumenta quantas criaturas podem ficar por perto antes de o spawner parar de gerar."
+		""
+		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+	]
+	quest.1000000000001075.title: "Limite de Criaturas"
+	quest.1000000000001076.quest_desc: [
+		"O §aCristal de Prismarina§r aumenta a distância máxima em que o jogador pode estar para o spawner funcionar."
+		""
+		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+	]
+	quest.1000000000001076.title: "Alcance de Ativação"
+	quest.1000000000001077.quest_desc: [
+		"A §aRuna da Solidão§r faz o spawner ignorar a distância do jogador e funcionar mesmo sem ninguém por perto."
+	]
+	quest.1000000000001077.title: "Runa da Solidão"
+	quest.1000000000001078.quest_desc: [
+		"Ao utilizar um §eOvo de Invocação§r num gerador, podes alterar permanentemente o tipo de entidade que ele invoca."
+		""
+		"Combina isto com as tuas runas de melhoria para criar quintas automatizadas altamente eficientes para qualquer criatura."
+	]
+	quest.1000000000001078.title: "Sintonização de Almas"
+	quest.1000000000005001.quest_desc: [
+		"A §aRuna do Controle§r faz o spawner funcionar apenas quando recebe um sinal de redstone, permitindo ligar e desligar a fazenda."
+	]
+	quest.1000000000005001.title: "Controle por Redstone"
+	quest.1000000000005002.quest_desc: [
+		"A §aRuna do Desafio§r faz o spawner ignorar as regras de geração da criatura, como luz e espaço disponível."
+	]
+	quest.1000000000005002.title: "Desafio às Regras"
+	quest.1000000000005003.quest_desc: [
+		"A §aRuna do Torpor§r faz as criaturas nascerem sem IA. Ótimo para fazendas mais seguras e fáceis de coletar."
+	]
+	quest.1000000000005003.title: "Criaturas sem IA"
+	quest.1000000000005004.quest_desc: [
+		"Segure um §aQuartzo§r na mão secundária ao usar um modificador para inverter o efeito dele, por exemplo para diminuir o alcance em vez de aumentar."
+	]
+	quest.1000000000005004.title: "Invertendo Modificadores"
+	quest.1000000000005005.quest_desc: [
+		"O encantamento §aCapturing§r, do Apothic Spawners, vale para espadas e dá chance de a criatura soltar o ovo de invocação ao morrer."
+		""
+		"Use o ovo em um spawner para trocar o tipo de criatura que ele gera."
+	]
+	quest.1000000000005005.title: "Capturando Criaturas"
+	task.2000000000001182.title: "Qualquer Ovo de Invocação"
+}

@@ -1,0 +1,278 @@
+{
+	quest.20000000730001.quest_desc: [
+		"Lanterna decorativa feita de pedra-fonte."
+	]
+	quest.20000000730001.title: "Lanterna de Pedra-Fonte"
+	quest.20000000730002.quest_desc: [
+		"Lanterna que brilha com luz mágica."
+	]
+	quest.20000000730002.title: "Lanterna de Luz Mágica"
+	quest.20000000730003.quest_desc: [
+		"Lanterna de madeira arcana."
+	]
+	quest.20000000730003.title: "Lanterna de Madeira Arcana"
+	quest.20000000730004.quest_desc: [
+		"Lanterna dourada."
+	]
+	quest.20000000730004.title: "Lanterna Dourada"
+	quest.20000000730005.quest_desc: [
+		"Corrente decorativa."
+	]
+	quest.20000000730005.title: "Corrente de Pedra-Fonte"
+	quest.20000000730006.quest_desc: [
+		"Porta de pedra-fonte."
+	]
+	quest.20000000730006.title: "Porta de Pedra-Fonte"
+	quest.20000000730007.quest_desc: [
+		"Muro de pedra-fonte."
+	]
+	quest.20000000730007.title: "Muro de Pedra-Fonte"
+	quest.20000000730008.quest_desc: [
+		"Tapete decorativo de magebloom."
+	]
+	quest.20000000730008.title: "Tapete de Magebloom"
+	quest.20000000730009.quest_desc: [
+		"Aponta o caminho de volta para um lugar marcado."
+	]
+	quest.20000000730009.title: "Guia de Caminho"
+	quest.20000000730010.quest_desc: [
+		"Bolsa que guarda itens para levar com você."
+	]
+	quest.20000000730010.title: "Bolsa Prática"
+	quest.20000000730011.quest_desc: [
+		"Guarda vários pergaminhos de dobra em um item só."
+	]
+	quest.20000000730011.title: "Índice de Dobra"
+	quest.20000000730012.quest_desc: [
+		"Versão estável do índice, sem perda ao usar."
+	]
+	quest.20000000730012.title: "Índice de Dobra Estabilizado"
+	quest.20000000730013.quest_desc: [
+		"Bloco que reúne pontos de dobra."
+	]
+	quest.20000000730013.title: "Nexus de Dobra"
+	quest.20000000730014.quest_desc: [
+		"Versão melhorada da varinha de domínio."
+	]
+	quest.20000000730014.title: "Varinha de Domínio Avançada"
+	quest.20000000730015.quest_desc: [
+		"Guarda a experiência de quem a usa."
+	]
+	quest.20000000730015.title: "Jarra de Experiência"
+	quest.20000000730016.quest_desc: [
+		"Jarra de fonte ligada entre pontos distantes."
+	]
+	quest.20000000730016.title: "Jarra de Fonte do Ender"
+	quest.20000000730017.quest_desc: [
+		"Gera criaturas usando fonte."
+	]
+	quest.20000000730017.title: "Gerador de Fonte"
+	quest.20000000730018.quest_desc: [
+		"Dá visão noturna enquanto tem carga."
+	]
+	quest.20000000730018.title: "Amuleto de Visão Noturna"
+	quest.20000000730019.quest_desc: [
+		"Evita dano de queda."
+	]
+	quest.20000000730019.title: "Amuleto Pluma"
+	quest.20000000730020.quest_desc: [
+		"Dá resistência ao fogo."
+	]
+	quest.20000000730020.title: "Amuleto Anti-Fogo"
+	quest.20000000730021.quest_desc: [
+		"Permite respirar debaixo d'água."
+	]
+	quest.20000000730021.title: "Amuleto do Oceano"
+	quest.20000000730022.quest_desc: [
+		"Salva você de cair no vazio."
+	]
+	quest.20000000730022.title: "Amuleto do Vazio"
+	quest.20000000730023.quest_desc: [
+		"Funciona como um totem da imortalidade recarregável."
+	]
+	quest.20000000730023.title: "Amuleto do Segundo Fôlego"
+	quest.20000000730024.quest_desc: [
+		"Deixa piglins pacíficos."
+	]
+	quest.20000000730024.title: "Amuleto de Amizade Dourada"
+	quest.20000000730025.quest_desc: [
+		"Peça base das células de fonte do AE2."
+	]
+	quest.20000000730025.title: "Carcaça de Célula de Fonte"
+	quest.20000000730026.quest_desc: [
+		"Jarra de fonte ligada à rede ME."
+	]
+	quest.20000000730026.title: "Jarra de Fonte ME"
+	quest.20000000730027.quest_desc: [
+		"Passa fonte da rede ME para outros blocos."
+	]
+	quest.20000000730027.title: "Conversor de Fonte ME"
+	quest.20000000730028.quest_desc: [
+		"Armazena fonte na rede ME."
+	]
+	quest.20000000730028.title: "Célula de Fonte 1k"
+	quest.20000000730029.quest_desc: [
+		"Armazena mais fonte."
+	]
+	quest.20000000730029.title: "Célula de Fonte 4k"
+	quest.20000000730030.quest_desc: [
+		"Armazena ainda mais fonte."
+	]
+	quest.20000000730030.title: "Célula de Fonte 16k"
+	quest.20000000730031.quest_desc: [
+		"Célula de fonte que você leva com você."
+	]
+	quest.20000000730031.title: "Célula de Fonte Portátil 1k"
+	quest.20000000730032.quest_desc: [
+		"Leva fonte entre dois pontos, sem cabos."
+	]
+	quest.20000000730032.title: "Túnel P2P de Fonte"
+	quest.20000000730033.quest_desc: [
+		"Leva feitiços entre dois pontos."
+	]
+	quest.20000000730033.title: "Túnel P2P de Feitiços"
+	quest.20000000730034.quest_desc: [
+		"Altar do Ars Ocultas, usado em rituais que ligam o Ars Nouveau ao Occultism."
+	]
+	quest.20000000730034.title: "Altar de Sacrifício"
+	quest.20000000730035.quest_desc: [
+		"Mistura de fogo e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+	]
+	quest.20000000730035.title: "Essência de Cinza"
+	quest.20000000730036.quest_desc: [
+		"Foco que fortalece feitiços do elemento cinza."
+	]
+	quest.20000000730036.title: "Foco de Cinza"
+	quest.20000000730037.quest_desc: [
+		"Vestes de mago do elemento cinza. Evolui de duas vestes do Ars Elemental."
+	]
+	quest.20000000730037.title: "Vestes de Cinza"
+	quest.20000000730038.quest_desc: [
+		"Armadura pesada do elemento cinza. Evolui de duas armaduras do Ars Elemental."
+	]
+	quest.20000000730038.title: "Peitoral de Cinza"
+	quest.20000000730039.quest_desc: [
+		"Bracelete do elemento cinza."
+	]
+	quest.20000000730039.title: "Bracelete de Cinza"
+	quest.20000000730040.quest_desc: [
+		"Mistura de água e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+	]
+	quest.20000000730040.title: "Essência de Tempestade"
+	quest.20000000730041.quest_desc: [
+		"Foco que fortalece feitiços do elemento tempestade."
+	]
+	quest.20000000730041.title: "Foco de Tempestade"
+	quest.20000000730042.quest_desc: [
+		"Vestes de mago do elemento tempestade. Evolui de duas vestes do Ars Elemental."
+	]
+	quest.20000000730042.title: "Vestes de Tempestade"
+	quest.20000000730043.quest_desc: [
+		"Armadura pesada do elemento tempestade. Evolui de duas armaduras do Ars Elemental."
+	]
+	quest.20000000730043.title: "Peitoral de Tempestade"
+	quest.20000000730044.quest_desc: [
+		"Bracelete do elemento tempestade."
+	]
+	quest.20000000730044.title: "Bracelete de Tempestade"
+	quest.20000000730045.quest_desc: [
+		"Mistura de água e fogo. Feita na câmara de imbuição. É a base de tudo deste elemento."
+	]
+	quest.20000000730045.title: "Essência de Vapor"
+	quest.20000000730046.quest_desc: [
+		"Foco que fortalece feitiços do elemento vapor."
+	]
+	quest.20000000730046.title: "Foco de Vapor"
+	quest.20000000730047.quest_desc: [
+		"Vestes de mago do elemento vapor. Evolui de duas vestes do Ars Elemental."
+	]
+	quest.20000000730047.title: "Vestes de Vapor"
+	quest.20000000730048.quest_desc: [
+		"Armadura pesada do elemento vapor. Evolui de duas armaduras do Ars Elemental."
+	]
+	quest.20000000730048.title: "Peitoral de Vapor"
+	quest.20000000730049.quest_desc: [
+		"Bracelete do elemento vapor."
+	]
+	quest.20000000730049.title: "Bracelete de Vapor"
+	quest.20000000730050.quest_desc: [
+		"Mistura de água e terra. Feita na câmara de imbuição. É a base de tudo deste elemento."
+	]
+	quest.20000000730050.title: "Essência de Pântano"
+	quest.20000000730051.quest_desc: [
+		"Foco que fortalece feitiços do elemento pântano."
+	]
+	quest.20000000730051.title: "Foco de Pântano"
+	quest.20000000730052.quest_desc: [
+		"Vestes de mago do elemento pântano. Evolui de duas vestes do Ars Elemental."
+	]
+	quest.20000000730052.title: "Vestes de Pântano"
+	quest.20000000730053.quest_desc: [
+		"Armadura pesada do elemento pântano. Evolui de duas armaduras do Ars Elemental."
+	]
+	quest.20000000730053.title: "Peitoral de Pântano"
+	quest.20000000730054.quest_desc: [
+		"Bracelete do elemento pântano."
+	]
+	quest.20000000730054.title: "Bracelete de Pântano"
+	quest.20000000730055.quest_desc: [
+		"Mistura de fogo e terra. Feita na câmara de imbuição. É a base de tudo deste elemento."
+	]
+	quest.20000000730055.title: "Essência de Lava"
+	quest.20000000730056.quest_desc: [
+		"Foco que fortalece feitiços do elemento lava."
+	]
+	quest.20000000730056.title: "Foco de Lava"
+	quest.20000000730057.quest_desc: [
+		"Vestes de mago do elemento lava. Evolui de duas vestes do Ars Elemental."
+	]
+	quest.20000000730057.title: "Vestes de Lava"
+	quest.20000000730058.quest_desc: [
+		"Armadura pesada do elemento lava. Evolui de duas armaduras do Ars Elemental."
+	]
+	quest.20000000730058.title: "Peitoral de Lava"
+	quest.20000000730059.quest_desc: [
+		"Bracelete do elemento lava."
+	]
+	quest.20000000730059.title: "Bracelete de Lava"
+	quest.20000000730060.quest_desc: [
+		"Mistura de terra e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+	]
+	quest.20000000730060.title: "Essência de Areia"
+	quest.20000000730061.quest_desc: [
+		"Foco que fortalece feitiços do elemento areia."
+	]
+	quest.20000000730061.title: "Foco de Areia"
+	quest.20000000730062.quest_desc: [
+		"Vestes de mago do elemento areia. Evolui de duas vestes do Ars Elemental."
+	]
+	quest.20000000730062.title: "Vestes de Areia"
+	quest.20000000730063.quest_desc: [
+		"Armadura pesada do elemento areia. Evolui de duas armaduras do Ars Elemental."
+	]
+	quest.20000000730063.title: "Peitoral de Areia"
+	quest.20000000730064.quest_desc: [
+		"Bracelete do elemento areia."
+	]
+	quest.20000000730064.title: "Bracelete de Areia"
+	quest.20000000730065.quest_desc: [
+		"Une os quatro elementos. Feito na câmara de imbuição."
+	]
+	quest.20000000730065.title: "Fragmento de Elemancer"
+	quest.20000000730066.quest_desc: [
+		"Evolução final: junta dois itens de elementos diferentes."
+	]
+	quest.20000000730066.title: "Foco do Elemancer"
+	quest.20000000730067.quest_desc: [
+		"Evolução final: junta dois itens de elementos diferentes."
+	]
+	quest.20000000730067.title: "Vestes do Elemancer"
+	quest.20000000730068.quest_desc: [
+		"Evolução final: junta dois itens de elementos diferentes."
+	]
+	quest.20000000730068.title: "Peitoral do Elemancer"
+	quest.20000000730069.quest_desc: [
+		"Evolução final: junta dois itens de elementos diferentes."
+	]
+	quest.20000000730069.title: "Bracelete do Elemancer"
+}

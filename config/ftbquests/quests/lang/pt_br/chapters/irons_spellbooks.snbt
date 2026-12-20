@@ -1,0 +1,226 @@
+{
+	quest.2000000000014001.quest_desc: [
+		"§eMagia em Nove Escolas§r"
+		""
+		"O §aIron's Spells 'n Spellbooks§r traz magias de nove escolas: Fogo, Gelo, Raio, Sagrado, Ender, Sangue, Evocação, Natureza e Eldritch."
+		""
+		"Você junta livros de feitiços, aprende magias por pergaminhos e administra a §bmana§r. Cada feitiço gasta mana, e livros, anéis e armaduras podem aumentá-la."
+	]
+	quest.2000000000014001.title: "Bem-vindo ao Iron's Spells"
+	quest.2000000000014002.quest_desc: [
+		"§eSeu Primeiro Livro§r"
+		""
+		"O §aDiário Frágil§r (livro de cobre) é o primeiro livro de feitiços, com 5 espaços para magias."
+	]
+	quest.2000000000014002.title: "Diário Frágil"
+	quest.2000000000014003.quest_desc: [
+		"A §aMesa de Inscrição§r escreve pergaminhos em um livro de feitiços: cada pergaminho ocupa um espaço, e a magia pode ser lançada quantas vezes a mana permitir. Você também pode retirar a magia de volta como pergaminho, sem perder o nível."
+		""
+		"Receita: um livro, três lajes de madeira e duas cercas."
+	]
+	quest.2000000000014003.title: "Mesa de Inscrição"
+	quest.2000000000014004.quest_desc: [
+		"A §aForja de Pergaminhos§r faz um pergaminho de qualquer magia que você escolher. Ela gasta um frasco de tinta, um papel e o item de foco da escola, como uma vara de blaze para Fogo. A tinta define o nível."
+	]
+	quest.2000000000014004.title: "Forja de Pergaminhos"
+	quest.2000000000014005.quest_desc: [
+		"A §aBigorna Arcana§r é a estação de melhorias: sobe o nível de pergaminhos com tinta, imbui espadas com magias, adiciona Orbes de Melhoria e mais espaços em livros. Nada ali custa experiência, e ela não se desgasta."
+	]
+	quest.2000000000014005.title: "Bigorna Arcana"
+	quest.2000000000014006.quest_desc: [
+		"O §aCaldeirão do Alquimista§r prepara as tintas, quatro frascos por vez. Os níveis mais altos de magia exigem tintas mais raras."
+	]
+	quest.2000000000014006.title: "Caldeirão do Alquimista"
+	quest.2000000000014007.quest_desc: [
+		"§eOs Cinco Raridades§r"
+		""
+		"As tintas vão de §aComum§r a §6Lendária§r. Para subir um pergaminho, a tinta deve combinar com a raridade do nível seguinte. Em uma magia de 10 níveis: Comum nos níveis 2 e 3, Incomum no 4 e 5, Rara no 6 e 7, Épica no 8 e 9 e Lendária no 10."
+	]
+	quest.2000000000014007.title: "Tintas"
+	quest.2000000000014008.quest_desc: [
+		"O §aTomo Ferrenho§r (livro de ferro) tem 6 espaços para magias."
+	]
+	quest.2000000000014008.title: "Tomo Ferrenho"
+	quest.2000000000014009.quest_desc: [
+		"O §aLivro do Aprendiz§r (livro de ouro) tem 8 espaços, reduz o tempo de lançamento em 15% e dá +50 de mana máxima."
+	]
+	quest.2000000000014009.title: "Livro do Aprendiz"
+	quest.2000000000014010.quest_desc: [
+		"O §aPergaminho§r guarda uma magia. Você pode lançá-la direto (o pergaminho é consumido), escrevê-la em um livro na Mesa de Inscrição ou fundi-la na Bigorna Arcana para subir o nível."
+	]
+	quest.2000000000014010.title: "Pergaminho"
+	quest.2000000000014011.quest_desc: [
+		"O §aTecido Arcano§r é um material usado na melhoria de espaços dos livros."
+	]
+	quest.2000000000014011.title: "Tecido Arcano"
+	quest.2000000000014012.quest_desc: [
+		"A §aMelhoria de Espaço Menor§r, feita com Couro de Porco e Tecido Arcano, adiciona um espaço a qualquer livro na Bigorna Arcana, até o limite de 12."
+	]
+	quest.2000000000014012.title: "Melhoria de Espaço Menor"
+	quest.2000000000014013.quest_desc: [
+		"O §aCódice Ancestral§r (livro de netherite) é o maior livro de feitiços comum, com 12 espaços."
+	]
+	quest.2000000000014013.title: "Códice Ancestral"
+	quest.2000000000014014.quest_desc: [
+		"Os livros únicos já vêm com magias fixas, que não podem ser retiradas, mas podem ser melhoradas: coloque o livro na Bigorna Arcana com um pergaminho da mesma magia em nível maior."
+	]
+	quest.2000000000014014.title: "Livros Únicos: Grimórios"
+	quest.2000000000014015.quest_desc: [
+		"Estes livros únicos seguem a mesma regra: as magias fixas sobem de nível na Bigorna Arcana, mas não dá para escrever outras no livro."
+	]
+	quest.2000000000014015.title: "Livros Únicos: Tomos"
+	quest.2000000000014016.quest_desc: [
+		"§eMelhorias§r"
+		""
+		"Os §aOrbes de Melhoria§r são aplicados na Bigorna Arcana em armaduras, livros e cajados. Cada item aceita até 3 orbes, que podem ser misturados."
+	]
+	quest.2000000000014016.title: "Orbe de Melhoria Vazio"
+	quest.2000000000014017.quest_desc: [
+		"O §aOrbe de Mana§r aumenta a mana máxima do item em 50."
+	]
+	quest.2000000000014017.title: "Orbe de Mana"
+	quest.2000000000014018.quest_desc: [
+		"Cada §aOrbe de Escola§r aumenta em 5% o poder dos feitiços de uma escola. Há um para cada escola, como Fogo, Gelo e Raio."
+	]
+	quest.2000000000014018.title: "Orbes de Escola"
+	quest.2000000000014019.quest_desc: [
+		"A §aPedra de Absolvição§r (ferro e fragmento de ametista) remove todos os orbes e a magia imbuída de um item na Bigorna Arcana. Os orbes voltam para você, mas a magia imbuída é perdida."
+	]
+	quest.2000000000014019.title: "Pedra de Absolvição"
+	quest.2000000000014020.quest_desc: [
+		"§eRunas das Escolas§r"
+		""
+		"A §aRuna em Branco§r é a base das runas de cada escola de magia."
+	]
+	quest.2000000000014020.title: "Runa em Branco"
+	quest.2000000000014021.quest_desc: [
+		"As runas representam as escolas de magia e aparecem em receitas e itens do mod."
+	]
+	quest.2000000000014021.title: "Runas: Fogo, Gelo, Raio e Sagrado"
+	quest.2000000000014022.quest_desc: [
+		"As outras quatro escolas também têm a sua runa."
+	]
+	quest.2000000000014022.title: "Runas: Ender, Sangue, Evocação e Natureza"
+	quest.2000000000014023.quest_desc: [
+		"O §aManuscrito Eldritch§r ensina uma magia da escola Eldritch. Essas magias só aparecem na Forja de Pergaminhos depois de aprendidas assim."
+	]
+	quest.2000000000014023.title: "Manuscrito Eldritch"
+	quest.2000000000014024.quest_desc: [
+		"§eMateriais§r"
+		""
+		"A §aEssência Arcana§r é um material base do mod, ligado às receitas arcanas."
+	]
+	quest.2000000000014024.title: "Essência Arcana"
+	quest.2000000000014025.quest_desc: [
+		"A §aBarra Arcana§r é um metal usado em equipamentos e itens do mod."
+	]
+	quest.2000000000014025.title: "Barra Arcana"
+	quest.2000000000014026.quest_desc: [
+		"A §aBarra de Mithril§r é um metal raro usado em equipamento mágico."
+	]
+	quest.2000000000014026.title: "Mithril"
+	quest.2000000000014027.quest_desc: [
+		"A §aBarra de Pyrium§r é um metal ligado ao fogo, usado nas armas de Pyrium."
+	]
+	quest.2000000000014027.title: "Pyrium"
+	quest.2000000000014028.quest_desc: [
+		"O §aNúcleo Energizado§r é um componente avançado de itens mágicos."
+	]
+	quest.2000000000014028.title: "Núcleo Energizado"
+	quest.2000000000014029.quest_desc: [
+		"§eArmaduras de Mago§r"
+		""
+		"Os peitorais de mago podem ser imbuídos com uma magia na Bigorna Arcana, que dá um espaço de feitiço extra à armadura."
+	]
+	quest.2000000000014029.title: "Armaduras Iniciais"
+	quest.2000000000014030.quest_desc: [
+		"Estas armaduras reforçam uma escola específica: Fogo, Raio e Gelo."
+	]
+	quest.2000000000014030.title: "Armaduras de Escola"
+	quest.2000000000014031.quest_desc: [
+		"Armaduras de Evocação, Ender e Sagrado, para magos de nível mais alto."
+	]
+	quest.2000000000014031.title: "Armaduras Avançadas"
+	quest.2000000000014032.quest_desc: [
+		"Armaduras de magia sombria e infernal."
+	]
+	quest.2000000000014032.title: "Armaduras Sombrias"
+	quest.2000000000014033.quest_desc: [
+		"O Peitoral de Battlemage de Netherite e o Peitoral de Lightbringer são armaduras de batalha para quem mistura magia e combate corpo a corpo."
+	]
+	quest.2000000000014033.title: "Armaduras de Batalha"
+	quest.2000000000014034.quest_desc: [
+		"§eArmas Mágicas§r"
+		""
+		"Os cajados lançam magias e aceitam Orbes de Melhoria."
+	]
+	quest.2000000000014034.title: "Cajados"
+	quest.2000000000014035.quest_desc: [
+		"Uma espada com um pergaminho na Bigorna Arcana é imbuída com a magia no nível do pergaminho. Ela pode ser lançada com a espada em qualquer mão, com metade do tempo de recarga, mas ainda gasta mana."
+	]
+	quest.2000000000014035.title: "Espadas Encantadas"
+	quest.2000000000014036.quest_desc: [
+		"Armas raras, que aparecem como recompensa de estruturas e inimigos do mod."
+	]
+	quest.2000000000014036.title: "Armas de Chefes"
+	quest.2000000000014037.quest_desc: [
+		"A §aVarinha Cá-e-Lá§r é uma varinha mágica do mod. Veja os detalhes no JEI."
+	]
+	quest.2000000000014037.title: "Varinha Cá-e-Lá"
+	quest.2000000000014038.quest_desc: [
+		"A §aBesta Autocarregável§r é uma besta que recarrega sozinha. Veja os detalhes no JEI."
+	]
+	quest.2000000000014038.title: "Besta Autocarregável"
+	quest.2000000000014039.quest_desc: [
+		"O §aEvocador de Almas Cindéreo§r é uma arma ligada ao chefe Eco de Tyros, o Primeiro Portador da Chama."
+	]
+	quest.2000000000014039.title: "Evocador de Almas Cindéreo"
+	quest.2000000000014040.quest_desc: [
+		"§eJoias e Amuletos§r"
+		""
+		"Estes anéis melhoram a sua mana, o tempo de recarga e o tempo de lançamento dos feitiços."
+	]
+	quest.2000000000014040.title: "Anéis de Mana e Recuperação"
+	quest.2000000000014041.quest_desc: [
+		"O §aAnel de Afinidade§r é sintonizado na Bigorna Arcana com um pergaminho: ele então adiciona um nível àquela magia enquanto você o usa, de qualquer origem."
+	]
+	quest.2000000000014041.title: "Anel de Afinidade"
+	quest.2000000000014042.quest_desc: [
+		"O §aAmuleto de Concentração§r e o §aAmuleto de Teletransporte§r são amuletos de apoio ao mago."
+	]
+	quest.2000000000014042.title: "Amuletos"
+	quest.2000000000014043.quest_desc: [
+		"O §aTalismã do Conjurador§r e o §aSigno do Traidor§r são joias especiais do mod."
+	]
+	quest.2000000000014043.title: "Talismãs e Selos"
+	quest.2000000000014044.quest_desc: [
+		"O §aAnel de Proteção contra Fogo§r, o §aAnel de Invisibilidade§r e o §aAmuleto de Ressonância de Ametista§r protegem ou escondem o mago."
+	]
+	quest.2000000000014044.title: "Proteções"
+	quest.2000000000014045.quest_desc: [
+		"§eExploração e Poções§r"
+		""
+		"A §aBússola Errante§r ajuda a encontrar estruturas do mod, como as catacumbas."
+	]
+	quest.2000000000014045.title: "Bússola Errante"
+	quest.2000000000014046.quest_desc: [
+		"O §aMapa Enrolado§r leva a uma estrutura do mod, como o Forte do Invocador."
+	]
+	quest.2000000000014046.title: "Mapa Enrolado"
+	quest.2000000000014047.quest_desc: [
+		"Os elixires e poções do mod dão bônus temporários e ajudam em combate."
+	]
+	quest.2000000000014047.title: "Elixires e Poções"
+	quest.2000000000014048.quest_desc: [
+		"A §aLama Atemporal§r é uma substância rara do mod. Veja os detalhes no JEI."
+	]
+	quest.2000000000014048.title: "Lama Atemporal"
+	quest.2000000000014049.quest_desc: [
+		"A §aEssência de Cinzas§r é um material dropado por inimigos do mod."
+	]
+	quest.2000000000014049.title: "Essência de Cinzas"
+	quest.2000000000014050.quest_desc: [
+		"O §aFragmento de Alma Divino§r é um material raro, ligado à escola Sagrada."
+	]
+	quest.2000000000014050.title: "Fragmento de Alma Divino"
+}

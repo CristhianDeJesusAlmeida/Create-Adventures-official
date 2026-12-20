@@ -1,0 +1,258 @@
+{
+	quest.20000000920001.quest_desc: [
+		"Arma de arremesso que volta para a mão. Faça com ferro e uma barra."
+	]
+	quest.20000000920001.title: "Chakram de Ferro"
+	quest.20000000920002.quest_desc: [
+		"Espada pesada de duas mãos. Faça com ferro e uma barra."
+	]
+	quest.20000000920002.title: "Claymore de Ferro"
+	quest.20000000920003.quest_desc: [
+		"Sabre curvo e rápido. Faça com ferro e uma barra."
+	]
+	quest.20000000920003.title: "Sabre de Ferro"
+	quest.20000000920004.quest_desc: [
+		"Lâmina longa de haste. Faça com ferro e uma barra."
+	]
+	quest.20000000920004.title: "Glaive de Ferro"
+	quest.20000000920005.quest_desc: [
+		"Machado enorme, lento e muito forte. Faça com ferro e uma barra."
+	]
+	quest.20000000920005.title: "Machado Grande de Ferro"
+	quest.20000000920006.quest_desc: [
+		"Martelo pesado que atordoa. Faça com ferro e uma barra."
+	]
+	quest.20000000920006.title: "Martelo Grande de Ferro"
+	quest.20000000920007.quest_desc: [
+		"Alabarda, com alcance e dano. Faça com ferro e uma barra."
+	]
+	quest.20000000920007.title: "Alabarda de Ferro"
+	quest.20000000920008.quest_desc: [
+		"Lâmina fina e rápida. Faça com ferro e uma barra."
+	]
+	quest.20000000920008.title: "Katana de Ferro"
+	quest.20000000920009.quest_desc: [
+		"Espada longa, equilibrada. Faça com ferro e uma barra."
+	]
+	quest.20000000920009.title: "Espada Longa de Ferro"
+	quest.20000000920010.quest_desc: [
+		"Florete, ágil e preciso. Faça com ferro e uma barra."
+	]
+	quest.20000000920010.title: "Florete de Ferro"
+	quest.20000000920011.quest_desc: [
+		"Par de adagas curtas. Faça com ferro e uma barra."
+	]
+	quest.20000000920011.title: "Sai de Ferro"
+	quest.20000000920012.quest_desc: [
+		"Foice de ceifar, com alcance. Faça com ferro e uma barra."
+	]
+	quest.20000000920012.title: "Foice de Ferro"
+	quest.20000000920013.quest_desc: [
+		"Lança com bom alcance. Faça com ferro e uma barra."
+	]
+	quest.20000000920013.title: "Lança de Ferro"
+	quest.20000000920014.quest_desc: [
+		"Lâmina dupla, para ataques rápidos. Faça com ferro e uma barra."
+	]
+	quest.20000000920014.title: "Lâmina Dupla de Ferro"
+	quest.20000000920015.quest_desc: [
+		"Glaive de guerra, rápida e leve. Faça com ferro e uma barra."
+	]
+	quest.20000000920015.title: "Glaive de Guerra de Ferro"
+	quest.20000000920016.quest_desc: [
+		"Versão de ouro desta arma, mais forte."
+	]
+	quest.20000000920016.title: "Espada Longa de Ouro"
+	quest.20000000920017.quest_desc: [
+		"Versão de ouro desta arma, mais forte."
+	]
+	quest.20000000920017.title: "Claymore de Ouro"
+	quest.20000000920018.quest_desc: [
+		"Versão de ouro desta arma, mais forte."
+	]
+	quest.20000000920018.title: "Katana de Ouro"
+	quest.20000000920019.quest_desc: [
+		"Versão de ouro desta arma, mais forte."
+	]
+	quest.20000000920019.title: "Machado Grande de Ouro"
+	quest.20000000920020.quest_desc: [
+		"Versão de ouro desta arma, mais forte."
+	]
+	quest.20000000920020.title: "Florete de Ouro"
+	quest.20000000920021.quest_desc: [
+		"Versão de diamante desta arma, mais forte."
+	]
+	quest.20000000920021.title: "Espada Longa de Diamante"
+	quest.20000000920022.quest_desc: [
+		"Versão de diamante desta arma, mais forte."
+	]
+	quest.20000000920022.title: "Claymore de Diamante"
+	quest.20000000920023.quest_desc: [
+		"Versão de diamante desta arma, mais forte."
+	]
+	quest.20000000920023.title: "Katana de Diamante"
+	quest.20000000920024.quest_desc: [
+		"Versão de diamante desta arma, mais forte."
+	]
+	quest.20000000920024.title: "Machado Grande de Diamante"
+	quest.20000000920025.quest_desc: [
+		"Versão de diamante desta arma, mais forte."
+	]
+	quest.20000000920025.title: "Florete de Diamante"
+	quest.20000000920026.quest_desc: [
+		"Versão de netherita desta arma, mais forte."
+	]
+	quest.20000000920026.title: "Espada Longa de Netherita"
+	quest.20000000920027.quest_desc: [
+		"Versão de netherita desta arma, mais forte."
+	]
+	quest.20000000920027.title: "Claymore de Netherita"
+	quest.20000000920028.quest_desc: [
+		"Versão de netherita desta arma, mais forte."
+	]
+	quest.20000000920028.title: "Katana de Netherita"
+	quest.20000000920029.quest_desc: [
+		"Versão de netherita desta arma, mais forte."
+	]
+	quest.20000000920029.title: "Machado Grande de Netherita"
+	quest.20000000920030.quest_desc: [
+		"Versão de netherita desta arma, mais forte."
+	]
+	quest.20000000920030.title: "Florete de Netherita"
+	quest.20000000920031.quest_desc: [
+		"Gema usada para melhorar armas para a netherita."
+	]
+	quest.20000000920031.title: "Gema Fundida no Nether"
+	quest.20000000920032.quest_desc: [
+		"Gema que concede poderes rúnicos às armas."
+	]
+	quest.20000000920032.title: "Gema Fundida em Runas"
+	quest.20000000920033.quest_desc: [
+		"Bancada para forjar armas rúnicas."
+	]
+	quest.20000000920033.title: "Forja Rúnica"
+	quest.20000000920034.quest_desc: [
+		"Arma rúnica, com habilidade especial."
+	]
+	quest.20000000920034.title: "Espada Longa Rúnica"
+	quest.20000000920035.quest_desc: [
+		"Arma rúnica, com habilidade especial."
+	]
+	quest.20000000920035.title: "Claymore Rúnica"
+	quest.20000000920036.quest_desc: [
+		"Arma rúnica, com habilidade especial."
+	]
+	quest.20000000920036.title: "Katana Rúnica"
+	quest.20000000920037.quest_desc: [
+		"Arma rúnica, com habilidade especial."
+	]
+	quest.20000000920037.title: "Machado Grande Rúnica"
+	quest.20000000920038.quest_desc: [
+		"Arma rúnica, com habilidade especial."
+	]
+	quest.20000000920038.title: "Florete Rúnica"
+	quest.20000000920039.quest_desc: [
+		"Arma rúnica, com habilidade especial."
+	]
+	quest.20000000920039.title: "Foice Rúnica"
+	quest.20000000920040.quest_desc: [
+		"Resquício de um mundo antigo, base de armas únicas."
+	]
+	quest.20000000920040.title: "Resquício Contido"
+	quest.20000000920041.quest_desc: [
+		"Resquício melhorado."
+	]
+	quest.20000000920041.title: "Resquício Fortalecido"
+	quest.20000000920042.quest_desc: [
+		"Arma única, que invoca a maré."
+	]
+	quest.20000000920042.title: "Dreadtide"
+	quest.20000000920043.quest_desc: [
+		"Uma espada em um palito. Sim."
+	]
+	quest.20000000920043.title: "Espada em um Palito"
+	quest.20000000920044.quest_desc: [
+		"Cajado simples do Weapons of Miracles."
+	]
+	quest.20000000920044.title: "Cajado de Madeira"
+	quest.20000000920045.quest_desc: [
+		"Cajado de pedra."
+	]
+	quest.20000000920045.title: "Cajado de Pedra"
+	quest.20000000920046.quest_desc: [
+		"Cajado de ferro."
+	]
+	quest.20000000920046.title: "Cajado de Ferro"
+	quest.20000000920047.quest_desc: [
+		"Cajado de ouro."
+	]
+	quest.20000000920047.title: "Cajado de Ouro"
+	quest.20000000920048.quest_desc: [
+		"Cajado de diamante."
+	]
+	quest.20000000920048.title: "Cajado de Diamante"
+	quest.20000000920049.quest_desc: [
+		"Cajado de netherita."
+	]
+	quest.20000000920049.title: "Cajado de Netherita"
+	quest.20000000920050.quest_desc: [
+		"Machado pesado."
+	]
+	quest.20000000920050.title: "Machado Grande de Ferro (Miracles)"
+	quest.20000000920051.quest_desc: [
+		"Machado de ouro."
+	]
+	quest.20000000920051.title: "Machado Grande de Ouro (Miracles)"
+	quest.20000000920052.quest_desc: [
+		"Machado de diamante."
+	]
+	quest.20000000920052.title: "Machado Grande de Diamante (Miracles)"
+	quest.20000000920053.quest_desc: [
+		"Machado de netherita."
+	]
+	quest.20000000920053.title: "Machado Grande de Netherita (Miracles)"
+	quest.20000000920054.quest_desc: [
+		"Acessório de ouro."
+	]
+	quest.20000000920054.title: "Monóculo Dourado"
+	quest.20000000920055.quest_desc: [
+		"Acessório de ouro."
+	]
+	quest.20000000920055.title: "Relógio de Bolso Dourado"
+	quest.20000000920056.quest_desc: [
+		"Acessório de esmeralda."
+	]
+	quest.20000000920056.title: "Brincos de Esmeralda"
+	quest.20000000920057.quest_desc: [
+		"Coroa, acessório de diamante."
+	]
+	quest.20000000920057.title: "Coroa de Diamante"
+	quest.20000000920058.quest_desc: [
+		"Acessório de netherita."
+	]
+	quest.20000000920058.title: "Máscara de Netherita"
+	quest.20000000920059.quest_desc: [
+		"Acessório de netherita."
+	]
+	quest.20000000920059.title: "Cinto de Netherita"
+	quest.20000000920060.quest_desc: [
+		"Arma única do Weapons of Miracles."
+	]
+	quest.20000000920060.title: "Antitheus"
+	quest.20000000920061.quest_desc: [
+		"Manoplas com garras."
+	]
+	quest.20000000920061.title: "Jabberwocky"
+	quest.20000000920062.quest_desc: [
+		"Arma única."
+	]
+	quest.20000000920062.title: "Napoleon"
+	quest.20000000920063.quest_desc: [
+		"Arma única."
+	]
+	quest.20000000920063.title: "Satsujin"
+	quest.20000000920064.quest_desc: [
+		"Arma única, de luz."
+	]
+	quest.20000000920064.title: "Solar"
+}

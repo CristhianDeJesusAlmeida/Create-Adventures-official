@@ -1,0 +1,150 @@
+{
+	quest.2000000000890001.quest_desc: [
+		"Trilho de madeira do Steam 'n' Rails. Existem versões para cada madeira."
+	]
+	quest.2000000000890001.title: "Trilho de Carvalho"
+	quest.2000000000890002.quest_desc: [
+		"Bitola estreita, para trens menores."
+	]
+	quest.2000000000890002.title: "Trilho Estreito de Carvalho"
+	quest.2000000000890003.quest_desc: [
+		"Bitola larga, para trens maiores."
+	]
+	quest.2000000000890003.title: "Trilho Largo de Carvalho"
+	quest.2000000000890004.quest_desc: [
+		"Trilho limpo, sem dormentes."
+	]
+	quest.2000000000890004.title: "Trilho sem Dormentes"
+	quest.2000000000890005.quest_desc: [
+		"Bitola estreita sem dormentes."
+	]
+	quest.2000000000890005.title: "Trilho sem Dormentes Estreito"
+	quest.2000000000890006.quest_desc: [
+		"Bitola larga sem dormentes."
+	]
+	quest.2000000000890006.title: "Trilho sem Dormentes Largo"
+	quest.2000000000890007.quest_desc: [
+		"Trilho que aparece só quando o trem passa."
+	]
+	quest.2000000000890007.title: "Trilho Fantasma"
+	quest.2000000000890008.quest_desc: [
+		"Trilho que liga pontos distantes."
+	]
+	quest.2000000000890008.title: "Trilho do Ender"
+	quest.2000000000890009.quest_desc: [
+		"Trilho único, para monotrilhos."
+	]
+	quest.2000000000890009.title: "Trilho Monotrilho"
+	quest.2000000000890010.quest_desc: [
+		"Peça visual para a caldeira da locomotiva."
+	]
+	quest.2000000000890010.title: "Caldeira de Locometal"
+	quest.2000000000890011.quest_desc: [
+		"Frente da locomotiva."
+	]
+	quest.2000000000890011.title: "Caixa de Fumaça de Locometal"
+	quest.2000000000890012.quest_desc: [
+		"Roda das locomotivas a vapor."
+	]
+	quest.2000000000890012.title: "Volante de Locometal"
+	quest.2000000000890013.quest_desc: [
+		"Pilar de locometal."
+	]
+	quest.2000000000890013.title: "Pilar de Locometal"
+	quest.2000000000890014.quest_desc: [
+		"Ventilação de locometal."
+	]
+	quest.2000000000890014.title: "Ventilação de Locometal"
+	quest.2000000000890015.quest_desc: [
+		"Chaminé para locomotivas a lenha."
+	]
+	quest.2000000000890015.title: "Chaminé a Lenha"
+	quest.2000000000890016.quest_desc: [
+		"Chaminé para locomotivas a carvão."
+	]
+	quest.2000000000890016.title: "Chaminé a Carvão"
+	quest.2000000000890017.quest_desc: [
+		"Chaminé para locomotivas a óleo."
+	]
+	quest.2000000000890017.title: "Chaminé a Óleo"
+	quest.2000000000890018.quest_desc: [
+		"Chaminé de linhas aerodinâmicas."
+	]
+	quest.2000000000890018.title: "Chaminé Aerodinâmica"
+	quest.2000000000890019.quest_desc: [
+		"Chaminé longa."
+	]
+	quest.2000000000890019.title: "Chaminé Dupla"
+	quest.2000000000890020.quest_desc: [
+		"Chaminé estilo cabine."
+	]
+	quest.2000000000890020.title: "Chaminé Estilo Cabine"
+	quest.2000000000890021.quest_desc: [
+		"Chaminé das locomotivas a diesel."
+	]
+	quest.2000000000890021.title: "Ventilador do Radiador"
+	quest.2000000000890022.quest_desc: [
+		"Guarda o combustível da locomotiva."
+	]
+	quest.2000000000890022.title: "Tanque de Combustível"
+	quest.2000000000890023.quest_desc: [
+		"Abastece a locomotiva por fora."
+	]
+	quest.2000000000890023.title: "Interface de Combustível Portátil"
+	quest.2000000000890024.quest_desc: [
+		"Chama os condutores do trem."
+	]
+	quest.2000000000890024.title: "Apito do Condutor"
+	quest.2000000000890025.quest_desc: [
+		"Sinal de trilho, mostra se a via está livre."
+	]
+	quest.2000000000890025.title: "Semáforo"
+	quest.2000000000890026.quest_desc: [
+		"Mostra a via à distância."
+	]
+	quest.2000000000890026.title: "Lente Remota"
+	quest.2000000000890027.quest_desc: [
+		"Para-choque no fim da via."
+	]
+	quest.2000000000890027.title: "Para-choque Pequeno"
+	quest.2000000000890028.quest_desc: [
+		"Para-choque no fim da via."
+	]
+	quest.2000000000890028.title: "Para-choque"
+	quest.2000000000890029.quest_desc: [
+		"O maior para-choque."
+	]
+	quest.2000000000890029.title: "Para-choque Grande"
+	quest.2000000000890030.quest_desc: [
+		"Liga os vagões por engate."
+	]
+	quest.2000000000890030.title: "Engate Link and Pin"
+	quest.2000000000890031.quest_desc: [
+		"Engate de madeira entre os vagões."
+	]
+	quest.2000000000890031.title: "Engate de Madeira"
+	quest.2000000000890032.quest_desc: [
+		"Engate que copia o bloco ao lado."
+	]
+	quest.2000000000890032.title: "Engate Copycat"
+	quest.2000000000890033.quest_desc: [
+		"Carrinho que corre nos trilhos e vai por força humana."
+	]
+	quest.2000000000890033.title: "Carrinho de Mão"
+	quest.2000000000890034.quest_desc: [
+		"Vagonete com uma bancada."
+	]
+	quest.2000000000890034.title: "Vagonete com Bancada"
+	quest.2000000000890035.quest_desc: [
+		"Vagonete que toca música."
+	]
+	quest.2000000000890035.title: "Vagonete com Jukebox"
+	quest.2000000000890036.quest_desc: [
+		"Pinta as peças de locometal."
+	]
+	quest.2000000000890036.title: "Pincel"
+	quest.2000000000890037.quest_desc: [
+		"Guarda tinta."
+	]
+	quest.2000000000890037.title: "Jarra de Tinta Vazia"
+}

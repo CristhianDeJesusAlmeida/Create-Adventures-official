@@ -1,0 +1,69 @@
+{
+	quest.1000000000001090.quest_desc: [
+		"As gemas do Apotheosis podem ser incrustadas em armaduras, armas e ferramentas para conceder bónus extraordinários de atributos, melhorando drasticamente a combatividade do jogador."
+	]
+	quest.1000000000001090.title: "O Poder das Gemas Estelares"
+	quest.1000000000001091.quest_desc: [
+		"Triture gemas imperfeitas para obter pó de gemas, essencial para os rituais de refino e fabrico de componentes avançados de equipamento."
+	]
+	quest.1000000000001091.title: "Poeira Cristalina"
+	quest.1000000000001092.quest_desc: [
+		"Placas estabilizadas infundidas com energia pura de gemas, utilizadas em procedimentos de alta precisão nas mesas de processamento."
+	]
+	quest.1000000000001092.title: "Ardósia Fundida de Gema"
+	quest.1000000000001093.quest_desc: [
+		"A Mesa de Reciclagem (Salvaging Table) permite desmontar equipamentos raros e mágicos indesejados para extrair materiais de raridade puros e poeira de gemas."
+	]
+	quest.1000000000001093.title: "Reciclagem de Relíquias"
+	quest.1000000000001094.quest_desc: [
+		"Reciclar equipamentos na mesa devolve materiais como a §aSucata Misteriosa§r, além de Pó de Gema. Eles pagam reforjamentos e outras criações do Apotheosis."
+	]
+	quest.1000000000001094.title: "Sucata Misteriosa"
+	quest.1000000000001095.quest_desc: [
+		"Utilize a Mesa de Reforjamento para alterar aleatoriamente os atributos prefixados e sufixados de qualquer ferramenta, arma ou armadura."
+		""
+		"Consome materiais de raridade, poeira de gemas e níveis de experiência."
+	]
+	quest.1000000000001095.title: "A Arte do Reforjamento"
+	quest.1000000000001096.quest_desc: [
+		"O §aSigil of Rebirth§r é o combustível usado nas mesas de reforjamento. Feito de Gem-Fused Slate e Pó de Gema."
+	]
+	quest.1000000000001096.title: "Combustível de Reforjamento"
+	quest.1000000000001097.quest_desc: [
+		"O §eSigil of Socketing§r permite perfurar um soquete adicional no teu equipamento, criando espaço para incrustar mais uma gema estelar."
+		""
+		"Pode ser utilizado até ao limite máximo de soquetes permitido pela raridade do item."
+	]
+	quest.1000000000001097.title: "Selo dos Engastes"
+	quest.1000000000001098.quest_desc: [
+		"Na §aMesa de Corte de Gemas§r você combina duas gemas idênticas com Pó de Gema e materiais de raridade para aumentar a pureza da gema."
+	]
+	quest.1000000000001098.title: "Mesa de Corte de Gemas"
+	quest.1000000000001099.quest_desc: [
+		"O §3Sigil of Withdrawal§r remove todas as gemas de um item, devolvendo tanto o item quanto as gemas."
+	]
+	quest.1000000000001099.title: "Extração Segura de Gemas"
+	quest.1000000000001100.quest_desc: [
+		"A §aMesa de Reforjamento Simples§r reforja itens de até raridade Rara. É feita com uma mesa de encantamento, Pó de Gema, pedra lisa e um lingote de ferro."
+	]
+	quest.1000000000001100.title: "Reforjamento Simples"
+	quest.1000000000001101.quest_desc: [
+		"O §aGem Case§r guarda e organiza as suas gemas lapidadas."
+	]
+	quest.1000000000001101.title: "Guardando suas Gemas"
+	quest.1000000000001102.quest_desc: [
+		"A §eGodforged Pearl§r é um material raríssimo do Apotheosis, ligado ao topo da progressão de raridade (Mítica)."
+	]
+	quest.1000000000001102.title: "A Pérola Forjada pelos Deuses"
+	quest.1000000000001103.quest_desc: [
+		"O §aInvocador de Invasores§r chama os Invasores Apotícos, que têm chances maiores de soltar gemas e equipamentos."
+	]
+	quest.1000000000001103.title: "Convocando Invasores"
+	quest.1000000000001104.quest_desc: [
+		"Parabéns! Dominaste todas as mecânicas de reforjamento, extração, engastes e alinhamento de gemas do Apotheosis."
+		""
+		"O teu equipamento agora rivaliza com o poder dos próprios deuses!"
+	]
+	quest.1000000000001104.title: "Dominium Absoluto do Equipamento"
+	task.2000000000001238.title: "Mestre do Forjamento Divino"
+}

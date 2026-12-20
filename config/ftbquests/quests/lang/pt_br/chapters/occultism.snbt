@@ -1,0 +1,262 @@
+{
+	quest.2000000000880001.quest_desc: [
+		"O livro-guia do Occultism. Ele ensina os rituais e os espíritos."
+	]
+	quest.2000000000880001.title: "Dicionário dos Espíritos"
+	quest.2000000000880002.quest_desc: [
+		"Desenha os círculos mágicos no chão."
+	]
+	quest.2000000000880002.title: "Giz Branco"
+	quest.2000000000880003.quest_desc: [
+		"Giz dourado para glifos avançados."
+	]
+	quest.2000000000880003.title: "Giz Dourado"
+	quest.2000000000880004.quest_desc: [
+		"Giz roxo para glifos de espíritos."
+	]
+	quest.2000000000880004.title: "Giz Roxo"
+	quest.2000000000880005.quest_desc: [
+		"Giz vermelho para glifos de poder."
+	]
+	quest.2000000000880005.title: "Giz Vermelho"
+	quest.2000000000880006.quest_desc: [
+		"Apaga e redesenha glifos."
+	]
+	quest.2000000000880006.title: "Pincel de Giz"
+	quest.2000000000880007.quest_desc: [
+		"Tigela que recebe os itens do ritual."
+	]
+	quest.2000000000880007.title: "Tigela de Sacrifício"
+	quest.2000000000880008.quest_desc: [
+		"Tigela mais forte para rituais maiores."
+	]
+	quest.2000000000880008.title: "Tigela de Ritual Dourada"
+	quest.2000000000880009.quest_desc: [
+		"Tigela de prata."
+	]
+	quest.2000000000880009.title: "Tigela de Sacrifício de Prata"
+	quest.2000000000880010.quest_desc: [
+		"Alimenta os glifos com a luz do ritual."
+	]
+	quest.2000000000880010.title: "Vela Grande"
+	quest.2000000000880011.quest_desc: [
+		"Gordura usada em velas e tochas."
+	]
+	quest.2000000000880011.title: "Sebo"
+	quest.2000000000880012.quest_desc: [
+		"Tocha que repele espíritos."
+	]
+	quest.2000000000880012.title: "Tocha Espiritual"
+	quest.2000000000880013.quest_desc: [
+		"Lanterna espiritual."
+	]
+	quest.2000000000880013.title: "Lanterna Espiritual"
+	quest.2000000000880014.quest_desc: [
+		"Fogueira que atrai espíritos."
+	]
+	quest.2000000000880014.title: "Fogueira Espiritual"
+	quest.2000000000880015.quest_desc: [
+		"Cinzas feitas no fogo espiritual."
+	]
+	quest.2000000000880015.title: "Cinzas do Outro Mundo"
+	quest.2000000000880016.quest_desc: [
+		"Gema que cria o elo com os espíritos."
+	]
+	quest.2000000000880016.title: "Gema Sintonizada com Espíritos"
+	quest.2000000000880017.quest_desc: [
+		"Prata do Occultism, usada em ferramentas e tigelas."
+	]
+	quest.2000000000880017.title: "Barra de Prata"
+	quest.2000000000880018.quest_desc: [
+		"Metal do Outro Mundo, base das ferramentas avançadas."
+	]
+	quest.2000000000880018.title: "Barra de Iesnium"
+	quest.2000000000880019.quest_desc: [
+		"Guarda a alma de uma criatura."
+	]
+	quest.2000000000880019.title: "Gema da Alma"
+	quest.2000000000880020.quest_desc: [
+		"Gema de alto nível, feita por ritual."
+	]
+	quest.2000000000880020.title: "Gema Trindade"
+	quest.2000000000880021.quest_desc: [
+		"Pó raro, feito por ritual."
+	]
+	quest.2000000000880021.title: "Pó de Witherite"
+	quest.2000000000880022.quest_desc: [
+		"Mel usado em rituais."
+	]
+	quest.2000000000880022.title: "Mel Amaldiçoado"
+	quest.2000000000880023.quest_desc: [
+		"Pedra do mundo espiritual."
+	]
+	quest.2000000000880023.title: "Pedra do Outro Mundo"
+	quest.2000000000880024.quest_desc: [
+		"Tábuas da madeira do outro mundo."
+	]
+	quest.2000000000880024.title: "Tábuas do Outro Mundo"
+	quest.2000000000880025.quest_desc: [
+		"Mostram o que é invisível aos olhos."
+	]
+	quest.2000000000880025.title: "Óculos do Outro Mundo"
+	quest.2000000000880026.quest_desc: [
+		"Lentes simples."
+	]
+	quest.2000000000880026.title: "Lentes de Vidro"
+	quest.2000000000880027.quest_desc: [
+		"Moldura para as lentes."
+	]
+	quest.2000000000880027.title: "Moldura de Lente"
+	quest.2000000000880028.quest_desc: [
+		"Lentes carregadas de energia espiritual."
+	]
+	quest.2000000000880028.title: "Lentes Infundidas"
+	quest.2000000000880029.quest_desc: [
+		"Colhe itens de criaturas."
+	]
+	quest.2000000000880029.title: "Faca de Açougueiro"
+	quest.2000000000880030.quest_desc: [
+		"Versão de Iesnium da faca."
+	]
+	quest.2000000000880030.title: "Faca de Açougueiro de Iesnium"
+	quest.2000000000880031.quest_desc: [
+		"Picareta forte, boa para minério."
+	]
+	quest.2000000000880031.title: "Picareta de Iesnium"
+	quest.2000000000880032.quest_desc: [
+		"Bigorna para consertos mais fortes."
+	]
+	quest.2000000000880032.title: "Bigorna de Iesnium"
+	quest.2000000000880033.quest_desc: [
+		"Picareta que minera um raio maior."
+	]
+	quest.2000000000880033.title: "Picareta Infundida"
+	quest.2000000000880034.quest_desc: [
+		"Aponta onde há minério."
+	]
+	quest.2000000000880034.title: "Varinha de Adivinhação"
+	quest.2000000000880035.quest_desc: [
+		"Livro usado para ligar espíritos."
+	]
+	quest.2000000000880035.title: "Livro de Ligação Vazio"
+	quest.2000000000880036.quest_desc: [
+		"Liga um foliot, o espírito mais simples."
+	]
+	quest.2000000000880036.title: "Livro de Ligação: Foliot"
+	quest.2000000000880037.quest_desc: [
+		"Liga um djinn."
+	]
+	quest.2000000000880037.title: "Livro de Ligação: Djinn"
+	quest.2000000000880038.quest_desc: [
+		"Liga um afrit."
+	]
+	quest.2000000000880038.title: "Livro de Ligação: Afrit"
+	quest.2000000000880039.quest_desc: [
+		"Liga um marid."
+	]
+	quest.2000000000880039.title: "Livro de Ligação: Marid"
+	quest.2000000000880040.quest_desc: [
+		"Minerador espiritual simples."
+	]
+	quest.2000000000880040.title: "Minerador Foliot"
+	quest.2000000000880041.quest_desc: [
+		"Minerador espiritual de minérios."
+	]
+	quest.2000000000880041.title: "Minerador Djinn de Minérios"
+	quest.2000000000880042.quest_desc: [
+		"Minera as profundezas."
+	]
+	quest.2000000000880042.title: "Minerador Afrit de Profundezas"
+	quest.2000000000880043.quest_desc: [
+		"Minerador de alto nível."
+	]
+	quest.2000000000880043.title: "Minerador Marid Mestre"
+	quest.2000000000880044.quest_desc: [
+		"O minerador mais forte."
+	]
+	quest.2000000000880044.title: "Minerador Antigo Eldritch"
+	quest.2000000000880045.quest_desc: [
+		"Revela o que está oculto."
+	]
+	quest.2000000000880045.title: "Cajado da Visão Verdadeira"
+	quest.2000000000880046.quest_desc: [
+		"Mostra a vida por perto."
+	]
+	quest.2000000000880046.title: "Bússola da Vitalidade"
+	quest.2000000000880047.quest_desc: [
+		"Guarda conhecimento de rituais."
+	]
+	quest.2000000000880047.title: "Tábua do Conhecimento"
+	quest.2000000000880048.quest_desc: [
+		"Livro proibido, feito no fogo espiritual."
+	]
+	quest.2000000000880048.title: "Livro Tabu"
+	quest.2000000000880049.quest_desc: [
+		"Lâmpada que guarda um gênio."
+	]
+	quest.2000000000880049.title: "Lâmpada Mágica Vazia"
+	quest.2000000000880050.quest_desc: [
+		"Bolsa grande para o dia a dia."
+	]
+	quest.2000000000880050.title: "Bolsa Surpreendentemente Substancial"
+	quest.2000000000880051.quest_desc: [
+		"Guarda itens de ritual."
+	]
+	quest.2000000000880051.title: "Bolsa de Ritual: Aprendiz"
+	quest.2000000000880052.quest_desc: [
+		"Guarda mais itens de ritual."
+	]
+	quest.2000000000880052.title: "Bolsa de Ritual: Artesão"
+	quest.2000000000880053.quest_desc: [
+		"Bolsa com acesso ao baú do Ender."
+	]
+	quest.2000000000880053.title: "Bolsa do Ender"
+	quest.2000000000880054.quest_desc: [
+		"Base do atuador de armazenamento dimensional."
+	]
+	quest.2000000000880054.title: "Base do Atuador de Armazenamento"
+	quest.2000000000880055.quest_desc: [
+		"Liga o armazenamento a outra dimensão."
+	]
+	quest.2000000000880055.title: "Atuador de Armazenamento Dimensional"
+	quest.2000000000880056.quest_desc: [
+		"Estabilizador básico."
+	]
+	quest.2000000000880056.title: "Estabilizador de Armazenamento Dimensional"
+	quest.2000000000880057.quest_desc: [
+		"Mais capacidade."
+	]
+	quest.2000000000880057.title: "Estabilizador de Armazenamento, Nível 1"
+	quest.2000000000880058.quest_desc: [
+		"Mais capacidade."
+	]
+	quest.2000000000880058.title: "Estabilizador de Armazenamento, Nível 2"
+	quest.2000000000880059.quest_desc: [
+		"Mais capacidade."
+	]
+	quest.2000000000880059.title: "Estabilizador de Armazenamento, Nível 3"
+	quest.2000000000880060.quest_desc: [
+		"Mais capacidade."
+	]
+	quest.2000000000880060.title: "Estabilizador de Armazenamento, Nível 4"
+	quest.2000000000880061.quest_desc: [
+		"O maior estabilizador."
+	]
+	quest.2000000000880061.title: "Estabilizador de Armazenamento, Nível 5"
+	quest.2000000000880062.quest_desc: [
+		"Controle remoto ainda sem energia."
+	]
+	quest.2000000000880062.title: "Acessador de Armazenamento Inerte"
+	quest.2000000000880063.quest_desc: [
+		"Acessa o armazenamento à distância."
+	]
+	quest.2000000000880063.title: "Acessador de Armazenamento"
+	quest.2000000000880064.quest_desc: [
+		"Liga duas posições de forma estável."
+	]
+	quest.2000000000880064.title: "Buraco de Minhoca Estável"
+	quest.2000000000880065.quest_desc: [
+		"Transporta entidades."
+	]
+	quest.2000000000880065.title: "Buraco de Minhoca de Entidades"
+}

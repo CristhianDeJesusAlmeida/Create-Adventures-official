@@ -1,0 +1,54 @@
+{
+	quest.1000000000000001.quest_desc: [
+		"Este mundo mistura §6indústria§r, §dmagia§r e §caventura§r. Máquinas gigantes, feitiços, dungeons e chefes lendários convivem aqui."
+		""
+		"Este capítulo é só informação: ele explica como o pack funciona. As primeiras tarefas de jogo estão no capítulo §aO Começo§r."
+	]
+	quest.1000000000000001.title: "Bem-vindo ao Create-Adventures"
+	quest.1000000000007801.quest_desc: [
+		"Cada capítulo cobre um mod ou um tema, e as linhas ligam cada quest às que dependem dela. Algumas quests aparecem em mais de um capítulo por meio de links; completar uma conta nos dois lugares."
+		""
+		"Use o §aJEI§r para ver receitas: aperte R sobre um item para ver como fazê-lo e U para ver onde ele é usado."
+	]
+	quest.1000000000007801.title: "Como Usar o Livro de Quests"
+	quest.1000000000007802.quest_desc: [
+		"O pack usa o sistema de §bOrigens§r (Neo Origins), com classes e backgrounds extras: cada origem concede habilidades únicas e também fraquezas."
+		""
+		"Leia com atenção o que a sua origem faz bem e o que faz mal. Isso muda o jeito de jogar e o que você deve priorizar no começo."
+	]
+	quest.1000000000007802.title: "Quem é Você?"
+	quest.1000000000007803.quest_desc: [
+		"O pack inclui o §3Legendary Survival Overhaul§r, que adiciona §bsede§r e §etemperatura§r ao jogo. Beber água e se agasalhar passam a fazer parte da rotina."
+		""
+		"Cuidado com desertos, neves e cavernas: leve água, use roupas adequadas e fique de olho nos indicadores da tela."
+	]
+	quest.1000000000007803.title: "Sede, Frio e Calor"
+	quest.1000000000007804.quest_desc: [
+		"O pack tem o §aFTB Chunks§r para reivindicar chunks e proteger a sua base, e o §aJourneyMap§r para mapear o mundo e marcar locais importantes."
+		""
+		"Reivindique os chunks da base logo cedo, antes de construir máquinas grandes. Os atalhos de cada mod ficam em Opções > Controles."
+	]
+	quest.1000000000007804.title: "Território Seguro"
+	quest.1000000000007805.quest_desc: [
+		"O §6Storage Drawers§r e o §6Functional Storage§r guardam muito mais itens em menos espaço. As mochilas do §6Sophisticated Backpacks§r levam muitos itens com você, e o §6Carry On§r deixa carregar blocos e criaturas nas mãos."
+	]
+	quest.1000000000007805.title: "Organização e Transporte"
+	quest.1000000000007806.quest_desc: [
+		"Depois d'§aO Começo§r, escolha um caminho. Engenharia: §2Create§r (e os addons New Age, Enchantment Industry, Diesel Generators e Steam 'n' Rails), §eMekanism§r, §6Oritech§r, §6Immersive Engineering§r, §3Electrodynamics§r, §bApplied Energistics 2§r e §bNuclear Science§r. Céus: §2Aeronáutica§r."
+		""
+		"Cada um tem o seu próprio capítulo no livro de quests."
+	]
+	quest.1000000000007806.title: "Para Onde Ir"
+	quest.1000000000097001.quest_desc: [
+		"O pack usa o §aSodium§r, o §aIris§r e o §aImmediatelyFast§r para o jogo rodar bem."
+		""
+		"Para usar shaders, abra Opções > Configurações de Vídeo > Shader Packs. Se a taxa de quadros cair, reduza a distância de renderização antes de mexer em outras opções."
+	]
+	quest.1000000000097001.title: "Desempenho e Shaders"
+	quest.1000000000097003.quest_desc: [
+		"O livro de quests ainda está sendo escrito. Os capítulos do §2Create§r e da §2Aeronáutica§r são os mais completos."
+		""
+		"Os outros capítulos dos mods foram montados a partir das receitas e ainda estão em teste. Se uma quest parecer fora de ordem, o jogo continua funcionando, e vale confiar no JEI."
+	]
+	quest.1000000000097003.title: "Capítulos em Construção"
+}

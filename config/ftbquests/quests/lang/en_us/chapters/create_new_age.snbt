@@ -1,0 +1,174 @@
+{
+	quest.2000000000800001.quest_desc: [
+		"O tório é um minério radioativo. Ele é a base da energia nuclear do Create New Age."
+	]
+	quest.2000000000800001.title: "Tório"
+	quest.2000000000800002.quest_desc: [
+		"A magnetita é o ímã natural das máquinas elétricas. Procure o minério no subsolo."
+	]
+	quest.2000000000800002.title: "Bloco de Magnetita"
+	quest.2000000000800003.quest_desc: [
+		"Corte uma placa de cobre na serra para fazer fios de cobre."
+	]
+	quest.2000000000800003.title: "Fio de Cobre"
+	quest.2000000000800004.quest_desc: [
+		"Compactado com calor superaquecido, é a base de todos os circuitos."
+	]
+	quest.2000000000800004.title: "Circuito em Branco"
+	quest.2000000000800005.quest_desc: [
+		"Use o implantador para colocar fios de cobre no circuito em branco."
+	]
+	quest.2000000000800005.title: "Circuito de Cobre"
+	quest.2000000000800006.quest_desc: [
+		"Os conectores ligam a sua rede elétrica com fios."
+	]
+	quest.2000000000800006.title: "Conector Elétrico"
+	quest.2000000000800007.quest_desc: [
+		"Peça dos motores e geradores que conduz a corrente."
+	]
+	quest.2000000000800007.title: "Escovas de Carbono"
+	quest.2000000000800008.quest_desc: [
+		"A bobina transforma movimento em eletricidade."
+	]
+	quest.2000000000800008.title: "Bobina Geradora"
+	quest.2000000000800009.quest_desc: [
+		"Carrega itens com energia. Precisa de um para-raios e de um casing de andesito."
+	]
+	quest.2000000000800009.title: "Energizador Básico"
+	quest.2000000000800010.quest_desc: [
+		"Ferro energizado: o primeiro material avançado da cadeia."
+	]
+	quest.2000000000800010.title: "Ferro Supercarregado"
+	quest.2000000000800011.quest_desc: [
+		"Prense o ferro supercarregado para obter a chapa."
+	]
+	quest.2000000000800011.title: "Chapa de Ferro Supercarregado"
+	quest.2000000000800012.quest_desc: [
+		"Corte a chapa de ferro supercarregado em fios."
+	]
+	quest.2000000000800012.title: "Fio de Ferro Supercarregado"
+	quest.2000000000800013.quest_desc: [
+		"Ouro energizado, usado em ímãs e motores melhores."
+	]
+	quest.2000000000800013.title: "Ouro Supercarregado"
+	quest.2000000000800014.quest_desc: [
+		"Prense o ouro supercarregado para obter a chapa."
+	]
+	quest.2000000000800014.title: "Chapa de Ouro Supercarregado"
+	quest.2000000000800015.quest_desc: [
+		"Corte a chapa de ouro supercarregado em fios."
+	]
+	quest.2000000000800015.title: "Fio de Ouro Supercarregado"
+	quest.2000000000800016.quest_desc: [
+		"Um energizador mais forte, que usa ouro supercarregado."
+	]
+	quest.2000000000800016.title: "Energizador Avançado"
+	quest.2000000000800017.quest_desc: [
+		"Diamante energizado, usado nos motores mais potentes."
+	]
+	quest.2000000000800017.title: "Diamante Supercarregado"
+	quest.2000000000800018.quest_desc: [
+		"Feito por montagem sequencial a partir do diamante supercarregado."
+	]
+	quest.2000000000800018.title: "Fio de Diamante Supercarregado"
+	quest.2000000000800019.quest_desc: [
+		"O energizador mais forte, com diamante supercarregado."
+	]
+	quest.2000000000800019.title: "Energizador Reforçado"
+	quest.2000000000800020.quest_desc: [
+		"Ímã simples feito com bloco de redstone e pepitas de ferro."
+	]
+	quest.2000000000800020.title: "Ímã de Redstone"
+	quest.2000000000800021.quest_desc: [
+		"Combina ferro e ouro supercarregados para um campo mais forte."
+	]
+	quest.2000000000800021.title: "Ímã em Camadas"
+	quest.2000000000800022.quest_desc: [
+		"Ímã de alto nível, feito de diamante supercarregado e restos de netherite."
+	]
+	quest.2000000000800022.title: "Ímã de Netherite"
+	quest.2000000000800023.quest_desc: [
+		"Magnetita reforçada com ouro e diamante supercarregados."
+	]
+	quest.2000000000800023.title: "Magnetita Fluxuada"
+	quest.2000000000800024.quest_desc: [
+		"Gera força elétrica a partir de movimento. Ele é a base da energia do Create New Age."
+	]
+	quest.2000000000800024.title: "Motor Básico"
+	quest.2000000000800025.quest_desc: [
+		"Aumenta a potência do motor básico."
+	]
+	quest.2000000000800025.title: "Extensão de Motor Básica"
+	quest.2000000000800026.quest_desc: [
+		"Motor com mais saída de energia, em casing de latão."
+	]
+	quest.2000000000800026.title: "Motor Avançado"
+	quest.2000000000800027.quest_desc: [
+		"Aumenta a potência do motor avançado."
+	]
+	quest.2000000000800027.title: "Extensão de Motor Avançada"
+	quest.2000000000800028.quest_desc: [
+		"O motor mais potente, feito por crafting mecânico."
+	]
+	quest.2000000000800028.title: "Motor Reforçado"
+	quest.2000000000800029.quest_desc: [
+		"Conduz calor entre os aquecedores e as máquinas."
+	]
+	quest.2000000000800029.title: "Cano de Calor"
+	quest.2000000000800030.quest_desc: [
+		"Converte calor em movimento, sem precisar de combustível elétrico."
+	]
+	quest.2000000000800030.title: "Motor Stirling"
+	quest.2000000000800031.quest_desc: [
+		"Capta a luz do sol e a transforma em calor."
+	]
+	quest.2000000000800031.title: "Placa Solar de Aquecimento Básica"
+	quest.2000000000800032.quest_desc: [
+		"Versão melhorada com ferro supercarregado."
+	]
+	quest.2000000000800032.title: "Placa Solar de Aquecimento Avançada"
+	quest.2000000000800033.quest_desc: [
+		"Gera calor a partir de um queimador de blaze vazio."
+	]
+	quest.2000000000800033.title: "Aquecedor"
+	quest.2000000000800034.quest_desc: [
+		"Move calor entre canos e usa tório."
+	]
+	quest.2000000000800034.title: "Bomba de Calor"
+	quest.2000000000800035.quest_desc: [
+		"Poste decorativo para iluminar a sua base."
+	]
+	quest.2000000000800035.title: "Poste de Luz"
+	quest.2000000000800036.quest_desc: [
+		"Lâmpada ligada por conector elétrico."
+	]
+	quest.2000000000800036.title: "Luz de Rua"
+	quest.2000000000800037.quest_desc: [
+		"Obtido ao triturar o tório. Ele é o material do combustível nuclear."
+	]
+	quest.2000000000800037.title: "Tório Radioativo"
+	quest.2000000000800038.quest_desc: [
+		"Feito por montagem sequencial a partir do tório radioativo."
+	]
+	quest.2000000000800038.title: "Combustível Nuclear"
+	quest.2000000000800039.quest_desc: [
+		"Feita por montagem sequencial a partir de tijolos."
+	]
+	quest.2000000000800039.title: "Carcaça do Reator"
+	quest.2000000000800040.quest_desc: [
+		"Vidro reforçado para ver o núcleo do reator."
+	]
+	quest.2000000000800040.title: "Vidro do Reator"
+	quest.2000000000800041.quest_desc: [
+		"Recebe combustível nuclear por funis."
+	]
+	quest.2000000000800041.title: "Aceitador de Combustível"
+	quest.2000000000800042.quest_desc: [
+		"Libera o calor do reator para os canos."
+	]
+	quest.2000000000800042.title: "Ventilação do Reator"
+	quest.2000000000800043.quest_desc: [
+		"A haste de combustível do reator, feita por crafting mecânico."
+	]
+	quest.2000000000800043.title: "Haste do Reator"
+}

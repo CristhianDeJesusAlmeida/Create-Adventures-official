@@ -1,0 +1,78 @@
+{
+	quest.1000000000950001.quest_desc: [
+		"A areia de almas atrasa quem anda nela e dá a base de várias construções. Procure nos vales de almas."
+	]
+	quest.1000000000950001.title: "Areia de Almas"
+	quest.1000000000950002.quest_desc: [
+		"O quartzo do Nether aparece no minério das paredes e é usado em redstone e em blocos de construção."
+	]
+	quest.1000000000950002.title: "Quartzo do Nether"
+	quest.1000000000950003.quest_desc: [
+		"O pó de glowstone amplifica poções e ilumina bem. Ele cai das pedras brilhantes penduradas no teto."
+	]
+	quest.1000000000950003.title: "Glowstone"
+	quest.1000000000950004.quest_desc: [
+		"O ouro é a moeda dos piglins e entra em várias receitas. No Nether ele aparece muito."
+	]
+	quest.1000000000950004.title: "Ouro"
+	quest.1000000000950005.quest_desc: [
+		"A âncora define o seu ponto de renascimento no Nether. Obsidiana chorosa, dos baús dos bastiões, é a chave."
+	]
+	quest.1000000000950005.title: "Âncora de Renascimento"
+	quest.1000000000950006.quest_desc: [
+		"Os esqueletos do Wither vivem nas fortalezas. Leve uma espada com saque e fique atento: o crânio é raro."
+	]
+	quest.1000000000950006.title: "Crânio de Wither"
+	quest.1000000000950007.quest_desc: [
+		"Três crânios e areia de almas chamam o Wither. Faça isso longe da base, em campo aberto, e com armadura boa. Ele destrói blocos ao redor."
+	]
+	quest.1000000000950007.title: "Convocar o Wither"
+	quest.1000000000950008.quest_desc: [
+		"A estrela do Nether, o vidro e a obsidiana dão o farol. Monte uma pirâmide de blocos de ferro, ouro ou diamante para ele funcionar."
+	]
+	quest.1000000000950008.title: "Farol"
+	quest.2000000000091001.quest_desc: [
+		"A obsidiana nasce quando a água encontra uma fonte de lava parada, e só uma picareta de diamante a quebra. Dez blocos bastam para o portal."
+	]
+	quest.2000000000091001.title: "Obsidiana"
+	quest.2000000000091002.quest_desc: [
+		"Um lingote de ferro e um sílex dão o isqueiro, que acende o portal. Sílex sai ao quebrar cascalho."
+	]
+	quest.2000000000091002.title: "Isqueiro"
+	quest.2000000000091003.quest_desc: [
+		"Os piglins ficam hostis com quem aparece sem ouro. Vista ao menos uma peça de armadura de ouro antes de entrar."
+	]
+	quest.2000000000091003.title: "Armadura de Ouro"
+	quest.2000000000091004.quest_desc: [
+		"Monte a moldura, acenda o portal e atravesse. Leve blocos, comida e água, porque lava e ghasts não perdoam."
+	]
+	quest.2000000000091004.title: "Portal do Nether"
+	quest.2000000000091005.quest_desc: [
+		"As fortalezas são grandes construções de tijolos do Nether, cheias de blazes e de verrugas."
+	]
+	quest.2000000000091005.title: "Fortaleza do Nether"
+	quest.2000000000091006.quest_desc: [
+		"Os blazes patrulham as fortalezas. Leve um arco e proteção contra fogo, e junte hastes para poções e olhos de ender."
+	]
+	quest.2000000000091006.title: "Hastes de Blaze"
+	quest.2000000000091007.quest_desc: [
+		"Os bastiões guardam tesouros e são cheios de piglins. Vá bem equipado e com ouro vestido."
+	]
+	quest.2000000000091007.title: "Bastião"
+	quest.2000000000091008.quest_desc: [
+		"A verruga cresce na areia de almas dentro das fortalezas e é a base de quase todas as poções."
+	]
+	quest.2000000000091008.title: "Verruga do Nether"
+	quest.2000000000091009.quest_desc: [
+		"Com uma haste de blaze e uma verruga você monta o seu suporte de poções e prepara a primeira poção."
+	]
+	quest.2000000000091009.title: "Cervejaria Local"
+	quest.2000000000091010.quest_desc: [
+		"Os detritos antigos são raros e ficam bem fundo no Nether. Leve a picareta de diamante e muita paciência."
+	]
+	quest.2000000000091010.title: "Detritos Antigos"
+	quest.2000000000091011.quest_desc: [
+		"Funda os detritos para obter fragmentos e combine-os com ouro. A netherita é o melhor material do jogo base."
+	]
+	quest.2000000000091011.title: "Lingote de Netherita"
+}

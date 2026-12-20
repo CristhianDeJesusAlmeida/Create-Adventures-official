@@ -1,0 +1,322 @@
+{
+	quest.20000000700001.quest_desc: [
+		"Item de invocação que abre o caminho para os chefes do Cataclysm."
+	]
+	quest.20000000700001.title: "Efígie de Netherita"
+	quest.20000000700002.quest_desc: [
+		"Metal tirado do Remanescente Ancestral. Usado em armas e na bigorna de fusão."
+	]
+	quest.20000000700002.title: "Barra de Metal Ancestral"
+	quest.20000000700003.quest_desc: [
+		"Lança de metal ancestral."
+	]
+	quest.20000000700003.title: "Lança Ancestral"
+	quest.20000000700004.quest_desc: [
+		"Liga escura e resistente."
+	]
+	quest.20000000700004.title: "Aço Negro"
+	quest.20000000700005.quest_desc: [
+		"Ferramenta de aço negro."
+	]
+	quest.20000000700005.title: "Espada de Aço Negro"
+	quest.20000000700006.quest_desc: [
+		"Ferramenta de aço negro."
+	]
+	quest.20000000700006.title: "Picareta de Aço Negro"
+	quest.20000000700007.quest_desc: [
+		"Ferramenta de aço negro."
+	]
+	quest.20000000700007.title: "Machado de Aço Negro"
+	quest.20000000700008.quest_desc: [
+		"Ferramenta de aço negro."
+	]
+	quest.20000000700008.title: "Pá de Aço Negro"
+	quest.20000000700009.quest_desc: [
+		"Ferramenta de aço negro."
+	]
+	quest.20000000700009.title: "Enxada de Aço Negro"
+	quest.20000000700010.quest_desc: [
+		"Ferramenta de aço negro."
+	]
+	quest.20000000700010.title: "Escudo Targe de Aço Negro"
+	quest.20000000700011.quest_desc: [
+		"Bigorna que funde itens de chefes em equipamento."
+	]
+	quest.20000000700011.title: "Bigorna de Fusão Mecânica"
+	quest.20000000700012.quest_desc: [
+		"Forja que cria o equipamento mais avançado."
+	]
+	quest.20000000700012.title: "Forja do Vazio"
+	quest.20000000700013.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700013.title: "Olho do Deserto"
+	quest.20000000700014.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700014.title: "Olho do Monstruoso"
+	quest.20000000700015.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700015.title: "Olho do Vazio"
+	quest.20000000700016.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700016.title: "Olho da Chama"
+	quest.20000000700017.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700017.title: "Olho da Tempestade"
+	quest.20000000700018.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700018.title: "Olho Mecânico"
+	quest.20000000700019.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700019.title: "Olho do Abismo"
+	quest.20000000700020.quest_desc: [
+		"Item de invocação de um chefe do Cataclysm. Prepare armadura e arena antes."
+	]
+	quest.20000000700020.title: "Olho Amaldiçoado"
+	quest.20000000700021.quest_desc: [
+		"Item de invocação do Mowzie's Cataclysm."
+	]
+	quest.20000000700021.title: "Olho do Frostmaw"
+	quest.20000000700022.quest_desc: [
+		"Item de invocação do Mowzie's Cataclysm."
+	]
+	quest.20000000700022.title: "Olho do Pássaro do Sol"
+	quest.20000000700023.quest_desc: [
+		"Item de invocação do Mowzie's Cataclysm."
+	]
+	quest.20000000700023.title: "Olho do Escultor"
+	quest.20000000700024.quest_desc: [
+		"Item de invocação do Mowzie's Cataclysm."
+	]
+	quest.20000000700024.title: "Olho do Wrought"
+	quest.20000000700025.quest_desc: [
+		"Metal amaldiçoado dos chefes do Cataclysm."
+	]
+	quest.20000000700025.title: "Barra de Cursium"
+	quest.20000000700026.quest_desc: [
+		"Armadura de cursium."
+	]
+	quest.20000000700026.title: "Capacete de Cursium"
+	quest.20000000700027.quest_desc: [
+		"Armadura de cursium."
+	]
+	quest.20000000700027.title: "Peitoral de Cursium"
+	quest.20000000700028.quest_desc: [
+		"Armadura de cursium."
+	]
+	quest.20000000700028.title: "Calças de Cursium"
+	quest.20000000700029.quest_desc: [
+		"Armadura de cursium."
+	]
+	quest.20000000700029.title: "Botas de Cursium"
+	quest.20000000700030.quest_desc: [
+		"Metal de fogo do Cataclysm."
+	]
+	quest.20000000700030.title: "Barra de Ignitium"
+	quest.20000000700031.quest_desc: [
+		"Armadura de ignitium."
+	]
+	quest.20000000700031.title: "Capacete de Ignitium"
+	quest.20000000700032.quest_desc: [
+		"Armadura de ignitium."
+	]
+	quest.20000000700032.title: "Peitoral de Ignitium"
+	quest.20000000700033.quest_desc: [
+		"Armadura de ignitium."
+	]
+	quest.20000000700033.title: "Calças de Ignitium"
+	quest.20000000700034.quest_desc: [
+		"Armadura de ignitium."
+	]
+	quest.20000000700034.title: "Botas de Ignitium"
+	quest.20000000700035.quest_desc: [
+		"Peitoral de ignitium com élitros."
+	]
+	quest.20000000700035.title: "Élitros de Ignitium"
+	quest.20000000700036.quest_desc: [
+		"Metal obscuro do Cataclysm."
+	]
+	quest.20000000700036.title: "Barra de Witherite"
+	quest.20000000700037.quest_desc: [
+		"Arma de fogo do chefe Ignis."
+	]
+	quest.20000000700037.title: "O Incinerador"
+	quest.20000000700038.quest_desc: [
+		"Arma de fogo."
+	]
+	quest.20000000700038.title: "O Imolador"
+	quest.20000000700039.quest_desc: [
+		"Arma de longo alcance."
+	]
+	quest.20000000700039.title: "O Aniquilador"
+	quest.20000000700040.quest_desc: [
+		"Arco do chefe Amaldiçoado."
+	]
+	quest.20000000700040.title: "Arco Amaldiçoado"
+	quest.20000000700041.quest_desc: [
+		"Espada do Harbinger."
+	]
+	quest.20000000700041.title: "Soul Render"
+	quest.20000000700042.quest_desc: [
+		"Arma de corte."
+	]
+	quest.20000000700042.title: "Triturador de Carne"
+	quest.20000000700043.quest_desc: [
+		"Arma elétrica."
+	]
+	quest.20000000700043.title: "Gatling a Laser"
+	quest.20000000700044.quest_desc: [
+		"Manopla de combate."
+	]
+	quest.20000000700044.title: "Manopla do Baluarte"
+	quest.20000000700045.quest_desc: [
+		"Manopla de combate."
+	]
+	quest.20000000700045.title: "Manopla da Voragem"
+	quest.20000000700046.quest_desc: [
+		"Escudo de fogo."
+	]
+	quest.20000000700046.title: "Baluarte da Chama"
+	quest.20000000700047.quest_desc: [
+		"Arma do chefe do deserto."
+	]
+	quest.20000000700047.title: "Ira do Deserto"
+	quest.20000000700048.quest_desc: [
+		"Lança de raios."
+	]
+	quest.20000000700048.title: "Astrape"
+	quest.20000000700049.quest_desc: [
+		"Lança de trovões."
+	]
+	quest.20000000700049.title: "Brontes"
+	quest.20000000700050.quest_desc: [
+		"Lança do raio."
+	]
+	quest.20000000700050.title: "Ceraunus"
+	quest.20000000700051.quest_desc: [
+		"Livro que mostra as criaturas do Alex's Mobs e seus usos."
+	]
+	quest.20000000700051.title: "Dicionário Animal"
+	quest.20000000700052.quest_desc: [
+		"Luva para usar com um falcão."
+	]
+	quest.20000000700052.title: "Luva de Falcoaria"
+	quest.20000000700053.quest_desc: [
+		"Mostra criaturas por perto."
+	]
+	quest.20000000700053.title: "Ecolocalizador"
+	quest.20000000700054.quest_desc: [
+		"Localiza coisas no Fim."
+	]
+	quest.20000000700054.title: "Endolocalizador"
+	quest.20000000700055.quest_desc: [
+		"Acha peixes raros."
+	]
+	quest.20000000700055.title: "Buscador de Peixes Estranhos"
+	quest.20000000700056.quest_desc: [
+		"Laço para criaturas."
+	]
+	quest.20000000700056.title: "Laço de Cipó"
+	quest.20000000700057.quest_desc: [
+		"Gancho que arrasta."
+	]
+	quest.20000000700057.title: "Gancho de Lula"
+	quest.20000000700058.quest_desc: [
+		"Arma de chicote."
+	]
+	quest.20000000700058.title: "Chicote de Tendão"
+	quest.20000000700059.quest_desc: [
+		"Abre portais."
+	]
+	quest.20000000700059.title: "Entalhador Dimensional"
+	quest.20000000700060.quest_desc: [
+		"Troca itens."
+	]
+	quest.20000000700060.title: "Mesa de Transmutação"
+	quest.20000000700061.quest_desc: [
+		"Arma de sangue."
+	]
+	quest.20000000700061.title: "Lançador de Hemolinfa"
+	quest.20000000700062.quest_desc: [
+		"Arma sônica."
+	]
+	quest.20000000700062.title: "Sculk Boomer"
+	quest.20000000700063.quest_desc: [
+		"Cria vento."
+	]
+	quest.20000000700063.title: "Fazedor de Rajadas"
+	quest.20000000700064.quest_desc: [
+		"Borrifa sangue."
+	]
+	quest.20000000700064.title: "Borrifador de Sangue"
+	quest.20000000700065.quest_desc: [
+		"Prancha que desliza na lava."
+	]
+	quest.20000000700065.title: "Prancha Straddle"
+	quest.20000000700066.quest_desc: [
+		"Botas que dão velocidade."
+	]
+	quest.20000000700066.title: "Botas do Papa-Léguas"
+	quest.20000000700067.quest_desc: [
+		"Botas de nadar."
+	]
+	quest.20000000700067.title: "Botas de Peixe Voador"
+	quest.20000000700068.quest_desc: [
+		"Armadura com bônus na água."
+	]
+	quest.20000000700068.title: "Peitoral de Crocodilo"
+	quest.20000000700069.quest_desc: [
+		"Calças de cavernas."
+	]
+	quest.20000000700069.title: "Calças de Centopeia"
+	quest.20000000700070.quest_desc: [
+		"Calças de emu."
+	]
+	quest.20000000700070.title: "Calças do Outback"
+	quest.20000000700071.quest_desc: [
+		"Chapéu de exploração."
+	]
+	quest.20000000700071.title: "Chapéu de Explorador"
+	quest.20000000700072.quest_desc: [
+		"Cocar de alce."
+	]
+	quest.20000000700072.title: "Chifres de Alce"
+	quest.20000000700073.quest_desc: [
+		"Armadura de pedra."
+	]
+	quest.20000000700073.title: "Peitoral de Pedra"
+	quest.20000000700074.quest_desc: [
+		"Capacete para o frio."
+	]
+	quest.20000000700074.title: "Capacete Froststalker"
+	quest.20000000700075.quest_desc: [
+		"Élitros de inseto."
+	]
+	quest.20000000700075.title: "Élitros de Marimbondo"
+	quest.20000000700076.quest_desc: [
+		"Casco com espinhos."
+	]
+	quest.20000000700076.title: "Casco de Tartaruga com Espinhos"
+	quest.20000000700077.quest_desc: [
+		"Arma de sopro."
+	]
+	quest.20000000700077.title: "Zarabatana"
+	quest.20000000700078.quest_desc: [
+		"Munição da zarabatana."
+	]
+	quest.20000000700078.title: "Dardo"
+	quest.20000000700079.quest_desc: [
+		"Adaga rápida."
+	]
+	quest.20000000700079.title: "Adaga de Presa de Naga"
+	quest.20000000700080.quest_desc: [
+		"Lança de ferro."
+	]
+	quest.20000000700080.title: "Lança Mowzie"
+}

@@ -1,0 +1,290 @@
+{
+	quest.2000000000830001.quest_desc: [
+		"Material base do Advanced AE. Ele abre a computação quântica."
+	]
+	quest.2000000000830001.title: "Liga Quântica"
+	quest.2000000000830002.quest_desc: [
+		"Pó feito no inscritor, usado nos processadores quânticos."
+	]
+	quest.2000000000830002.title: "Pó Infundido Quântico"
+	quest.2000000000830003.quest_desc: [
+		"Molde do inscritor para o processador quântico."
+	]
+	quest.2000000000830003.title: "Prensa de Processador Quântico"
+	quest.2000000000830004.quest_desc: [
+		"Impresso no inscritor com a prensa quântica."
+	]
+	quest.2000000000830004.title: "Circuito Quântico Impresso"
+	quest.2000000000830005.quest_desc: [
+		"O processador mais avançado, base das peças da rede quântica."
+	]
+	quest.2000000000830005.title: "Processador Quântico"
+	quest.2000000000830006.quest_desc: [
+		"Máquina do Advanced AE para reações que usam energia e fluidos."
+	]
+	quest.2000000000830006.title: "Câmara de Reação"
+	quest.2000000000830007.quest_desc: [
+		"Peça usada nos armazenamentos do computador quântico."
+	]
+	quest.2000000000830007.title: "Componente de Armazenamento Quântico"
+	quest.2000000000830008.quest_desc: [
+		"O núcleo do computador de crafting quântico."
+	]
+	quest.2000000000830008.title: "Núcleo do Computador Quântico"
+	quest.2000000000830009.quest_desc: [
+		"Parede do computador de crafting quântico."
+	]
+	quest.2000000000830009.title: "Vidro Estrutural Quântico"
+	quest.2000000000830010.quest_desc: [
+		"Aumenta a capacidade do computador quântico."
+	]
+	quest.2000000000830010.title: "Unidade de Crafting Quântica"
+	quest.2000000000830011.quest_desc: [
+		"Acelera o crafting do computador quântico."
+	]
+	quest.2000000000830011.title: "Acelerador do Computador Quântico"
+	quest.2000000000830012.quest_desc: [
+		"Permite vários crafts ao mesmo tempo."
+	]
+	quest.2000000000830012.title: "Multi-Threader Quântico"
+	quest.2000000000830013.quest_desc: [
+		"Armazenamento de crafting enorme."
+	]
+	quest.2000000000830013.title: "Armazenamento Quântico de 128M"
+	quest.2000000000830014.quest_desc: [
+		"O maior armazenamento de crafting."
+	]
+	quest.2000000000830014.title: "Armazenamento Quântico de 256M"
+	quest.2000000000830015.quest_desc: [
+		"Liga computadores quânticos em rede."
+	]
+	quest.2000000000830015.title: "Emaranhador de Dados Quântico"
+	quest.2000000000830016.quest_desc: [
+		"Faz crafting direto na rede."
+	]
+	quest.2000000000830016.title: "Crafter Quântico"
+	quest.2000000000830017.quest_desc: [
+		"Terminal para controlar o crafter quântico."
+	]
+	quest.2000000000830017.title: "Terminal do Crafter Quântico"
+	quest.2000000000830018.quest_desc: [
+		"Versão portátil do terminal."
+	]
+	quest.2000000000830018.title: "Terminal Sem Fio do Crafter Quântico"
+	quest.2000000000830019.quest_desc: [
+		"Provedor com muito mais slots de padrão."
+	]
+	quest.2000000000830019.title: "Provedor de Padrões Avançado Estendido"
+	quest.2000000000830020.quest_desc: [
+		"Versão compacta do provedor avançado."
+	]
+	quest.2000000000830020.title: "Provedor de Padrões Avançado"
+	quest.2000000000830021.quest_desc: [
+		"Melhora um provedor de padrões comum."
+	]
+	quest.2000000000830021.title: "Melhoria do Provedor Avançado"
+	quest.2000000000830022.quest_desc: [
+		"Aumenta os slots do provedor avançado."
+	]
+	quest.2000000000830022.title: "Melhoria de Capacidade do Provedor"
+	quest.2000000000830023.quest_desc: [
+		"Codifica padrões com mais opções."
+	]
+	quest.2000000000830023.title: "Codificador de Padrões Avançado"
+	quest.2000000000830024.quest_desc: [
+		"Barramento com mais velocidade e filtros."
+	]
+	quest.2000000000830024.title: "Barramento de E/S Avançado ME"
+	quest.2000000000830025.quest_desc: [
+		"Barramento duplo que importa e exporta."
+	]
+	quest.2000000000830025.title: "Barramento de Importação e Exportação ME"
+	quest.2000000000830026.quest_desc: [
+		"Exporta só até atingir uma quantidade."
+	]
+	quest.2000000000830026.title: "Barramento de Exportação de Estoque ME"
+	quest.2000000000830027.quest_desc: [
+		"Mostra quantos itens passam por segundo."
+	]
+	quest.2000000000830027.title: "Monitor de Vazão ME"
+	quest.2000000000830028.quest_desc: [
+		"Ajusta o monitor de vazão."
+	]
+	quest.2000000000830028.title: "Configurador do Monitor de Vazão"
+	quest.2000000000830029.quest_desc: [
+		"Base das placas que dão poderes às armas e armaduras quânticas."
+	]
+	quest.2000000000830029.title: "Base de Melhoria Quântica"
+	quest.2000000000830030.quest_desc: [
+		"Recarrega itens a partir da rede."
+	]
+	quest.2000000000830030.title: "Placa de Recarga ME"
+	quest.2000000000830031.quest_desc: [
+		"Armadura que aceita placas de melhoria."
+	]
+	quest.2000000000830031.title: "Capacete Quântico"
+	quest.2000000000830032.quest_desc: [
+		"Armadura que aceita placas de melhoria."
+	]
+	quest.2000000000830032.title: "Peitoral Quântico"
+	quest.2000000000830033.quest_desc: [
+		"Armadura que aceita placas de melhoria."
+	]
+	quest.2000000000830033.title: "Calças Quânticas"
+	quest.2000000000830034.quest_desc: [
+		"Armadura que aceita placas de melhoria."
+	]
+	quest.2000000000830034.title: "Botas Quânticas"
+	quest.2000000000830035.quest_desc: [
+		"Permite voar com a armadura quântica."
+	]
+	quest.2000000000830035.title: "Placa de Voo"
+	quest.2000000000830036.quest_desc: [
+		"Atrai itens próximos."
+	]
+	quest.2000000000830036.title: "Placa de Ímã"
+	quest.2000000000830037.quest_desc: [
+		"Enxerga no escuro."
+	]
+	quest.2000000000830037.title: "Placa de Visão Noturna"
+	quest.2000000000830038.quest_desc: [
+		"Uma bancada na armadura."
+	]
+	quest.2000000000830038.title: "Placa de Bancada Portátil"
+	quest.2000000000830039.quest_desc: [
+		"Estrutura usada nas máquinas do ExtendedAE."
+	]
+	quest.2000000000830039.title: "Estrutura de Máquina Estendida"
+	quest.2000000000830040.quest_desc: [
+		"Bloco de silício para armazenar e fabricar."
+	]
+	quest.2000000000830040.title: "Bloco de Silício"
+	quest.2000000000830041.quest_desc: [
+		"Impresso no inscritor."
+	]
+	quest.2000000000830041.title: "Circuito Concorrente Impresso"
+	quest.2000000000830042.quest_desc: [
+		"Processador usado nas máquinas estendidas."
+	]
+	quest.2000000000830042.title: "Processador Concorrente"
+	quest.2000000000830043.quest_desc: [
+		"Monta cristais e peças maiores na rede."
+	]
+	quest.2000000000830043.title: "Montador de Cristal"
+	quest.2000000000830044.quest_desc: [
+		"Provedor com mais slots de padrão."
+	]
+	quest.2000000000830044.title: "Provedor de Padrões Estendido"
+	quest.2000000000830045.quest_desc: [
+		"Interface com mais slots."
+	]
+	quest.2000000000830045.title: "Interface Estendida"
+	quest.2000000000830046.quest_desc: [
+		"Interface com ainda mais slots."
+	]
+	quest.2000000000830046.title: "Interface Gigante"
+	quest.2000000000830047.quest_desc: [
+		"Guarda ingredientes para o crafting."
+	]
+	quest.2000000000830047.title: "Buffer de Ingredientes"
+	quest.2000000000830048.quest_desc: [
+		"Melhora barramentos de importação e exportação."
+	]
+	quest.2000000000830048.title: "Melhoria de Barramento de E/S"
+	quest.2000000000830049.quest_desc: [
+		"Aumenta os slots do drive."
+	]
+	quest.2000000000830049.title: "Melhoria de Drive"
+	quest.2000000000830050.quest_desc: [
+		"Melhora o terminal de acesso a padrões."
+	]
+	quest.2000000000830050.title: "Melhoria do Terminal de Padrões"
+	quest.2000000000830051.quest_desc: [
+		"Acessa padrões à distância."
+	]
+	quest.2000000000830051.title: "Terminal Sem Fio de Padrões Estendido"
+	quest.2000000000830052.quest_desc: [
+		"Liga redes sem fio."
+	]
+	quest.2000000000830052.title: "Melhoria de Conector Sem Fio"
+	quest.2000000000830053.quest_desc: [
+		"Estrutura da matriz de montagem."
+	]
+	quest.2000000000830053.title: "Moldura da Matriz de Montagem"
+	quest.2000000000830054.quest_desc: [
+		"Vidro da matriz."
+	]
+	quest.2000000000830054.title: "Vidro da Matriz de Montagem"
+	quest.2000000000830055.quest_desc: [
+		"Parede da matriz."
+	]
+	quest.2000000000830055.title: "Parede da Matriz de Montagem"
+	quest.2000000000830056.quest_desc: [
+		"Pó que alimenta a linha de cristais Entro."
+	]
+	quest.2000000000830056.title: "Pó de Entro"
+	quest.2000000000830057.quest_desc: [
+		"Semente que cresce em cristal."
+	]
+	quest.2000000000830057.title: "Semente de Entro"
+	quest.2000000000830058.quest_desc: [
+		"Cristal usado nas peças avançadas."
+	]
+	quest.2000000000830058.title: "Cristal de Entro"
+	quest.2000000000830059.quest_desc: [
+		"Barra que sai do cristal de Entro."
+	]
+	quest.2000000000830059.title: "Barra Infundida de Entro"
+	quest.2000000000830060.quest_desc: [
+		"Bloco de cristal de Entro."
+	]
+	quest.2000000000830060.title: "Bloco de Entro"
+	quest.2000000000830061.quest_desc: [
+		"Exporta quantidades exatas."
+	]
+	quest.2000000000830061.title: "Barramento de Exportação Preciso ME"
+	quest.2000000000830062.quest_desc: [
+		"Armazenamento com filtro exato."
+	]
+	quest.2000000000830062.title: "Barramento de Armazenamento Preciso ME"
+	quest.2000000000830063.quest_desc: [
+		"Exporta itens por tag."
+	]
+	quest.2000000000830063.title: "Barramento de Exportação por Tag ME"
+	quest.2000000000830064.quest_desc: [
+		"Filtra armazenamento por tag."
+	]
+	quest.2000000000830064.title: "Barramento de Armazenamento por Tag ME"
+	quest.2000000000830065.quest_desc: [
+		"Exporta quando atinge um limite."
+	]
+	quest.2000000000830065.title: "Barramento de Exportação por Limite ME"
+	quest.2000000000830066.quest_desc: [
+		"Emite sinal por faixa de quantidade."
+	]
+	quest.2000000000830066.title: "Emissor de Nível por Limite ME"
+	quest.2000000000830067.quest_desc: [
+		"Filtra pelo mod de origem."
+	]
+	quest.2000000000830067.title: "Barramento de Armazenamento por Mod ME"
+	quest.2000000000830068.quest_desc: [
+		"Exporta tudo de um mod."
+	]
+	quest.2000000000830068.title: "Barramento de Exportação por Mod ME"
+	quest.2000000000830069.quest_desc: [
+		"Destrói o que entra nela."
+	]
+	quest.2000000000830069.title: "Célula de Vazio ME"
+	quest.2000000000830070.quest_desc: [
+		"Altera padrões em lote."
+	]
+	quest.2000000000830070.title: "Modificador de Padrões"
+	quest.2000000000830071.quest_desc: [
+		"Copia configurações entre peças."
+	]
+	quest.2000000000830071.title: "Modificador de Configuração"
+	quest.2000000000830072.quest_desc: [
+		"Move peças da rede sem perder o conteúdo."
+	]
+	quest.2000000000830072.title: "Fita de Empacotamento ME"
+}

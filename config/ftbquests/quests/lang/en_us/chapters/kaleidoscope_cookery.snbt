@@ -1,0 +1,278 @@
+{
+	quest.2000000000870001.quest_desc: [
+		"Corte ingredientes com a faca de cozinha sobre a tábua."
+	]
+	quest.2000000000870001.title: "Tábua de Cortar"
+	quest.2000000000870002.quest_desc: [
+		"Faca para cortar carnes e legumes."
+	]
+	quest.2000000000870002.title: "Faca de Cozinha de Ferro"
+	quest.2000000000870003.quest_desc: [
+		"Corta rápido, mas desgasta depressa."
+	]
+	quest.2000000000870003.title: "Faca de Cozinha de Ouro"
+	quest.2000000000870004.quest_desc: [
+		"Faca durável e afiada."
+	]
+	quest.2000000000870004.title: "Faca de Cozinha de Diamante"
+	quest.2000000000870005.quest_desc: [
+		"Mexe a comida no wok."
+	]
+	quest.2000000000870005.title: "Pá de Cozinha"
+	quest.2000000000870006.quest_desc: [
+		"Fonte de calor para wok e panelas."
+	]
+	quest.2000000000870006.title: "Fogão"
+	quest.2000000000870007.quest_desc: [
+		"Frita e refoga pratos."
+	]
+	quest.2000000000870007.title: "Wok"
+	quest.2000000000870008.quest_desc: [
+		"Cozinha sopas e caldos."
+	]
+	quest.2000000000870008.title: "Panela de Caldo"
+	quest.2000000000870009.quest_desc: [
+		"Tampa a panela de caldo."
+	]
+	quest.2000000000870009.title: "Tampa da Panela"
+	quest.2000000000870010.quest_desc: [
+		"Cozinha pratos no vapor, como pãezinhos e bolinhos."
+	]
+	quest.2000000000870010.title: "Cesto de Vapor"
+	quest.2000000000870011.quest_desc: [
+		"Mói grãos e transforma em farinha."
+	]
+	quest.2000000000870011.title: "Pedra de Moer"
+	quest.2000000000870012.quest_desc: [
+		"Guarda óleo de cozinha."
+	]
+	quest.2000000000870012.title: "Lata de Óleo"
+	quest.2000000000870013.quest_desc: [
+		"Guarda gordura para cozinhar."
+	]
+	quest.2000000000870013.title: "Bacia de Gordura"
+	quest.2000000000870014.quest_desc: [
+		"Assa carne girando."
+	]
+	quest.2000000000870014.title: "Espeto de Shawarma"
+	quest.2000000000870015.quest_desc: [
+		"Pendura facas e pás."
+	]
+	quest.2000000000870015.title: "Suporte de Utensílios"
+	quest.2000000000870016.quest_desc: [
+		"Prepara chás."
+	]
+	quest.2000000000870016.title: "Bule"
+	quest.2000000000870017.quest_desc: [
+		"Para servir chás."
+	]
+	quest.2000000000870017.title: "Xícara Vazia"
+	quest.2000000000870018.quest_desc: [
+		"Colhe plantas de uma vez."
+	]
+	quest.2000000000870018.title: "Foice"
+	quest.2000000000870019.quest_desc: [
+		"Protege a plantação."
+	]
+	quest.2000000000870019.title: "Espantalho"
+	quest.2000000000870020.quest_desc: [
+		"Chapéu do fazendeiro."
+	]
+	quest.2000000000870020.title: "Chapéu de Palha"
+	quest.2000000000870021.quest_desc: [
+		"Roupa do fazendeiro."
+	]
+	quest.2000000000870021.title: "Macacão do Fazendeiro"
+	quest.2000000000870022.quest_desc: [
+		"Descarta itens que você não quer."
+	]
+	quest.2000000000870022.title: "Lixeira"
+	quest.2000000000870023.quest_desc: [
+		"Moída na pedra de moer."
+	]
+	quest.2000000000870023.title: "Farinha"
+	quest.2000000000870024.quest_desc: [
+		"Massa de farinha cortada."
+	]
+	quest.2000000000870024.title: "Macarrão Cru"
+	quest.2000000000870025.quest_desc: [
+		"Plante em água rasa."
+	]
+	quest.2000000000870025.title: "Semente de Arroz"
+	quest.2000000000870026.quest_desc: [
+		"Base de muitos pratos."
+	]
+	quest.2000000000870026.title: "Arroz Cozido"
+	quest.2000000000870027.quest_desc: [
+		"Plante para colher tomates."
+	]
+	quest.2000000000870027.title: "Semente de Tomate"
+	quest.2000000000870028.quest_desc: [
+		"Colhidas do arbusto de chá."
+	]
+	quest.2000000000870028.title: "Folhas de Chá Frescas"
+	quest.2000000000870029.quest_desc: [
+		"Secas para fazer chá."
+	]
+	quest.2000000000870029.title: "Folhas de Chá Secas"
+	quest.2000000000870030.quest_desc: [
+		"Óleo de cozinha."
+	]
+	quest.2000000000870030.title: "Óleo"
+	quest.2000000000870031.quest_desc: [
+		"Carne moída em bolinhas."
+	]
+	quest.2000000000870031.title: "Almôndega Crua"
+	quest.2000000000870032.quest_desc: [
+		"Corte de porco."
+	]
+	quest.2000000000870032.title: "Barriga de Porco Crua"
+	quest.2000000000870033.quest_desc: [
+		"Costeletas de ovelha."
+	]
+	quest.2000000000870033.title: "Costeletas de Cordeiro Cruas"
+	quest.2000000000870034.quest_desc: [
+		"Massa para pães e bolinhos."
+	]
+	quest.2000000000870034.title: "Massa Recheada"
+	quest.2000000000870035.quest_desc: [
+		"Pãozinho recheado no vapor."
+	]
+	quest.2000000000870035.title: "Baozi"
+	quest.2000000000870036.quest_desc: [
+		"Pãozinho no vapor."
+	]
+	quest.2000000000870036.title: "Mantou"
+	quest.2000000000870037.quest_desc: [
+		"Bolinho cozido no vapor."
+	]
+	quest.2000000000870037.title: "Bolinho"
+	quest.2000000000870038.quest_desc: [
+		"Bolinho de arroz embrulhado."
+	]
+	quest.2000000000870038.title: "Zongzi"
+	quest.2000000000870039.quest_desc: [
+		"Bolinho de arroz verde."
+	]
+	quest.2000000000870039.title: "Qingtuan"
+	quest.2000000000870040.quest_desc: [
+		"Doce de arroz."
+	]
+	quest.2000000000870040.title: "Bolo de Arroz Pegajoso"
+	quest.2000000000870041.quest_desc: [
+		"Arroz frito no wok."
+	]
+	quest.2000000000870041.title: "Arroz Frito com Ovo"
+	quest.2000000000870042.quest_desc: [
+		"Prato rápido no wok."
+	]
+	quest.2000000000870042.title: "Ovos Mexidos com Tomate"
+	quest.2000000000870043.quest_desc: [
+		"Carne cozida lentamente."
+	]
+	quest.2000000000870043.title: "Carne Bovina Braseada"
+	quest.2000000000870044.quest_desc: [
+		"Barriga de porco braseada."
+	]
+	quest.2000000000870044.title: "Porco Dongpo"
+	quest.2000000000870045.quest_desc: [
+		"Porco com molho agridoce."
+	]
+	quest.2000000000870045.title: "Porco Agridoce"
+	quest.2000000000870046.quest_desc: [
+		"Frango picante."
+	]
+	quest.2000000000870046.title: "Frango Apimentado"
+	quest.2000000000870047.quest_desc: [
+		"Macarrão temperado."
+	]
+	quest.2000000000870047.title: "Macarrão Seco Picante"
+	quest.2000000000870048.quest_desc: [
+		"Sopa de macarrão com carne."
+	]
+	quest.2000000000870048.title: "Macarrão com Carne"
+	quest.2000000000870049.quest_desc: [
+		"Macarrão grosso em caldo."
+	]
+	quest.2000000000870049.title: "Macarrão Udon"
+	quest.2000000000870050.quest_desc: [
+		"Caldo de osso de porco."
+	]
+	quest.2000000000870050.title: "Sopa de Osso de Porco"
+	quest.2000000000870051.quest_desc: [
+		"Sopa de beterraba."
+	]
+	quest.2000000000870051.title: "Borscht"
+	quest.2000000000870052.quest_desc: [
+		"Mingau de grãos."
+	]
+	quest.2000000000870052.title: "Mingau Laba"
+	quest.2000000000870053.quest_desc: [
+		"Peixe cru fatiado."
+	]
+	quest.2000000000870053.title: "Sashimi"
+	quest.2000000000870054.quest_desc: [
+		"Ovo cozido em chá."
+	]
+	quest.2000000000870054.title: "Ovo de Chá"
+	quest.2000000000870055.quest_desc: [
+		"Rolinho crocante."
+	]
+	quest.2000000000870055.title: "Rolinho Primavera Frito"
+	quest.2000000000870056.quest_desc: [
+		"Torta salgada."
+	]
+	quest.2000000000870056.title: "Torta de Carne"
+	quest.2000000000870057.quest_desc: [
+		"Torta de peixe."
+	]
+	quest.2000000000870057.title: "Torta Stargazy"
+	quest.2000000000870058.quest_desc: [
+		"Torta doce."
+	]
+	quest.2000000000870058.title: "Torta de Fondant"
+	quest.2000000000870059.quest_desc: [
+		"Prato elaborado que leva muitos ingredientes."
+	]
+	quest.2000000000870059.title: "Buda Pula o Muro"
+	quest.2000000000870060.quest_desc: [
+		"Chá de folhas secas."
+	]
+	quest.2000000000870060.title: "Chá Oolong"
+	quest.2000000000870061.quest_desc: [
+		"Chá de folhas secas."
+	]
+	quest.2000000000870061.title: "Chá Tieguanyin"
+	quest.2000000000870062.quest_desc: [
+		"Chá de folhas secas."
+	]
+	quest.2000000000870062.title: "Chá Biluochun"
+	quest.2000000000870063.quest_desc: [
+		"Chá de flores."
+	]
+	quest.2000000000870063.title: "Chá de Flores"
+	quest.2000000000870064.quest_desc: [
+		"Chá com manteiga."
+	]
+	quest.2000000000870064.title: "Chá de Manteiga"
+	quest.2000000000870065.quest_desc: [
+		"Mesa para o salão."
+	]
+	quest.2000000000870065.title: "Mesa de Carvalho"
+	quest.2000000000870066.quest_desc: [
+		"Cadeira para sentar."
+	]
+	quest.2000000000870066.title: "Cadeira de Carvalho"
+	quest.2000000000870067.quest_desc: [
+		"Banco para trabalhar na cozinha."
+	]
+	quest.2000000000870067.title: "Banco do Cozinheiro de Carvalho"
+	quest.2000000000870068.quest_desc: [
+		"Banco para várias pessoas."
+	]
+	quest.2000000000870068.title: "Banco Longo"
+	quest.2000000000870069.quest_desc: [
+		"Guarda comida e reabastece sozinha."
+	]
+	quest.2000000000870069.title: "Bolsa de Lanche de Transmutação"
+}

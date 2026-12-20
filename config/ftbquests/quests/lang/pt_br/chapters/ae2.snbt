@@ -1,0 +1,406 @@
+{
+	quest.1000000000007401.quest_desc: [
+		"§eAchando o Meteorito§r"
+		""
+		"Siga a §aBússola do Céu§r até o meteorito mais próximo. A §aPedra do Céu§r forma a cratera, e no centro há um Cubo Misterioso com as Prensas de Inscrição, indispensáveis para o AE2."
+	]
+	quest.1000000000007401.title: "Pedra do Céu"
+	quest.1000000000007402.quest_desc: [
+		"Coloque uma bússola comum no §aCarregador§r e gire a Manivela para criar a §aBússola do Céu§r. Ela aponta para o Cubo Misterioso do meteorito mais próximo."
+	]
+	quest.1000000000007402.title: "Bússola do Céu"
+	quest.1000000000007403.quest_desc: [
+		"O §aQuartzo Certus§r é o cristal base do AE2. Os meteoritos trazem aglomerados e blocos que crescem, e ele também aparece em minérios."
+	]
+	quest.1000000000007403.title: "Quartzo Certus"
+	quest.1000000000007404.quest_desc: [
+		"§eO Início de Tudo§r"
+		""
+		"O §aCarregador§r é a primeira máquina do AE2. Ele carrega Quartzo Certus e outros itens usando energia, vinda de outros mods ou de uma Câmara de Vibração. Coloque uma bússola comum nele para criar a §aBússola do Céu§r."
+	]
+	quest.1000000000007404.title: "Carregador"
+	quest.1000000000007405.quest_desc: [
+		"O §aQuartzo Certus Carregado§r é ingrediente do Cristal de Fluix."
+	]
+	quest.1000000000007405.title: "Quartzo Certus Carregado"
+	quest.1000000000007406.quest_desc: [
+		"O §aCristal de Fluix§r nasce quando Quartzo Certus Carregado, redstone e quartzo do Nether são jogados em água. Ele é a base dos cabos do AE2."
+	]
+	quest.1000000000007406.title: "Cristal de Fluix"
+	quest.1000000000007407.quest_desc: [
+		"§eQuatro Moldes§r"
+		""
+		"Quebre o Cubo Misterioso no centro do meteorito: ele solta as quatro prensas (Silício, Lógica, Cálculo e Engenharia). Você precisa de uma de cada."
+	]
+	quest.1000000000007407.title: "Prensas de Inscrição"
+	quest.1000000000007408.quest_desc: [
+		"O §aInscritor§r usa as prensas para criar circuitos impressos e processadores. É a máquina mais importante do começo."
+	]
+	quest.1000000000007408.title: "Inscritor"
+	quest.1000000000007409.quest_desc: [
+		"O §aSilício§r é a base dos circuitos impressos. Veja a receita no JEI."
+	]
+	quest.1000000000007409.title: "Silício"
+	quest.1000000000007410.quest_desc: [
+		"No Inscritor, o silício com a prensa de silício vira §aSilício Impresso§r, o circuito de base de todo processador."
+	]
+	quest.1000000000007410.title: "Silício Impresso"
+	quest.1000000000007411.quest_desc: [
+		"O §aProcessador de Lógica§r usa o circuito de lógica impresso (feito com ouro), o silício impresso e redstone."
+	]
+	quest.1000000000007411.title: "Processador de Lógica"
+	quest.1000000000007412.quest_desc: [
+		"O §aProcessador de Cálculo§r usa o circuito de cálculo impresso (feito com Quartzo Certus), o silício impresso e redstone."
+	]
+	quest.1000000000007412.title: "Processador de Cálculo"
+	quest.1000000000007413.quest_desc: [
+		"O §aProcessador de Engenharia§r usa o circuito de engenharia impresso (feito com diamante), o silício impresso e redstone."
+	]
+	quest.1000000000007413.title: "Processador de Engenharia"
+	quest.1000000000007414.quest_desc: [
+		"A §aManivela§r gera um pouco de energia à mão. Ligada ao Carregador, ela dá a energia necessária para carregar a bússola sem nenhuma outra fonte de energia."
+	]
+	quest.1000000000007414.title: "Manivela"
+	quest.1000000000007415.quest_desc: [
+		"A §aCâmara de Vibração§r queima combustível para gerar energia do AE2."
+	]
+	quest.1000000000007415.title: "Câmara de Vibração"
+	quest.1000000000007416.quest_desc: [
+		"O §aAceitador de Energia§r conecta fontes de energia externas, como FE, à sua rede ME."
+	]
+	quest.1000000000007416.title: "Aceitador de Energia"
+	quest.1000000000007417.quest_desc: [
+		"A §aCélula de Energia§r guarda energia para a rede, evitando quedas de energia."
+	]
+	quest.1000000000007417.title: "Célula de Energia"
+	quest.1000000000007418.quest_desc: [
+		"A §aCélula de Energia Densa§r guarda muito mais energia que a comum."
+	]
+	quest.1000000000007418.title: "Célula de Energia Densa"
+	quest.1000000000007419.quest_desc: [
+		"O §aGerador de Ressonância Cristalina§r é um gerador de energia do AE2. Veja o funcionamento no JEI."
+	]
+	quest.1000000000007419.title: "Gerador de Ressonância Cristalina"
+	quest.1000000000007420.quest_desc: [
+		"§eConectando Tudo§r"
+		""
+		"Os §aCabos§r conectam os dispositivos da rede ME. O de vidro é o mais simples."
+	]
+	quest.1000000000007420.title: "Cabo de Vidro de Fluix"
+	quest.1000000000007421.quest_desc: [
+		"O §aCabo Coberto§r tem mais proteção, para ser encostado em outros blocos sem confusão."
+	]
+	quest.1000000000007421.title: "Cabo Coberto"
+	quest.1000000000007422.quest_desc: [
+		"O §aCabo Inteligente§r mostra os canais em uso e carrega mais canais que o cabo comum."
+	]
+	quest.1000000000007422.title: "Cabo Inteligente"
+	quest.1000000000007423.quest_desc: [
+		"Os §aCabos Densos§r carregam muito mais canais que os comuns."
+	]
+	quest.1000000000007423.title: "Cabo Denso Coberto"
+	quest.1000000000007424.quest_desc: [
+		"O §aCabo Denso Inteligente§r combina muitos canais com a leitura de uso."
+	]
+	quest.1000000000007424.title: "Cabo Denso Inteligente"
+	quest.1000000000007425.quest_desc: [
+		"O §aControlador ME§r é o coração de uma rede grande: sem ele, a rede fica limitada a 8 canais. Os controladores precisam encostar uns nos outros."
+	]
+	quest.1000000000007425.title: "Controlador ME"
+	quest.1000000000007426.quest_desc: [
+		"§eO Ecossistema ME§r"
+		""
+		"O pack traz complementos do AE2: §6Applied Flux§r (células de energia FE), §6AE2 Things§r, o analisador de rede e melhorias de qualidade de vida."
+	]
+	quest.1000000000007426.title: "Além do AE2: Complementos"
+	quest.1000000000007427.quest_desc: [
+		"O §aBaú ME§r é uma versão compacta: guarda uma célula e já tem terminal."
+	]
+	quest.1000000000007427.title: "Baú ME"
+	quest.1000000000007428.quest_desc: [
+		"O §aDrive ME§r guarda as células de armazenamento da rede."
+	]
+	quest.1000000000007428.title: "Drive ME"
+	quest.1000000000007429.quest_desc: [
+		"O §aComponente de Armazenamento 1k§r é a base das células. Combine com uma carcaça de célula."
+	]
+	quest.1000000000007429.title: "Componente de Armazenamento 1k"
+	quest.1000000000007430.quest_desc: [
+		"A §aCarcaça de Célula de Itens§r recebe um componente e vira uma célula de armazenamento."
+	]
+	quest.1000000000007430.title: "Carcaça de Célula de Itens"
+	quest.1000000000007431.quest_desc: [
+		"A §aCélula de Itens 1k§r é a sua primeira célula de armazenamento. Coloque no Drive."
+	]
+	quest.1000000000007431.title: "Célula de Itens 1k"
+	quest.1000000000007432.quest_desc: [
+		"O §aComponente 4k§r exige processadores melhores e guarda mais itens."
+	]
+	quest.1000000000007432.title: "Componente 4k"
+	quest.1000000000007433.quest_desc: [
+		"O §aComponente 16k§r aumenta de novo a capacidade das células."
+	]
+	quest.1000000000007433.title: "Componente 16k"
+	quest.1000000000007434.quest_desc: [
+		"O §aComponente 64k§r é o passo seguinte da capacidade de armazenamento."
+	]
+	quest.1000000000007434.title: "Componente 64k"
+	quest.1000000000007435.quest_desc: [
+		"O §aComponente 256k§r é o maior componente de armazenamento comum do AE2."
+	]
+	quest.1000000000007435.title: "Componente 256k"
+	quest.1000000000007436.quest_desc: [
+		"A §aCélula de Fluidos 1k§r armazena fluidos na rede ME."
+	]
+	quest.1000000000007436.title: "Célula de Fluidos 1k"
+	quest.1000000000007437.quest_desc: [
+		"§eAcesso à Rede§r"
+		""
+		"O §aTerminal ME§r mostra tudo o que está guardado na rede e tem busca rápida."
+	]
+	quest.1000000000007437.title: "Terminal ME"
+	quest.1000000000007438.quest_desc: [
+		"O §aTerminal de Fabricação§r junta o terminal a uma grade de fabricação, com os itens vindos da rede."
+	]
+	quest.1000000000007438.title: "Terminal de Fabricação"
+	quest.1000000000007439.quest_desc: [
+		"O §aTerminal de Codificação de Padrões§r cria os padrões usados no autocrafting."
+	]
+	quest.1000000000007439.title: "Terminal de Codificação de Padrões"
+	quest.1000000000007440.quest_desc: [
+		"O §aTerminal de Acesso a Padrões§r gerencia os padrões guardados em provedores da rede."
+	]
+	quest.1000000000007440.title: "Terminal de Acesso a Padrões"
+	quest.1000000000007441.quest_desc: [
+		"O §aBarramento de Armazenamento§r conecta a rede a um inventário externo, como um baú ou uma máquina."
+	]
+	quest.1000000000007441.title: "Barramento de Armazenamento"
+	quest.1000000000007442.quest_desc: [
+		"O §aBarramento de Importação§r puxa itens de um inventário para a rede."
+	]
+	quest.1000000000007442.title: "Barramento de Importação"
+	quest.1000000000007443.quest_desc: [
+		"O §aBarramento de Exportação§r entrega itens da rede para um inventário ou máquina."
+	]
+	quest.1000000000007443.title: "Barramento de Exportação"
+	quest.1000000000007444.quest_desc: [
+		"O §aEmissor de Nível§r emite redstone conforme a quantidade de um item na rede."
+	]
+	quest.1000000000007444.title: "Emissor de Nível"
+	quest.1000000000007445.quest_desc: [
+		"§eMelhorando Dispositivos§r"
+		""
+		"O §aCartão de Capacidade§r expande a capacidade de filtros de alguns dispositivos."
+	]
+	quest.1000000000007445.title: "Cartão de Capacidade"
+	quest.1000000000007446.quest_desc: [
+		"O §aCartão de Velocidade§r faz barramentos e outros dispositivos trabalharem mais rápido."
+	]
+	quest.1000000000007446.title: "Cartão de Velocidade"
+	quest.1000000000007447.quest_desc: [
+		"O §aCartão de Redstone§r permite ligar e desligar o dispositivo com redstone."
+	]
+	quest.1000000000007447.title: "Cartão de Redstone"
+	quest.1000000000007448.quest_desc: [
+		"O §aCartão Fuzzy§r faz os filtros aceitarem variações do mesmo item, como durabilidade diferente."
+	]
+	quest.1000000000007448.title: "Cartão Fuzzy"
+	quest.1000000000007449.quest_desc: [
+		"O §aCartão Inversor§r transforma a lista de filtros em uma lista de bloqueio."
+	]
+	quest.1000000000007449.title: "Cartão Inversor"
+	quest.1000000000007450.quest_desc: [
+		"O §aCartão de Fabricação§r permite que um dispositivo peça itens ao autocrafting."
+	]
+	quest.1000000000007450.title: "Cartão de Fabricação"
+	quest.1000000000007451.quest_desc: [
+		"O §aCartão de Energia§r aumenta a energia guardada por terminais e itens portáteis."
+	]
+	quest.1000000000007451.title: "Cartão de Energia"
+	quest.1000000000007452.quest_desc: [
+		"§eAutocrafting§r"
+		""
+		"A §aInterface ME§r serve de ponte entre a rede e máquinas ou montadores vizinhos."
+	]
+	quest.1000000000007452.title: "Interface ME"
+	quest.1000000000007453.quest_desc: [
+		"O §aProvedor de Padrões ME§r guarda padrões e envia os ingredientes para máquinas e Montadores Moleculares."
+	]
+	quest.1000000000007453.title: "Provedor de Padrões ME"
+	quest.1000000000007454.quest_desc: [
+		"O §aPadrão em Branco§r vira um padrão de verdade no Terminal de Codificação."
+	]
+	quest.1000000000007454.title: "Padrão em Branco"
+	quest.1000000000007455.quest_desc: [
+		"O §aPadrão de Fabricação§r ensina a rede uma receita de fabricação 3x3."
+	]
+	quest.1000000000007455.title: "Padrão de Fabricação"
+	quest.1000000000007456.quest_desc: [
+		"O §aPadrão de Processamento§r ensina a rede a usar uma máquina externa."
+	]
+	quest.1000000000007456.title: "Padrão de Processamento"
+	quest.1000000000007457.quest_desc: [
+		"O §aMontador Molecular§r executa receitas de fabricação ao lado de uma Interface ou de um Provedor de Padrões. Ele não gasta canais."
+	]
+	quest.1000000000007457.title: "Montador Molecular"
+	quest.1000000000007458.quest_desc: [
+		"A §aUnidade de Fabricação§r é a base da CPU de autocrafting, um multibloco."
+	]
+	quest.1000000000007458.title: "Unidade de Fabricação"
+	quest.1000000000007459.quest_desc: [
+		"O §aArmazenamento de Fabricação§r define o tamanho do que a CPU consegue fabricar de uma vez."
+	]
+	quest.1000000000007459.title: "Armazenamento de Fabricação 1k"
+	quest.1000000000007460.quest_desc: [
+		"O §aCoprocessador de Fabricação§r acelera a CPU de autocrafting."
+	]
+	quest.1000000000007460.title: "Coprocessador de Fabricação"
+	quest.1000000000007461.quest_desc: [
+		"O §aMonitor de Fabricação§r mostra o andamento dos trabalhos de autocrafting."
+	]
+	quest.1000000000007461.title: "Monitor de Fabricação"
+	quest.1000000000007462.quest_desc: [
+		"§eSem Fios§r"
+		""
+		"O §aPonto de Acesso Sem Fio§r permite acessar a rede à distância com terminais sem fio."
+	]
+	quest.1000000000007462.title: "Ponto de Acesso Sem Fio"
+	quest.1000000000007463.quest_desc: [
+		"O §aTerminal Sem Fio§r é o terminal portátil para usar a rede de qualquer lugar ao alcance."
+	]
+	quest.1000000000007463.title: "Terminal Sem Fio"
+	quest.1000000000007464.quest_desc: [
+		"O §aReforçador Sem Fio§r aumenta o alcance do Ponto de Acesso."
+	]
+	quest.1000000000007464.title: "Reforçador Sem Fio"
+	quest.1000000000007465.quest_desc: [
+		"O §aTúnel P2P§r leva sinais (itens, fluidos, energia ou redstone) entre dois pontos distantes."
+	]
+	quest.1000000000007465.title: "Túnel P2P"
+	quest.1000000000007466.quest_desc: [
+		"O §aPlano de Aniquilação§r quebra blocos à frente dele e coleta o resultado para a rede."
+	]
+	quest.1000000000007466.title: "Plano de Aniquilação"
+	quest.1000000000007467.quest_desc: [
+		"O §aPlano de Formação§r coloca blocos e itens da rede no mundo."
+	]
+	quest.1000000000007467.title: "Plano de Formação"
+	quest.1000000000007469.quest_desc: [
+		"A §aFerramenta de Rede§r inspeciona a rede, mostrando canais e dispositivos."
+	]
+	quest.1000000000007469.title: "Ferramenta de Rede"
+	quest.1000000000007470.quest_desc: [
+		"O §aCartão de Memória§r copia configurações de um dispositivo para outro."
+	]
+	quest.1000000000007470.title: "Cartão de Memória"
+	quest.1000000000007471.quest_desc: [
+		"§eDobrando o Espaço§r"
+		""
+		"O §aComponente Espacial 2³§r é o componente da menor célula de armazenamento espacial."
+	]
+	quest.1000000000007471.title: "Componente Espacial 2³"
+	quest.1000000000007472.quest_desc: [
+		"A §aCélula de Armazenamento Espacial§r guarda um pedaço do mundo, que pode ser colado de volta em outro lugar."
+	]
+	quest.1000000000007472.title: "Célula de Armazenamento Espacial 2³"
+	quest.1000000000007473.quest_desc: [
+		"A §aPorta de E/S Espacial§r usa as células espaciais para capturar e restaurar uma região do mundo."
+	]
+	quest.1000000000007473.title: "Porta de E/S Espacial"
+	quest.1000000000007474.quest_desc: [
+		"O §aPilar Espacial§r forma, com outros pilares, a estrutura que define a região espacial."
+	]
+	quest.1000000000007474.title: "Pilar Espacial"
+	quest.1000000000007475.quest_desc: [
+		"A §aSingularidade§r é um material avançado do AE2, usado em itens de topo."
+	]
+	quest.1000000000007475.title: "Singularidade"
+	quest.1000000000007476.quest_desc: [
+		"O §aAnel Quântico§r faz parte do Elo Quântico."
+	]
+	quest.1000000000007476.title: "Anel Quântico"
+	quest.1000000000007477.quest_desc: [
+		"O §aElo Quântico§r conecta duas redes distantes, mesmo entre dimensões."
+	]
+	quest.1000000000007477.title: "Elo Quântico"
+	quest.1000000000007501.quest_desc: [
+		"A §aFibra de Quartzo§r leva energia pela rede sem ocupar canais."
+	]
+	quest.1000000000007501.title: "Fibra de Quartzo"
+	quest.1000000000007502.quest_desc: [
+		"O §aBarramento de Alternância§r liga e desliga a conexão entre duas partes da rede, controlado por redstone."
+	]
+	quest.1000000000007502.title: "Barramento de Alternância"
+	quest.1000000000007503.quest_desc: [
+		"O §aAplicador de Cores§r pinta cabos e dispositivos, útil para organizar redes grandes."
+	]
+	quest.1000000000007503.title: "Aplicador de Cores"
+	quest.1000000000007504.quest_desc: [
+		"O §aAcelerador de Crescimento§r acelera o crescimento de cristais de quartzo ao lado dele."
+	]
+	quest.1000000000007504.title: "Acelerador de Crescimento"
+	quest.1000000000007505.quest_desc: [
+		"O §aCajado Carregado§r é uma arma elétrica que pode ser recarregada no Carregador."
+	]
+	quest.1000000000007505.title: "Cajado Carregado"
+	quest.1000000000007506.quest_desc: [
+		"O §aManipulador de Entropia§r esquenta e esfria blocos, transformando-os."
+	]
+	quest.1000000000007506.title: "Manipulador de Entropia"
+	quest.1000000000007507.quest_desc: [
+		"O §aTerminal de Fabricação Sem Fio§r junta o terminal sem fio à grade de fabricação."
+	]
+	quest.1000000000007507.title: "Terminal de Fabricação Sem Fio"
+	quest.1000000000007508.quest_desc: [
+		"O §aCartão de Anulação§r destrói o excesso de itens de uma célula cheia."
+	]
+	quest.1000000000007508.title: "Cartão de Anulação"
+	quest.1000000000007509.quest_desc: [
+		"O §aCartão de Distribuição Igualitária§r reparte os itens igualmente entre os destinos."
+	]
+	quest.1000000000007509.title: "Cartão de Distribuição Igualitária"
+	quest.1000000000007510.quest_desc: [
+		"§eFiltrando o que Entra§r"
+		""
+		"A §aBancada de Células§r configura as células com filtros, para que cada uma aceite só o que você quer."
+	]
+	quest.1000000000007510.title: "Bancada de Células"
+	quest.1000000000007511.quest_desc: [
+		"A §aPorta de E/S ME§r move itens entre células e a rede, para encher ou esvaziar células automaticamente."
+	]
+	quest.1000000000007511.title: "Porta de E/S ME"
+	quest.1000000000007512.quest_desc: [
+		"A §aCélula Portátil§r é uma célula com bateria e interface próprias, para carregar itens por aí."
+	]
+	quest.1000000000007512.title: "Célula Portátil de Itens"
+	quest.1000000000007513.quest_desc: [
+		"§eMatéria Comprimida§r"
+		""
+		"O §aCondensador§r comprime materiais em Bolas de Matéria ou Singularidades."
+	]
+	quest.1000000000007513.title: "Condensador"
+	quest.1000000000007514.quest_desc: [
+		"A §aBola de Matéria§r serve de munição do Canhão de Matéria e de ingrediente em receitas avançadas."
+	]
+	quest.1000000000007514.title: "Bola de Matéria"
+	quest.1000000000007515.quest_desc: [
+		"O §aCanhão de Matéria§r dispara munição direto da rede ME, usando energia."
+	]
+	quest.1000000000007515.title: "Canhão de Matéria"
+	quest.1000000000007516.quest_desc: [
+		"A §aSingularidade Quântica Emaranhada§r é sempre feita em pares e é a base do Elo Quântico."
+	]
+	quest.1000000000007516.title: "Singularidade Quântica Emaranhada"
+	quest.1000000000007517.quest_desc: [
+		"A §aCélula Espacial 16³§r guarda uma região bem maior do mundo."
+	]
+	quest.1000000000007517.title: "Célula Espacial 16³"
+	quest.1000000000007518.quest_desc: [
+		"A §aCélula Espacial 128³§r é a maior célula espacial do AE2."
+	]
+	quest.1000000000007518.title: "Célula Espacial 128³"
+	quest.1000000000007519.quest_desc: [
+		"A §aÂncora Espacial§r mantém os chunks ao redor carregados."
+	]
+	quest.1000000000007519.title: "Âncora Espacial"
+}

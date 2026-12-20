@@ -1,0 +1,186 @@
+{
+	quest.20000000750001.quest_desc: [
+		"Luva que muda o jeito de lutar: soca e golpeia com as mãos."
+	]
+	quest.20000000750001.title: "Luva de Combate"
+	quest.20000000750002.quest_desc: [
+		"Espada de treino de madeira."
+	]
+	quest.20000000750002.title: "Bokken"
+	quest.20000000750003.quest_desc: [
+		"Espada japonesa lendária, que dá combos rápidos."
+	]
+	quest.20000000750003.title: "Uchigatana"
+	quest.20000000750004.quest_desc: [
+		"Ensina uma habilidade nova de combate. Abra o painel de habilidades para usar."
+	]
+	quest.20000000750004.title: "Livro de Habilidades"
+	quest.20000000750005.quest_desc: [
+		"Espada japonesa longa e curva, rápida e precisa."
+	]
+	quest.20000000750005.title: "Tachi de Ferro"
+	quest.20000000750006.quest_desc: [
+		"Espada japonesa longa e curva, rápida e precisa."
+	]
+	quest.20000000750006.title: "Tachi de Diamante"
+	quest.20000000750007.quest_desc: [
+		"Espada japonesa longa e curva, rápida e precisa."
+	]
+	quest.20000000750007.title: "Tachi de Netherita"
+	quest.20000000750008.quest_desc: [
+		"Espada longa de duas mãos, com golpes amplos."
+	]
+	quest.20000000750008.title: "Espada Longa de Ferro"
+	quest.20000000750009.quest_desc: [
+		"Espada longa de duas mãos, com golpes amplos."
+	]
+	quest.20000000750009.title: "Espada Longa de Diamante"
+	quest.20000000750010.quest_desc: [
+		"Espada longa de duas mãos, com golpes amplos."
+	]
+	quest.20000000750010.title: "Espada Longa de Netherita"
+	quest.20000000750011.quest_desc: [
+		"Lança que acerta de longe e perfura."
+	]
+	quest.20000000750011.title: "Lança de Ferro"
+	quest.20000000750012.quest_desc: [
+		"Lança que acerta de longe e perfura."
+	]
+	quest.20000000750012.title: "Lança de Diamante"
+	quest.20000000750013.quest_desc: [
+		"Lança que acerta de longe e perfura."
+	]
+	quest.20000000750013.title: "Lança de Netherita"
+	quest.20000000750014.quest_desc: [
+		"Espada enorme: devagar, mas muito forte."
+	]
+	quest.20000000750014.title: "Montante de Ferro"
+	quest.20000000750015.quest_desc: [
+		"Espada enorme: devagar, mas muito forte."
+	]
+	quest.20000000750015.title: "Montante de Diamante"
+	quest.20000000750016.quest_desc: [
+		"Espada enorme: devagar, mas muito forte."
+	]
+	quest.20000000750016.title: "Montante de Netherita"
+	quest.20000000750017.quest_desc: [
+		"Arma curta e rápida, boa para combos."
+	]
+	quest.20000000750017.title: "Adaga de Ferro"
+	quest.20000000750018.quest_desc: [
+		"Arma curta e rápida, boa para combos."
+	]
+	quest.20000000750018.title: "Adaga de Diamante"
+	quest.20000000750019.quest_desc: [
+		"Arma curta e rápida, boa para combos."
+	]
+	quest.20000000750019.title: "Adaga de Netherita"
+	quest.20000000750020.quest_desc: [
+		"Material básico para cabos. Duas peças de couro viram seis tiras."
+	]
+	quest.20000000750020.title: "Tira de Couro"
+	quest.20000000750021.quest_desc: [
+		"Cabo de armas medievais, feito de graveto e tira de couro."
+	]
+	quest.20000000750021.title: "Cabo"
+	quest.20000000750022.quest_desc: [
+		"Haste longa para lanças e alabardas."
+	]
+	quest.20000000750022.title: "Haste"
+	quest.20000000750023.quest_desc: [
+		"Obtida fundindo barras de ferro em um alto-forno."
+	]
+	quest.20000000750023.title: "Barra de Aço"
+	quest.20000000750024.quest_desc: [
+		"Placa pequena feita de pepitas de aço."
+	]
+	quest.20000000750024.title: "Placa Pequena de Aço"
+	quest.20000000750025.quest_desc: [
+		"Espada medieval curta. Base para as espadas maiores."
+	]
+	quest.20000000750025.title: "Espada Curta de Ferro"
+	quest.20000000750026.quest_desc: [
+		"Espada grande de duas mãos."
+	]
+	quest.20000000750026.title: "Claymore de Ferro"
+	quest.20000000750027.quest_desc: [
+		"Espada usada com uma ou duas mãos."
+	]
+	quest.20000000750027.title: "Espada Bastarda de Ferro"
+	quest.20000000750028.quest_desc: [
+		"Espadão de aço, enorme e pesado."
+	]
+	quest.20000000750028.title: "Zweihander de Aço"
+	quest.20000000750029.quest_desc: [
+		"Lança longa, para manter inimigos à distância."
+	]
+	quest.20000000750029.title: "Pique de Ferro"
+	quest.20000000750030.quest_desc: [
+		"Maça que quebra armaduras."
+	]
+	quest.20000000750030.title: "Maça Pesada de Ferro"
+	quest.20000000750031.quest_desc: [
+		"Martelo de aço, usado também como arma."
+	]
+	quest.20000000750031.title: "Martelo de Ferreiro"
+	quest.20000000750032.quest_desc: [
+		"Arco maior, com mais alcance."
+	]
+	quest.20000000750032.title: "Arco Longo"
+	quest.20000000750033.quest_desc: [
+		"Besta de aço, forte e lenta."
+	]
+	quest.20000000750033.title: "Besta Pesada"
+	quest.20000000750034.quest_desc: [
+		"Escudo medieval de madeira. Base para os escudos de metal."
+	]
+	quest.20000000750034.title: "Escudo Heater de Madeira"
+	quest.20000000750035.quest_desc: [
+		"Escudo reforçado com ferro."
+	]
+	quest.20000000750035.title: "Escudo Heater de Ferro"
+	quest.20000000750036.quest_desc: [
+		"Escudo reforçado com diamante."
+	]
+	quest.20000000750036.title: "Escudo Heater de Diamante"
+	quest.20000000750037.quest_desc: [
+		"O escudo mais forte do mod."
+	]
+	quest.20000000750037.title: "Escudo Heater de Netherita"
+	quest.20000000750038.quest_desc: [
+		"Escudo pequeno e leve, de aço."
+	]
+	quest.20000000750038.title: "Broquel de Aço"
+	quest.20000000750039.quest_desc: [
+		"Armadura acolchoada, a primeira peça de proteção medieval."
+	]
+	quest.20000000750039.title: "Gambeson"
+	quest.20000000750040.quest_desc: [
+		"Armadura de malha de aço."
+	]
+	quest.20000000750040.title: "Cota de Malha"
+	quest.20000000750041.quest_desc: [
+		"Peitoral de aço com placas."
+	]
+	quest.20000000750041.title: "Meia-Armadura"
+	quest.20000000750042.quest_desc: [
+		"Armadura completa de placas de aço. Evolui da meia-armadura."
+	]
+	quest.20000000750042.title: "Armadura de Cavaleiro"
+	quest.20000000750043.quest_desc: [
+		"Armadura de cruzado, com tecido por cima da malha reforçada."
+	]
+	quest.20000000750043.title: "Armadura de Cruzado"
+	quest.20000000750044.quest_desc: [
+		"Elmo medieval de aço."
+	]
+	quest.20000000750044.title: "Barbuta"
+	quest.20000000750045.quest_desc: [
+		"Elmo fechado de cavaleiro, evolução da barbuta."
+	]
+	quest.20000000750045.title: "Elmo Armet"
+	quest.20000000750046.quest_desc: [
+		"Elmo grande e fechado, com malha por baixo."
+	]
+	quest.20000000750046.title: "Grande Elmo"
+}

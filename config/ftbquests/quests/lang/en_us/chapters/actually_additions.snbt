@@ -1,0 +1,374 @@
+{
+	quest.2000000000860001.quest_desc: [
+		"Transforma itens com lasers e lentes. Ele é o coração do Actually Additions."
+	]
+	quest.2000000000860001.title: "Reconstrutor Atômico"
+	quest.2000000000860002.quest_desc: [
+		"Peça que define o que o reconstrutor faz."
+	]
+	quest.2000000000860002.title: "Lente"
+	quest.2000000000860003.quest_desc: [
+		"Cristal vermelho, base da energia do mod."
+	]
+	quest.2000000000860003.title: "Cristal Restonia"
+	quest.2000000000860004.quest_desc: [
+		"Cristal azul."
+	]
+	quest.2000000000860004.title: "Cristal Palis"
+	quest.2000000000860005.quest_desc: [
+		"Cristal azul-claro."
+	]
+	quest.2000000000860005.title: "Cristal Diamatine"
+	quest.2000000000860006.quest_desc: [
+		"Cristal preto."
+	]
+	quest.2000000000860006.title: "Cristal do Vazio"
+	quest.2000000000860007.quest_desc: [
+		"Cristal verde."
+	]
+	quest.2000000000860007.title: "Cristal Emeradic"
+	quest.2000000000860008.quest_desc: [
+		"Cristal branco."
+	]
+	quest.2000000000860008.title: "Cristal Enori"
+	quest.2000000000860009.quest_desc: [
+		"Fortalece cristais e sementes usando energia e itens em pedestais."
+	]
+	quest.2000000000860009.title: "Fortalecedor"
+	quest.2000000000860010.quest_desc: [
+		"Versão mais forte do cristal vermelho."
+	]
+	quest.2000000000860010.title: "Cristal Restonia Fortalecido"
+	quest.2000000000860011.quest_desc: [
+		"Versão mais forte do cristal azul."
+	]
+	quest.2000000000860011.title: "Cristal Palis Fortalecido"
+	quest.2000000000860012.quest_desc: [
+		"Versão mais forte do cristal azul-claro."
+	]
+	quest.2000000000860012.title: "Cristal Diamatine Fortalecido"
+	quest.2000000000860013.quest_desc: [
+		"Versão mais forte do cristal preto."
+	]
+	quest.2000000000860013.title: "Cristal do Vazio Fortalecido"
+	quest.2000000000860014.quest_desc: [
+		"Versão mais forte do cristal verde."
+	]
+	quest.2000000000860014.title: "Cristal Emeradic Fortalecido"
+	quest.2000000000860015.quest_desc: [
+		"Versão mais forte do cristal branco."
+	]
+	quest.2000000000860015.title: "Cristal Enori Fortalecido"
+	quest.2000000000860016.quest_desc: [
+		"Tira encantamentos dos itens."
+	]
+	quest.2000000000860016.title: "Lente de Desencantamento"
+	quest.2000000000860017.quest_desc: [
+		"Faz o reconstrutor minerar minérios do subsolo."
+	]
+	quest.2000000000860017.title: "Lente do Minerador"
+	quest.2000000000860018.quest_desc: [
+		"Quartzo escuro, usado em muitas peças."
+	]
+	quest.2000000000860018.title: "Quartzo Negro"
+	quest.2000000000860019.quest_desc: [
+		"Queima carvão para gerar energia."
+	]
+	quest.2000000000860019.title: "Gerador a Carvão"
+	quest.2000000000860020.quest_desc: [
+		"Gera energia comendo folhas."
+	]
+	quest.2000000000860020.title: "Gerador de Folhas"
+	quest.2000000000860021.quest_desc: [
+		"Queima óleo de canola refinado."
+	]
+	quest.2000000000860021.title: "Gerador a Óleo"
+	quest.2000000000860022.quest_desc: [
+		"Plante para obter canola."
+	]
+	quest.2000000000860022.title: "Sementes de Canola"
+	quest.2000000000860023.quest_desc: [
+		"Espreme canola e gera óleo."
+	]
+	quest.2000000000860023.title: "Prensa de Canola"
+	quest.2000000000860024.quest_desc: [
+		"Refina o óleo de canola."
+	]
+	quest.2000000000860024.title: "Barril de Fermentação"
+	quest.2000000000860025.quest_desc: [
+		"Combustível do gerador a óleo."
+	]
+	quest.2000000000860025.title: "Óleo de Canola Refinado"
+	quest.2000000000860026.quest_desc: [
+		"Gera energia a partir de plantas."
+	]
+	quest.2000000000860026.title: "Biorreator"
+	quest.2000000000860027.quest_desc: [
+		"Guarda energia."
+	]
+	quest.2000000000860027.title: "Bateria Simples"
+	quest.2000000000860028.quest_desc: [
+		"Guarda mais energia."
+	]
+	quest.2000000000860028.title: "Bateria Dupla"
+	quest.2000000000860029.quest_desc: [
+		"Guarda mais energia."
+	]
+	quest.2000000000860029.title: "Bateria Tripla"
+	quest.2000000000860030.quest_desc: [
+		"Guarda mais energia."
+	]
+	quest.2000000000860030.title: "Bateria Quádrupla"
+	quest.2000000000860031.quest_desc: [
+		"A maior bateria portátil."
+	]
+	quest.2000000000860031.title: "Bateria Quíntupla"
+	quest.2000000000860032.quest_desc: [
+		"Guarda e carrega baterias."
+	]
+	quest.2000000000860032.title: "Caixa de Baterias"
+	quest.2000000000860033.quest_desc: [
+		"Leva energia por lasers."
+	]
+	quest.2000000000860033.title: "Retransmissor de Energia"
+	quest.2000000000860034.quest_desc: [
+		"Retransmissor mais potente."
+	]
+	quest.2000000000860034.title: "Retransmissor de Energia Avançado"
+	quest.2000000000860035.quest_desc: [
+		"O retransmissor mais potente."
+	]
+	quest.2000000000860035.title: "Retransmissor de Energia Extremo"
+	quest.2000000000860036.quest_desc: [
+		"Leva itens por lasers."
+	]
+	quest.2000000000860036.title: "Retransmissor de Itens"
+	quest.2000000000860037.quest_desc: [
+		"Leva fluidos por lasers."
+	]
+	quest.2000000000860037.title: "Retransmissor de Fluidos"
+	quest.2000000000860038.quest_desc: [
+		"Liga os retransmissores entre si."
+	]
+	quest.2000000000860038.title: "Chave de Laser"
+	quest.2000000000860039.quest_desc: [
+		"Carrega itens com energia."
+	]
+	quest.2000000000860039.title: "Energizador"
+	quest.2000000000860040.quest_desc: [
+		"Tira a energia de itens."
+	]
+	quest.2000000000860040.title: "Esgotador"
+	quest.2000000000860041.quest_desc: [
+		"Gera energia com lava."
+	]
+	quest.2000000000860041.title: "Coletor de Calor"
+	quest.2000000000860042.quest_desc: [
+		"Tritura minérios em pó, dobrando o rendimento."
+	]
+	quest.2000000000860042.title: "Triturador"
+	quest.2000000000860043.quest_desc: [
+		"Duas trituradoras em uma."
+	]
+	quest.2000000000860043.title: "Triturador Duplo"
+	quest.2000000000860044.quest_desc: [
+		"Funde itens com energia."
+	]
+	quest.2000000000860044.title: "Fornalha Elétrica"
+	quest.2000000000860045.quest_desc: [
+		"Planta e colhe sozinho."
+	]
+	quest.2000000000860045.title: "Fazendeiro"
+	quest.2000000000860046.quest_desc: [
+		"Coloca blocos à frente."
+	]
+	quest.2000000000860046.title: "Colocador Automático"
+	quest.2000000000860047.quest_desc: [
+		"Quebra blocos à frente."
+	]
+	quest.2000000000860047.title: "Quebrador Automático"
+	quest.2000000000860048.quest_desc: [
+		"Larga itens com precisão."
+	]
+	quest.2000000000860048.title: "Largador de Precisão"
+	quest.2000000000860049.quest_desc: [
+		"Alimenta animais por perto."
+	]
+	quest.2000000000860049.title: "Alimentador Automático"
+	quest.2000000000860050.quest_desc: [
+		"Coleta fluidos do mundo."
+	]
+	quest.2000000000860050.title: "Coletor de Fluidos"
+	quest.2000000000860051.quest_desc: [
+		"Coloca fluidos no mundo."
+	]
+	quest.2000000000860051.title: "Colocador de Fluidos"
+	quest.2000000000860052.quest_desc: [
+		"Escava para baixo."
+	]
+	quest.2000000000860052.title: "Escavador Vertical"
+	quest.2000000000860053.quest_desc: [
+		"Quebra blocos mais longe."
+	]
+	quest.2000000000860053.title: "Quebrador de Longo Alcance"
+	quest.2000000000860054.quest_desc: [
+		"Coleta itens num raio."
+	]
+	quest.2000000000860054.title: "Coletor de Longo Alcance"
+	quest.2000000000860055.quest_desc: [
+		"Transforma experiência em itens."
+	]
+	quest.2000000000860055.title: "Solidificador de Experiência"
+	quest.2000000000860056.quest_desc: [
+		"Fabrica lava com energia."
+	]
+	quest.2000000000860056.title: "Controlador da Fábrica de Lava"
+	quest.2000000000860057.quest_desc: [
+		"Dá acesso a inventários."
+	]
+	quest.2000000000860057.title: "Interface de Itens"
+	quest.2000000000860058.quest_desc: [
+		"Filtra itens nas máquinas."
+	]
+	quest.2000000000860058.title: "Filtro de Itens"
+	quest.2000000000860059.quest_desc: [
+		"Evita explosões em cadeia."
+	]
+	quest.2000000000860059.title: "Absorvedor de Choque"
+	quest.2000000000860060.quest_desc: [
+		"Dá acesso ao inventário de um jogador."
+	]
+	quest.2000000000860060.title: "Interface do Jogador"
+	quest.2000000000860061.quest_desc: [
+		"Liga lâmpadas coloridas."
+	]
+	quest.2000000000860061.title: "Controlador de Lâmpadas"
+	quest.2000000000860062.quest_desc: [
+		"Ferramenta tudo em um de madeira."
+	]
+	quest.2000000000860062.title: "AIOT de Madeira"
+	quest.2000000000860063.quest_desc: [
+		"Ferramenta tudo em um de pedra."
+	]
+	quest.2000000000860063.title: "AIOT de Pedra"
+	quest.2000000000860064.quest_desc: [
+		"Ferramenta tudo em um de ferro."
+	]
+	quest.2000000000860064.title: "AIOT de Ferro"
+	quest.2000000000860065.quest_desc: [
+		"Ferramenta tudo em um de ouro."
+	]
+	quest.2000000000860065.title: "AIOT de Ouro"
+	quest.2000000000860066.quest_desc: [
+		"Ferramenta tudo em um de diamante."
+	]
+	quest.2000000000860066.title: "AIOT de Diamante"
+	quest.2000000000860067.quest_desc: [
+		"A melhor ferramenta tudo em um."
+	]
+	quest.2000000000860067.title: "AIOT de Netherite"
+	quest.2000000000860068.quest_desc: [
+		"Peça central da furadeira."
+	]
+	quest.2000000000860068.title: "Núcleo da Furadeira"
+	quest.2000000000860069.quest_desc: [
+		"Furadeira mais rápida."
+	]
+	quest.2000000000860069.title: "Aumento de Velocidade I"
+	quest.2000000000860070.quest_desc: [
+		"Furadeira mais rápida."
+	]
+	quest.2000000000860070.title: "Aumento de Velocidade II"
+	quest.2000000000860071.quest_desc: [
+		"Furadeira mais rápida."
+	]
+	quest.2000000000860071.title: "Aumento de Velocidade III"
+	quest.2000000000860072.quest_desc: [
+		"Fura 3x3."
+	]
+	quest.2000000000860072.title: "Aumento de Área I"
+	quest.2000000000860073.quest_desc: [
+		"Fura 5x5."
+	]
+	quest.2000000000860073.title: "Aumento de Área II"
+	quest.2000000000860074.quest_desc: [
+		"Dá fortuna à furadeira."
+	]
+	quest.2000000000860074.title: "Aumento de Fortuna I"
+	quest.2000000000860075.quest_desc: [
+		"Dá toque suave à furadeira."
+	]
+	quest.2000000000860075.title: "Aumento de Toque Suave"
+	quest.2000000000860076.quest_desc: [
+		"Mostram informações das máquinas."
+	]
+	quest.2000000000860076.title: "Óculos do Engenheiro"
+	quest.2000000000860077.quest_desc: [
+		"Base dos anéis mágicos."
+	]
+	quest.2000000000860077.title: "Anel"
+	quest.2000000000860078.quest_desc: [
+		"Acelera plantas por perto."
+	]
+	quest.2000000000860078.title: "Anel do Crescimento"
+	quest.2000000000860079.quest_desc: [
+		"Atrai itens."
+	]
+	quest.2000000000860079.title: "Anel de Magnetismo"
+	quest.2000000000860080.quest_desc: [
+		"Teleporta você para onde olha."
+	]
+	quest.2000000000860080.title: "Cajado de Teleporte"
+	quest.2000000000860081.quest_desc: [
+		"Mochila que guarda itens."
+	]
+	quest.2000000000860081.title: "Saco do Viajante"
+	quest.2000000000860082.quest_desc: [
+		"Saco que descarta o que entra."
+	]
+	quest.2000000000860082.title: "Saco do Vazio"
+	quest.2000000000860083.quest_desc: [
+		"Corta folhas ao redor."
+	]
+	quest.2000000000860083.title: "Soprador de Folhas"
+	quest.2000000000860084.quest_desc: [
+		"Liga blocos distantes."
+	]
+	quest.2000000000860084.title: "Conector Fantasma"
+	quest.2000000000860085.quest_desc: [
+		"Acessa inventários à distância."
+	]
+	quest.2000000000860085.title: "Face de Itens Fantasma"
+	quest.2000000000860086.quest_desc: [
+		"Acessa tanques à distância."
+	]
+	quest.2000000000860086.title: "Face de Líquidos Fantasma"
+	quest.2000000000860087.quest_desc: [
+		"Liga energia à distância."
+	]
+	quest.2000000000860087.title: "Face de Energia Fantasma"
+	quest.2000000000860088.quest_desc: [
+		"Liga sinal à distância."
+	]
+	quest.2000000000860088.title: "Face de Redstone Fantasma"
+	quest.2000000000860089.quest_desc: [
+		"Quebra blocos à distância."
+	]
+	quest.2000000000860089.title: "Quebrador Fantasma"
+	quest.2000000000860090.quest_desc: [
+		"Coloca blocos à distância."
+	]
+	quest.2000000000860090.title: "Colocador Fantasma"
+	quest.2000000000860091.quest_desc: [
+		"Aumenta o alcance dos fantasmas."
+	]
+	quest.2000000000860091.title: "Amplificador de Alcance"
+	quest.2000000000860092.quest_desc: [
+		"Base das bebidas de café."
+	]
+	quest.2000000000860092.title: "Copo Vazio"
+	quest.2000000000860093.quest_desc: [
+		"Faz café com bônus."
+	]
+	quest.2000000000860093.title: "Cafeteira"
+}

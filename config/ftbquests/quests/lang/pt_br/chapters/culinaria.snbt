@@ -1,0 +1,258 @@
+{
+	quest.2000000000850001.quest_desc: [
+		"A primeira faca: corta ingredientes e colhe palha."
+	]
+	quest.2000000000850001.title: "Faca de Pederneira"
+	quest.2000000000850002.quest_desc: [
+		"Faca resistente para a cozinha."
+	]
+	quest.2000000000850002.title: "Faca de Ferro"
+	quest.2000000000850003.quest_desc: [
+		"Corta rápido, mas desgasta depressa."
+	]
+	quest.2000000000850003.title: "Faca de Ouro"
+	quest.2000000000850004.quest_desc: [
+		"Faca durável e afiada."
+	]
+	quest.2000000000850004.title: "Faca de Diamante"
+	quest.2000000000850005.quest_desc: [
+		"A melhor faca de cozinha."
+	]
+	quest.2000000000850005.title: "Faca de Netherite"
+	quest.2000000000850006.quest_desc: [
+		"Corte ingredientes com a faca sobre a tábua."
+	]
+	quest.2000000000850006.title: "Tábua de Corte"
+	quest.2000000000850007.quest_desc: [
+		"Cozinha refeições com vários ingredientes."
+	]
+	quest.2000000000850007.title: "Panela"
+	quest.2000000000850008.quest_desc: [
+		"Frita alimentos sobre uma fonte de calor."
+	]
+	quest.2000000000850008.title: "Frigideira"
+	quest.2000000000850009.quest_desc: [
+		"Cozinha com panelas e frigideiras em cima."
+	]
+	quest.2000000000850009.title: "Fogão"
+	quest.2000000000850010.quest_desc: [
+		"Corda trançada de palha, boa para a lavoura e para a construção."
+	]
+	quest.2000000000850010.title: "Corda"
+	quest.2000000000850011.quest_desc: [
+		"Obtida ao cortar plantas com a faca."
+	]
+	quest.2000000000850011.title: "Palha"
+	quest.2000000000850012.quest_desc: [
+		"Fertiliza o solo e acelera as plantações."
+	]
+	quest.2000000000850012.title: "Composto Orgânico"
+	quest.2000000000850013.quest_desc: [
+		"Tecido de corda e palha para tendas e placas."
+	]
+	quest.2000000000850013.title: "Lona"
+	quest.2000000000850014.quest_desc: [
+		"Guarda alimentos e itens soltos."
+	]
+	quest.2000000000850014.title: "Cesta de Madeira"
+	quest.2000000000850015.quest_desc: [
+		"Base para massas, pães e tortas."
+	]
+	quest.2000000000850015.title: "Massa de Trigo"
+	quest.2000000000850016.quest_desc: [
+		"Casca para tortas e bolos."
+	]
+	quest.2000000000850016.title: "Massa de Torta"
+	quest.2000000000850017.quest_desc: [
+		"Plante em solo fértil para colher tomates."
+	]
+	quest.2000000000850017.title: "Sementes de Tomate"
+	quest.2000000000850018.quest_desc: [
+		"Ingrediente de molhos e saladas."
+	]
+	quest.2000000000850018.title: "Tomate"
+	quest.2000000000850019.quest_desc: [
+		"Base de massas e ensopados."
+	]
+	quest.2000000000850019.title: "Molho de Tomate"
+	quest.2000000000850020.quest_desc: [
+		"Plante para colher repolhos."
+	]
+	quest.2000000000850020.title: "Sementes de Repolho"
+	quest.2000000000850021.quest_desc: [
+		"Ingrediente de saladas e rolinhos."
+	]
+	quest.2000000000850021.title: "Repolho"
+	quest.2000000000850022.quest_desc: [
+		"Tempera quase tudo na cozinha."
+	]
+	quest.2000000000850022.title: "Cebola"
+	quest.2000000000850023.quest_desc: [
+		"Cultivado na água rasa."
+	]
+	quest.2000000000850023.title: "Arroz"
+	quest.2000000000850024.quest_desc: [
+		"Cozido na panela, acompanha muitos pratos."
+	]
+	quest.2000000000850024.title: "Arroz Cozido"
+	quest.2000000000850025.quest_desc: [
+		"Ovo feito na frigideira."
+	]
+	quest.2000000000850025.title: "Ovo Frito"
+	quest.2000000000850026.quest_desc: [
+		"Carne moída pronta para grelhar."
+	]
+	quest.2000000000850026.title: "Hambúrguer de Carne"
+	quest.2000000000850027.quest_desc: [
+		"Bacon crocante."
+	]
+	quest.2000000000850027.title: "Bacon Cozido"
+	quest.2000000000850028.quest_desc: [
+		"Pão, carne e vegetais."
+	]
+	quest.2000000000850028.title: "Hambúrguer"
+	quest.2000000000850029.quest_desc: [
+		"Bacon, pão e vegetais."
+	]
+	quest.2000000000850029.title: "Sanduíche de Bacon"
+	quest.2000000000850030.quest_desc: [
+		"Frango, pão e vegetais."
+	]
+	quest.2000000000850030.title: "Sanduíche de Frango"
+	quest.2000000000850031.quest_desc: [
+		"Salada de verduras e legumes."
+	]
+	quest.2000000000850031.title: "Salada Mista"
+	quest.2000000000850032.quest_desc: [
+		"Frutas picadas."
+	]
+	quest.2000000000850032.title: "Salada de Frutas"
+	quest.2000000000850033.quest_desc: [
+		"Legumes cozidos na panela."
+	]
+	quest.2000000000850033.title: "Sopa de Legumes"
+	quest.2000000000850034.quest_desc: [
+		"Carne e legumes na panela."
+	]
+	quest.2000000000850034.title: "Ensopado de Carne"
+	quest.2000000000850035.quest_desc: [
+		"Frango e legumes na panela."
+	]
+	quest.2000000000850035.title: "Sopa de Frango"
+	quest.2000000000850036.quest_desc: [
+		"Peixe e legumes na panela."
+	]
+	quest.2000000000850036.title: "Ensopado de Peixe"
+	quest.2000000000850037.quest_desc: [
+		"Caldo de osso na panela."
+	]
+	quest.2000000000850037.title: "Caldo de Osso"
+	quest.2000000000850038.quest_desc: [
+		"Caldo com massa."
+	]
+	quest.2000000000850038.title: "Sopa de Macarrão"
+	quest.2000000000850039.quest_desc: [
+		"Massa com carne e molho."
+	]
+	quest.2000000000850039.title: "Macarrão com Almôndegas"
+	quest.2000000000850040.quest_desc: [
+		"Legumes refogados."
+	]
+	quest.2000000000850040.title: "Ratatouille"
+	quest.2000000000850041.quest_desc: [
+		"Batata assada recheada."
+	]
+	quest.2000000000850041.title: "Batata Recheada"
+	quest.2000000000850042.quest_desc: [
+		"Prato forte."
+	]
+	quest.2000000000850042.title: "Bife com Batatas"
+	quest.2000000000850043.quest_desc: [
+		"Massa recheada."
+	]
+	quest.2000000000850043.title: "Pastéis Cozidos"
+	quest.2000000000850044.quest_desc: [
+		"Alga, arroz e recheio."
+	]
+	quest.2000000000850044.title: "Rolinho de Alga"
+	quest.2000000000850045.quest_desc: [
+		"Rolinho com salmão."
+	]
+	quest.2000000000850045.title: "Rolinho de Salmão"
+	quest.2000000000850046.quest_desc: [
+		"Bebida de maçã."
+	]
+	quest.2000000000850046.title: "Cidra de Maçã"
+	quest.2000000000850047.quest_desc: [
+		"Bebida quente que dá bônus."
+	]
+	quest.2000000000850047.title: "Chocolate Quente"
+	quest.2000000000850048.quest_desc: [
+		"Suco refrescante."
+	]
+	quest.2000000000850048.title: "Suco de Melancia"
+	quest.2000000000850049.quest_desc: [
+		"Torta doce de frutas vermelhas."
+	]
+	quest.2000000000850049.title: "Cheesecake de Frutas Vermelhas"
+	quest.2000000000850050.quest_desc: [
+		"Doce de mel."
+	]
+	quest.2000000000850050.title: "Biscoito de Mel"
+	quest.2000000000850051.quest_desc: [
+		"Livro que mostra o que dá para fazer com o que está na cozinha."
+	]
+	quest.2000000000850051.title: "Livro de Receitas"
+	quest.2000000000850052.quest_desc: [
+		"Fabrica pratos usando itens dos baús ao redor."
+	]
+	quest.2000000000850052.title: "Mesa de Cozinha"
+	quest.2000000000850053.quest_desc: [
+		"Balcão que guarda ingredientes."
+	]
+	quest.2000000000850053.title: "Balcão de Cozinha"
+	quest.2000000000850054.quest_desc: [
+		"Armário que guarda ingredientes."
+	]
+	quest.2000000000850054.title: "Armário de Cozinha"
+	quest.2000000000850055.quest_desc: [
+		"Liga móveis de cozinha à mesa."
+	]
+	quest.2000000000850055.title: "Conector de Cozinha"
+	quest.2000000000850056.quest_desc: [
+		"Fornece água para a cozinha."
+	]
+	quest.2000000000850056.title: "Pia"
+	quest.2000000000850057.quest_desc: [
+		"Esquenta os pratos que vão ao forno."
+	]
+	quest.2000000000850057.title: "Unidade de Aquecimento"
+	quest.2000000000850058.quest_desc: [
+		"Resfria ingredientes."
+	]
+	quest.2000000000850058.title: "Unidade de Gelo"
+	quest.2000000000850059.quest_desc: [
+		"Guarda leite."
+	]
+	quest.2000000000850059.title: "Jarra de Leite"
+	quest.2000000000850060.quest_desc: [
+		"Guarda frutas."
+	]
+	quest.2000000000850060.title: "Cesta de Frutas"
+	quest.2000000000850061.quest_desc: [
+		"Guarda temperos."
+	]
+	quest.2000000000850061.title: "Porta-Temperos"
+	quest.2000000000850062.quest_desc: [
+		"Guarda ferramentas de cozinha."
+	]
+	quest.2000000000850062.title: "Porta-Ferramentas"
+	quest.2000000000850063.quest_desc: [
+		"Faz torradas."
+	]
+	quest.2000000000850063.title: "Torradeira"
+	quest.2000000000850064.quest_desc: [
+		"Guarda alimentos por mais tempo."
+	]
+	quest.2000000000850064.title: "Câmara de Conservação"
+}

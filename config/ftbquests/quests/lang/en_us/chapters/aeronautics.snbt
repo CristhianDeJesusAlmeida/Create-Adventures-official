@@ -1,0 +1,180 @@
+{
+	quest.1000000000001031.quest_desc: [
+		"O §aMontador de Física (Physics Assembler)§r é o coração de toda a engenharia aeronáutica. É ele que permite transformar estruturas estáticas do Create em máquinas voadoras dinâmicas."
+	]
+	quest.1000000000001031.title: "O Despertar dos Céus"
+	quest.1000000000001032.quest_desc: [
+		"Valide sua montagem e prepare o terreno para dar vida aos primeiros protótipos aéreos."
+	]
+	quest.1000000000001032.title: "O Coração da Aeronáutica"
+	quest.1000000000001033.quest_desc: [
+		"As hélices e superfícies de contato com o ar são fundamentais para gerar sustentação e empuxo."
+	]
+	quest.1000000000001033.title: "Aerodinâmica Inicial"
+	quest.1000000000001034.quest_desc: [
+		"O §aRolamento de Hélice§r transfere a rotação mecânica para o empuxo necessário, empurrando a sua aeronave adiante nos céus."
+	]
+	quest.1000000000001034.title: "Força Rotacional no Ar"
+	quest.1000000000001035.quest_desc: [
+		"Perfeito para veículos que exigem manobras precisas e controle total de inclinação durante o voo."
+	]
+	quest.1000000000001035.title: "Estabilidade Giroscópica"
+	quest.1000000000001036.quest_desc: [
+		"As velas e membranas auxiliam na captação de vento e sustentação para aeroplanos e estruturas planadoras."
+	]
+	quest.1000000000001036.title: "Superfícies de Sustentação"
+	quest.1000000000001037.quest_desc: [
+		"Hélices inteligentes capazes de ajustar automaticamente o passo para maximizar a velocidade e o consumo."
+	]
+	quest.1000000000001037.title: "Eficiência Otimizada"
+	quest.1000000000001038.quest_desc: [
+		"Combina as tecnologias de rolamentos avançados para garantir que sua aeronave mantenha o empuxo mesmo sob condições severas."
+	]
+	quest.1000000000001038.title: "Sistema Integrado de Propulsão"
+	quest.1000000000001039.quest_desc: [
+		"Valide o sistema completo de rotores para habilitar construções aéreas de alta performance."
+	]
+	quest.1000000000001039.title: "Montagem Concluída: Propulsão Avançada"
+	quest.1000000000001040.quest_desc: [
+		"Utilize bicos e ventiladores encasados para direcionar fluxos de ar comprimido para os sistemas da aeronave."
+	]
+	quest.1000000000001040.title: "Ventilação e Fluxo de Ar"
+	quest.1000000000001041.quest_desc: [
+		"Valide a montagem dos ventiladores e bicos para certificar a estabilidade aerodinâmica pneumática."
+	]
+	quest.1000000000001041.title: "Montagem Concluída: Sistemas Pneumáticos"
+	quest.1000000000001042.quest_desc: [
+		"Os envelopes são essenciais para conter gases leves e prover sustentação estática para balões e dirigíveis."
+	]
+	quest.1000000000001042.title: "Estruturas Envelopadas"
+	quest.1000000000001043.quest_desc: [
+		"Controla a liberação e pressão de vapor acumulada nas caldeiras das suas embarcações voadoras."
+	]
+	quest.1000000000001043.title: "Ventilação de Vapor"
+	quest.1000000000001044.quest_desc: [
+		"Ajusta precisamente a intensidade térmica fornecida para modular a força gerada pelos motores a vapor."
+	]
+	quest.1000000000001044.title: "Calor Regulável"
+	quest.1000000000001045.quest_desc: [
+		"Valide o conjunto térmico e os envelopes para dar início às operações com dirigíveis a vapor."
+	]
+	quest.1000000000001045.title: "Montagem Concluída: Sistemas a Vapor"
+	quest.1000000000001046.quest_desc: [
+		"Utilize rolamentos mecânicos combinados com velas simétricas para construir estruturas capazes de aproveitar o vento diretamente."
+	]
+	quest.1000000000001046.title: "Capturando as Correntes de Ar"
+	quest.1000000000001047.quest_desc: [
+		"Valide o sistema de velas e rolamentos para garantir o funcionamento estrutural de embarcações movidas a vento."
+	]
+	quest.1000000000001047.title: "Montagem Concluída: Navegação a Vela"
+	quest.1000000000001048.quest_desc: [
+		"Os suportes de rodas permitem fixar e articular eixos de tração terrestre para veículos adaptados a qualquer terreno."
+	]
+	quest.1000000000001048.title: "Suportes de Rodagem"
+	quest.1000000000001049.quest_desc: [
+		"Selecione e fabrique pneus robustos para garantir tração em terrenos acidentados, lama ou asfalto."
+	]
+	quest.1000000000001049.title: "Aderência Máxima"
+	quest.1000000000001050.quest_desc: [
+		"Valide o sistema de rodas e suportes para colocar seus primeiros veículos e rovers em movimento."
+	]
+	quest.1000000000001050.title: "Montagem Concluída: Veículos Terrestres"
+	quest.1000000000001051.quest_desc: [
+		"O motor portátil fornece a energia autônoma necessária para impulsionar máquinas e veículos móveis de pequeno porte."
+	]
+	quest.1000000000001051.title: "Propulsão Compacta"
+	quest.1000000000001052.quest_desc: [
+		"Volante de manobra para direcionar com precisão o trajeto de automóveis e embarcações terrestres."
+	]
+	quest.1000000000001052.title: "Direção e Controle"
+	quest.1000000000001053.quest_desc: [
+		"Molas de torção armazenam e liberam energia elástica para suspensões e mecanismos articulados."
+	]
+	quest.1000000000001053.title: "Elasticidade Mecânica"
+	quest.1000000000001054.quest_desc: [
+		"Sistema de transmissão analógica para controlar marchas e velocidades de rotação progressivas."
+	]
+	quest.1000000000001054.title: "Transmissão de Força Proporcional"
+	quest.1000000000001055.quest_desc: [
+		"Rolamento giratório de rótula que permite eixos girarem livremente em múltiplos ângulos simultâneos."
+	]
+	quest.1000000000001055.title: "Articulação Universal"
+	quest.1000000000001056.quest_desc: [
+		"Molas helicoidais comuns para absorção de impactos em estruturas mecânicas e trens de pouso."
+	]
+	quest.1000000000001056.title: "Amortecimento Elástico"
+	quest.1000000000001057.quest_desc: [
+		"Controladores e links de redstone avançados para gerenciar sinais à distância entre componentes da sua aeronave."
+	]
+	quest.1000000000001057.title: "Comando Sem Fios"
+	quest.1000000000001058.quest_desc: [
+		"Apontadores e sensores a laser para automação avançada e rastreamento de alvos ou posições."
+	]
+	quest.1000000000001058.title: "Precisão a Laser"
+	quest.1000000000001059.quest_desc: [
+		"Controla a potência de aceleração de forma linear e dedicada para motores e turbinas."
+	]
+	quest.1000000000001059.title: "Alavanca de Aceleração"
+	quest.1000000000001060.quest_desc: [
+		"Sensor de velocidade para medir o deslocamento relativo e automatizar respostas em voo."
+	]
+	quest.1000000000001060.title: "Monitoramento de Velocidade"
+	quest.1000000000001061.quest_desc: [
+		"Sensor de altitude essencial para manter níveis de voo estáveis e evitar colisões com o solo."
+	]
+	quest.1000000000001061.title: "Altímetro Automático"
+	quest.1000000000001062.quest_desc: [
+		"Dispositivo de digitação e transmissão avançada de sinais lógicos integrados."
+	]
+	quest.1000000000001062.title: "Comunicação Escrita por Redstone"
+	quest.1000000000004001.quest_desc: [
+		"O §aLevitite§r é o bloco que dá sustentação às suas construções: quanto mais Levitite uma estrutura tiver, mais ela resiste à gravidade."
+		""
+		"Consulte a receita no JEI antes de juntar os materiais."
+	]
+	quest.1000000000004001.title: "O Bloco que Desafia a Gravidade"
+	quest.1000000000004002.quest_desc: [
+		"A §aHélice de Andesito§r é a pá básica das aeronaves: ela se fixa em um Rolamento de Hélice e transforma rotação em empuxo."
+	]
+	quest.1000000000004002.title: "Hélice de Andesito"
+	quest.1000000000004003.quest_desc: [
+		"O §aEnvelope com Eixo§r é uma versão do envelope que carrega um eixo dentro dele, permitindo passar rotação pelo balão."
+	]
+	quest.1000000000004003.title: "Envelope com Eixo"
+	quest.1000000000004004.quest_desc: [
+		"O §aMecanismo Giroscópico§r é um componente avançado usado nas receitas de navegação e de sensores, como a Mesa de Navegação e o Sensor de Gimbal."
+		""
+		"Ele não é um bloco de uso direto: é um ingrediente."
+	]
+	quest.1000000000004004.title: "Mecanismo Giroscópico"
+	quest.1000000000004005.quest_desc: [
+		"A §aMesa de Navegação§r aponta para um alvo definido por um mapa ou uma bússola e emite sinais de redstone de acordo com a direção."
+	]
+	quest.1000000000004005.title: "Mesa de Navegação"
+	quest.1000000000004006.quest_desc: [
+		"O §aSensor de Gimbal§r mede a inclinação da aeronave e emite sinais de redstone. É a base dos sistemas de estabilização."
+		""
+		"Receita: bússola, mecanismo giroscópico e carcaça de latão."
+	]
+	quest.1000000000004006.title: "Sensor de Gimbal"
+	quest.1000000000004007.quest_desc: [
+		"O §aSensor Óptico§r detecta o que está à frente dentro de um alcance limitado e emite um sinal de redstone."
+		""
+		"Combine vários sensores para desviar de obstáculos ou seguir alvos."
+	]
+	quest.1000000000004007.title: "Sensor Óptico"
+	quest.1000000000004008.quest_desc: [
+		"O §aConector de Acoplamento§r prende uma aeronave a uma base e permite transferir itens e energia entre as duas."
+		""
+		"Ideal para montar portos e plataformas de carga."
+	]
+	quest.1000000000004008.title: "Conector de Acoplamento"
+	quest.1000000000004009.quest_desc: [
+		"O §aGuincho de Corda§r enrola e solta uma corda presa à estrutura, útil para ancorar, rebocar e baixar cargas."
+	]
+	quest.1000000000004009.title: "Guincho de Corda"
+	quest.1000000000004010.quest_desc: [
+		"Valide uma aeronave com sensores de navegação para voos automáticos e estáveis."
+	]
+	quest.1000000000004010.title: "Montagem Concluída: Piloto Automático"
+}

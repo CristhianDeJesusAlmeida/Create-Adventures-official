@@ -1,0 +1,890 @@
+{
+	quest.2000000000097001.quest_desc: [
+		"§eO Metal da Era Industrial§r"
+		""
+		"O §aÓsmio§r é o metal base do Mekanism e aparece em abundância nas camadas subterrâneas. Colete o §aÓsmio Bruto§r com uma picareta."
+	]
+	quest.2000000000097001.title: "Minério de Ósmio"
+	quest.2000000000097002.quest_desc: [
+		"§ePronto para a Indústria§r"
+		""
+		"Funda o Ósmio Bruto na fornalha. O lingote de ósmio aparece em quase todas as receitas iniciais do mod."
+	]
+	quest.2000000000097002.title: "Lingote de Ósmio"
+	quest.2000000000097003.quest_desc: [
+		"§eO Coração do Começo§r"
+		""
+		"O §aInfusor Metalúrgico§r infunde materiais em metais para criar ligas, circuitos e aço. Quase toda a progressão inicial passa por ele."
+		""
+		"Receita: ferro, fornalha, lingote de ósmio e redstone."
+	]
+	quest.2000000000097003.title: "Infusor Metalúrgico"
+	quest.2000000000097004.quest_desc: [
+		"§ePrimeira Energia§r"
+		""
+		"O §aGerador de Calor§r (módulo Generators) produz energia com combustível ou com lava por perto. É a fonte de energia mais simples."
+	]
+	quest.2000000000097004.title: "Gerador de Calor"
+	quest.2000000000097005.quest_desc: [
+		"§eO Primeiro Passo do Aço§r"
+		""
+		"No infusor, o ferro com carbono (carvão ou carvão vegetal) vira §aFerro Enriquecido§r."
+	]
+	quest.2000000000097005.title: "Ferro Enriquecido"
+	quest.2000000000097006.quest_desc: [
+		"§eResistência Industrial§r"
+		""
+		"Infunda mais carbono no ferro enriquecido e funda o resultado para obter o §aLingote de Aço§r."
+	]
+	quest.2000000000097006.title: "Aço"
+	quest.2000000000097007.quest_desc: [
+		"§eInteligência Mecânica§r"
+		""
+		"Infunda redstone em um lingote de ósmio para obter o §aCircuito de Controle Básico§r. Os circuitos avançados exigem ligas melhores."
+	]
+	quest.2000000000097007.title: "Circuito de Controle Básico"
+	quest.2000000000097008.quest_desc: [
+		"§eA Base das Máquinas§r"
+		""
+		"A §aCarcaça de Aço§r é o coração da maioria das máquinas e blocos do Mekanism."
+	]
+	quest.2000000000097008.title: "Carcaça de Aço"
+	quest.2000000000097009.quest_desc: [
+		"§eDobrando o Rendimento§r"
+		""
+		"A §aCâmara de Enriquecimento§r transforma minérios em duas poeiras, dobrando o rendimento do processamento."
+	]
+	quest.2000000000097009.title: "Câmara de Enriquecimento"
+	quest.2000000000097010.quest_desc: [
+		"Opcional: o carvão passa pela Câmara de Enriquecimento e vira carbono enriquecido, uma fonte de carbono mais concentrada para o Infusor."
+	]
+	quest.2000000000097010.title: "Carbono Enriquecido"
+	quest.2000000000097011.quest_desc: [
+		"§eCobre e Redstone§r"
+		""
+		"No infusor, o cobre com redstone vira §aLiga Infundida§r, usada no Tablet de Energia, no Configurador e em muitas máquinas."
+	]
+	quest.2000000000097011.title: "Liga Infundida"
+	quest.2000000000097012.quest_desc: [
+		"Circuito de controle avançada. Ele entra nas máquinas e componentes do mesmo nível."
+	]
+	quest.2000000000097013.quest_desc: [
+		"§eMais Resistente§r"
+		""
+		"Infunda diamante em uma Liga Infundida para obter a §aLiga Reforçada§r, usada em máquinas de nível avançado."
+	]
+	quest.2000000000097013.title: "Liga Reforçada"
+	quest.2000000000097014.quest_desc: [
+		"Circuito de controle elite. Ele entra nas máquinas e componentes do mesmo nível."
+	]
+	quest.2000000000097015.quest_desc: [
+		"§eO Topo das Ligas§r"
+		""
+		"Infunda obsidiana refinada em uma Liga Reforçada para obter a §aLiga Atômica§r, usada em itens de alto nível."
+	]
+	quest.2000000000097015.title: "Liga Atômica"
+	quest.2000000000097016.quest_desc: [
+		"Circuito de controle suprema. Ele entra nas máquinas e componentes do mesmo nível."
+	]
+	quest.2000000000097017.quest_desc: [
+		"Minério bruto de estanho. Funda para obter lingotes ou processe na linha de minérios."
+	]
+	quest.2000000000097018.quest_desc: [
+		"Lingote de estanho. Entra em circuitos, no bronze e em várias receitas do Mekanism."
+	]
+	quest.2000000000097019.quest_desc: [
+		"Liga de cobre e estanho (infusão de estanho). Usada em ferramentas e armaduras de bronze e em várias máquinas."
+	]
+	quest.2000000000097020.quest_desc: [
+		"Glowstone refinada, feita infundindo osmium com pó de glowstone. Dá ferramentas e armaduras."
+	]
+	quest.2000000000097021.quest_desc: [
+		"Obsidiana refinada, feita infundindo osmium com pó de obsidiana. A base das ferramentas mais fortes."
+	]
+	quest.2000000000097022.quest_desc: [
+		"Minério bruto de chumbo. Funda ou processe para obter lingotes."
+	]
+	quest.2000000000097023.quest_desc: [
+		"Lingote de chumbo. Entra em receitas de energia e em proteção contra radiação."
+	]
+	quest.2000000000097024.quest_desc: [
+		"Minério bruto de urânio, que é radioativo. Mantenha distância ou use proteção."
+	]
+	quest.2000000000097025.quest_desc: [
+		"Lingote de urânio. É o combustível de reatores de fissão e base de materiais nucleares."
+	]
+	quest.2000000000097026.quest_desc: [
+		"§eReduzindo a Pó§r"
+		""
+		"O §aTriturador§r reduz itens a poeira (por exemplo, lingotes) e quebra blocos, como pedregulho em cascalho."
+	]
+	quest.2000000000097026.title: "Triturador"
+	quest.2000000000097027.quest_desc: [
+		"§eRendimento 3x§r"
+		""
+		"Com oxigênio, a §aCâmara de Purificação§r eleva o rendimento do minério para 3x."
+	]
+	quest.2000000000097027.title: "Câmara de Purificação"
+	quest.2000000000097028.quest_desc: [
+		"Máquina que comprime osmium em materiais refinados, como a glowstone refinada."
+	]
+	quest.2000000000097029.quest_desc: [
+		"Combina um pó com pedra para recriar minério."
+	]
+	quest.2000000000097030.quest_desc: [
+		"§eFundindo com Energia§r"
+		""
+		"A §aFornalha Energizada§r derrete itens usando energia, sem combustível."
+	]
+	quest.2000000000097030.title: "Fornalha Energizada"
+	quest.2000000000097031.quest_desc: [
+		"§eCortes Precisos§r"
+		""
+		"A §aSerra de Precisão§r corta madeira com eficiência e ainda rende subprodutos, como serragem."
+	]
+	quest.2000000000097031.title: "Serra de Precisão"
+	quest.2000000000097032.quest_desc: [
+		"§eMais Rápido§r"
+		""
+		"O §aUpgrade de Velocidade§r é instalado em máquinas para que trabalhem mais rápido, ao custo de mais energia."
+	]
+	quest.2000000000097032.title: "Upgrade de Velocidade"
+	quest.2000000000097033.quest_desc: [
+		"§eMais Eficiente§r"
+		""
+		"O §aUpgrade de Energia§r reduz o consumo de energia das máquinas e aumenta a capacidade delas."
+	]
+	quest.2000000000097033.title: "Upgrade de Energia"
+	quest.2000000000097034.quest_desc: [
+		"Melhoria que faz a máquina filtrar itens indesejados."
+	]
+	quest.2000000000097035.quest_desc: [
+		"Melhoria que deixa a máquina silenciosa."
+	]
+	quest.2000000000097036.quest_desc: [
+		"Melhoria química para as máquinas que a aceitam."
+	]
+	quest.2000000000097037.quest_desc: [
+		"Melhoria que faz a máquina gerar pedra."
+	]
+	quest.2000000000097038.quest_desc: [
+		"§eEnergia do Sol§r"
+		""
+		"O §aGerador Solar§r produz energia durante o dia, sem precisar de combustível."
+	]
+	quest.2000000000097038.title: "Gerador Solar"
+	quest.2000000000097039.quest_desc: [
+		"Gerador que queima combustível biológico, como bio-combustível, para gerar energia."
+	]
+	quest.2000000000097040.quest_desc: [
+		"Combustível feito com sementes e plantas. Alimenta o gerador biológico."
+	]
+	quest.2000000000097041.quest_desc: [
+		"§eEnergia dos Ventos§r"
+		""
+		"O §aGerador Eólico§r produz mais energia quanto mais alto ele estiver. Ótimo para montanhas e torres."
+	]
+	quest.2000000000097041.title: "Gerador Eólico"
+	quest.2000000000097042.quest_desc: [
+		"Gerador solar mais forte e com melhor eficiência que o solar normal."
+	]
+	quest.2000000000097043.quest_desc: [
+		"§eBateria de Bolso§r"
+		""
+		"O §aTablet de Energia§r é uma bateria portátil que também é ingrediente de várias receitas."
+	]
+	quest.2000000000097043.title: "Tablet de Energia"
+	quest.2000000000097044.quest_desc: [
+		"§eA Chave das Máquinas§r"
+		""
+		"O §aConfigurador§r ajusta de que lado cada máquina recebe e entrega itens, fluidos e energia, e também gira blocos."
+	]
+	quest.2000000000097044.title: "Configurador"
+	quest.2000000000097045.quest_desc: [
+		"§eÁgua em Gases§r"
+		""
+		"O §aSeparador Eletrolítico§r divide água em hidrogênio e oxigênio. Esses gases são a base da química do Mekanism."
+	]
+	quest.2000000000097045.title: "Separador Eletrolítico"
+	quest.2000000000097046.quest_desc: [
+		"Converte gases em líquidos e líquidos em gases, num só bloco. Muito usado em linhas químicas."
+	]
+	quest.2000000000097047.quest_desc: [
+		"Bombeia líquidos de fontes no mundo ou de tanques para encanamentos."
+	]
+	quest.2000000000097048.quest_desc: [
+		"§eQuímica de Alto Nível§r"
+		""
+		"A §aCâmara de Reação Pressurizada§r combina item, fluido e gás para criar novos itens e gases, como o plástico (HDPE)."
+	]
+	quest.2000000000097048.title: "Câmara de Reação Pressurizada"
+	quest.2000000000097049.quest_desc: [
+		"§eCombinando Gases§r"
+		""
+		"O §aInfusor Químico§r combina dois gases para criar outro, como hidrogênio e cloro para formar ácido clorídrico."
+	]
+	quest.2000000000097049.title: "Infusor Químico"
+	quest.2000000000097050.quest_desc: [
+		"§eRendimento 4x§r"
+		""
+		"Com ácido clorídrico, a §aCâmara de Injeção Química§r eleva o rendimento do minério para 4x."
+	]
+	quest.2000000000097050.title: "Câmara de Injeção Química"
+	quest.2000000000097051.quest_desc: [
+		"§eRendimento 5x: Dissolver§r"
+		""
+		"Com ácido sulfúrico, a §aCâmara de Dissolução Química§r transforma o minério em lama, o primeiro passo do rendimento 5x."
+	]
+	quest.2000000000097051.title: "Câmara de Dissolução Química"
+	quest.2000000000097052.quest_desc: [
+		"§eRendimento 5x: Lavar§r"
+		""
+		"O §aLavador Químico§r limpa a lama com água, removendo impurezas."
+	]
+	quest.2000000000097052.title: "Lavador Químico"
+	quest.2000000000097053.quest_desc: [
+		"§eRendimento 5x: Cristalizar§r"
+		""
+		"O §aCristalizador Químico§r transforma a lama limpa em cristais. É o último passo do processamento 5x."
+	]
+	quest.2000000000097053.title: "Cristalizador Químico"
+	quest.2000000000097054.quest_desc: [
+		"§eDe Sólido para Gás§r"
+		""
+		"O §aOxidante Químico§r converte itens sólidos em gases. Um exemplo é o enxofre, que vira dióxido de enxofre."
+	]
+	quest.2000000000097054.title: "Oxidante Químico"
+	quest.2000000000097055.quest_desc: [
+		"§eEvaporando Fluidos§r"
+		""
+		"A §aPlanta de Evaporação Térmica§r é um multibloco que evapora fluidos, como transformar água em salmoura."
+	]
+	quest.2000000000097055.title: "Evaporação Térmica"
+	quest.2000000000097056.quest_desc: [
+		"Controlador da usina de evaporação térmica. Usa calor do sol para evaporar líquidos e fazer sal, salmoura e outros."
+	]
+	quest.2000000000097057.quest_desc: [
+		"Válvula de entrada e saída da usina de evaporação térmica."
+	]
+	quest.2000000000097058.quest_desc: [
+		"Tanque dinâmico de várias camadas, que guarda grandes quantidades de líquido ou gás em uma estrutura multibloco."
+	]
+	quest.2000000000097059.quest_desc: [
+		"Válvula para ligar tubulações ao tanque dinâmico."
+	]
+	quest.2000000000097060.quest_desc: [
+		"Bloco de casco da caldeira, parte das estruturas de turbina e caldeira."
+	]
+	quest.2000000000097061.quest_desc: [
+		"Válvula da caldeira, para entrada de água e saída de vapor."
+	]
+	quest.2000000000097062.quest_desc: [
+		"Elemento de aquecimento da caldeira, que ferve a água para produzir vapor."
+	]
+	quest.2000000000097063.quest_desc: [
+		"§eEnergia em Massa§r"
+		""
+		"A §aMatriz de Indução§r é um multibloco que armazena quantidades enormes de energia."
+	]
+	quest.2000000000097063.title: "Matriz de Indução"
+	quest.2000000000097064.quest_desc: [
+		"Porta de acesso à matriz de indução, que guarda e distribui energia."
+	]
+	quest.2000000000097065.quest_desc: [
+		"§eO Fim da Estrada§r"
+		""
+		"O §aSPS§r (Supercritical Phase Shifter) converte polônio em antimatéria."
+	]
+	quest.2000000000097065.title: "Processador de Antimatéria"
+	quest.2000000000097066.quest_desc: [
+		"Porta de acesso ao processador de potência supercrítica, que sintetiza antimatéria."
+	]
+	quest.2000000000097067.quest_desc: [
+		"Máquina avançada que cria matéria exótica usando antimatéria e energia."
+	]
+	quest.2000000000097068.quest_desc: [
+		"Converte gás de neutrons em materiais ao usar a luz solar."
+	]
+	quest.2000000000097069.quest_desc: [
+		"Separa isótopos, e é usado no combustível nuclear."
+	]
+	quest.2000000000097070.quest_desc: [
+		"§eVapor em Eletricidade§r"
+		""
+		"A §aTurbina Industrial§r gera grandes quantidades de energia a partir de vapor."
+	]
+	quest.2000000000097070.title: "Turbina Industrial"
+	quest.2000000000097071.quest_desc: [
+		"§eEnergia Nuclear§r"
+		""
+		"O §aReator de Fissão§r gera muita energia e calor com combustível nuclear. Cuidado: ele pode explodir se o resfriamento falhar."
+	]
+	quest.2000000000097071.title: "Reator de Fissão"
+	quest.2000000000097072.quest_desc: [
+		"§eA Energia das Estrelas§r"
+		""
+		"O §aReator de Fusão§r é a fonte de energia mais avançada do Mekanism, alimentada por deutério e trítio com lasers."
+	]
+	quest.2000000000097072.title: "Reator de Fusão"
+	quest.2000000000097073.quest_desc: [
+		"Livro de consulta que mostra as tags de um item, útil para filtros."
+	]
+	quest.2000000000097074.quest_desc: [
+		"Ferramenta para guardar e transferir líquidos e gases."
+	]
+	quest.2000000000097075.quest_desc: [
+		"Caixa de papelão que transporta blocos com seus dados, como baús e máquinas, de um lugar a outro."
+	]
+	quest.2000000000097076.quest_desc: [
+		"Baú pessoal, que só o dono abre."
+	]
+	quest.2000000000097077.quest_desc: [
+		"Barril pessoal, que só o dono abre."
+	]
+	quest.2000000000097078.quest_desc: [
+		"Mesa de segurança que define quem pode usar blocos protegidos."
+	]
+	quest.2000000000097079.quest_desc: [
+		"Placa no chão que carrega os itens de quem pisa nela."
+	]
+	quest.2000000000097080.quest_desc: [
+		"Lê e mostra o estado de uma rede de cabos e tubos."
+	]
+	quest.2000000000097081.quest_desc: [
+		"Salva e copia a configuração de uma máquina para outras do mesmo tipo."
+	]
+	quest.2000000000097082.quest_desc: [
+		"Montador de receitas: guarda uma receita e a fabrica automaticamente."
+	]
+	quest.2000000000097083.quest_desc: [
+		"Mantém chunks carregados e estabiliza a área em volta."
+	]
+	quest.2000000000097084.quest_desc: [
+		"§eCada Item no Seu Lugar§r"
+		""
+		"O §aOrganizador Logístico§r filtra itens e entrega cada um no lugar certo."
+	]
+	quest.2000000000097084.title: "Organizador Logístico"
+	quest.2000000000097085.quest_desc: [
+		"Transportador que só entrega o item ao destino que o aceita."
+	]
+	quest.2000000000097086.quest_desc: [
+		"Transportador que envia itens conforme o sinal de redstone."
+	]
+	quest.2000000000097087.quest_desc: [
+		"Pelotas de polietileno, feitas a partir de óleo. Servem de base para plásticos."
+	]
+	quest.2000000000097088.quest_desc: [
+		"Folha de plástico HDPE. Entra em plásticos e em receitas avançadas."
+	]
+	quest.2000000000097089.quest_desc: [
+		"Barra de HDPE, usada em plásticos mais avançados."
+	]
+	quest.2000000000097090.quest_desc: [
+		"Moldura do teletransportador, que forma a estrutura em volta do portal."
+	]
+	quest.2000000000097091.quest_desc: [
+		"§ePeça-Chave§r"
+		""
+		"O §aNúcleo de Teletransporte§r é o componente-chave de todo o teletransporte do Mekanism."
+	]
+	quest.2000000000097091.title: "Núcleo de Teletransporte"
+	quest.2000000000097092.quest_desc: [
+		"§eDe Base em Base§r"
+		""
+		"Monte dois §aTeletransportadores§r com o mesmo código para viajar instantaneamente entre bases."
+	]
+	quest.2000000000097092.title: "Teletransportador"
+	quest.2000000000097093.quest_desc: [
+		"§eViagem de Bolso§r"
+		""
+		"O §aTeletransportador Portátil§r leva você a um teletransportador configurado, de qualquer lugar."
+	]
+	quest.2000000000097093.title: "Teletransportador Portátil"
+	quest.2000000000097094.quest_desc: [
+		"Bloco quântico que transmite itens, líquidos e energia sem cabos."
+	]
+	quest.2000000000097095.quest_desc: [
+		"§eMineração Automática§r"
+		""
+		"O §aMinerador Digital§r minera uma área inteira sozinho. Configure filtros para escolher o que coletar."
+	]
+	quest.2000000000097095.title: "Minerador Digital"
+	quest.2000000000097096.quest_desc: [
+		"§eO Ajudante Robótico§r"
+		""
+		"O §aRobit§r é um robô auxiliar com inventário próprio que acompanha você."
+	]
+	quest.2000000000097096.title: "Robit"
+	quest.2000000000097097.quest_desc: [
+		"Dispara um raio de laser que carrega e derrete o que atinge."
+	]
+	quest.2000000000097098.quest_desc: [
+		"Amplifica o laser e controla o seu foco."
+	]
+	quest.2000000000097099.quest_desc: [
+		"Puxa itens que tocam no laser até um ponto de coleta."
+	]
+	quest.2000000000097100.quest_desc: [
+		"Detecta minérios e blocos abaixo do solo com ondas de vibração."
+	]
+	quest.2000000000097101.quest_desc: [
+		"Gera as vibrações que o leitor sísmico usa para encontrar minérios."
+	]
+	quest.2000000000097102.quest_desc: [
+		"§eArmazenamento em Rede§r"
+		""
+		"O §aDrive QIO§r armazena itens no QIO, o sistema de armazenamento em rede do Mekanism."
+	]
+	quest.2000000000097102.title: "Drive QIO"
+	quest.2000000000097103.quest_desc: [
+		"§eTudo ao Alcance§r"
+		""
+		"O §aPainel QIO§r permite ver, buscar e retirar tudo o que está guardado nos drives."
+	]
+	quest.2000000000097103.title: "Painel QIO"
+	quest.2000000000097104.quest_desc: [
+		"Importa itens para a rede QIO."
+	]
+	quest.2000000000097105.quest_desc: [
+		"Exporta itens da rede QIO para inventários e máquinas."
+	]
+	quest.2000000000097106.quest_desc: [
+		"Gera sinais de redstone conforme o conteúdo da rede QIO."
+	]
+	quest.2000000000097107.quest_desc: [
+		"Abriga vários drives QIO e forma o centro da rede."
+	]
+	quest.2000000000097108.quest_desc: [
+		"Drive QIO com muita capacidade, para a rede de armazenamento."
+	]
+	quest.2000000000097109.quest_desc: [
+		"Drive QIO com capacidade enorme."
+	]
+	quest.2000000000097110.quest_desc: [
+		"Drive QIO com capacidade quase ilimitada. É o melhor drive da rede."
+	]
+	quest.2000000000097111.quest_desc: [
+		"Painel QIO portátil, que acessa a rede de armazenamento em qualquer lugar."
+	]
+	quest.2000000000097112.quest_desc: [
+		"Fábrica básica de fundição. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097113.quest_desc: [
+		"Fábrica avançada de fundição. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097114.quest_desc: [
+		"Fábrica elite de fundição. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097115.quest_desc: [
+		"Fábrica suprema de fundição. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097116.quest_desc: [
+		"Fábrica básica de enriquecimento. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097117.quest_desc: [
+		"Fábrica avançada de enriquecimento. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097118.quest_desc: [
+		"Fábrica elite de enriquecimento. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097119.quest_desc: [
+		"Fábrica suprema de enriquecimento. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097120.quest_desc: [
+		"Fábrica básica de trituração. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097121.quest_desc: [
+		"Fábrica avançada de trituração. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097122.quest_desc: [
+		"Fábrica elite de trituração. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097123.quest_desc: [
+		"Fábrica suprema de trituração. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097124.quest_desc: [
+		"Fábrica básica de purificação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097125.quest_desc: [
+		"Fábrica avançada de purificação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097126.quest_desc: [
+		"Fábrica elite de purificação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097127.quest_desc: [
+		"Fábrica suprema de purificação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097128.quest_desc: [
+		"Fábrica básica de compressão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097129.quest_desc: [
+		"Fábrica avançada de compressão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097130.quest_desc: [
+		"Fábrica elite de compressão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097131.quest_desc: [
+		"Fábrica suprema de compressão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097132.quest_desc: [
+		"Fábrica básica de combinação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097133.quest_desc: [
+		"Fábrica avançada de combinação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097134.quest_desc: [
+		"Fábrica elite de combinação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097135.quest_desc: [
+		"Fábrica suprema de combinação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097136.quest_desc: [
+		"Fábrica básica de infusão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097137.quest_desc: [
+		"Fábrica avançada de infusão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097138.quest_desc: [
+		"Fábrica elite de infusão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097139.quest_desc: [
+		"Fábrica suprema de infusão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097140.quest_desc: [
+		"Fábrica básica de injeção. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097141.quest_desc: [
+		"Fábrica avançada de injeção. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097142.quest_desc: [
+		"Fábrica elite de injeção. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097143.quest_desc: [
+		"Fábrica suprema de injeção. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097144.quest_desc: [
+		"Fábrica básica de serragem. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097145.quest_desc: [
+		"Fábrica avançada de serragem. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097146.quest_desc: [
+		"Fábrica elite de serragem. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097147.quest_desc: [
+		"Fábrica suprema de serragem. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+	]
+	quest.2000000000097148.quest_desc: [
+		"§eLevando Energia§r"
+		""
+		"Os §aCabos Universais§r levam energia entre geradores, cubos de energia e máquinas."
+	]
+	quest.2000000000097148.title: "Cabos Universais"
+	quest.2000000000097149.quest_desc: [
+		"Cabo universal avançada, que carrega mais energia por tick."
+	]
+	quest.2000000000097150.quest_desc: [
+		"Cabo universal elite, que carrega mais energia por tick."
+	]
+	quest.2000000000097151.quest_desc: [
+		"Cabo universal suprema, que carrega mais energia por tick."
+	]
+	quest.2000000000097152.quest_desc: [
+		"§eLevando Fluidos§r"
+		""
+		"Os §aCanos Mecânicos§r transportam fluidos, como água e lava."
+	]
+	quest.2000000000097152.title: "Canos Mecânicos"
+	quest.2000000000097153.quest_desc: [
+		"Cano mecânico avançada, que leva mais líquido por tick."
+	]
+	quest.2000000000097154.quest_desc: [
+		"Cano mecânico elite, que leva mais líquido por tick."
+	]
+	quest.2000000000097155.quest_desc: [
+		"Cano mecânico suprema, que leva mais líquido por tick."
+	]
+	quest.2000000000097156.quest_desc: [
+		"§eTransportando Gases§r"
+		""
+		"Os §aTubos Pressurizados§r transportam gases e outros químicos entre máquinas."
+	]
+	quest.2000000000097156.title: "Tubos Pressurizados"
+	quest.2000000000097157.quest_desc: [
+		"Tubo pressurizado avançada, que leva mais gás e químicos por tick."
+	]
+	quest.2000000000097158.quest_desc: [
+		"Tubo pressurizado elite, que leva mais gás e químicos por tick."
+	]
+	quest.2000000000097159.quest_desc: [
+		"Tubo pressurizado suprema, que leva mais gás e químicos por tick."
+	]
+	quest.2000000000097160.quest_desc: [
+		"§eItens em Movimento§r"
+		""
+		"O §aTransportador Logístico§r move itens por uma rede. As cores controlam as rotas."
+	]
+	quest.2000000000097160.title: "Transportador Logístico"
+	quest.2000000000097161.quest_desc: [
+		"Transportador logístico avançada, mais rápido para mover itens."
+	]
+	quest.2000000000097162.quest_desc: [
+		"Transportador logístico elite, mais rápido para mover itens."
+	]
+	quest.2000000000097163.quest_desc: [
+		"Transportador logístico suprema, mais rápido para mover itens."
+	]
+	quest.2000000000097164.quest_desc: [
+		"Condutor termodinâmico básica, que leva calor entre máquinas e geradores."
+	]
+	quest.2000000000097165.quest_desc: [
+		"Condutor termodinâmico avançada, que leva calor entre máquinas e geradores."
+	]
+	quest.2000000000097166.quest_desc: [
+		"Condutor termodinâmico elite, que leva calor entre máquinas e geradores."
+	]
+	quest.2000000000097167.quest_desc: [
+		"Condutor termodinâmico suprema, que leva calor entre máquinas e geradores."
+	]
+	quest.2000000000097168.quest_desc: [
+		"§eArmazenamento de Energia§r"
+		""
+		"O §aCubo de Energia§r armazena energia e a distribui para as máquinas ao redor."
+	]
+	quest.2000000000097168.title: "Cubo de Energia"
+	quest.2000000000097169.quest_desc: [
+		"Cubo de energia avançada, que guarda mais energia e transfere mais rápido."
+	]
+	quest.2000000000097170.quest_desc: [
+		"Cubo de energia elite, que guarda mais energia e transfere mais rápido."
+	]
+	quest.2000000000097171.quest_desc: [
+		"Cubo de energia suprema, que guarda mais energia e transfere mais rápido."
+	]
+	quest.2000000000097172.quest_desc: [
+		"§eUm Item, Muitas Unidades§r"
+		""
+		"A §aCaixa de Armazenamento§r guarda uma enorme quantidade de um único tipo de item."
+	]
+	quest.2000000000097172.title: "Caixa de Armazenamento"
+	quest.2000000000097173.quest_desc: [
+		"Barril avançada, que guarda um único tipo de item em grande quantidade."
+	]
+	quest.2000000000097174.quest_desc: [
+		"Barril elite, que guarda um único tipo de item em grande quantidade."
+	]
+	quest.2000000000097175.quest_desc: [
+		"Barril suprema, que guarda um único tipo de item em grande quantidade."
+	]
+	quest.2000000000097176.quest_desc: [
+		"§eReservatório§r"
+		""
+		"O §aTanque de Fluidos§r armazena grandes volumes de fluido."
+	]
+	quest.2000000000097176.title: "Tanque de Fluidos"
+	quest.2000000000097177.quest_desc: [
+		"Tanque de fluidos avançada, com muito mais capacidade de líquido."
+	]
+	quest.2000000000097178.quest_desc: [
+		"Tanque de fluidos elite, com muito mais capacidade de líquido."
+	]
+	quest.2000000000097179.quest_desc: [
+		"Tanque de fluidos suprema, com muito mais capacidade de líquido."
+	]
+	quest.2000000000097180.quest_desc: [
+		"§eEstoque de Gases§r"
+		""
+		"O §aTanque Químico§r armazena químicos, como gases, e ajuda a manter as linhas de produção estáveis."
+	]
+	quest.2000000000097180.title: "Tanque Químico"
+	quest.2000000000097181.quest_desc: [
+		"Tanque químico avançada, com mais capacidade de gás e químicos."
+	]
+	quest.2000000000097182.quest_desc: [
+		"Tanque químico elite, com mais capacidade de gás e químicos."
+	]
+	quest.2000000000097183.quest_desc: [
+		"Tanque químico suprema, com mais capacidade de gás e químicos."
+	]
+	quest.2000000000097184.quest_desc: [
+		"Célula de indução básica, que guarda energia na matriz de indução."
+	]
+	quest.2000000000097185.quest_desc: [
+		"Célula de indução avançada, que guarda energia na matriz de indução."
+	]
+	quest.2000000000097186.quest_desc: [
+		"Célula de indução elite, que guarda energia na matriz de indução."
+	]
+	quest.2000000000097187.quest_desc: [
+		"Célula de indução suprema, que guarda energia na matriz de indução."
+	]
+	quest.2000000000097188.quest_desc: [
+		"Provedor de indução básica, que aumenta a taxa de saída da matriz de indução."
+	]
+	quest.2000000000097189.quest_desc: [
+		"Provedor de indução avançada, que aumenta a taxa de saída da matriz de indução."
+	]
+	quest.2000000000097190.quest_desc: [
+		"Provedor de indução elite, que aumenta a taxa de saída da matriz de indução."
+	]
+	quest.2000000000097191.quest_desc: [
+		"Provedor de indução suprema, que aumenta a taxa de saída da matriz de indução."
+	]
+	quest.2000000000097192.quest_desc: [
+		"Instalador de nível básica. Melhora uma máquina, cubo ou cabo para o próximo nível."
+	]
+	quest.2000000000097193.quest_desc: [
+		"Instalador de nível avançada. Melhora uma máquina, cubo ou cabo para o próximo nível."
+	]
+	quest.2000000000097194.quest_desc: [
+		"Instalador de nível elite. Melhora uma máquina, cubo ou cabo para o próximo nível."
+	]
+	quest.2000000000097195.quest_desc: [
+		"Instalador de nível suprema. Melhora uma máquina, cubo ou cabo para o próximo nível."
+	]
+	quest.2000000000097196.quest_desc: [
+		"§eAos Céus§r"
+		""
+		"O §aJetpack§r permite voar usando hidrogênio como combustível."
+	]
+	quest.2000000000097196.title: "Jetpack"
+	quest.2000000000097197.quest_desc: [
+		"Tanque de oxigênio para respirar debaixo d'água."
+	]
+	quest.2000000000097198.quest_desc: [
+		"§eCorrida Segura§r"
+		""
+		"As §aFree Runners§r são botas elétricas que protegem você de dano de queda."
+	]
+	quest.2000000000097198.title: "Free Runners"
+	quest.2000000000097199.quest_desc: [
+		"Lança-chamas que usa gás para queimar tudo à frente."
+	]
+	quest.2000000000097200.quest_desc: [
+		"Arco elétrico, que usa energia para disparar flechas com mais força."
+	]
+	quest.2000000000097201.quest_desc: [
+		"Máscara de proteção contra radiação, parte do traje Hazmat."
+	]
+	quest.2000000000097202.quest_desc: [
+		"Mede o nível de radiação da área."
+	]
+	quest.2000000000097203.quest_desc: [
+		"Cantil para guardar e beber nutrientes."
+	]
+	quest.2000000000097204.quest_desc: [
+		"§eA Ferramenta Definitiva§r"
+		""
+		"O §aDesmontador Atômico§r é uma ferramenta elétrica multiuso, com modos de mineração rápida e em veias."
+	]
+	quest.2000000000097204.title: "Desmontador Atômico"
+	quest.2000000000097205.quest_desc: [
+		"§eA Ferramenta Suprema§r"
+		""
+		"A §aMeka-Tool§r é a ferramenta definitiva do Mekanism, com módulos configuráveis."
+	]
+	quest.2000000000097205.title: "Meka-Tool"
+	quest.2000000000097206.quest_desc: [
+		"Bancada onde se instalam módulos na armadura MekaSuit e nas ferramentas MekaTool."
+	]
+	quest.2000000000097207.quest_desc: [
+		"§eA Armadura Suprema§r"
+		""
+		"O §aTraje Meka§r é a armadura mais avançada do Mekanism, com módulos configuráveis."
+	]
+	quest.2000000000097207.title: "Traje Meka"
+	quest.2000000000097208.quest_desc: [
+		"Módulo que aumenta a capacidade de energia da MekaSuit ou MekaTool."
+	]
+	quest.2000000000097209.quest_desc: [
+		"Módulo de jetpack para a MekaSuit."
+	]
+	quest.2000000000097210.quest_desc: [
+		"Módulo que atrai itens próximos."
+	]
+	quest.2000000000097211.quest_desc: [
+		"Módulo que aumenta a velocidade de movimento."
+	]
+	quest.2000000000097212.quest_desc: [
+		"Módulo que permite voar."
+	]
+	quest.2000000000097213.quest_desc: [
+		"Módulo que fornece oxigênio para respirar debaixo d'água."
+	]
+	quest.2000000000097214.quest_desc: [
+		"Módulo para a MekaTool que ara e colhe."
+	]
+	quest.2000000000097215.quest_desc: [
+		"Módulo que dá toque suave à MekaTool."
+	]
+	quest.2000000000097216.quest_desc: [
+		"Módulo que dá fortuna à MekaTool."
+	]
+	quest.2000000000097217.quest_desc: [
+		"Módulo que quebra veios inteiros de minério."
+	]
+	quest.2000000000097218.quest_desc: [
+		"Módulo que teletransporta para onde você aponta."
+	]
+	quest.2000000000097219.quest_desc: [
+		"Módulo que dá mais pulo e passos mais altos."
+	]
+	quest.2000000000097220.quest_desc: [
+		"Módulo que aumenta a velocidade de mineração."
+	]
+	quest.2000000000097221.quest_desc: [
+		"Módulo que aumenta o dano da MekaTool."
+	]
+	quest.2000000000097222.quest_desc: [
+		"Picareta de bronze, do Mekanism Tools. Boa durabilidade e velocidade."
+	]
+	quest.2000000000097223.quest_desc: [
+		"Capacete de bronze, do Mekanism Tools. Faz parte do conjunto de armadura."
+	]
+	quest.2000000000097224.quest_desc: [
+		"Picareta de lápis-lazúli, do Mekanism Tools. Boa durabilidade e velocidade."
+	]
+	quest.2000000000097225.quest_desc: [
+		"Capacete de lápis-lazúli, do Mekanism Tools. Faz parte do conjunto de armadura."
+	]
+	quest.2000000000097226.quest_desc: [
+		"Picareta de osmium, do Mekanism Tools. Boa durabilidade e velocidade."
+	]
+	quest.2000000000097227.quest_desc: [
+		"Capacete de osmium, do Mekanism Tools. Faz parte do conjunto de armadura."
+	]
+	quest.2000000000097228.quest_desc: [
+		"Picareta de glowstone refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+	]
+	quest.2000000000097229.quest_desc: [
+		"Capacete de glowstone refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+	]
+	quest.2000000000097230.quest_desc: [
+		"Picareta de obsidiana refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+	]
+	quest.2000000000097231.quest_desc: [
+		"Capacete de obsidiana refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+	]
+	quest.2000000000097232.quest_desc: [
+		"Picareta de aço, do Mekanism Tools. Boa durabilidade e velocidade."
+	]
+	quest.2000000000097233.quest_desc: [
+		"Capacete de aço, do Mekanism Tools. Faz parte do conjunto de armadura."
+	]
+	quest.2000000000097234.quest_desc: [
+		"Plástico branco, bloco decorativo do Mekanism."
+	]
+	quest.2000000000097235.quest_desc: [
+		"Painel de plástico luminoso para decoração."
+	]
+	quest.2000000000097236.quest_desc: [
+		"Balão de decoração, que pode ser pintado."
+	]
+	quest.2000000000097237.quest_desc: [
+		"Rádio que fala com outros jogadores no mesmo canal."
+	]
+	quest.2000000000097238.quest_desc: [
+		"TNT de obsidiana, muito mais forte que a TNT comum."
+	]
+}

@@ -1,0 +1,356 @@
+{
+	quest.1000000000007201.quest_desc: [
+		"§eO Metal-Chave do Começo§r"
+		""
+		"O §aNíquel§r aparece em várias receitas de máquinas e ligas do início do jogo. Procure em cavernas e em pedregulhos de minério na superfície."
+	]
+	quest.1000000000007201.title: "Níquel"
+	quest.1000000000007202.quest_desc: [
+		"A §aBobina Magnética§r é um componente básico de geradores e máquinas do Oritech."
+	]
+	quest.1000000000007202.title: "Bobina Magnética"
+	quest.1000000000007203.quest_desc: [
+		"§eSua Primeira Energia§r"
+		""
+		"O §aGerador Básico§r queima combustíveis comuns de fornalha e gera 32 RF/t, o suficiente para as primeiras máquinas."
+	]
+	quest.1000000000007203.title: "Gerador Básico"
+	quest.1000000000007204.quest_desc: [
+		"A §aFornalha Elétrica§r funde itens usando energia. É um ótimo primeiro upgrade de conveniência."
+	]
+	quest.1000000000007204.title: "Fornalha Elétrica"
+	quest.1000000000007205.quest_desc: [
+		"O §aAço§r pode ser feito à mão com ferro e carvão, mas sai caro. Assim que puder, passe para o Pulverizador e a Fundição."
+	]
+	quest.1000000000007205.title: "Aço"
+	quest.1000000000007206.quest_desc: [
+		"O §aPulverizador§r tritura itens e minérios em pó. Ele é a base do processamento de metais."
+	]
+	quest.1000000000007206.title: "Pulverizador"
+	quest.1000000000007207.quest_desc: [
+		"A §aFundição§r produz ligas a partir de pós e lingotes, e é bem mais eficiente que fabricar à mão."
+	]
+	quest.1000000000007207.title: "Fundição"
+	quest.1000000000007208.quest_desc: [
+		"§eO Próximo Grande Passo§r"
+		""
+		"O §aMontador§r fabrica componentes automaticamente em uma grade 2x2 e é necessário para várias peças que não podem ser feitas à mão."
+	]
+	quest.1000000000007208.title: "Montador"
+	quest.1000000000007209.quest_desc: [
+		"A §aCentrífuga§r faz conversões de recursos, como aglomerados de minério e fibra de carbono. Mais tarde, com o addon certo, ela processa fluidos."
+	]
+	quest.1000000000007209.title: "Centrífuga"
+	quest.1000000000007210.quest_desc: [
+		"A §aForja de Fragmentos§r quebra minérios em aglomerados e aglomerados pequenos. Nove pequenos formam um grande, que a Centrífuga transforma em pó."
+	]
+	quest.1000000000007210.title: "Forja de Fragmentos"
+	quest.1000000000007211.quest_desc: [
+		"O §aArmazenamento de Energia Portátil§r guarda energia para a sua base e pode ser ligado a cabos."
+	]
+	quest.1000000000007211.title: "Armazenamento de Energia Portátil"
+	quest.1000000000007212.quest_desc: [
+		"A §aBateria Básica§r armazena energia e aparece em várias receitas."
+	]
+	quest.1000000000007212.title: "Bateria Básica"
+	quest.1000000000007213.quest_desc: [
+		"Os §aCabos de Energia§r levam energia entre geradores e máquinas."
+	]
+	quest.1000000000007213.title: "Cabos de Energia"
+	quest.1000000000007214.quest_desc: [
+		"O §aPainel Solar§r gera energia durante o dia, sem precisar de combustível."
+	]
+	quest.1000000000007214.title: "Painel Solar"
+	quest.1000000000007215.quest_desc: [
+		"O §aGerador de Biomassa§r produz energia com biocombustível, a base de fazendas sustentáveis."
+	]
+	quest.1000000000007215.title: "Gerador de Biomassa"
+	quest.1000000000007216.quest_desc: [
+		"O §aGerador de Combustível§r queima combustíveis fósseis para gerar energia."
+	]
+	quest.1000000000007216.title: "Gerador de Combustível"
+	quest.1000000000007217.quest_desc: [
+		"O §aGerador de Lava§r gera energia a partir de lava."
+	]
+	quest.1000000000007217.title: "Gerador de Lava"
+	quest.1000000000007218.quest_desc: [
+		"O §aMotor a Vapor§r gera energia a partir de vapor."
+	]
+	quest.1000000000007218.title: "Motor a Vapor"
+	quest.1000000000007219.quest_desc: [
+		"A §aBateria Avançada§r guarda muito mais energia que a básica e aparece em receitas de nível superior."
+	]
+	quest.1000000000007219.title: "Bateria Avançada"
+	quest.1000000000007220.quest_desc: [
+		"O §aPlástico§r pode ser produzido com itens de fazenda ou por meio do processamento de petróleo."
+	]
+	quest.1000000000007220.title: "Plástico"
+	quest.1000000000007221.quest_desc: [
+		"O §aSilício§r é a base dos chips e dos componentes eletrônicos do Oritech."
+	]
+	quest.1000000000007221.title: "Silício"
+	quest.1000000000007222.quest_desc: [
+		"O §aWafer de Silício§r é usado para fabricar processadores."
+	]
+	quest.1000000000007222.title: "Wafer de Silício"
+	quest.1000000000007223.quest_desc: [
+		"A §aUnidade de Processamento§r é um componente eletrônico central das máquinas avançadas."
+	]
+	quest.1000000000007223.title: "Unidade de Processamento"
+	quest.1000000000007224.quest_desc: [
+		"O §aMotor§r é um componente mecânico usado em máquinas e equipamentos."
+	]
+	quest.1000000000007224.title: "Motor"
+	quest.1000000000007225.quest_desc: [
+		"A §aFibra de Carbono§r é produzida na Centrífuga e usada em componentes leves e resistentes."
+	]
+	quest.1000000000007225.title: "Fibra de Carbono"
+	quest.1000000000007226.quest_desc: [
+		"A §aFolha de Carbono Reforçada§r é um material resistente usado em receitas avançadas."
+	]
+	quest.1000000000007226.title: "Folha de Carbono Reforçada"
+	quest.1000000000007227.quest_desc: [
+		"O §aElectrum§r é uma liga inicial. Dá para fazer à mão, mas rende mais na Fundição."
+	]
+	quest.1000000000007227.title: "Electrum"
+	quest.1000000000007228.quest_desc: [
+		"A §aAdamantita§r é outra liga inicial que também pode ser feita à mão, mas rende mais na Fundição."
+	]
+	quest.1000000000007228.title: "Adamantita"
+	quest.1000000000007229.quest_desc: [
+		"O §aBioaço§r é uma liga avançada do Oritech. Veja a receita no JEI."
+	]
+	quest.1000000000007229.title: "Bioaço"
+	quest.1000000000007230.quest_desc: [
+		"A §aPlatina§r vem como subproduto do processamento de níquel e é uma das principais fontes no início."
+	]
+	quest.1000000000007230.title: "Platina"
+	quest.1000000000007231.quest_desc: [
+		"§eMáquinas que Viram Sistemas§r"
+		""
+		"O §aLaser Enderiano§r é a base de várias cadeias avançadas, como a produção de fluxita. Ele também alimenta a Forja Atômica."
+	]
+	quest.1000000000007231.title: "Laser Enderiano"
+	quest.1000000000007232.quest_desc: [
+		"O §aDesignador de Alvo§r define onde o laser deve atirar."
+	]
+	quest.1000000000007232.title: "Designador de Alvo"
+	quest.1000000000007233.quest_desc: [
+		"A §aFluxita§r é obtida usando o Laser Enderiano com o Designador de Alvo em aglomerados de ametista. Muitas máquinas fortes exigem fluxita."
+	]
+	quest.1000000000007233.title: "Fluxita"
+	quest.1000000000007234.quest_desc: [
+		"A §aForja Atômica§r é uma máquina de processamento avançada alimentada por lasers."
+	]
+	quest.1000000000007234.title: "Forja Atômica"
+	quest.1000000000007235.quest_desc: [
+		"A §aEnergita§r é uma liga avançada, usada em receitas de energia e de máquinas de alto nível."
+	]
+	quest.1000000000007235.title: "Energita"
+	quest.1000000000007236.quest_desc: [
+		"O §aDuratium§r é uma liga avançada e resistente."
+	]
+	quest.1000000000007236.title: "Duratium"
+	quest.1000000000007237.quest_desc: [
+		"O §aPrometeu§r é um dos metais mais avançados e é usado nas ferramentas de topo, como a picareta e o machado."
+	]
+	quest.1000000000007237.title: "Prometeu"
+	quest.1000000000007238.quest_desc: [
+		"A §aChave de Cano§r configura as conexões entre canos e máquinas."
+	]
+	quest.1000000000007238.title: "Chave de Cano"
+	quest.1000000000007239.quest_desc: [
+		"O §aCano de Itens§r move itens entre máquinas e inventários."
+	]
+	quest.1000000000007239.title: "Cano de Itens"
+	quest.1000000000007240.quest_desc: [
+		"O §aCano de Fluidos§r transporta fluidos, como água e petróleo."
+	]
+	quest.1000000000007240.title: "Cano de Fluidos"
+	quest.1000000000007241.quest_desc: [
+		"O §aFiltro de Itens§r escolhe quais itens podem passar por uma linha de canos."
+	]
+	quest.1000000000007241.title: "Filtro de Itens"
+	quest.1000000000007242.quest_desc: [
+		"A §aBomba§r extrai fluidos do mundo, como água e petróleo bruto."
+	]
+	quest.1000000000007242.title: "Bomba"
+	quest.1000000000007243.quest_desc: [
+		"O §aTanque de Fluidos Portátil§r armazena fluidos e pode ser carregado com o conteúdo."
+	]
+	quest.1000000000007243.title: "Tanque de Fluidos Portátil"
+	quest.1000000000007244.quest_desc: [
+		"O §aPoste de Energia§r ajuda a levar energia por distâncias maiores."
+	]
+	quest.1000000000007244.title: "Poste de Energia"
+	quest.1000000000007245.quest_desc: [
+		"§eMelhorando Máquinas§r"
+		""
+		"O §aAddon de Velocidade§r faz a máquina trabalhar mais rápido, ao custo de mais energia. As máquinas do Oritech são melhoradas com addons colocados ao lado delas."
+	]
+	quest.1000000000007245.title: "Addon de Velocidade"
+	quest.1000000000007246.quest_desc: [
+		"O §aAddon de Eficiência§r reduz o consumo de energia da máquina."
+	]
+	quest.1000000000007246.title: "Addon de Eficiência"
+	quest.1000000000007247.quest_desc: [
+		"O §aAddon de Capacitor§r aumenta a energia que a máquina consegue armazenar."
+	]
+	quest.1000000000007247.title: "Addon de Capacitor"
+	quest.1000000000007248.quest_desc: [
+		"O §aAddon de Aceitador§r melhora a entrada de energia da máquina."
+	]
+	quest.1000000000007248.title: "Addon de Aceitador"
+	quest.1000000000007249.quest_desc: [
+		"O §aAddon de Câmara de Processamento Auxiliar§r permite que a Centrífuga processe receitas normais e de fluidos."
+	]
+	quest.1000000000007249.title: "Câmara de Processamento Auxiliar"
+	quest.1000000000007250.quest_desc: [
+		"O §aAddon de Fluidos§r dá à máquina entrada e saída de fluidos."
+	]
+	quest.1000000000007250.title: "Addon de Fluidos"
+	quest.1000000000007251.quest_desc: [
+		"O §aAddon de Unidade de Controle§r permite controlar a máquina com sinais de redstone."
+	]
+	quest.1000000000007251.title: "Addon de Controle"
+	quest.1000000000007252.quest_desc: [
+		"O §aCoração da Máquina§r reúne efeitos de addons em um só item, para as máquinas mais avançadas."
+	]
+	quest.1000000000007252.title: "Coração da Máquina"
+	quest.1000000000007253.quest_desc: [
+		"§eMetais Renováveis§r"
+		""
+		"O §aExtrator de Bedrock§r extrai metais de nós de recurso encontrados no mundo, de forma renovável."
+	]
+	quest.1000000000007253.title: "Extrator de Bedrock"
+	quest.1000000000007254.quest_desc: [
+		"O §aCortador de Árvores§r derruba árvores automaticamente."
+	]
+	quest.1000000000007254.title: "Cortador de Árvores"
+	quest.1000000000007255.quest_desc: [
+		"O §aBloco Destruidor§r quebra blocos automaticamente."
+	]
+	quest.1000000000007255.title: "Bloco Destruidor"
+	quest.1000000000007256.quest_desc: [
+		"O §aBloco Colocador§r coloca blocos automaticamente."
+	]
+	quest.1000000000007256.title: "Bloco Colocador"
+	quest.1000000000007257.quest_desc: [
+		"O §aBloco Fertilizante§r aplica fertilizante em plantações automaticamente."
+	]
+	quest.1000000000007257.title: "Bloco Fertilizante"
+	quest.1000000000007258.quest_desc: [
+		"O §aPorto de Drones§r usa drones para transportar itens por longas distâncias."
+	]
+	quest.1000000000007258.title: "Porto de Drones"
+	quest.1000000000007259.quest_desc: [
+		"O §aCarregador de Equipamento§r recarrega as ferramentas e armaduras elétricas."
+	]
+	quest.1000000000007259.title: "Carregador de Equipamento"
+	quest.1000000000007260.quest_desc: [
+		"A §aFuradeira de Mão§r é uma ferramenta elétrica de mineração."
+	]
+	quest.1000000000007260.title: "Furadeira de Mão"
+	quest.1000000000007261.quest_desc: [
+		"A §aMotosserra§r é uma ferramenta elétrica para cortar madeira."
+	]
+	quest.1000000000007261.title: "Motosserra"
+	quest.1000000000007262.quest_desc: [
+		"O §aLaser Portátil§r é uma versão de mão do laser."
+	]
+	quest.1000000000007262.title: "Laser Portátil"
+	quest.1000000000007263.quest_desc: [
+		"A §aMaça Elétrica§r é uma arma corpo a corpo elétrica."
+	]
+	quest.1000000000007263.title: "Maça Elétrica"
+	quest.1000000000007264.quest_desc: [
+		"O §aExotraje§r é a armadura elétrica do Oritech."
+	]
+	quest.1000000000007264.title: "Exotraje"
+	quest.1000000000007265.quest_desc: [
+		"O §aJetpack§r permite voar."
+	]
+	quest.1000000000007265.title: "Jetpack"
+	quest.1000000000007266.quest_desc: [
+		"A §aPicareta de Prometeu§r é uma das ferramentas mais avançadas do Oritech."
+	]
+	quest.1000000000007266.title: "Picareta de Prometeu"
+	quest.1000000000007267.quest_desc: [
+		"§eAprimoramentos Cibernéticos§r"
+		""
+		"A §aEstação de Pesquisa Básica§r desbloqueia as primeiras melhorias cibernéticas para o jogador."
+	]
+	quest.1000000000007267.title: "Estação de Pesquisa Básica"
+	quest.1000000000007268.quest_desc: [
+		"A §aEstação de Pesquisa Quântica§r desbloqueia melhorias mais avançadas."
+	]
+	quest.1000000000007268.title: "Estação de Pesquisa Quântica"
+	quest.1000000000007269.quest_desc: [
+		"A §aEstação de Pesquisa Arcana§r desbloqueia melhorias arcanas."
+	]
+	quest.1000000000007269.title: "Estação de Pesquisa Arcana"
+	quest.1000000000007270.quest_desc: [
+		"O §aCentro de Aumento Cibernético§r aplica as melhorias cibernéticas no jogador."
+	]
+	quest.1000000000007270.title: "Centro de Aumento Cibernético"
+	quest.1000000000007271.quest_desc: [
+		"O §aEncantador Estabilizado§r é o encantador do Oritech, um parente avançado da mesa de encantamento."
+	]
+	quest.1000000000007271.title: "Encantador Estabilizado"
+	quest.1000000000007272.quest_desc: [
+		"§eEnergia Nuclear§r"
+		""
+		"O §aPellet de Urânio§r é o combustível do reator, feito do processamento do urânio."
+	]
+	quest.1000000000007272.title: "Pellet de Urânio"
+	quest.1000000000007273.quest_desc: [
+		"O §aControlador do Reator Nuclear§r é o centro de um reator de tamanho variável. Estude o projeto antes de ligar."
+	]
+	quest.1000000000007273.title: "Controlador do Reator"
+	quest.1000000000007274.quest_desc: [
+		"A §aParede do Reator§r forma a estrutura externa do reator."
+	]
+	quest.1000000000007274.title: "Parede do Reator"
+	quest.1000000000007275.quest_desc: [
+		"A §aHaste de Combustível§r abriga o combustível do reator."
+	]
+	quest.1000000000007275.title: "Haste de Combustível"
+	quest.1000000000007276.quest_desc: [
+		"A §aPorta de Combustível§r é por onde o combustível entra no reator."
+	]
+	quest.1000000000007276.title: "Porta de Combustível"
+	quest.1000000000007277.quest_desc: [
+		"A §aPorta de Energia§r é por onde a energia sai do reator."
+	]
+	quest.1000000000007277.title: "Porta de Energia"
+	quest.1000000000007278.quest_desc: [
+		"O §aCano de Calor§r move calor dentro do reator."
+	]
+	quest.1000000000007278.title: "Cano de Calor"
+	quest.1000000000007279.quest_desc: [
+		"O §aRefletor de Nêutrons§r ajuda a aumentar o rendimento do reator."
+	]
+	quest.1000000000007279.title: "Refletor de Nêutrons"
+	quest.1000000000007280.quest_desc: [
+		"§eFísica de Partículas§r"
+		""
+		"O §aControlador do Acelerador§r é o centro do acelerador de partículas, um multibloco do Oritech."
+	]
+	quest.1000000000007280.title: "Controlador do Acelerador"
+	quest.1000000000007281.quest_desc: [
+		"O §aMotor do Acelerador§r acelera as partículas dentro do anel."
+	]
+	quest.1000000000007281.title: "Motor do Acelerador"
+	quest.1000000000007282.quest_desc: [
+		"O §aAnel Guia§r forma o caminho circular das partículas."
+	]
+	quest.1000000000007282.title: "Anel Guia do Acelerador"
+	quest.1000000000007283.quest_desc: [
+		"O §aSensor de Velocidade§r mede a velocidade das partículas no acelerador."
+	]
+	quest.1000000000007283.title: "Sensor de Velocidade do Acelerador"
+	quest.1000000000007284.quest_desc: [
+		"O §aColetor de Táquions§r faz parte do acelerador de partículas."
+	]
+	quest.1000000000007284.title: "Coletor de Táquions"
+}

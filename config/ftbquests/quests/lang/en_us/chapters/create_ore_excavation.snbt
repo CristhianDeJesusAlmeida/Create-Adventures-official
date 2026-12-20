@@ -1,0 +1,46 @@
+{
+	quest.20000000990001.quest_desc: [
+		"Aponta a direção do veio de minério mais próximo. Ele é o primeiro passo para escavar."
+	]
+	quest.20000000990001.title: "Localizador de Veios"
+	quest.20000000990002.quest_desc: [
+		"Guarda os veios que você já encontrou, para consultar depois."
+	]
+	quest.20000000990002.title: "Atlas de Veios"
+	quest.20000000990003.quest_desc: [
+		"Mostra o que existe em um veio e quanto ainda resta nele. Funciona com força de rotação."
+	]
+	quest.20000000990003.title: "Broca de Amostra"
+	quest.20000000990004.quest_desc: [
+		"A broca básica da máquina de perfuração. Serve para a maioria dos veios."
+	]
+	quest.20000000990004.title: "Broca de Ferro"
+	quest.20000000990005.quest_desc: [
+		"Multibloco que perfura um veio e entrega os minérios. Precisa de uma broca e de bastante força."
+	]
+	quest.20000000990005.title: "Máquina de Perfuração"
+	quest.20000000990006.quest_desc: [
+		"Broca mais forte, para os veios mais difíceis."
+	]
+	quest.20000000990006.title: "Broca de Diamante"
+	quest.20000000990007.quest_desc: [
+		"A melhor broca. Os veios de netherita e os endurecidos exigem lava junto com ela."
+	]
+	quest.20000000990007.title: "Broca de Netherita"
+	quest.20000000990008.quest_desc: [
+		"Multibloco que bombeia fluidos de veios subterrâneos, como água."
+	]
+	quest.20000000990008.title: "Extrator de Fluidos"
+	quest.20000000990009.quest_desc: [
+		"Sai dos veios de redstone da máquina de perfuração."
+	]
+	quest.20000000990009.title: "Redstone Bruta"
+	quest.20000000990010.quest_desc: [
+		"Sai dos veios de diamante. Precisa ser processado para virar diamante."
+	]
+	quest.20000000990010.title: "Diamante Bruto"
+	quest.20000000990011.quest_desc: [
+		"Sai dos veios de esmeralda. Precisa ser processada para virar esmeralda."
+	]
+	quest.20000000990011.title: "Esmeralda Bruta"
+}

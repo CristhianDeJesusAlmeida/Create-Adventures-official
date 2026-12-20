@@ -1,0 +1,118 @@
+{
+	quest.2000000000840001.quest_desc: [
+		"Serre ou triture madeira para obter lascas. Elas viram combustível sólido e material de construção."
+	]
+	quest.2000000000840001.title: "Lasca de Madeira"
+	quest.2000000000840002.quest_desc: [
+		"Guarda fluidos e combustível para levar na mão."
+	]
+	quest.2000000000840002.title: "Galão"
+	quest.2000000000840003.quest_desc: [
+		"Ferramenta para trabalhos com chapas de metal."
+	]
+	quest.2000000000840003.title: "Martelo"
+	quest.2000000000840004.quest_desc: [
+		"Corta fios e cabos."
+	]
+	quest.2000000000840004.title: "Alicate de Corte"
+	quest.2000000000840005.quest_desc: [
+		"Acende fogo e combustível."
+	]
+	quest.2000000000840005.title: "Isqueiro"
+	quest.2000000000840006.quest_desc: [
+		"Cortado de uma chapa. Dá forma a peças prensadas."
+	]
+	quest.2000000000840006.title: "Molde"
+	quest.2000000000840007.quest_desc: [
+		"Painel de construção feito por moldagem."
+	]
+	quest.2000000000840007.title: "Painel de Chapa de Metal"
+	quest.2000000000840008.quest_desc: [
+		"Fermenta plantas em grande escala para produzir etanol."
+	]
+	quest.2000000000840008.title: "Fermentador em Massa"
+	quest.2000000000840009.quest_desc: [
+		"Tampa a bacia para fermentar etanol dentro dela."
+	]
+	quest.2000000000840009.title: "Tampa da Bacia"
+	quest.2000000000840010.quest_desc: [
+		"Queima combustível líquido para gerar calor."
+	]
+	quest.2000000000840010.title: "Queimador"
+	quest.2000000000840011.quest_desc: [
+		"Mostra onde há petróleo no subsolo."
+	]
+	quest.2000000000840011.title: "Escâner de Petróleo"
+	quest.2000000000840012.quest_desc: [
+		"Fura o solo até o petróleo."
+	]
+	quest.2000000000840012.title: "Furo de Bomba de Petróleo"
+	quest.2000000000840013.quest_desc: [
+		"Gira o braço da bomba."
+	]
+	quest.2000000000840013.title: "Rolamento da Bomba"
+	quest.2000000000840014.quest_desc: [
+		"Transforma rotação em movimento de vaivém."
+	]
+	quest.2000000000840014.title: "Manivela da Bomba"
+	quest.2000000000840015.quest_desc: [
+		"Parte móvel que puxa o petróleo."
+	]
+	quest.2000000000840015.title: "Cabeça da Bomba"
+	quest.2000000000840016.quest_desc: [
+		"Guarda petróleo bruto."
+	]
+	quest.2000000000840016.title: "Barril de Petróleo"
+	quest.2000000000840017.quest_desc: [
+		"Separa o petróleo em diesel, gasolina e outros combustíveis."
+	]
+	quest.2000000000840017.title: "Controlador de Destilação"
+	quest.2000000000840018.quest_desc: [
+		"Peça de todos os motores a diesel."
+	]
+	quest.2000000000840018.title: "Pistão do Motor"
+	quest.2000000000840019.quest_desc: [
+		"Reduz o ruído do motor."
+	]
+	quest.2000000000840019.title: "Silenciador do Motor"
+	quest.2000000000840020.quest_desc: [
+		"Aumenta a potência do motor."
+	]
+	quest.2000000000840020.title: "Turbocompressor"
+	quest.2000000000840021.quest_desc: [
+		"Queima combustível líquido para gerar força rotacional."
+	]
+	quest.2000000000840021.title: "Motor a Diesel"
+	quest.2000000000840022.quest_desc: [
+		"Motor maior, feito de módulos."
+	]
+	quest.2000000000840022.title: "Motor a Diesel Modular"
+	quest.2000000000840023.quest_desc: [
+		"O motor mais potente."
+	]
+	quest.2000000000840023.title: "Motor a Diesel Gigante"
+	quest.2000000000840024.quest_desc: [
+		"Espalha fluidos à distância."
+	]
+	quest.2000000000840024.title: "Pulverizador Químico"
+	quest.2000000000840025.quest_desc: [
+		"Vira um lança-chamas com combustível."
+	]
+	quest.2000000000840025.title: "Pulverizador com Isqueiro"
+	quest.2000000000840026.quest_desc: [
+		"Torre que dispara fluidos em inimigos."
+	]
+	quest.2000000000840026.title: "Torre Química"
+	quest.2000000000840027.quest_desc: [
+		"Estrada rápida feita com asfalto."
+	]
+	quest.2000000000840027.title: "Bloco de Asfalto"
+	quest.2000000000840028.quest_desc: [
+		"Viga de construção."
+	]
+	quest.2000000000840028.title: "Viga de Andesito"
+	quest.2000000000840029.quest_desc: [
+		"Guarda trilhos e os coloca sozinha."
+	]
+	quest.2000000000840029.title: "Bolsa do Colocador de Trilhos"
+}

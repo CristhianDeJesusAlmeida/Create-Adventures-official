@@ -1,0 +1,62 @@
+{
+	quest.1000000000960001.quest_desc: [
+		"Cristais de vidro, olho de ender e lágrima de ghast dão o cristal do Fim."
+	]
+	quest.1000000000960001.title: "Cristal do Fim"
+	quest.1000000000960002.quest_desc: [
+		"Quatro cristais ao redor do portal chamam o dragão de novo. Dá para repetir a luta quantas vezes quiser."
+	]
+	quest.1000000000960002.title: "O Fim... Outra Vez"
+	quest.1000000000960003.quest_desc: [
+		"Os shulkers das cidades do Fim soltam conchas. Elas levitam e dão a base da caixa de shulker."
+	]
+	quest.1000000000960003.title: "Concha de Shulker"
+	quest.1000000000960004.quest_desc: [
+		"A caixa de shulker guarda itens e mantém o conteúdo ao ser quebrada. É o melhor armazenamento portátil do jogo base."
+	]
+	quest.1000000000960004.title: "Caixa de Shulker"
+	quest.1000000000960005.quest_desc: [
+		"Tome um tiro de shulker e levite. Cuidado com a queda no final."
+	]
+	quest.1000000000960005.title: "Levitação"
+	quest.2000000000092001.quest_desc: [
+		"Os endermen carregam pérolas e aparecem muito nas florestas deformadas do Nether. Olhar nos olhos deles os deixa hostis, então tenha cuidado."
+	]
+	quest.2000000000092001.title: "Pérolas de Ender"
+	quest.2000000000092002.quest_desc: [
+		"Triture hastes de blaze para obter o pó, o outro ingrediente do olho de ender."
+	]
+	quest.2000000000092002.title: "Pó de Blaze"
+	quest.2000000000092003.quest_desc: [
+		"Uma pérola e um pó de blaze formam o olho de ender. Faça um punhado deles, porque alguns se perdem no caminho."
+	]
+	quest.2000000000092003.title: "Olho de Ender"
+	quest.2000000000092004.quest_desc: [
+		"Arremesse o olho de ender e siga o caminho que ele aponta. Ele leva até a fortaleza com o portal do Fim."
+	]
+	quest.2000000000092004.title: "Olho Espião"
+	quest.2000000000092005.quest_desc: [
+		"Leve arco e muitas flechas e uma abóbora esculpida na cabeça para não irritar os endermen. Ninguém volta do Fim sem preparo."
+	]
+	quest.2000000000092005.title: "Preparação para o Fim"
+	quest.2000000000092006.quest_desc: [
+		"Ative o portal com os olhos de ender e pule. Do outro lado, uma ilha flutuante e um dragão esperam por você."
+	]
+	quest.2000000000092006.title: "Entrar no Fim"
+	quest.2000000000092007.quest_desc: [
+		"Destrua os cristais que curam o dragão e derrube-o. Esta é a luta mais famosa do jogo base."
+	]
+	quest.2000000000092007.title: "Libertar o Fim"
+	quest.2000000000092008.quest_desc: [
+		"Depois do dragão, um portal de passagem aparece. Entre nele para chegar às ilhas externas."
+	]
+	quest.2000000000092008.title: "Portal Remoto"
+	quest.2000000000092009.quest_desc: [
+		"As cidades do Fim ficam nas ilhas externas e guardam tesouros e shulkers. Vá preparado."
+	]
+	quest.2000000000092009.title: "Cidade do Fim"
+	quest.2000000000092010.quest_desc: [
+		"Um navio do Fim guarda as asas. Com élitros e foguetes, o mundo inteiro fica ao seu alcance."
+	]
+	quest.2000000000092010.title: "Os Céus são o Limite"
+}

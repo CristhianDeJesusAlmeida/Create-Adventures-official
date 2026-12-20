@@ -1,0 +1,74 @@
+{
+	quest.2000000000013006.quest_desc: [
+		"§eComo um Feitiço Funciona§r"
+		""
+		"Um feitiço é uma sequência: uma §aforma§r, depois os §aefeitos§r, e por fim os §aaumentos§r que os modificam."
+		""
+		"O glifo de §aToque§r faz o feitiço agir sobre o bloco ou a criatura que você toca."
+	]
+	quest.2000000000013006.title: "Forma: Toque"
+	quest.2000000000013007.quest_desc: [
+		"O glifo de §aProjétil§r dispara o feitiço à distância, até o primeiro alvo que encontrar."
+	]
+	quest.2000000000013007.title: "Forma: Projétil"
+	quest.2000000000013008.quest_desc: [
+		"O glifo de §aSi Mesmo§r aplica o feitiço em você, o conjurador."
+	]
+	quest.2000000000013008.title: "Forma: Si Mesmo"
+	quest.2000000000013009.quest_desc: [
+		"§eEfeitos§r"
+		""
+		"O glifo de §aQuebrar§r destrói o bloco alvo."
+	]
+	quest.2000000000013009.title: "Efeito: Quebrar"
+	quest.2000000000013010.quest_desc: [
+		"O glifo de §aFerir§r causa dano à criatura alvo."
+	]
+	quest.2000000000013010.title: "Efeito: Ferir"
+	quest.2000000000013011.quest_desc: [
+		"O glifo de §aCurar§r restaura a vida do alvo."
+	]
+	quest.2000000000013011.title: "Efeito: Curar"
+	quest.2000000000013012.quest_desc: [
+		"O glifo de §aIncendiar§r coloca fogo no alvo."
+	]
+	quest.2000000000013012.title: "Efeito: Incendiar"
+	quest.2000000000013013.quest_desc: [
+		"O glifo de §aLuz§r cria uma fonte de luz onde o feitiço acerta."
+	]
+	quest.2000000000013013.title: "Efeito: Luz"
+	quest.2000000000013014.quest_desc: [
+		"O glifo de §aSalto§r lança o alvo para a frente."
+	]
+	quest.2000000000013014.title: "Efeito: Salto"
+	quest.2000000000013015.quest_desc: [
+		"O glifo de §aPiscar§r teleporta você alguns blocos à frente."
+	]
+	quest.2000000000013015.title: "Efeito: Piscar"
+	quest.2000000000013016.quest_desc: [
+		"O glifo de §aExplosão§r provoca uma explosão no ponto de impacto."
+	]
+	quest.2000000000013016.title: "Efeito: Explosão"
+	quest.2000000000013017.quest_desc: [
+		"O glifo de §aRaio§r invoca um relâmpago sobre o alvo."
+	]
+	quest.2000000000013017.title: "Efeito: Raio"
+	quest.2000000000013018.quest_desc: [
+		"O glifo de §aCrescimento§r faz plantas crescerem, como se você usasse farinha de osso."
+	]
+	quest.2000000000013018.title: "Efeito: Crescimento"
+	quest.2000000000013019.quest_desc: [
+		"O glifo de §aFundir§r derrete itens e blocos, como uma fornalha."
+	]
+	quest.2000000000013019.title: "Efeito: Fundir"
+	quest.2000000000013020.quest_desc: [
+		"§eRefinando Feitiços§r"
+		""
+		"Os §aaumentos§r modificam o glifo anterior: §aAmplificar§r aumenta a potência, §aÁrea de Efeito§r amplia o alcance e §aExtender Tempo§r prolonga a duração."
+	]
+	quest.2000000000013020.title: "Aumentos"
+	quest.2000000000013021.quest_desc: [
+		"Os §apropagadores§r fazem o feitiço se repetir ou se espalhar a partir do ponto de impacto, como §aPerfurar§r, §aDividir§r, §aPermanecer§r e §aÓrbita§r."
+	]
+	quest.2000000000013021.title: "Propagadores"
+}
