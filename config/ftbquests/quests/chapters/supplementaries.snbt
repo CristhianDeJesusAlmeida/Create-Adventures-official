@@ -1160,13 +1160,58 @@
 			]
 		}
 		{
-			title: "Lâmpada de Pedra"
+			title: "Arandela de Almas"
 			dependencies: [
-				"1000000000940001"
+				"20000000930025"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:stone_lamp"
+				id: "supplementaries:sconce_soul"
+			}
+			id: "20000000930027"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100052"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100053"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 18.8d
+			description: [
+				"Arandela com tocha de almas, de luz azul."
+			]
+			tasks: [
+				{
+					id: "3000000093000026"
+					item: {
+						count: 1
+						id: "supplementaries:sconce_soul"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Alavanca de Arandela"
+			dependencies: [
+				"20000000930025"
+				"1000000000940003"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:sconce_lever"
 			}
 			id: "20000000930028"
 			hide_dependency_lines: true
@@ -1187,30 +1232,30 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 23.4d
+			x: 2.6d
+			y: 21.1d
 			description: [
-				"Lâmpada de pedra."
+				"Alavanca que liga e desliga a arandela com redstone."
 			]
 			tasks: [
 				{
 					id: "3000000093000027"
 					item: {
 						count: 1
-						id: "supplementaries:stone_lamp"
+						id: "supplementaries:sconce_lever"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Lâmpada de Blackstone"
+			title: "Lâmpada de Pedra"
 			dependencies: [
-				"20000000930028"
+				"1000000000940001"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:blackstone_lamp"
+				id: "supplementaries:stone_lamp"
 			}
 			id: "20000000930029"
 			hide_dependency_lines: true
@@ -1231,30 +1276,30 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 22.2d
+			x: 0.0d
+			y: 23.4d
 			description: [
-				"Lâmpada de blackstone."
+				"Lâmpada de pedra."
 			]
 			tasks: [
 				{
 					id: "3000000093000028"
 					item: {
 						count: 1
-						id: "supplementaries:blackstone_lamp"
+						id: "supplementaries:stone_lamp"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Lâmpada de End Stone"
+			title: "Lâmpada de Blackstone"
 			dependencies: [
-				"20000000930028"
+				"20000000930029"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:end_stone_lamp"
+				id: "supplementaries:blackstone_lamp"
 			}
 			id: "20000000930030"
 			hide_dependency_lines: true
@@ -1276,29 +1321,29 @@
 			]
 			size: 1.0d
 			x: 2.6d
-			y: 24.5d
+			y: 23.4d
 			description: [
-				"Lâmpada de pedra do Fim."
+				"Lâmpada de blackstone."
 			]
 			tasks: [
 				{
 					id: "3000000093000029"
 					item: {
 						count: 1
-						id: "supplementaries:end_stone_lamp"
+						id: "supplementaries:blackstone_lamp"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Lanterna de Redstone"
+			title: "Lâmpada de End Stone"
 			dependencies: [
-				"1000000000940003"
+				"20000000930029"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:redstone_lantern"
+				id: "supplementaries:end_stone_lamp"
 			}
 			id: "20000000930031"
 			hide_dependency_lines: true
@@ -1319,30 +1364,30 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
+			x: 2.6d
 			y: 25.7d
 			description: [
-				"Lanterna ligada à redstone."
+				"Lâmpada de pedra do Fim."
 			]
 			tasks: [
 				{
 					id: "3000000093000030"
 					item: {
 						count: 1
-						id: "supplementaries:redstone_lantern"
+						id: "supplementaries:end_stone_lamp"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Ampulheta"
+			title: "Lanterna de Redstone"
 			dependencies: [
-				"1000000000000004"
+				"1000000000940003"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:hourglass"
+				id: "supplementaries:redstone_lantern"
 			}
 			id: "20000000930032"
 			hide_dependency_lines: true
@@ -1363,31 +1408,30 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 18.8d
+			x: 0.0d
+			y: 25.7d
 			description: [
-				"Mede o tempo."
+				"Lanterna ligada à redstone."
 			]
 			tasks: [
 				{
 					id: "3000000093000031"
 					item: {
 						count: 1
-						id: "supplementaries:hourglass"
+						id: "supplementaries:redstone_lantern"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Altímetro"
+			title: "Ampulheta"
 			dependencies: [
-				"1000000000940003"
-				"1000000000940005"
+				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:altimeter"
+				id: "supplementaries:hourglass"
 			}
 			id: "20000000930033"
 			hide_dependency_lines: true
@@ -1409,30 +1453,30 @@
 			]
 			size: 1.0d
 			x: 7.2d
-			y: 21.1d
+			y: 18.8d
 			description: [
-				"Mostra a altitude."
+				"Mede o tempo."
 			]
 			tasks: [
 				{
 					id: "3000000093000032"
 					item: {
 						count: 1
-						id: "supplementaries:altimeter"
+						id: "supplementaries:hourglass"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Globo"
+			title: "Altímetro"
 			dependencies: [
-				"20000000930024"
-				"1000000000000004"
+				"1000000000940003"
+				"1000000000940005"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:globe"
+				id: "supplementaries:altimeter"
 			}
 			id: "20000000930034"
 			hide_dependency_lines: true
@@ -1453,30 +1497,31 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
+			x: 7.2d
 			y: 21.1d
 			description: [
-				"Mostra um mapa do mundo."
+				"Mostra a altitude."
 			]
 			tasks: [
 				{
 					id: "3000000093000033"
 					item: {
 						count: 1
-						id: "supplementaries:globe"
+						id: "supplementaries:altimeter"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Relógio"
+			title: "Globo"
 			dependencies: [
+				"20000000930024"
 				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:clock_block"
+				id: "supplementaries:globe"
 			}
 			id: "20000000930035"
 			hide_dependency_lines: true
@@ -1497,31 +1542,30 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 23.4d
+			x: 12.4d
+			y: 21.1d
 			description: [
-				"Relógio de parede."
+				"Mostra um mapa do mundo."
 			]
 			tasks: [
 				{
 					id: "3000000093000034"
 					item: {
 						count: 1
-						id: "supplementaries:clock_block"
+						id: "supplementaries:globe"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Cata-vento"
+			title: "Relógio"
 			dependencies: [
-				"1000000000940003"
-				"1000000000000007"
+				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:wind_vane"
+				id: "supplementaries:clock_block"
 			}
 			id: "20000000930036"
 			hide_dependency_lines: true
@@ -1543,29 +1587,30 @@
 			]
 			size: 1.0d
 			x: 7.2d
-			y: 25.7d
+			y: 23.4d
 			description: [
-				"Mostra a direção do vento."
+				"Relógio de parede."
 			]
 			tasks: [
 				{
 					id: "3000000093000035"
 					item: {
 						count: 1
-						id: "supplementaries:wind_vane"
+						id: "supplementaries:clock_block"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Prateleira"
+			title: "Cata-vento"
 			dependencies: [
-				"1000000000000004"
+				"1000000000940003"
+				"1000000000000007"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:item_shelf"
+				id: "supplementaries:wind_vane"
 			}
 			id: "20000000930037"
 			hide_dependency_lines: true
@@ -1587,29 +1632,29 @@
 			]
 			size: 1.0d
 			x: 7.2d
-			y: 28.0d
+			y: 25.7d
 			description: [
-				"Prateleira para itens."
+				"Mostra a direção do vento."
 			]
 			tasks: [
 				{
 					id: "3000000093000036"
 					item: {
 						count: 1
-						id: "supplementaries:item_shelf"
+						id: "supplementaries:wind_vane"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Vaso de Plantas"
+			title: "Prateleira"
 			dependencies: [
 				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:planter"
+				id: "supplementaries:item_shelf"
 			}
 			id: "20000000930038"
 			hide_dependency_lines: true
@@ -1630,30 +1675,30 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 19.9d
+			x: 7.2d
+			y: 28.0d
 			description: [
-				"Vaso para plantas e cultivos."
+				"Prateleira para itens."
 			]
 			tasks: [
 				{
 					id: "3000000093000037"
 					item: {
 						count: 1
-						id: "supplementaries:planter"
+						id: "supplementaries:item_shelf"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Jardineira"
+			title: "Vaso de Plantas"
 			dependencies: [
-				"20000000930038"
+				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:flower_box"
+				id: "supplementaries:planter"
 			}
 			id: "20000000930039"
 			hide_dependency_lines: true
@@ -1674,30 +1719,30 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 23.4d
+			x: 9.8d
+			y: 19.9d
 			description: [
-				"Jardineira para flores."
+				"Vaso para plantas e cultivos."
 			]
 			tasks: [
 				{
 					id: "3000000093000038"
 					item: {
 						count: 1
-						id: "supplementaries:flower_box"
+						id: "supplementaries:planter"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Lousa"
+			title: "Jardineira"
 			dependencies: [
-				"1000000000000004"
+				"20000000930039"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:blackboard"
+				id: "supplementaries:flower_box"
 			}
 			id: "20000000930040"
 			hide_dependency_lines: true
@@ -1718,30 +1763,30 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 22.2d
+			x: 12.4d
+			y: 23.4d
 			description: [
-				"Lousa para desenhar com giz."
+				"Jardineira para flores."
 			]
 			tasks: [
 				{
 					id: "3000000093000039"
 					item: {
 						count: 1
-						id: "supplementaries:blackboard"
+						id: "supplementaries:flower_box"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Quadro de Avisos"
+			title: "Lousa"
 			dependencies: [
 				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:notice_board"
+				id: "supplementaries:blackboard"
 			}
 			id: "20000000930041"
 			hide_dependency_lines: true
@@ -1763,29 +1808,29 @@
 			]
 			size: 1.0d
 			x: 9.8d
-			y: 24.5d
+			y: 22.2d
 			description: [
-				"Quadro de avisos."
+				"Lousa para desenhar com giz."
 			]
 			tasks: [
 				{
 					id: "3000000093000040"
 					item: {
 						count: 1
-						id: "supplementaries:notice_board"
+						id: "supplementaries:blackboard"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Pedestal"
+			title: "Quadro de Avisos"
 			dependencies: [
 				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:pedestal"
+				id: "supplementaries:notice_board"
 			}
 			id: "20000000930042"
 			hide_dependency_lines: true
@@ -1807,29 +1852,29 @@
 			]
 			size: 1.0d
 			x: 9.8d
-			y: 26.8d
+			y: 24.5d
 			description: [
-				"Mostra itens."
+				"Quadro de avisos."
 			]
 			tasks: [
 				{
 					id: "3000000093000041"
 					item: {
 						count: 1
-						id: "supplementaries:pedestal"
+						id: "supplementaries:notice_board"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Estátua"
+			title: "Pedestal"
 			dependencies: [
-				"20000000930042"
+				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:statue"
+				id: "supplementaries:pedestal"
 			}
 			id: "20000000930043"
 			hide_dependency_lines: true
@@ -1850,30 +1895,30 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 25.7d
+			x: 9.8d
+			y: 26.8d
 			description: [
-				"Estátua decorativa."
+				"Mostra itens."
 			]
 			tasks: [
 				{
 					id: "3000000093000042"
 					item: {
 						count: 1
-						id: "supplementaries:statue"
+						id: "supplementaries:pedestal"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Flauta"
+			title: "Estátua"
 			dependencies: [
-				"1000000000000004"
+				"20000000930043"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:flute"
+				id: "supplementaries:statue"
 			}
 			id: "20000000930044"
 			hide_dependency_lines: true
@@ -1894,30 +1939,30 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 32.8d
+			x: 12.4d
+			y: 25.7d
 			description: [
-				"Instrumento que chama animais."
+				"Estátua decorativa."
 			]
 			tasks: [
 				{
 					id: "3000000093000043"
 					item: {
 						count: 1
-						id: "supplementaries:flute"
+						id: "supplementaries:statue"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Panqueca"
+			title: "Flauta"
 			dependencies: [
-				"1000000000000006"
+				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:pancake"
+				id: "supplementaries:flute"
 			}
 			id: "20000000930045"
 			hide_dependency_lines: true
@@ -1939,29 +1984,29 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 35.1d
+			y: 32.8d
 			description: [
-				"Comida feita na frigideira."
+				"Instrumento que chama animais."
 			]
 			tasks: [
 				{
 					id: "3000000093000044"
 					item: {
 						count: 1
-						id: "supplementaries:pancake"
+						id: "supplementaries:flute"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Doce"
+			title: "Panqueca"
 			dependencies: [
 				"1000000000000006"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:candy"
+				id: "supplementaries:pancake"
 			}
 			id: "20000000930046"
 			hide_dependency_lines: true
@@ -1983,29 +2028,29 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 37.4d
+			y: 35.1d
 			description: [
-				"Doce simples."
+				"Comida feita na frigideira."
 			]
 			tasks: [
 				{
 					id: "3000000093000045"
 					item: {
 						count: 1
-						id: "supplementaries:candy"
+						id: "supplementaries:pancake"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Presente"
+			title: "Doce"
 			dependencies: [
-				"1000000000000004"
+				"1000000000000006"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:present"
+				id: "supplementaries:candy"
 			}
 			id: "20000000930047"
 			hide_dependency_lines: true
@@ -2027,29 +2072,29 @@
 			]
 			size: 1.0d
 			x: 0.0d
-			y: 39.7d
+			y: 37.4d
 			description: [
-				"Presente embrulhado."
+				"Doce simples."
 			]
 			tasks: [
 				{
 					id: "3000000093000046"
 					item: {
 						count: 1
-						id: "supplementaries:present"
+						id: "supplementaries:candy"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Presente Armadilha"
+			title: "Presente"
 			dependencies: [
-				"20000000930047"
+				"1000000000000004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:trapped_present"
+				id: "supplementaries:present"
 			}
 			id: "20000000930048"
 			hide_dependency_lines: true
@@ -2070,30 +2115,30 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 36.3d
+			x: 0.0d
+			y: 39.7d
 			description: [
-				"Presente que explode."
+				"Presente embrulhado."
 			]
 			tasks: [
 				{
 					id: "3000000093000047"
 					item: {
 						count: 1
-						id: "supplementaries:trapped_present"
+						id: "supplementaries:present"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Estalo de Confete"
+			title: "Presente Armadilha"
 			dependencies: [
-				"1000000000000007"
+				"20000000930048"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:confetti_popper"
+				id: "supplementaries:trapped_present"
 			}
 			id: "20000000930049"
 			hide_dependency_lines: true
@@ -2114,30 +2159,30 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 42.0d
+			x: 2.6d
+			y: 36.3d
 			description: [
-				"Solta confetes."
+				"Presente que explode."
 			]
 			tasks: [
 				{
 					id: "3000000093000048"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "supplementaries:trapped_present"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Torneira"
+			title: "Estalo de Confete"
 			dependencies: [
-				"20000000930006"
+				"1000000000000007"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "supplementaries:faucet"
+				id: "supplementaries:confetti_popper"
 			}
 			id: "20000000930050"
 			hide_dependency_lines: true
@@ -2158,6 +2203,50 @@
 				}
 			]
 			size: 1.0d
+			x: 0.0d
+			y: 42.0d
+			description: [
+				"Solta confetes."
+			]
+			tasks: [
+				{
+					id: "3000000093000049"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Torneira"
+			dependencies: [
+				"20000000930006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "supplementaries:faucet"
+			}
+			id: "20000000930051"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000093100100"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000093100101"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
 			x: 2.6d
 			y: 38.5d
 			description: [
@@ -2165,7 +2254,7 @@
 			]
 			tasks: [
 				{
-					id: "3000000093000049"
+					id: "3000000093000050"
 					item: {
 						count: 1
 						id: "supplementaries:faucet"

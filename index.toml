@@ -158,7 +158,7 @@ hash = "7a88d5ab8db09c451e08b2eeca3918db8cabaaef7a52b784fd0d02a20d843c71"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/supplementaries.snbt"
-hash = "5b19c87ca32d980c0a07414a4d9e7f7f60b6c3e5586e785f4119247d637abaac"
+hash = "a1bebbe0bc23483c8c00d95b6410376e3f1afdcb20c76c83c52682292a29815e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
