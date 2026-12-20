@@ -1,0 +1,773 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "ars_nouveau_glifos"
+	group: "A1C0000000000004"
+	icon: {
+		id: "ars_nouveau:glyph_projectile"
+	}
+	id: "1000000000013100"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			title: "Forma: Toque"
+			dependencies: [
+				"2000000000013004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_touch"
+			}
+			id: "2000000000013006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300016"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300017"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"§eComo um Feitiço Funciona§r"
+				""
+				"Um feitiço é uma sequência: uma §aforma§r, depois os §aefeitos§r, e por fim os §aaumentos§r que os modificam."
+				""
+				"O glifo de §aToque§r faz o feitiço agir sobre o bloco ou a criatura que você toca."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300018"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_touch"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			title: "Forma: Projétil"
+			dependencies: [
+				"2000000000013005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_projectile"
+			}
+			id: "2000000000013007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300019"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300020"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aProjétil§r dispara o feitiço à distância, até o primeiro alvo que encontrar."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300021"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_projectile"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			title: "Forma: Si Mesmo"
+			dependencies: [
+				"2000000000013004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_self"
+			}
+			id: "2000000000013008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300022"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300023"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aSi Mesmo§r aplica o feitiço em você, o conjurador."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300024"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_self"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			title: "Efeito: Quebrar"
+			dependencies: [
+				"2000000000013006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_break"
+			}
+			id: "2000000000013009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000001300025"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300026"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"§eEfeitos§r"
+				""
+				"O glifo de §aQuebrar§r destrói o bloco alvo."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300027"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_break"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			title: "Efeito: Ferir"
+			dependencies: [
+				"2000000000013007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_harm"
+			}
+			id: "2000000000013010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300028"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300029"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aFerir§r causa dano à criatura alvo."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300030"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_harm"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			title: "Efeito: Curar"
+			dependencies: [
+				"2000000000013008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_heal"
+			}
+			id: "2000000000013011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000001300031"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300032"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aCurar§r restaura a vida do alvo."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300033"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_heal"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			title: "Efeito: Incendiar"
+			dependencies: [
+				"2000000000013007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_ignite"
+			}
+			id: "2000000000013012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300034"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300035"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aIncendiar§r coloca fogo no alvo."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300036"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_ignite"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			title: "Efeito: Luz"
+			dependencies: [
+				"2000000000013006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_light"
+			}
+			id: "2000000000013013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300037"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300038"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aLuz§r cria uma fonte de luz onde o feitiço acerta."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300039"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_light"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			title: "Efeito: Salto"
+			dependencies: [
+				"2000000000013008"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_leap"
+			}
+			id: "2000000000013014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300040"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300041"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aSalto§r lança o alvo para a frente."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300042"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_leap"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			title: "Efeito: Piscar"
+			dependencies: [
+				"2000000000013014"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_blink"
+			}
+			id: "2000000000013015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000001300043"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300044"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aPiscar§r teleporta você alguns blocos à frente."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300045"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_blink"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 4.0d
+		}
+		{
+			title: "Efeito: Explosão"
+			dependencies: [
+				"2000000000013012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_explosion"
+			}
+			id: "2000000000013016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300046"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300047"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aExplosão§r provoca uma explosão no ponto de impacto."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300048"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_explosion"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			title: "Efeito: Raio"
+			dependencies: [
+				"2000000000013010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_lightning"
+			}
+			id: "2000000000013017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000001300049"
+					item: {
+						count: 1
+						id: "minecraft:blaze_powder"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300050"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aRaio§r invoca um relâmpago sobre o alvo."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300051"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_lightning"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			title: "Efeito: Crescimento"
+			dependencies: [
+				"2000000000013006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_grow"
+			}
+			id: "2000000000013018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300052"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300053"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aCrescimento§r faz plantas crescerem, como se você usasse farinha de osso."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300054"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_grow"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			title: "Efeito: Fundir"
+			dependencies: [
+				"2000000000013006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_smelt"
+			}
+			id: "2000000000013019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300055"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300056"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"O glifo de §aFundir§r derrete itens e blocos, como uma fornalha."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300057"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_smelt"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			title: "Aumentos"
+			dependencies: [
+				"2000000000013007"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_amplify"
+			}
+			id: "2000000000013020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000001300058"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300059"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			description: [
+				"§eRefinando Feitiços§r"
+				""
+				"Os §aaumentos§r modificam o glifo anterior: §aAmplificar§r aumenta a potência, §aÁrea de Efeito§r amplia o alcance e §aExtender Tempo§r prolonga a duração."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300060"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_amplify"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3000000001300061"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_aoe"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3000000001300062"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_extend_time"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			title: "Propagadores"
+			dependencies: [
+				"2000000000013020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_nouveau:glyph_pierce"
+			}
+			id: "2000000000013021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000001300063"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000001300064"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			description: [
+				"Os §apropagadores§r fazem o feitiço se repetir ou se espalhar a partir do ponto de impacto, como §aPerfurar§r, §aDividir§r, §aPermanecer§r e §aÓrbita§r."
+			]
+			tasks: [
+				{
+					count: 1L
+					id: "3000000001300065"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_pierce"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3000000001300066"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_split"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3000000001300067"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_linger"
+					}
+					type: "item"
+				}
+				{
+					count: 1L
+					id: "3000000001300068"
+					item: {
+						count: 1
+						id: "ars_nouveau:glyph_orbit"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+	]
+	title: "Ars Nouveau: Glifos"
+}

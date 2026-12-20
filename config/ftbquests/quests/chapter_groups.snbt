@@ -3,44 +3,26 @@
 		{
 			id: "A1C0000000000001"
 			title: "Create"
-			icon: {
-				id: "create:cogwheel"
-			}
 		}
 		{
 			id: "A1C0000000000002"
 			title: "Tecnologia e Energia"
-			icon: {
-				id: "mekanism:configurator"
-			}
 		}
 		{
 			id: "A1C0000000000003"
 			title: "Armazenamento e ME"
-			icon: {
-				id: "ae2:controller"
-			}
 		}
 		{
 			id: "A1C0000000000004"
 			title: "Magia"
-			icon: {
-				id: "ars_nouveau:source_gem"
-			}
 		}
 		{
 			id: "A1C0000000000005"
 			title: "Aventura e Combate"
-			icon: {
-				id: "minecraft:diamond_sword"
-			}
 		}
 		{
 			id: "A1C0000000000006"
 			title: "Culinária e Decoração"
-			icon: {
-				id: "farmersdelight:skillet"
-			}
 		}
 	]
 }

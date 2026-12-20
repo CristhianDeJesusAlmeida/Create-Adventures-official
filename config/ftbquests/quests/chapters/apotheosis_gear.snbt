@@ -8,7 +8,7 @@
 		id: "apotheosis:godforged_pearl"
 	}
 	id: "1000000000001089"
-	order_index: 5
+	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
