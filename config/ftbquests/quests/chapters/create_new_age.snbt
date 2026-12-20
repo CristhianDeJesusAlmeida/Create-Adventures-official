@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "create_new_age"
 	title: "Create New Age"
-	group: "A1C0000000000001"
+	group: "21C0000000000001"
 	icon: {
 		id: "create_new_age:basic_motor"
 	}

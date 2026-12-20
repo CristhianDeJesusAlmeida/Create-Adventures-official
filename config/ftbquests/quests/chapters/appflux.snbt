@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "appflux"
 	title: "AppFlux"
-	group: "A1C0000000000003"
+	group: "21C0000000000003"
 	icon: {
 		id: "appflux:energy_processor"
 	}

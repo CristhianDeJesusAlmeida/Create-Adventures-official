@@ -3,7 +3,7 @@
 	default_quest_shape: "hexagon"
 	filename: "mekanism"
 	title: "Mekanism"
-	group: "A1C0000000000002"
+	group: "21C0000000000002"
 	icon: {
 		id: "mekanism:metallurgic_infuser"
 	}

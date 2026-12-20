@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "ars_nouveau"
-	group: "A1C0000000000004"
+	group: "21C0000000000004"
 	icon: {
 		id: "ars_nouveau:novice_spell_book"
 	}

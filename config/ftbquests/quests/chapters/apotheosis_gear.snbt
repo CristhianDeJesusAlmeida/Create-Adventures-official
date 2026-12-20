@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "apotheosis_gear"
 	title: "Apotheosis: Equipamentos"
-	group: "A1C0000000000004"
+	group: "21C0000000000004"
 	icon: {
 		id: "apotheosis:godforged_pearl"
 	}

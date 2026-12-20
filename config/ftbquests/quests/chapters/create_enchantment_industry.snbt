@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "create_enchantment_industry"
 	title: "Create Enchantment Industry"
-	group: "A1C0000000000001"
+	group: "21C0000000000001"
 	icon: {
 		id: "create_enchantment_industry:blaze_enchanter"
 	}

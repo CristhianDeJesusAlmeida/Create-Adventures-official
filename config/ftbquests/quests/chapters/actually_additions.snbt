@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "actually_additions"
 	title: "Actually Additions"
-	group: "A1C0000000000002"
+	group: "21C0000000000002"
 	icon: {
 		id: "actuallyadditions:atomic_reconstructor"
 	}

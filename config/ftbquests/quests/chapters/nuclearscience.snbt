@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "nuclearscience"
-	group: "A1C0000000000002"
+	group: "21C0000000000002"
 	icon: {
 		id: "nuclearscience:fissionreactorcore"
 	}

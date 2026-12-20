@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "occultism"
 	title: "Occultism"
-	group: "A1C0000000000004"
+	group: "21C0000000000004"
 	icon: {
 		id: "occultism:dictionary_of_spirits"
 	}

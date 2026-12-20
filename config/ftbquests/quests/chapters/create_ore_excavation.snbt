@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "create_ore_excavation"
 	title: "Create Ore Excavation"
-	group: "A1C0000000000001"
+	group: "21C0000000000001"
 	icon: {
 		id: "createoreexcavation:drilling_machine"
 	}

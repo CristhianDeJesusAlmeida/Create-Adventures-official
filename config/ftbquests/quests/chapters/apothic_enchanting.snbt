@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "apothic_enchanting"
 	title: "Apothic Enchanting"
-	group: "A1C0000000000004"
+	group: "21C0000000000004"
 	icon: {
 		id: "apothic_enchanting:apothic_enchanting_table"
 	}

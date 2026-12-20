@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "ae2_addons"
 	title: "Addons do AE2"
-	group: "A1C0000000000003"
+	group: "21C0000000000003"
 	icon: {
 		id: "advanced_ae:quantum_core"
 	}

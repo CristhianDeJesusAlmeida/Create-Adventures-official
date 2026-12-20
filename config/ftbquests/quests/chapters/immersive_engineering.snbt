@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "immersive_engineering"
 	title: "Immersive Engineering"
-	group: "A1C0000000000002"
+	group: "21C0000000000002"
 	icon: {
 		id: "immersiveengineering:hammer"
 	}

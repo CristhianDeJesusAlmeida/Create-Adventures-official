@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "culinaria"
 	title: "Culinária"
-	group: "A1C0000000000006"
+	group: "21C0000000000006"
 	icon: {
 		id: "farmersdelight:cooking_pot"
 	}

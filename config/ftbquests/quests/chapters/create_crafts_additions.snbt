@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "create_crafts_additions"
 	title: "Create Crafts and Additions"
-	group: "A1C0000000000001"
+	group: "21C0000000000001"
 	icon: {
 		id: "createaddition:electric_motor"
 	}

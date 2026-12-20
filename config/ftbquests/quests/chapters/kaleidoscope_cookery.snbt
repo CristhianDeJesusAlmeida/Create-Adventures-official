@@ -3,7 +3,7 @@
 	default_quest_shape: "rsquare"
 	filename: "kaleidoscope_cookery"
 	title: "Kaleidoscope Cookery"
-	group: "A1C0000000000006"
+	group: "21C0000000000006"
 	icon: {
 		id: "kaleidoscope_cookery:pot"
 	}

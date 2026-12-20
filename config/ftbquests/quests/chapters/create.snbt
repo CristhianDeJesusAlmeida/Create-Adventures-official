@@ -3,7 +3,7 @@
 	default_quest_shape: "gear"
 	filename: "create"
 	title: "Create"
-	group: "A1C0000000000001"
+	group: "21C0000000000001"
 	icon: {
 		id: "create:andesite_alloy"
 	}
