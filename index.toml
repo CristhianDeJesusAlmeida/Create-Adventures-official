@@ -170,7 +170,7 @@ hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "a6af21837ee50b8d0c77f246b5177c739b29a35c296c3956105dca2476d4d181"
+hash = "91142202072be730817ab72a9efcecba7f609b816b4bbf4981769db20725b4e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
@@ -194,15 +194,15 @@ hash = "f9fa96bf29d12e01a5853aa3f92ae812fe77ffe4dd5a7cd58376092a82a410a0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis.snbt"
-hash = "f9a18d7677d39c941caa786e7f09b5ac9b6bd1c93591b039692f0d484cbb6ba0"
+hash = "5f673efb63d8664f0b789b34617c2917b46a174a05ea4815604be91131e57070"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis_gear.snbt"
-hash = "ab0cc715240e3881e5ac489ad9681cf9ed36a19218c5278b21a46b456a1860cb"
+hash = "7fe638045aa1320695fe417c365c4de128f744a1471d3add771b513647a96d98"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/apothic_enchanting.snbt"
-hash = "04bf6f8f9b16d20e2fb49076f0dae9fa7cc2beb572c632d3eac04bfa27233dcb"
+hash = "50feb07a44f1a87672b7f741b8911a19fe6df08df021f076cc929de1bc0f4b2a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/appflux.snbt"
@@ -274,11 +274,11 @@ hash = "8e4e05e0a5a3985e0625f882b1c973a63498f90f31ced1226a830f25b71a9bae"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/epic_fight.snbt"
-hash = "618c704f566b383e3bac3101c5c091521426584d356384e30c5b977002b371a5"
+hash = "f24ae50f9fc2b1cc14898568041a526f2511db759827498d56b7c635a52fd44b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/immersive_engineering.snbt"
-hash = "b46c5759ae7cdeeabd3ca024c46ef75a6a97f4a8e13bb02bddd5310d74b5be16"
+hash = "f981a9e707c01debdff5f30ae46c9b006f129e551156da3f80dfd8717e4387d1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/introducao.snbt"
@@ -286,7 +286,7 @@ hash = "216f5de4a57ef5f97f0ec9bd875fbc9e003173f1477b5873941b71f66e217ffa"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/irons_spellbooks.snbt"
-hash = "631623770657e950e3b62f88cd7e65977d0da290c761aa1dcd8c7b0d9f1ee74d"
+hash = "8c183f34988f6c55c8a6ff99fd5b0b72d908fe2ea29c855dcf906e4bb9661a80"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/kaleidoscope_cookery.snbt"
@@ -314,7 +314,7 @@ hash = "70a41eb5cd7adfc6745a3e67d8d9b3dcac388feca05239629389f98ea90d1de9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/occultism.snbt"
-hash = "c7f9d7f1e8718eef0a116e07b177d1c3ad7fcdb7e56a3da7605b4fda86cd2653"
+hash = "e2222597381c72c87bfeb09d182b7c838a073f4187979c01db4847df68a89a5a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/oritech.snbt"

@@ -1,158 +1,158 @@
 {
 	quest.2000000000090001.quest_desc: [
-		"O Apothic Enchanting reformula a mesa de encantamento: o resultado passa a depender das estantes ao redor dela. Comece fabricando a sua mesa."
+		"Apothic Enchanting reworks the enchanting table: the result now depends on the shelves around it. Start by crafting your table."
 	]
-	quest.2000000000090001.title: "A Nova Mesa"
+	quest.2000000000090001.title: "The New Table"
 	quest.2000000000090002.quest_desc: [
-		"Cerque a mesa com estantes de livros. Reúna o suficiente antes de partir para as estantes especiais."
+		"Surround the table with bookshelves. Gather enough before moving on to the special shelves."
 	]
-	quest.2000000000090002.title: "Estantes ao Redor"
+	quest.2000000000090002.title: "Shelves Around It"
 	quest.2000000000090003.quest_desc: [
-		"Encantar consome lápis-lazúli. Mantenha um bom estoque para não ficar na mão no meio do processo."
+		"Enchanting consumes lapis lazuli. Keep a good stock so you are not caught short in the middle of the process."
 	]
-	quest.2000000000090003.title: "Combustível Azul"
+	quest.2000000000090003.title: "Blue Fuel"
 	quest.2000000000090004.quest_desc: [
-		"A biblioteca guarda livros encantados e deixa a sua coleção de encantamentos sempre à mão."
+		"The library stores enchanted books and keeps your enchantment collection always at hand."
 	]
-	quest.2000000000090004.title: "A Biblioteca"
+	quest.2000000000090004.title: "The Library"
 	quest.2000000000090005.quest_desc: [
-		"Uma biblioteca mais avançada, com capacidade maior para a sua coleção."
+		"A more advanced library, with greater capacity for your collection."
 	]
-	quest.2000000000090005.title: "Biblioteca do Fim"
+	quest.2000000000090005.title: "End Library"
 	quest.2000000000090006.quest_desc: [
-		"Os tomos são ferramentas para trabalhar com encantamentos. O tomo rasgado é o mais simples da família."
+		"Tomes are tools for working with enchantments. The scrap tome is the simplest of the family."
 	]
-	quest.2000000000090006.title: "Tomo Rasgado"
+	quest.2000000000090006.title: "Scrap Tome"
 	quest.2000000000090007.quest_desc: [
-		"Uma versão melhorada do tomo rasgado."
+		"An upgraded version of the scrap tome."
 	]
-	quest.2000000000090007.title: "Tomo Rasgado Aprimorado"
+	quest.2000000000090007.title: "Improved Scrap Tome"
 	quest.2000000000090008.quest_desc: [
-		"O tomo de extração trabalha com os encantamentos que já estão em um equipamento."
+		"The extraction tome works with the enchantments already on a piece of gear."
 	]
-	quest.2000000000090008.title: "Tomo de Extração"
+	quest.2000000000090008.title: "Extraction Tome"
 	quest.2000000000090009.quest_desc: [
-		"Tomos feitos sob medida para as peças de armadura."
+		"Tomes made to measure for armor pieces."
 	]
-	quest.2000000000090009.title: "Tomos de Armadura"
+	quest.2000000000090009.title: "Armor Tomes"
 	quest.2000000000090010.quest_desc: [
-		"Tomos para armas, arcos, picaretas e varas de pescar."
+		"Tomes for weapons, bows, pickaxes and fishing rods."
 	]
-	quest.2000000000090010.title: "Tomos de Combate e Ferramentas"
+	quest.2000000000090010.title: "Combat and Tool Tomes"
 	quest.2000000000090011.quest_desc: [
-		"Para tudo o que não cabe nos tomos específicos."
+		"For everything that does not fit the specific tomes."
 	]
-	quest.2000000000090011.title: "Tomo Universal"
+	quest.2000000000090011.title: "Universal Tome"
 	quest.2000000000090012.quest_desc: [
-		"Uma família de coleiras especiais. A mais simples é frágil, e serve de ponto de partida."
+		"A family of special leashes. The simplest is fragile, and serves as the starting point."
 	]
-	quest.2000000000090012.title: "Coleira Frágil"
+	quest.2000000000090012.title: "Fragile Leash"
 	quest.2000000000090013.quest_desc: [
-		"O passo seguinte da família de coleiras."
+		"The next step in the leash family."
 	]
-	quest.2000000000090013.title: "Coleira do Fim"
+	quest.2000000000090013.title: "End Leash"
 	quest.2000000000090014.quest_desc: [
-		"A coleira mais refinada da linha."
+		"The most refined leash in the line."
 	]
-	quest.2000000000090014.title: "Coleira Oculta"
+	quest.2000000000090014.title: "Hidden Leash"
 	quest.2000000000090015.quest_desc: [
-		"Aqui o Apothic Enchanting encontra o sistema de gemas do Apotheosis."
+		"Here Apothic Enchanting meets Apotheosis's gem system."
 	]
-	quest.2000000000090015.title: "Estojo de Gemas"
+	quest.2000000000090015.title: "Gem Case"
 	quest.2000000000090016.quest_desc: [
-		"A versão do Fim do estojo, para quem já chegou longe."
+		"The End version of the case, for those who have come far."
 	]
-	quest.2000000000090016.title: "Estojo de Gemas do Fim"
+	quest.2000000000090016.title: "End Gem Case"
 	quest.2000000000090017.quest_desc: [
-		"Algumas estantes simples fogem do padrão: de colmeia, de pedra e de melancia."
+		"A few simple shelves break the pattern: beehive, stone and melon."
 	]
-	quest.2000000000090017.title: "Estantes Curiosas"
+	quest.2000000000090017.title: "Curious Shelves"
 	quest.2000000000090018.quest_desc: [
-		"Feitas com materiais do Nether, as estantes infernais abrem o ramo mais quente da sua mesa."
+		"Made from Nether materials, infernal shelves open the hottest branch of your table."
 	]
-	quest.2000000000090018.title: "Estante Infernal"
+	quest.2000000000090018.title: "Infernal Shelf"
 	quest.2000000000090019.quest_desc: [
-		"Uma versão infundida da estante infernal."
+		"An infused version of the infernal shelf."
 	]
-	quest.2000000000090019.title: "Estante Infernal Infundida"
+	quest.2000000000090019.title: "Infused Infernal Shelf"
 	quest.2000000000090020.quest_desc: [
-		"Mais uma variação do ramo infernal."
+		"Another variation of the infernal branch."
 	]
-	quest.2000000000090020.title: "Estante Infernal Flamejante"
+	quest.2000000000090020.title: "Blazing Infernal Shelf"
 	quest.2000000000090021.quest_desc: [
-		"A variação brilhante do ramo infernal."
+		"The glowing variation of the infernal branch."
 	]
-	quest.2000000000090021.title: "Estante Infernal Brilhante"
+	quest.2000000000090021.title: "Glowing Infernal Shelf"
 	quest.2000000000090022.quest_desc: [
-		"Estantes especiais com um papel próprio na sua mesa."
+		"Special shelves with a role of their own on your table."
 	]
-	quest.2000000000090022.title: "Estante da Visão"
+	quest.2000000000090022.title: "Sight Shelf"
 	quest.2000000000090023.quest_desc: [
-		"O ramo do mar começa com a estante marinha."
+		"The sea branch starts with the sea shelf."
 	]
-	quest.2000000000090023.title: "Estante Marinha"
+	quest.2000000000090023.title: "Sea Shelf"
 	quest.2000000000090024.quest_desc: [
-		"A versão infundida da estante marinha."
+		"The infused version of the sea shelf."
 	]
-	quest.2000000000090024.title: "Estante Marinha Infundida"
+	quest.2000000000090024.title: "Infused Sea Shelf"
 	quest.2000000000090025.quest_desc: [
-		"Uma estante especial do ramo marinho."
+		"A special shelf of the sea branch."
 	]
-	quest.2000000000090025.title: "Estante de Filtragem"
+	quest.2000000000090025.title: "Filtering Shelf"
 	quest.2000000000090026.quest_desc: [
-		"Mais uma variação do mar."
+		"Another variation of the sea."
 	]
-	quest.2000000000090026.title: "Estante Marinha do Coração"
+	quest.2000000000090026.title: "Heart Sea Shelf"
 	quest.2000000000090027.quest_desc: [
-		"A variação de cristal do ramo marinho."
+		"The crystal variation of the sea branch."
 	]
-	quest.2000000000090027.title: "Estante Marinha de Cristal"
+	quest.2000000000090027.title: "Crystal Sea Shelf"
 	quest.2000000000090028.quest_desc: [
-		"O ramo mais sombrio só se abre para quem já domina o Nether e o mar."
+		"The darkest branch only opens for those who already master the Nether and the sea."
 	]
-	quest.2000000000090028.title: "Estante das Profundezas"
+	quest.2000000000090028.title: "Deep Shelf"
 	quest.2000000000090029.quest_desc: [
-		"Uma variação do ramo das profundezas."
+		"A variation of the deep branch."
 	]
-	quest.2000000000090029.title: "Profundezas Tocadas pela Alma"
+	quest.2000000000090029.title: "Soul-Touched Deep"
 	quest.2000000000090030.quest_desc: [
-		"Outra variação do ramo das profundezas."
+		"Another variation of the deep branch."
 	]
-	quest.2000000000090030.title: "Profundezas Ecoantes"
+	quest.2000000000090030.title: "Echoing Deep"
 	quest.2000000000090031.quest_desc: [
-		"O passo seguinte da linha tocada pela alma."
+		"The next step in the soul-touched line."
 	]
-	quest.2000000000090031.title: "Estante de Sculk Tocada pela Alma"
+	quest.2000000000090031.title: "Soul-Touched Sculk Shelf"
 	quest.2000000000090032.quest_desc: [
-		"O passo seguinte da linha ecoante."
+		"The next step in the echoing line."
 	]
-	quest.2000000000090032.title: "Estante de Sculk Ecoante"
+	quest.2000000000090032.title: "Echoing Sculk Shelf"
 	quest.2000000000090033.quest_desc: [
-		"No Fim, as estantes mudam de patamar mais uma vez."
+		"In the End, the shelves move up to another level once more."
 	]
-	quest.2000000000090033.title: "Estante do Fim"
+	quest.2000000000090033.title: "End Shelf"
 	quest.2000000000090034.quest_desc: [
-		"Uma variação do ramo do Fim."
+		"A variation of the End branch."
 	]
-	quest.2000000000090034.title: "Estante do Fim com Pérola"
+	quest.2000000000090034.title: "Pearl End Shelf"
 	quest.2000000000090035.quest_desc: [
-		"A variação dracônica do ramo do Fim."
+		"The draconic variation of the End branch."
 	]
-	quest.2000000000090035.title: "Estante Dracônica do Fim"
+	quest.2000000000090035.title: "Draconic End Shelf"
 	quest.2000000000090036.quest_desc: [
-		"Um material valioso para quem chegou até aqui."
+		"A valuable material for those who have made it this far."
 	]
-	quest.2000000000090036.title: "Sopro Infundido"
+	quest.2000000000090036.title: "Infused Breath"
 	quest.2000000000090037.quest_desc: [
-		"Reúna as estantes mais raras para fabricar a estante do tesouro."
+		"Gather the rarest shelves to craft the treasure shelf."
 	]
-	quest.2000000000090037.title: "Estante do Tesouro"
+	quest.2000000000090037.title: "Treasure Shelf"
 	quest.2000000000090038.quest_desc: [
-		"Um item do Apotheosis que marca o auge da jornada."
+		"An Apotheosis item that marks the peak of the journey."
 	]
-	quest.2000000000090038.title: "Pérola Divina"
+	quest.2000000000090038.title: "Divine Pearl"
 	quest.2000000000090039.quest_desc: [
-		"A mesa final desta linha de progresso."
+		"The final table of this progression line."
 	]
-	quest.2000000000090039.title: "A Mesa do Corvo"
+	quest.2000000000090039.title: "The Raven's Table"
 }

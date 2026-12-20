@@ -1,186 +1,186 @@
 {
 	quest.20000000750001.quest_desc: [
-		"Luva que muda o jeito de lutar: soca e golpeia com as mãos."
+		"A glove that changes how you fight: punch and strike with your hands."
 	]
-	quest.20000000750001.title: "Luva de Combate"
+	quest.20000000750001.title: "Combat Glove"
 	quest.20000000750002.quest_desc: [
-		"Espada de treino de madeira."
+		"A wooden training sword."
 	]
 	quest.20000000750002.title: "Bokken"
 	quest.20000000750003.quest_desc: [
-		"Espada japonesa lendária, que dá combos rápidos."
+		"A legendary Japanese sword that gives fast combos."
 	]
 	quest.20000000750003.title: "Uchigatana"
 	quest.20000000750004.quest_desc: [
-		"Ensina uma habilidade nova de combate. Abra o painel de habilidades para usar."
+		"Teaches a new combat skill. Open the skills panel to use it."
 	]
-	quest.20000000750004.title: "Livro de Habilidades"
+	quest.20000000750004.title: "Skill Book"
 	quest.20000000750005.quest_desc: [
-		"Espada japonesa longa e curva, rápida e precisa."
+		"A long, curved Japanese sword, fast and precise."
 	]
-	quest.20000000750005.title: "Tachi de Ferro"
+	quest.20000000750005.title: "Iron Tachi"
 	quest.20000000750006.quest_desc: [
-		"Espada japonesa longa e curva, rápida e precisa."
+		"A long, curved Japanese sword, fast and precise."
 	]
-	quest.20000000750006.title: "Tachi de Diamante"
+	quest.20000000750006.title: "Diamond Tachi"
 	quest.20000000750007.quest_desc: [
-		"Espada japonesa longa e curva, rápida e precisa."
+		"A long, curved Japanese sword, fast and precise."
 	]
-	quest.20000000750007.title: "Tachi de Netherita"
+	quest.20000000750007.title: "Netherite Tachi"
 	quest.20000000750008.quest_desc: [
-		"Espada longa de duas mãos, com golpes amplos."
+		"A two-handed longsword with wide swings."
 	]
-	quest.20000000750008.title: "Espada Longa de Ferro"
+	quest.20000000750008.title: "Iron Longsword"
 	quest.20000000750009.quest_desc: [
-		"Espada longa de duas mãos, com golpes amplos."
+		"A two-handed longsword with wide swings."
 	]
-	quest.20000000750009.title: "Espada Longa de Diamante"
+	quest.20000000750009.title: "Diamond Longsword"
 	quest.20000000750010.quest_desc: [
-		"Espada longa de duas mãos, com golpes amplos."
+		"A two-handed longsword with wide swings."
 	]
-	quest.20000000750010.title: "Espada Longa de Netherita"
+	quest.20000000750010.title: "Netherite Longsword"
 	quest.20000000750011.quest_desc: [
-		"Lança que acerta de longe e perfura."
+		"A spear that hits from afar and pierces."
 	]
-	quest.20000000750011.title: "Lança de Ferro"
+	quest.20000000750011.title: "Iron Spear"
 	quest.20000000750012.quest_desc: [
-		"Lança que acerta de longe e perfura."
+		"A spear that hits from afar and pierces."
 	]
-	quest.20000000750012.title: "Lança de Diamante"
+	quest.20000000750012.title: "Diamond Spear"
 	quest.20000000750013.quest_desc: [
-		"Lança que acerta de longe e perfura."
+		"A spear that hits from afar and pierces."
 	]
-	quest.20000000750013.title: "Lança de Netherita"
+	quest.20000000750013.title: "Netherite Spear"
 	quest.20000000750014.quest_desc: [
-		"Espada enorme: devagar, mas muito forte."
+		"A huge sword: slow, but very strong."
 	]
-	quest.20000000750014.title: "Montante de Ferro"
+	quest.20000000750014.title: "Iron Greatsword"
 	quest.20000000750015.quest_desc: [
-		"Espada enorme: devagar, mas muito forte."
+		"A huge sword: slow, but very strong."
 	]
-	quest.20000000750015.title: "Montante de Diamante"
+	quest.20000000750015.title: "Diamond Greatsword"
 	quest.20000000750016.quest_desc: [
-		"Espada enorme: devagar, mas muito forte."
+		"A huge sword: slow, but very strong."
 	]
-	quest.20000000750016.title: "Montante de Netherita"
+	quest.20000000750016.title: "Netherite Greatsword"
 	quest.20000000750017.quest_desc: [
-		"Arma curta e rápida, boa para combos."
+		"A short, fast weapon, good for combos."
 	]
-	quest.20000000750017.title: "Adaga de Ferro"
+	quest.20000000750017.title: "Iron Dagger"
 	quest.20000000750018.quest_desc: [
-		"Arma curta e rápida, boa para combos."
+		"A short, fast weapon, good for combos."
 	]
-	quest.20000000750018.title: "Adaga de Diamante"
+	quest.20000000750018.title: "Diamond Dagger"
 	quest.20000000750019.quest_desc: [
-		"Arma curta e rápida, boa para combos."
+		"A short, fast weapon, good for combos."
 	]
-	quest.20000000750019.title: "Adaga de Netherita"
+	quest.20000000750019.title: "Netherite Dagger"
 	quest.20000000750020.quest_desc: [
-		"Material básico para cabos. Duas peças de couro viram seis tiras."
+		"Basic material for grips. Two pieces of leather make six strips."
 	]
-	quest.20000000750020.title: "Tira de Couro"
+	quest.20000000750020.title: "Leather Strip"
 	quest.20000000750021.quest_desc: [
-		"Cabo de armas medievais, feito de graveto e tira de couro."
+		"A medieval weapon grip, made from a stick and a leather strip."
 	]
-	quest.20000000750021.title: "Cabo"
+	quest.20000000750021.title: "Grip"
 	quest.20000000750022.quest_desc: [
-		"Haste longa para lanças e alabardas."
+		"A long shaft for spears and halberds."
 	]
-	quest.20000000750022.title: "Haste"
+	quest.20000000750022.title: "Shaft"
 	quest.20000000750023.quest_desc: [
-		"Obtida fundindo barras de ferro em um alto-forno."
+		"Obtained by smelting iron ingots in a blast furnace."
 	]
-	quest.20000000750023.title: "Barra de Aço"
+	quest.20000000750023.title: "Steel Ingot"
 	quest.20000000750024.quest_desc: [
-		"Placa pequena feita de pepitas de aço."
+		"A small plate made from steel nuggets."
 	]
-	quest.20000000750024.title: "Placa Pequena de Aço"
+	quest.20000000750024.title: "Small Steel Plate"
 	quest.20000000750025.quest_desc: [
-		"Espada medieval curta. Base para as espadas maiores."
+		"A short medieval sword. The base for the larger swords."
 	]
-	quest.20000000750025.title: "Espada Curta de Ferro"
+	quest.20000000750025.title: "Iron Shortsword"
 	quest.20000000750026.quest_desc: [
-		"Espada grande de duas mãos."
+		"A large two-handed sword."
 	]
-	quest.20000000750026.title: "Claymore de Ferro"
+	quest.20000000750026.title: "Iron Claymore"
 	quest.20000000750027.quest_desc: [
-		"Espada usada com uma ou duas mãos."
+		"A sword used with one hand or two."
 	]
-	quest.20000000750027.title: "Espada Bastarda de Ferro"
+	quest.20000000750027.title: "Iron Bastard Sword"
 	quest.20000000750028.quest_desc: [
-		"Espadão de aço, enorme e pesado."
+		"A steel greatsword, huge and heavy."
 	]
-	quest.20000000750028.title: "Zweihander de Aço"
+	quest.20000000750028.title: "Steel Zweihander"
 	quest.20000000750029.quest_desc: [
-		"Lança longa, para manter inimigos à distância."
+		"A long spear, for keeping enemies at a distance."
 	]
-	quest.20000000750029.title: "Pique de Ferro"
+	quest.20000000750029.title: "Iron Pike"
 	quest.20000000750030.quest_desc: [
-		"Maça que quebra armaduras."
+		"A mace that breaks armor."
 	]
-	quest.20000000750030.title: "Maça Pesada de Ferro"
+	quest.20000000750030.title: "Heavy Iron Mace"
 	quest.20000000750031.quest_desc: [
-		"Martelo de aço, usado também como arma."
+		"A steel hammer, also used as a weapon."
 	]
-	quest.20000000750031.title: "Martelo de Ferreiro"
+	quest.20000000750031.title: "Blacksmith's Hammer"
 	quest.20000000750032.quest_desc: [
-		"Arco maior, com mais alcance."
+		"A larger bow, with more range."
 	]
-	quest.20000000750032.title: "Arco Longo"
+	quest.20000000750032.title: "Longbow"
 	quest.20000000750033.quest_desc: [
-		"Besta de aço, forte e lenta."
+		"A steel crossbow, strong and slow."
 	]
-	quest.20000000750033.title: "Besta Pesada"
+	quest.20000000750033.title: "Heavy Crossbow"
 	quest.20000000750034.quest_desc: [
-		"Escudo medieval de madeira. Base para os escudos de metal."
+		"A medieval wooden shield. The base for the metal shields."
 	]
-	quest.20000000750034.title: "Escudo Heater de Madeira"
+	quest.20000000750034.title: "Wooden Heater Shield"
 	quest.20000000750035.quest_desc: [
-		"Escudo reforçado com ferro."
+		"A shield reinforced with iron."
 	]
-	quest.20000000750035.title: "Escudo Heater de Ferro"
+	quest.20000000750035.title: "Iron Heater Shield"
 	quest.20000000750036.quest_desc: [
-		"Escudo reforçado com diamante."
+		"A shield reinforced with diamond."
 	]
-	quest.20000000750036.title: "Escudo Heater de Diamante"
+	quest.20000000750036.title: "Diamond Heater Shield"
 	quest.20000000750037.quest_desc: [
-		"O escudo mais forte do mod."
+		"The strongest shield in the mod."
 	]
-	quest.20000000750037.title: "Escudo Heater de Netherita"
+	quest.20000000750037.title: "Netherite Heater Shield"
 	quest.20000000750038.quest_desc: [
-		"Escudo pequeno e leve, de aço."
+		"A small, light steel shield."
 	]
-	quest.20000000750038.title: "Broquel de Aço"
+	quest.20000000750038.title: "Steel Buckler"
 	quest.20000000750039.quest_desc: [
-		"Armadura acolchoada, a primeira peça de proteção medieval."
+		"Padded armor, the first piece of medieval protection."
 	]
 	quest.20000000750039.title: "Gambeson"
 	quest.20000000750040.quest_desc: [
-		"Armadura de malha de aço."
+		"Steel mail armor."
 	]
-	quest.20000000750040.title: "Cota de Malha"
+	quest.20000000750040.title: "Chainmail"
 	quest.20000000750041.quest_desc: [
-		"Peitoral de aço com placas."
+		"A steel breastplate with plates."
 	]
-	quest.20000000750041.title: "Meia-Armadura"
+	quest.20000000750041.title: "Half Armor"
 	quest.20000000750042.quest_desc: [
-		"Armadura completa de placas de aço. Evolui da meia-armadura."
+		"Full steel plate armor. Evolves from the half armor."
 	]
-	quest.20000000750042.title: "Armadura de Cavaleiro"
+	quest.20000000750042.title: "Knight Armor"
 	quest.20000000750043.quest_desc: [
-		"Armadura de cruzado, com tecido por cima da malha reforçada."
+		"Crusader armor, with cloth over reinforced mail."
 	]
-	quest.20000000750043.title: "Armadura de Cruzado"
+	quest.20000000750043.title: "Crusader Armor"
 	quest.20000000750044.quest_desc: [
-		"Elmo medieval de aço."
+		"A medieval steel helm."
 	]
-	quest.20000000750044.title: "Barbuta"
+	quest.20000000750044.title: "Barbute"
 	quest.20000000750045.quest_desc: [
-		"Elmo fechado de cavaleiro, evolução da barbuta."
+		"A closed knight's helm, an evolution of the barbute."
 	]
-	quest.20000000750045.title: "Elmo Armet"
+	quest.20000000750045.title: "Armet Helm"
 	quest.20000000750046.quest_desc: [
-		"Elmo grande e fechado, com malha por baixo."
+		"A large, closed helm, with mail underneath."
 	]
-	quest.20000000750046.title: "Grande Elmo"
+	quest.20000000750046.title: "Great Helm"
 }

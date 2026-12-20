@@ -1,262 +1,262 @@
 {
 	quest.2000000000880001.quest_desc: [
-		"O livro-guia do Occultism. Ele ensina os rituais e os espíritos."
+		"Occultism's guide book. It teaches the rituals and the spirits."
 	]
-	quest.2000000000880001.title: "Dicionário dos Espíritos"
+	quest.2000000000880001.title: "Dictionary of Spirits"
 	quest.2000000000880002.quest_desc: [
-		"Desenha os círculos mágicos no chão."
+		"Draws magic circles on the ground."
 	]
-	quest.2000000000880002.title: "Giz Branco"
+	quest.2000000000880002.title: "White Chalk"
 	quest.2000000000880003.quest_desc: [
-		"Giz dourado para glifos avançados."
+		"Golden chalk for advanced glyphs."
 	]
-	quest.2000000000880003.title: "Giz Dourado"
+	quest.2000000000880003.title: "Golden Chalk"
 	quest.2000000000880004.quest_desc: [
-		"Giz roxo para glifos de espíritos."
+		"Purple chalk for spirit glyphs."
 	]
-	quest.2000000000880004.title: "Giz Roxo"
+	quest.2000000000880004.title: "Purple Chalk"
 	quest.2000000000880005.quest_desc: [
-		"Giz vermelho para glifos de poder."
+		"Red chalk for power glyphs."
 	]
-	quest.2000000000880005.title: "Giz Vermelho"
+	quest.2000000000880005.title: "Red Chalk"
 	quest.2000000000880006.quest_desc: [
-		"Apaga e redesenha glifos."
+		"Erases and redraws glyphs."
 	]
-	quest.2000000000880006.title: "Pincel de Giz"
+	quest.2000000000880006.title: "Chalk Brush"
 	quest.2000000000880007.quest_desc: [
-		"Tigela que recebe os itens do ritual."
+		"A bowl that receives the ritual's items."
 	]
-	quest.2000000000880007.title: "Tigela de Sacrifício"
+	quest.2000000000880007.title: "Sacrificial Bowl"
 	quest.2000000000880008.quest_desc: [
-		"Tigela mais forte para rituais maiores."
+		"A stronger bowl for bigger rituals."
 	]
-	quest.2000000000880008.title: "Tigela de Ritual Dourada"
+	quest.2000000000880008.title: "Golden Ritual Bowl"
 	quest.2000000000880009.quest_desc: [
-		"Tigela de prata."
+		"A silver bowl."
 	]
-	quest.2000000000880009.title: "Tigela de Sacrifício de Prata"
+	quest.2000000000880009.title: "Silver Sacrificial Bowl"
 	quest.2000000000880010.quest_desc: [
-		"Alimenta os glifos com a luz do ritual."
+		"Feeds the glyphs with the ritual's light."
 	]
-	quest.2000000000880010.title: "Vela Grande"
+	quest.2000000000880010.title: "Large Candle"
 	quest.2000000000880011.quest_desc: [
-		"Gordura usada em velas e tochas."
+		"Fat used in candles and torches."
 	]
-	quest.2000000000880011.title: "Sebo"
+	quest.2000000000880011.title: "Tallow"
 	quest.2000000000880012.quest_desc: [
-		"Tocha que repele espíritos."
+		"A torch that repels spirits."
 	]
-	quest.2000000000880012.title: "Tocha Espiritual"
+	quest.2000000000880012.title: "Spirit Torch"
 	quest.2000000000880013.quest_desc: [
-		"Lanterna espiritual."
+		"A spirit lantern."
 	]
-	quest.2000000000880013.title: "Lanterna Espiritual"
+	quest.2000000000880013.title: "Spirit Lantern"
 	quest.2000000000880014.quest_desc: [
-		"Fogueira que atrai espíritos."
+		"A campfire that attracts spirits."
 	]
-	quest.2000000000880014.title: "Fogueira Espiritual"
+	quest.2000000000880014.title: "Spirit Campfire"
 	quest.2000000000880015.quest_desc: [
-		"Cinzas feitas no fogo espiritual."
+		"Ashes made in the spirit fire."
 	]
-	quest.2000000000880015.title: "Cinzas do Outro Mundo"
+	quest.2000000000880015.title: "Otherworld Ashes"
 	quest.2000000000880016.quest_desc: [
-		"Gema que cria o elo com os espíritos."
+		"A gem that creates the link with spirits."
 	]
-	quest.2000000000880016.title: "Gema Sintonizada com Espíritos"
+	quest.2000000000880016.title: "Spirit-Attuned Gem"
 	quest.2000000000880017.quest_desc: [
-		"Prata do Occultism, usada em ferramentas e tigelas."
+		"Occultism silver, used in tools and bowls."
 	]
-	quest.2000000000880017.title: "Barra de Prata"
+	quest.2000000000880017.title: "Silver Ingot"
 	quest.2000000000880018.quest_desc: [
-		"Metal do Outro Mundo, base das ferramentas avançadas."
+		"Otherworld metal, the base of advanced tools."
 	]
-	quest.2000000000880018.title: "Barra de Iesnium"
+	quest.2000000000880018.title: "Iesnium Ingot"
 	quest.2000000000880019.quest_desc: [
-		"Guarda a alma de uma criatura."
+		"Holds a creature's soul."
 	]
-	quest.2000000000880019.title: "Gema da Alma"
+	quest.2000000000880019.title: "Soul Gem"
 	quest.2000000000880020.quest_desc: [
-		"Gema de alto nível, feita por ritual."
+		"A high-tier gem, made by ritual."
 	]
-	quest.2000000000880020.title: "Gema Trindade"
+	quest.2000000000880020.title: "Trinity Gem"
 	quest.2000000000880021.quest_desc: [
-		"Pó raro, feito por ritual."
+		"A rare dust, made by ritual."
 	]
-	quest.2000000000880021.title: "Pó de Witherite"
+	quest.2000000000880021.title: "Witherite Dust"
 	quest.2000000000880022.quest_desc: [
-		"Mel usado em rituais."
+		"Honey used in rituals."
 	]
-	quest.2000000000880022.title: "Mel Amaldiçoado"
+	quest.2000000000880022.title: "Cursed Honey"
 	quest.2000000000880023.quest_desc: [
-		"Pedra do mundo espiritual."
+		"Stone from the spirit world."
 	]
-	quest.2000000000880023.title: "Pedra do Outro Mundo"
+	quest.2000000000880023.title: "Otherstone"
 	quest.2000000000880024.quest_desc: [
-		"Tábuas da madeira do outro mundo."
+		"Planks of otherworld wood."
 	]
-	quest.2000000000880024.title: "Tábuas do Outro Mundo"
+	quest.2000000000880024.title: "Otherplanks"
 	quest.2000000000880025.quest_desc: [
-		"Mostram o que é invisível aos olhos."
+		"Show what is invisible to the eye."
 	]
-	quest.2000000000880025.title: "Óculos do Outro Mundo"
+	quest.2000000000880025.title: "Otherworld Goggles"
 	quest.2000000000880026.quest_desc: [
-		"Lentes simples."
+		"Simple lenses."
 	]
-	quest.2000000000880026.title: "Lentes de Vidro"
+	quest.2000000000880026.title: "Glass Lenses"
 	quest.2000000000880027.quest_desc: [
-		"Moldura para as lentes."
+		"A frame for the lenses."
 	]
-	quest.2000000000880027.title: "Moldura de Lente"
+	quest.2000000000880027.title: "Lens Frame"
 	quest.2000000000880028.quest_desc: [
-		"Lentes carregadas de energia espiritual."
+		"Lenses charged with spirit energy."
 	]
-	quest.2000000000880028.title: "Lentes Infundidas"
+	quest.2000000000880028.title: "Infused Lenses"
 	quest.2000000000880029.quest_desc: [
-		"Colhe itens de criaturas."
+		"Harvests items from creatures."
 	]
-	quest.2000000000880029.title: "Faca de Açougueiro"
+	quest.2000000000880029.title: "Butcher Knife"
 	quest.2000000000880030.quest_desc: [
-		"Versão de Iesnium da faca."
+		"The Iesnium version of the knife."
 	]
-	quest.2000000000880030.title: "Faca de Açougueiro de Iesnium"
+	quest.2000000000880030.title: "Iesnium Butcher Knife"
 	quest.2000000000880031.quest_desc: [
-		"Picareta forte, boa para minério."
+		"A strong pickaxe, good for ore."
 	]
-	quest.2000000000880031.title: "Picareta de Iesnium"
+	quest.2000000000880031.title: "Iesnium Pickaxe"
 	quest.2000000000880032.quest_desc: [
-		"Bigorna para consertos mais fortes."
+		"An anvil for stronger repairs."
 	]
-	quest.2000000000880032.title: "Bigorna de Iesnium"
+	quest.2000000000880032.title: "Iesnium Anvil"
 	quest.2000000000880033.quest_desc: [
-		"Picareta que minera um raio maior."
+		"A pickaxe that mines a larger radius."
 	]
-	quest.2000000000880033.title: "Picareta Infundida"
+	quest.2000000000880033.title: "Infused Pickaxe"
 	quest.2000000000880034.quest_desc: [
-		"Aponta onde há minério."
+		"Points to where there is ore."
 	]
-	quest.2000000000880034.title: "Varinha de Adivinhação"
+	quest.2000000000880034.title: "Divination Rod"
 	quest.2000000000880035.quest_desc: [
-		"Livro usado para ligar espíritos."
+		"A book used to bind spirits."
 	]
-	quest.2000000000880035.title: "Livro de Ligação Vazio"
+	quest.2000000000880035.title: "Empty Book of Binding"
 	quest.2000000000880036.quest_desc: [
-		"Liga um foliot, o espírito mais simples."
+		"Binds a foliot, the simplest spirit."
 	]
-	quest.2000000000880036.title: "Livro de Ligação: Foliot"
+	quest.2000000000880036.title: "Book of Binding: Foliot"
 	quest.2000000000880037.quest_desc: [
-		"Liga um djinn."
+		"Binds a djinni."
 	]
-	quest.2000000000880037.title: "Livro de Ligação: Djinn"
+	quest.2000000000880037.title: "Book of Binding: Djinni"
 	quest.2000000000880038.quest_desc: [
-		"Liga um afrit."
+		"Binds an afrit."
 	]
-	quest.2000000000880038.title: "Livro de Ligação: Afrit"
+	quest.2000000000880038.title: "Book of Binding: Afrit"
 	quest.2000000000880039.quest_desc: [
-		"Liga um marid."
+		"Binds a marid."
 	]
-	quest.2000000000880039.title: "Livro de Ligação: Marid"
+	quest.2000000000880039.title: "Book of Binding: Marid"
 	quest.2000000000880040.quest_desc: [
-		"Minerador espiritual simples."
+		"A simple spirit miner."
 	]
-	quest.2000000000880040.title: "Minerador Foliot"
+	quest.2000000000880040.title: "Foliot Miner"
 	quest.2000000000880041.quest_desc: [
-		"Minerador espiritual de minérios."
+		"A spirit ore miner."
 	]
-	quest.2000000000880041.title: "Minerador Djinn de Minérios"
+	quest.2000000000880041.title: "Djinni Ore Miner"
 	quest.2000000000880042.quest_desc: [
-		"Minera as profundezas."
+		"Mines the depths."
 	]
-	quest.2000000000880042.title: "Minerador Afrit de Profundezas"
+	quest.2000000000880042.title: "Afrit Deep Miner"
 	quest.2000000000880043.quest_desc: [
-		"Minerador de alto nível."
+		"A high-tier miner."
 	]
-	quest.2000000000880043.title: "Minerador Marid Mestre"
+	quest.2000000000880043.title: "Master Marid Miner"
 	quest.2000000000880044.quest_desc: [
-		"O minerador mais forte."
+		"The strongest miner."
 	]
-	quest.2000000000880044.title: "Minerador Antigo Eldritch"
+	quest.2000000000880044.title: "Ancient Eldritch Miner"
 	quest.2000000000880045.quest_desc: [
-		"Revela o que está oculto."
+		"Reveals what is hidden."
 	]
-	quest.2000000000880045.title: "Cajado da Visão Verdadeira"
+	quest.2000000000880045.title: "Staff of True Sight"
 	quest.2000000000880046.quest_desc: [
-		"Mostra a vida por perto."
+		"Shows life nearby."
 	]
-	quest.2000000000880046.title: "Bússola da Vitalidade"
+	quest.2000000000880046.title: "Compass of Vitality"
 	quest.2000000000880047.quest_desc: [
-		"Guarda conhecimento de rituais."
+		"Holds knowledge of rituals."
 	]
-	quest.2000000000880047.title: "Tábua do Conhecimento"
+	quest.2000000000880047.title: "Tablet of Knowledge"
 	quest.2000000000880048.quest_desc: [
-		"Livro proibido, feito no fogo espiritual."
+		"A forbidden book, made in the spirit fire."
 	]
-	quest.2000000000880048.title: "Livro Tabu"
+	quest.2000000000880048.title: "Forbidden Book"
 	quest.2000000000880049.quest_desc: [
-		"Lâmpada que guarda um gênio."
+		"A lamp that holds a genie."
 	]
-	quest.2000000000880049.title: "Lâmpada Mágica Vazia"
+	quest.2000000000880049.title: "Empty Magic Lamp"
 	quest.2000000000880050.quest_desc: [
-		"Bolsa grande para o dia a dia."
+		"A large bag for everyday use."
 	]
-	quest.2000000000880050.title: "Bolsa Surpreendentemente Substancial"
+	quest.2000000000880050.title: "Surprisingly Substantial Satchel"
 	quest.2000000000880051.quest_desc: [
-		"Guarda itens de ritual."
+		"Holds ritual items."
 	]
-	quest.2000000000880051.title: "Bolsa de Ritual: Aprendiz"
+	quest.2000000000880051.title: "Ritual Satchel: Apprentice"
 	quest.2000000000880052.quest_desc: [
-		"Guarda mais itens de ritual."
+		"Holds more ritual items."
 	]
-	quest.2000000000880052.title: "Bolsa de Ritual: Artesão"
+	quest.2000000000880052.title: "Ritual Satchel: Artisan"
 	quest.2000000000880053.quest_desc: [
-		"Bolsa com acesso ao baú do Ender."
+		"A bag with access to the Ender chest."
 	]
-	quest.2000000000880053.title: "Bolsa do Ender"
+	quest.2000000000880053.title: "Ender Satchel"
 	quest.2000000000880054.quest_desc: [
-		"Base do atuador de armazenamento dimensional."
+		"The base of the dimensional storage actuator."
 	]
-	quest.2000000000880054.title: "Base do Atuador de Armazenamento"
+	quest.2000000000880054.title: "Storage Actuator Base"
 	quest.2000000000880055.quest_desc: [
-		"Liga o armazenamento a outra dimensão."
+		"Links storage to another dimension."
 	]
-	quest.2000000000880055.title: "Atuador de Armazenamento Dimensional"
+	quest.2000000000880055.title: "Dimensional Storage Actuator"
 	quest.2000000000880056.quest_desc: [
-		"Estabilizador básico."
+		"A basic stabilizer."
 	]
-	quest.2000000000880056.title: "Estabilizador de Armazenamento Dimensional"
+	quest.2000000000880056.title: "Dimensional Storage Stabilizer"
 	quest.2000000000880057.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000880057.title: "Estabilizador de Armazenamento, Nível 1"
+	quest.2000000000880057.title: "Storage Stabilizer, Tier 1"
 	quest.2000000000880058.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000880058.title: "Estabilizador de Armazenamento, Nível 2"
+	quest.2000000000880058.title: "Storage Stabilizer, Tier 2"
 	quest.2000000000880059.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000880059.title: "Estabilizador de Armazenamento, Nível 3"
+	quest.2000000000880059.title: "Storage Stabilizer, Tier 3"
 	quest.2000000000880060.quest_desc: [
-		"Mais capacidade."
+		"More capacity."
 	]
-	quest.2000000000880060.title: "Estabilizador de Armazenamento, Nível 4"
+	quest.2000000000880060.title: "Storage Stabilizer, Tier 4"
 	quest.2000000000880061.quest_desc: [
-		"O maior estabilizador."
+		"The largest stabilizer."
 	]
-	quest.2000000000880061.title: "Estabilizador de Armazenamento, Nível 5"
+	quest.2000000000880061.title: "Storage Stabilizer, Tier 5"
 	quest.2000000000880062.quest_desc: [
-		"Controle remoto ainda sem energia."
+		"A remote control with no power yet."
 	]
-	quest.2000000000880062.title: "Acessador de Armazenamento Inerte"
+	quest.2000000000880062.title: "Inert Storage Accessor"
 	quest.2000000000880063.quest_desc: [
-		"Acessa o armazenamento à distância."
+		"Accesses storage from a distance."
 	]
-	quest.2000000000880063.title: "Acessador de Armazenamento"
+	quest.2000000000880063.title: "Storage Accessor"
 	quest.2000000000880064.quest_desc: [
-		"Liga duas posições de forma estável."
+		"Links two positions stably."
 	]
-	quest.2000000000880064.title: "Buraco de Minhoca Estável"
+	quest.2000000000880064.title: "Stable Wormhole"
 	quest.2000000000880065.quest_desc: [
-		"Transporta entidades."
+		"Transports entities."
 	]
-	quest.2000000000880065.title: "Buraco de Minhoca de Entidades"
+	quest.2000000000880065.title: "Entity Wormhole"
 }

@@ -1,69 +1,69 @@
 {
 	quest.1000000000001090.quest_desc: [
-		"As gemas do Apotheosis podem ser incrustadas em armaduras, armas e ferramentas para conceder bónus extraordinários de atributos, melhorando drasticamente a combatividade do jogador."
+		"Apotheosis gems can be socketed into armor, weapons and tools to grant extraordinary attribute bonuses, drastically improving your combat ability."
 	]
-	quest.1000000000001090.title: "O Poder das Gemas Estelares"
+	quest.1000000000001090.title: "The Power of Starry Gems"
 	quest.1000000000001091.quest_desc: [
-		"Triture gemas imperfeitas para obter pó de gemas, essencial para os rituais de refino e fabrico de componentes avançados de equipamento."
+		"Grind flawed gems to get gem dust, essential for refining rituals and crafting advanced gear components."
 	]
-	quest.1000000000001091.title: "Poeira Cristalina"
+	quest.1000000000001091.title: "Crystalline Dust"
 	quest.1000000000001092.quest_desc: [
-		"Placas estabilizadas infundidas com energia pura de gemas, utilizadas em procedimentos de alta precisão nas mesas de processamento."
+		"Stabilized plates infused with pure gem energy, used in high-precision procedures at the processing tables."
 	]
-	quest.1000000000001092.title: "Ardósia Fundida de Gema"
+	quest.1000000000001092.title: "Gem-Fused Slate"
 	quest.1000000000001093.quest_desc: [
-		"A Mesa de Reciclagem (Salvaging Table) permite desmontar equipamentos raros e mágicos indesejados para extrair materiais de raridade puros e poeira de gemas."
+		"The Salvaging Table lets you break down unwanted rare and magical gear to extract pure rarity materials and gem dust."
 	]
-	quest.1000000000001093.title: "Reciclagem de Relíquias"
+	quest.1000000000001093.title: "Relic Recycling"
 	quest.1000000000001094.quest_desc: [
-		"Reciclar equipamentos na mesa devolve materiais como a §aSucata Misteriosa§r, além de Pó de Gema. Eles pagam reforjamentos e outras criações do Apotheosis."
+		"Recycling gear at the table returns materials such as §aMysterious Scrap§r, as well as Gem Dust. They pay for reforging and other Apotheosis crafts."
 	]
-	quest.1000000000001094.title: "Sucata Misteriosa"
+	quest.1000000000001094.title: "Mysterious Scrap"
 	quest.1000000000001095.quest_desc: [
-		"Utilize a Mesa de Reforjamento para alterar aleatoriamente os atributos prefixados e sufixados de qualquer ferramenta, arma ou armadura."
+		"Use the Reforging Table to randomly change the prefixed and suffixed attributes of any tool, weapon or armor."
 		""
-		"Consome materiais de raridade, poeira de gemas e níveis de experiência."
+		"It consumes rarity materials, gem dust and experience levels."
 	]
-	quest.1000000000001095.title: "A Arte do Reforjamento"
+	quest.1000000000001095.title: "The Art of Reforging"
 	quest.1000000000001096.quest_desc: [
-		"O §aSigil of Rebirth§r é o combustível usado nas mesas de reforjamento. Feito de Gem-Fused Slate e Pó de Gema."
+		"The §aSigil of Rebirth§r is the fuel used at reforging tables. Made from Gem-Fused Slate and Gem Dust."
 	]
-	quest.1000000000001096.title: "Combustível de Reforjamento"
+	quest.1000000000001096.title: "Reforging Fuel"
 	quest.1000000000001097.quest_desc: [
-		"O §eSigil of Socketing§r permite perfurar um soquete adicional no teu equipamento, criando espaço para incrustar mais uma gema estelar."
+		"The §eSigil of Socketing§r lets you drill an extra socket into your gear, making room to socket one more starry gem."
 		""
-		"Pode ser utilizado até ao limite máximo de soquetes permitido pela raridade do item."
+		"It can be used up to the maximum number of sockets allowed by the item's rarity."
 	]
-	quest.1000000000001097.title: "Selo dos Engastes"
+	quest.1000000000001097.title: "Sigil of Sockets"
 	quest.1000000000001098.quest_desc: [
-		"Na §aMesa de Corte de Gemas§r você combina duas gemas idênticas com Pó de Gema e materiais de raridade para aumentar a pureza da gema."
+		"At the §aGem Cutting Table§r you combine two identical gems with Gem Dust and rarity materials to increase the gem's purity."
 	]
-	quest.1000000000001098.title: "Mesa de Corte de Gemas"
+	quest.1000000000001098.title: "Gem Cutting Table"
 	quest.1000000000001099.quest_desc: [
-		"O §3Sigil of Withdrawal§r remove todas as gemas de um item, devolvendo tanto o item quanto as gemas."
+		"The §3Sigil of Withdrawal§r removes all gems from an item, returning both the item and the gems."
 	]
-	quest.1000000000001099.title: "Extração Segura de Gemas"
+	quest.1000000000001099.title: "Safe Gem Extraction"
 	quest.1000000000001100.quest_desc: [
-		"A §aMesa de Reforjamento Simples§r reforja itens de até raridade Rara. É feita com uma mesa de encantamento, Pó de Gema, pedra lisa e um lingote de ferro."
+		"The §aSimple Reforging Table§r reforges items up to Rare rarity. It is made from an enchanting table, Gem Dust, smooth stone and an iron ingot."
 	]
-	quest.1000000000001100.title: "Reforjamento Simples"
+	quest.1000000000001100.title: "Simple Reforging"
 	quest.1000000000001101.quest_desc: [
-		"O §aGem Case§r guarda e organiza as suas gemas lapidadas."
+		"The §aGem Case§r stores and organizes your cut gems."
 	]
-	quest.1000000000001101.title: "Guardando suas Gemas"
+	quest.1000000000001101.title: "Keeping Your Gems"
 	quest.1000000000001102.quest_desc: [
-		"A §eGodforged Pearl§r é um material raríssimo do Apotheosis, ligado ao topo da progressão de raridade (Mítica)."
+		"The §eGodforged Pearl§r is an extremely rare Apotheosis material, tied to the top of the rarity progression (Mythic)."
 	]
-	quest.1000000000001102.title: "A Pérola Forjada pelos Deuses"
+	quest.1000000000001102.title: "The Pearl Forged by the Gods"
 	quest.1000000000001103.quest_desc: [
-		"O §aInvocador de Invasores§r chama os Invasores Apotícos, que têm chances maiores de soltar gemas e equipamentos."
+		"The §aRaider Summoner§r calls the Apothic Raiders, which have better chances of dropping gems and gear."
 	]
-	quest.1000000000001103.title: "Convocando Invasores"
+	quest.1000000000001103.title: "Summoning Raiders"
 	quest.1000000000001104.quest_desc: [
-		"Parabéns! Dominaste todas as mecânicas de reforjamento, extração, engastes e alinhamento de gemas do Apotheosis."
+		"Congratulations! You have mastered all of Apotheosis's reforging, extraction, socketing and gem alignment mechanics."
 		""
-		"O teu equipamento agora rivaliza com o poder dos próprios deuses!"
+		"Your gear now rivals the power of the gods themselves!"
 	]
-	quest.1000000000001104.title: "Dominium Absoluto do Equipamento"
-	task.2000000000001238.title: "Mestre do Forjamento Divino"
+	quest.1000000000001104.title: "Absolute Mastery of Gear"
+	task.2000000000001238.title: "Master of Divine Forging"
 }

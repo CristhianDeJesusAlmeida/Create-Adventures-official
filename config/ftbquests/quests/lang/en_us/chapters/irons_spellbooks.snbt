@@ -1,226 +1,226 @@
 {
 	quest.2000000000014001.quest_desc: [
-		"§eMagia em Nove Escolas§r"
+		"§eMagic in Nine Schools§r"
 		""
-		"O §aIron's Spells 'n Spellbooks§r traz magias de nove escolas: Fogo, Gelo, Raio, Sagrado, Ender, Sangue, Evocação, Natureza e Eldritch."
+		"§aIron's Spells 'n Spellbooks§r brings spells from nine schools: Fire, Ice, Lightning, Holy, Ender, Blood, Evocation, Nature and Eldritch."
 		""
-		"Você junta livros de feitiços, aprende magias por pergaminhos e administra a §bmana§r. Cada feitiço gasta mana, e livros, anéis e armaduras podem aumentá-la."
+		"You collect spell books, learn spells from scrolls and manage your §bmana§r. Every spell costs mana, and books, rings and armor can increase it."
 	]
-	quest.2000000000014001.title: "Bem-vindo ao Iron's Spells"
+	quest.2000000000014001.title: "Welcome to Iron's Spells"
 	quest.2000000000014002.quest_desc: [
-		"§eSeu Primeiro Livro§r"
+		"§eYour First Book§r"
 		""
-		"O §aDiário Frágil§r (livro de cobre) é o primeiro livro de feitiços, com 5 espaços para magias."
+		"The §aFragile Diary§r (copper book) is the first spell book, with 5 spell slots."
 	]
-	quest.2000000000014002.title: "Diário Frágil"
+	quest.2000000000014002.title: "Fragile Diary"
 	quest.2000000000014003.quest_desc: [
-		"A §aMesa de Inscrição§r escreve pergaminhos em um livro de feitiços: cada pergaminho ocupa um espaço, e a magia pode ser lançada quantas vezes a mana permitir. Você também pode retirar a magia de volta como pergaminho, sem perder o nível."
+		"The §aInscription Table§r writes scrolls into a spell book: each scroll takes one slot, and the spell can be cast as many times as your mana allows. You can also take the spell back out as a scroll, without losing its level."
 		""
-		"Receita: um livro, três lajes de madeira e duas cercas."
+		"Recipe: a book, three wooden slabs and two fences."
 	]
-	quest.2000000000014003.title: "Mesa de Inscrição"
+	quest.2000000000014003.title: "Inscription Table"
 	quest.2000000000014004.quest_desc: [
-		"A §aForja de Pergaminhos§r faz um pergaminho de qualquer magia que você escolher. Ela gasta um frasco de tinta, um papel e o item de foco da escola, como uma vara de blaze para Fogo. A tinta define o nível."
+		"The §aScroll Forge§r makes a scroll of any spell you choose. It uses an ink vial, a piece of paper and the school's focus item, such as a blaze rod for Fire. The ink sets the level."
 	]
-	quest.2000000000014004.title: "Forja de Pergaminhos"
+	quest.2000000000014004.title: "Scroll Forge"
 	quest.2000000000014005.quest_desc: [
-		"A §aBigorna Arcana§r é a estação de melhorias: sobe o nível de pergaminhos com tinta, imbui espadas com magias, adiciona Orbes de Melhoria e mais espaços em livros. Nada ali custa experiência, e ela não se desgasta."
+		"The §aArcane Anvil§r is the upgrade station: it raises scroll levels with ink, imbues swords with spells, adds Upgrade Orbs and extra book slots. Nothing there costs experience, and it never wears out."
 	]
-	quest.2000000000014005.title: "Bigorna Arcana"
+	quest.2000000000014005.title: "Arcane Anvil"
 	quest.2000000000014006.quest_desc: [
-		"O §aCaldeirão do Alquimista§r prepara as tintas, quatro frascos por vez. Os níveis mais altos de magia exigem tintas mais raras."
+		"The §aAlchemist Cauldron§r brews the inks, four vials at a time. The higher spell levels require rarer inks."
 	]
-	quest.2000000000014006.title: "Caldeirão do Alquimista"
+	quest.2000000000014006.title: "Alchemist Cauldron"
 	quest.2000000000014007.quest_desc: [
-		"§eOs Cinco Raridades§r"
+		"§eThe Five Rarities§r"
 		""
-		"As tintas vão de §aComum§r a §6Lendária§r. Para subir um pergaminho, a tinta deve combinar com a raridade do nível seguinte. Em uma magia de 10 níveis: Comum nos níveis 2 e 3, Incomum no 4 e 5, Rara no 6 e 7, Épica no 8 e 9 e Lendária no 10."
+		"Inks range from §aCommon§r to §6Legendary§r. To raise a scroll, the ink must match the rarity of the next level. For a 10-level spell: Common at levels 2 and 3, Uncommon at 4 and 5, Rare at 6 and 7, Epic at 8 and 9, and Legendary at 10."
 	]
-	quest.2000000000014007.title: "Tintas"
+	quest.2000000000014007.title: "Inks"
 	quest.2000000000014008.quest_desc: [
-		"O §aTomo Ferrenho§r (livro de ferro) tem 6 espaços para magias."
+		"The §aIron Tome§r (iron book) has 6 spell slots."
 	]
-	quest.2000000000014008.title: "Tomo Ferrenho"
+	quest.2000000000014008.title: "Iron Tome"
 	quest.2000000000014009.quest_desc: [
-		"O §aLivro do Aprendiz§r (livro de ouro) tem 8 espaços, reduz o tempo de lançamento em 15% e dá +50 de mana máxima."
+		"The §aApprentice's Book§r (gold book) has 8 slots, reduces cast time by 15% and gives +50 maximum mana."
 	]
-	quest.2000000000014009.title: "Livro do Aprendiz"
+	quest.2000000000014009.title: "Apprentice's Book"
 	quest.2000000000014010.quest_desc: [
-		"O §aPergaminho§r guarda uma magia. Você pode lançá-la direto (o pergaminho é consumido), escrevê-la em um livro na Mesa de Inscrição ou fundi-la na Bigorna Arcana para subir o nível."
+		"The §aScroll§r holds a spell. You can cast it directly (the scroll is consumed), write it into a book at the Inscription Table or fuse it at the Arcane Anvil to raise its level."
 	]
-	quest.2000000000014010.title: "Pergaminho"
+	quest.2000000000014010.title: "Scroll"
 	quest.2000000000014011.quest_desc: [
-		"O §aTecido Arcano§r é um material usado na melhoria de espaços dos livros."
+		"§aArcane Cloth§r is a material used to upgrade book slots."
 	]
-	quest.2000000000014011.title: "Tecido Arcano"
+	quest.2000000000014011.title: "Arcane Cloth"
 	quest.2000000000014012.quest_desc: [
-		"A §aMelhoria de Espaço Menor§r, feita com Couro de Porco e Tecido Arcano, adiciona um espaço a qualquer livro na Bigorna Arcana, até o limite de 12."
+		"The §aLesser Slot Upgrade§r, made with Pig Leather and Arcane Cloth, adds one slot to any book at the Arcane Anvil, up to a limit of 12."
 	]
-	quest.2000000000014012.title: "Melhoria de Espaço Menor"
+	quest.2000000000014012.title: "Lesser Slot Upgrade"
 	quest.2000000000014013.quest_desc: [
-		"O §aCódice Ancestral§r (livro de netherite) é o maior livro de feitiços comum, com 12 espaços."
+		"The §aAncient Codex§r (netherite book) is the largest ordinary spell book, with 12 slots."
 	]
-	quest.2000000000014013.title: "Códice Ancestral"
+	quest.2000000000014013.title: "Ancient Codex"
 	quest.2000000000014014.quest_desc: [
-		"Os livros únicos já vêm com magias fixas, que não podem ser retiradas, mas podem ser melhoradas: coloque o livro na Bigorna Arcana com um pergaminho da mesma magia em nível maior."
+		"Unique books come with fixed spells, which cannot be removed but can be upgraded: put the book in the Arcane Anvil with a scroll of the same spell at a higher level."
 	]
-	quest.2000000000014014.title: "Livros Únicos: Grimórios"
+	quest.2000000000014014.title: "Unique Books: Grimoires"
 	quest.2000000000014015.quest_desc: [
-		"Estes livros únicos seguem a mesma regra: as magias fixas sobem de nível na Bigorna Arcana, mas não dá para escrever outras no livro."
+		"These unique books follow the same rule: the fixed spells level up at the Arcane Anvil, but you cannot write other spells into the book."
 	]
-	quest.2000000000014015.title: "Livros Únicos: Tomos"
+	quest.2000000000014015.title: "Unique Books: Tomes"
 	quest.2000000000014016.quest_desc: [
-		"§eMelhorias§r"
+		"§eUpgrades§r"
 		""
-		"Os §aOrbes de Melhoria§r são aplicados na Bigorna Arcana em armaduras, livros e cajados. Cada item aceita até 3 orbes, que podem ser misturados."
+		"§aUpgrade Orbs§r are applied at the Arcane Anvil to armor, books and staves. Each item accepts up to 3 orbs, which can be mixed."
 	]
-	quest.2000000000014016.title: "Orbe de Melhoria Vazio"
+	quest.2000000000014016.title: "Empty Upgrade Orb"
 	quest.2000000000014017.quest_desc: [
-		"O §aOrbe de Mana§r aumenta a mana máxima do item em 50."
+		"The §aMana Orb§r increases the item's maximum mana by 50."
 	]
-	quest.2000000000014017.title: "Orbe de Mana"
+	quest.2000000000014017.title: "Mana Orb"
 	quest.2000000000014018.quest_desc: [
-		"Cada §aOrbe de Escola§r aumenta em 5% o poder dos feitiços de uma escola. Há um para cada escola, como Fogo, Gelo e Raio."
+		"Each §aSchool Orb§r increases the power of a school's spells by 5%. There is one for each school, such as Fire, Ice and Lightning."
 	]
-	quest.2000000000014018.title: "Orbes de Escola"
+	quest.2000000000014018.title: "School Orbs"
 	quest.2000000000014019.quest_desc: [
-		"A §aPedra de Absolvição§r (ferro e fragmento de ametista) remove todos os orbes e a magia imbuída de um item na Bigorna Arcana. Os orbes voltam para você, mas a magia imbuída é perdida."
+		"The §aStone of Absolution§r (iron and amethyst shard) removes all orbs and imbued spells from an item at the Arcane Anvil. The orbs come back to you, but the imbued spell is lost."
 	]
-	quest.2000000000014019.title: "Pedra de Absolvição"
+	quest.2000000000014019.title: "Stone of Absolution"
 	quest.2000000000014020.quest_desc: [
-		"§eRunas das Escolas§r"
+		"§eSchool Runes§r"
 		""
-		"A §aRuna em Branco§r é a base das runas de cada escola de magia."
+		"The §aBlank Rune§r is the base of each school of magic's runes."
 	]
-	quest.2000000000014020.title: "Runa em Branco"
+	quest.2000000000014020.title: "Blank Rune"
 	quest.2000000000014021.quest_desc: [
-		"As runas representam as escolas de magia e aparecem em receitas e itens do mod."
+		"Runes represent the schools of magic and appear in the mod's recipes and items."
 	]
-	quest.2000000000014021.title: "Runas: Fogo, Gelo, Raio e Sagrado"
+	quest.2000000000014021.title: "Runes: Fire, Ice, Lightning and Holy"
 	quest.2000000000014022.quest_desc: [
-		"As outras quatro escolas também têm a sua runa."
+		"The other four schools also have their own rune."
 	]
-	quest.2000000000014022.title: "Runas: Ender, Sangue, Evocação e Natureza"
+	quest.2000000000014022.title: "Runes: Ender, Blood, Evocation and Nature"
 	quest.2000000000014023.quest_desc: [
-		"O §aManuscrito Eldritch§r ensina uma magia da escola Eldritch. Essas magias só aparecem na Forja de Pergaminhos depois de aprendidas assim."
+		"The §aEldritch Manuscript§r teaches a spell of the Eldritch school. These spells only show up in the Scroll Forge once learned this way."
 	]
-	quest.2000000000014023.title: "Manuscrito Eldritch"
+	quest.2000000000014023.title: "Eldritch Manuscript"
 	quest.2000000000014024.quest_desc: [
-		"§eMateriais§r"
+		"§eMaterials§r"
 		""
-		"A §aEssência Arcana§r é um material base do mod, ligado às receitas arcanas."
+		"§aArcane Essence§r is a base material of the mod, tied to the arcane recipes."
 	]
-	quest.2000000000014024.title: "Essência Arcana"
+	quest.2000000000014024.title: "Arcane Essence"
 	quest.2000000000014025.quest_desc: [
-		"A §aBarra Arcana§r é um metal usado em equipamentos e itens do mod."
+		"The §aArcane Ingot§r is a metal used in the mod's gear and items."
 	]
-	quest.2000000000014025.title: "Barra Arcana"
+	quest.2000000000014025.title: "Arcane Ingot"
 	quest.2000000000014026.quest_desc: [
-		"A §aBarra de Mithril§r é um metal raro usado em equipamento mágico."
+		"The §aMithril Ingot§r is a rare metal used in magical gear."
 	]
 	quest.2000000000014026.title: "Mithril"
 	quest.2000000000014027.quest_desc: [
-		"A §aBarra de Pyrium§r é um metal ligado ao fogo, usado nas armas de Pyrium."
+		"The §aPyrium Ingot§r is a fire-linked metal, used in Pyrium weapons."
 	]
 	quest.2000000000014027.title: "Pyrium"
 	quest.2000000000014028.quest_desc: [
-		"O §aNúcleo Energizado§r é um componente avançado de itens mágicos."
+		"The §aEnergized Core§r is an advanced component of magic items."
 	]
-	quest.2000000000014028.title: "Núcleo Energizado"
+	quest.2000000000014028.title: "Energized Core"
 	quest.2000000000014029.quest_desc: [
-		"§eArmaduras de Mago§r"
+		"§eMage Armor§r"
 		""
-		"Os peitorais de mago podem ser imbuídos com uma magia na Bigorna Arcana, que dá um espaço de feitiço extra à armadura."
+		"Mage chestplates can be imbued with a spell at the Arcane Anvil, which gives the armor an extra spell slot."
 	]
-	quest.2000000000014029.title: "Armaduras Iniciais"
+	quest.2000000000014029.title: "Starter Armor"
 	quest.2000000000014030.quest_desc: [
-		"Estas armaduras reforçam uma escola específica: Fogo, Raio e Gelo."
+		"These armors strengthen a specific school: Fire, Lightning and Ice."
 	]
-	quest.2000000000014030.title: "Armaduras de Escola"
+	quest.2000000000014030.title: "School Armor"
 	quest.2000000000014031.quest_desc: [
-		"Armaduras de Evocação, Ender e Sagrado, para magos de nível mais alto."
+		"Evocation, Ender and Holy armors, for higher-level mages."
 	]
-	quest.2000000000014031.title: "Armaduras Avançadas"
+	quest.2000000000014031.title: "Advanced Armor"
 	quest.2000000000014032.quest_desc: [
-		"Armaduras de magia sombria e infernal."
+		"Dark and infernal magic armors."
 	]
-	quest.2000000000014032.title: "Armaduras Sombrias"
+	quest.2000000000014032.title: "Dark Armor"
 	quest.2000000000014033.quest_desc: [
-		"O Peitoral de Battlemage de Netherite e o Peitoral de Lightbringer são armaduras de batalha para quem mistura magia e combate corpo a corpo."
+		"The Netherite Battlemage Chestplate and the Lightbringer Chestplate are battle armors for those who mix magic with melee combat."
 	]
-	quest.2000000000014033.title: "Armaduras de Batalha"
+	quest.2000000000014033.title: "Battle Armor"
 	quest.2000000000014034.quest_desc: [
-		"§eArmas Mágicas§r"
+		"§eMagic Weapons§r"
 		""
-		"Os cajados lançam magias e aceitam Orbes de Melhoria."
+		"Staves cast spells and accept Upgrade Orbs."
 	]
-	quest.2000000000014034.title: "Cajados"
+	quest.2000000000014034.title: "Staves"
 	quest.2000000000014035.quest_desc: [
-		"Uma espada com um pergaminho na Bigorna Arcana é imbuída com a magia no nível do pergaminho. Ela pode ser lançada com a espada em qualquer mão, com metade do tempo de recarga, mas ainda gasta mana."
+		"A sword with a scroll at the Arcane Anvil is imbued with the spell at the scroll's level. It can be cast with the sword in either hand, at half the cooldown, but still costs mana."
 	]
-	quest.2000000000014035.title: "Espadas Encantadas"
+	quest.2000000000014035.title: "Enchanted Swords"
 	quest.2000000000014036.quest_desc: [
-		"Armas raras, que aparecem como recompensa de estruturas e inimigos do mod."
+		"Rare weapons that show up as rewards from the mod's structures and enemies."
 	]
-	quest.2000000000014036.title: "Armas de Chefes"
+	quest.2000000000014036.title: "Boss Weapons"
 	quest.2000000000014037.quest_desc: [
-		"A §aVarinha Cá-e-Lá§r é uma varinha mágica do mod. Veja os detalhes no JEI."
+		"The §aHither-and-Thither Wand§r is a magic wand from the mod. See the details in JEI."
 	]
-	quest.2000000000014037.title: "Varinha Cá-e-Lá"
+	quest.2000000000014037.title: "Hither-and-Thither Wand"
 	quest.2000000000014038.quest_desc: [
-		"A §aBesta Autocarregável§r é uma besta que recarrega sozinha. Veja os detalhes no JEI."
+		"The §aSelf-Loading Crossbow§r is a crossbow that reloads itself. See the details in JEI."
 	]
-	quest.2000000000014038.title: "Besta Autocarregável"
+	quest.2000000000014038.title: "Self-Loading Crossbow"
 	quest.2000000000014039.quest_desc: [
-		"O §aEvocador de Almas Cindéreo§r é uma arma ligada ao chefe Eco de Tyros, o Primeiro Portador da Chama."
+		"The §aCindered Soulcaller§r is a weapon tied to the boss Echo of Tyros, the First Flame Bearer."
 	]
-	quest.2000000000014039.title: "Evocador de Almas Cindéreo"
+	quest.2000000000014039.title: "Cindered Soulcaller"
 	quest.2000000000014040.quest_desc: [
-		"§eJoias e Amuletos§r"
+		"§eJewelry and Amulets§r"
 		""
-		"Estes anéis melhoram a sua mana, o tempo de recarga e o tempo de lançamento dos feitiços."
+		"These rings improve your mana, cooldowns and spell cast time."
 	]
-	quest.2000000000014040.title: "Anéis de Mana e Recuperação"
+	quest.2000000000014040.title: "Mana and Recovery Rings"
 	quest.2000000000014041.quest_desc: [
-		"O §aAnel de Afinidade§r é sintonizado na Bigorna Arcana com um pergaminho: ele então adiciona um nível àquela magia enquanto você o usa, de qualquer origem."
+		"The §aAffinity Ring§r is attuned at the Arcane Anvil with a scroll: it then adds one level to that spell while you wear it, from any source."
 	]
-	quest.2000000000014041.title: "Anel de Afinidade"
+	quest.2000000000014041.title: "Affinity Ring"
 	quest.2000000000014042.quest_desc: [
-		"O §aAmuleto de Concentração§r e o §aAmuleto de Teletransporte§r são amuletos de apoio ao mago."
+		"The §aConcentration Amulet§r and the §aTeleportation Amulet§r are support amulets for the mage."
 	]
-	quest.2000000000014042.title: "Amuletos"
+	quest.2000000000014042.title: "Amulets"
 	quest.2000000000014043.quest_desc: [
-		"O §aTalismã do Conjurador§r e o §aSigno do Traidor§r são joias especiais do mod."
+		"The §aCaster's Talisman§r and the §aTraitor's Sign§r are special jewelry from the mod."
 	]
-	quest.2000000000014043.title: "Talismãs e Selos"
+	quest.2000000000014043.title: "Talismans and Seals"
 	quest.2000000000014044.quest_desc: [
-		"O §aAnel de Proteção contra Fogo§r, o §aAnel de Invisibilidade§r e o §aAmuleto de Ressonância de Ametista§r protegem ou escondem o mago."
+		"The §aFire Protection Ring§r, the §aRing of Invisibility§r and the §aAmethyst Resonance Amulet§r protect or hide the mage."
 	]
-	quest.2000000000014044.title: "Proteções"
+	quest.2000000000014044.title: "Protections"
 	quest.2000000000014045.quest_desc: [
-		"§eExploração e Poções§r"
+		"§eExploration and Potions§r"
 		""
-		"A §aBússola Errante§r ajuda a encontrar estruturas do mod, como as catacumbas."
+		"The §aWandering Compass§r helps find the mod's structures, such as the catacombs."
 	]
-	quest.2000000000014045.title: "Bússola Errante"
+	quest.2000000000014045.title: "Wandering Compass"
 	quest.2000000000014046.quest_desc: [
-		"O §aMapa Enrolado§r leva a uma estrutura do mod, como o Forte do Invocador."
+		"The §aRolled Map§r leads to one of the mod's structures, such as the Citadel of the Summoner."
 	]
-	quest.2000000000014046.title: "Mapa Enrolado"
+	quest.2000000000014046.title: "Rolled Map"
 	quest.2000000000014047.quest_desc: [
-		"Os elixires e poções do mod dão bônus temporários e ajudam em combate."
+		"The mod's elixirs and potions give temporary bonuses and help in combat."
 	]
-	quest.2000000000014047.title: "Elixires e Poções"
+	quest.2000000000014047.title: "Elixirs and Potions"
 	quest.2000000000014048.quest_desc: [
-		"A §aLama Atemporal§r é uma substância rara do mod. Veja os detalhes no JEI."
+		"§aTimeless Slurry§r is a rare substance in the mod. See the details in JEI."
 	]
-	quest.2000000000014048.title: "Lama Atemporal"
+	quest.2000000000014048.title: "Timeless Slurry"
 	quest.2000000000014049.quest_desc: [
-		"A §aEssência de Cinzas§r é um material dropado por inimigos do mod."
+		"§aAsh Essence§r is a material dropped by the mod's enemies."
 	]
-	quest.2000000000014049.title: "Essência de Cinzas"
+	quest.2000000000014049.title: "Ash Essence"
 	quest.2000000000014050.quest_desc: [
-		"O §aFragmento de Alma Divino§r é um material raro, ligado à escola Sagrada."
+		"The §aDivine Soul Shard§r is a rare material, tied to the Holy school."
 	]
-	quest.2000000000014050.title: "Fragmento de Alma Divino"
+	quest.2000000000014050.title: "Divine Soul Shard"
 }

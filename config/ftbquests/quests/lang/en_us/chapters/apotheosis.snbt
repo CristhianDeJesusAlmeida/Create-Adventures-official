@@ -1,101 +1,101 @@
 {
 	quest.1000000000001063.quest_desc: [
-		"O §aGerador de Monstros§r é a base das fazendas deste capítulo. Com um item com §bSilk Touch§r você pode coletá-lo, com todas as configurações, e levá-lo para onde quiser."
+		"The §aSpawner§r is the base of the farms in this chapter. With an item that has §bSilk Touch§r you can collect it, with all its settings, and take it wherever you want."
 	]
-	quest.1000000000001063.title: "O Berço das Almas"
+	quest.1000000000001063.title: "The Cradle of Souls"
 	quest.1000000000001064.quest_desc: [
-		"A §aCorrente de Spawner§r é um item do módulo de spawners do Apotheosis. Veja a receita no JEI."
+		"The §aSpawner Chain§r is an item from Apotheosis's spawner module. See the recipe in JEI."
 	]
-	quest.1000000000001064.title: "Contenção e Transporte"
+	quest.1000000000001064.title: "Containment and Transport"
 	quest.1000000000001065.quest_desc: [
-		"A §aRuna de Spawner§r é o ingrediente base das runas de melhoria do módulo. As runas abaixo alteram o comportamento do spawner; os modificadores básicos usam itens comuns do jogo."
+		"The §aSpawner Rune§r is the base ingredient of the module's upgrade runes. The runes below change the spawner's behavior; the basic modifiers use common game items."
 	]
-	quest.1000000000001065.title: "Runas Fundamentais"
+	quest.1000000000001065.title: "Fundamental Runes"
 	quest.1000000000001066.quest_desc: [
-		"Torna o funcionamento do gerador completamente silencioso, eliminando o som ambiente durante a invocação."
+		"Makes the spawner run completely silent, removing the ambient sound while it summons."
 	]
-	quest.1000000000001066.title: "Operação Silenciosa"
+	quest.1000000000001066.title: "Silent Operation"
 	quest.1000000000001067.quest_desc: [
-		"A §aRuna da Imolação§r aplica um efeito de fogo às criaturas geradas. Confira o efeito exato no JEI."
+		"The §aRune of Immolation§r applies a fire effect to spawned creatures. Check the exact effect in JEI."
 	]
-	quest.1000000000001067.title: "Runa da Imolação"
+	quest.1000000000001067.title: "Rune of Immolation"
 	quest.1000000000001068.quest_desc: [
-		"A §aRuna da Debilitação§r altera a vida inicial das criaturas geradas, deixando-as mais fracas."
+		"The §aRune of Debilitation§r changes the starting health of spawned creatures, making them weaker."
 	]
-	quest.1000000000001068.title: "Runa da Debilitação"
+	quest.1000000000001068.title: "Rune of Debilitation"
 	quest.1000000000001069.quest_desc: [
-		"A §aRuna da Juventude§r faz as criaturas nascerem na fase jovem, o que muda os itens que elas soltam."
+		"The §aRune of Youth§r makes creatures spawn in their young stage, which changes the items they drop."
 	]
-	quest.1000000000001069.title: "Runa da Juventude"
+	quest.1000000000001069.title: "Rune of Youth"
 	quest.1000000000001070.quest_desc: [
-		"A §aRuna do Alcance de Geração§r aumenta o raio em que o spawner tenta gerar criaturas."
+		"The §aSpawn Range Rune§r increases the radius in which the spawner tries to spawn creatures."
 	]
-	quest.1000000000001070.title: "Alcance de Geração"
+	quest.1000000000001070.title: "Spawn Range"
 	quest.1000000000001071.quest_desc: [
-		"A §aRuna do Crepúsculo Perpétuo§r faz o spawner funcionar independentemente do nível de luz."
+		"The §aRune of Perpetual Twilight§r makes the spawner work regardless of light level."
 	]
-	quest.1000000000001071.title: "Crepúsculo Perpétuo"
+	quest.1000000000001071.title: "Perpetual Twilight"
 	quest.1000000000001072.quest_desc: [
-		"O §aAçúcar§r, usado com o botão direito no spawner, reduz o tempo mínimo entre uma geração e outra."
+		"§aSugar§r, right-clicked on the spawner, reduces the minimum time between spawns."
 		""
-		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+		"Tip: press U over a spawner in JEI to see all the modifiers."
 	]
-	quest.1000000000001072.title: "Aceleração de Invocação"
+	quest.1000000000001072.title: "Summoning Acceleration"
 	quest.1000000000001073.quest_desc: [
-		"O §aRelógio§r reduz o tempo máximo de espera entre as gerações do spawner."
+		"The §aClock§r reduces the maximum wait time between the spawner's spawns."
 		""
-		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+		"Tip: press U over a spawner in JEI to see all the modifiers."
 	]
-	quest.1000000000001073.title: "Teto de Espera"
+	quest.1000000000001073.title: "Wait Ceiling"
 	quest.1000000000001074.quest_desc: [
-		"O §aOlho de Aranha Fermentado§r aumenta o número de criaturas geradas a cada ciclo."
+		"The §aFermented Spider Eye§r increases the number of creatures spawned each cycle."
 		""
-		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+		"Tip: press U over a spawner in JEI to see all the modifiers."
 	]
-	quest.1000000000001074.title: "Mais Criaturas por Ciclo"
+	quest.1000000000001074.title: "More Creatures per Cycle"
 	quest.1000000000001075.quest_desc: [
-		"A §aLágrima de Ghast§r aumenta quantas criaturas podem ficar por perto antes de o spawner parar de gerar."
+		"The §aGhast Tear§r increases how many creatures can stay nearby before the spawner stops spawning."
 		""
-		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+		"Tip: press U over a spawner in JEI to see all the modifiers."
 	]
-	quest.1000000000001075.title: "Limite de Criaturas"
+	quest.1000000000001075.title: "Creature Cap"
 	quest.1000000000001076.quest_desc: [
-		"O §aCristal de Prismarina§r aumenta a distância máxima em que o jogador pode estar para o spawner funcionar."
+		"The §aPrismarine Crystals§r increase the maximum distance the player can be from the spawner for it to work."
 		""
-		"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+		"Tip: press U over a spawner in JEI to see all the modifiers."
 	]
-	quest.1000000000001076.title: "Alcance de Ativação"
+	quest.1000000000001076.title: "Activation Range"
 	quest.1000000000001077.quest_desc: [
-		"A §aRuna da Solidão§r faz o spawner ignorar a distância do jogador e funcionar mesmo sem ninguém por perto."
+		"The §aRune of Solitude§r makes the spawner ignore the player's distance and work even with nobody around."
 	]
-	quest.1000000000001077.title: "Runa da Solidão"
+	quest.1000000000001077.title: "Rune of Solitude"
 	quest.1000000000001078.quest_desc: [
-		"Ao utilizar um §eOvo de Invocação§r num gerador, podes alterar permanentemente o tipo de entidade que ele invoca."
+		"Using a §eSpawn Egg§r on a spawner lets you permanently change the type of entity it summons."
 		""
-		"Combina isto com as tuas runas de melhoria para criar quintas automatizadas altamente eficientes para qualquer criatura."
+		"Combine this with your upgrade runes to build highly efficient automated farms for any creature."
 	]
-	quest.1000000000001078.title: "Sintonização de Almas"
+	quest.1000000000001078.title: "Soul Attunement"
 	quest.1000000000005001.quest_desc: [
-		"A §aRuna do Controle§r faz o spawner funcionar apenas quando recebe um sinal de redstone, permitindo ligar e desligar a fazenda."
+		"The §aRune of Control§r makes the spawner work only when it receives a redstone signal, letting you switch the farm on and off."
 	]
-	quest.1000000000005001.title: "Controle por Redstone"
+	quest.1000000000005001.title: "Redstone Control"
 	quest.1000000000005002.quest_desc: [
-		"A §aRuna do Desafio§r faz o spawner ignorar as regras de geração da criatura, como luz e espaço disponível."
+		"The §aRune of Defiance§r makes the spawner ignore the creature's spawn rules, such as light and available space."
 	]
-	quest.1000000000005002.title: "Desafio às Regras"
+	quest.1000000000005002.title: "Defying the Rules"
 	quest.1000000000005003.quest_desc: [
-		"A §aRuna do Torpor§r faz as criaturas nascerem sem IA. Ótimo para fazendas mais seguras e fáceis de coletar."
+		"The §aRune of Torpor§r makes creatures spawn with no AI. Great for safer farms that are easier to collect from."
 	]
-	quest.1000000000005003.title: "Criaturas sem IA"
+	quest.1000000000005003.title: "Creatures with No AI"
 	quest.1000000000005004.quest_desc: [
-		"Segure um §aQuartzo§r na mão secundária ao usar um modificador para inverter o efeito dele, por exemplo para diminuir o alcance em vez de aumentar."
+		"Hold a §aQuartz§r in your off hand when using a modifier to invert its effect, for example to shorten the range instead of lengthening it."
 	]
-	quest.1000000000005004.title: "Invertendo Modificadores"
+	quest.1000000000005004.title: "Inverting Modifiers"
 	quest.1000000000005005.quest_desc: [
-		"O encantamento §aCapturing§r, do Apothic Spawners, vale para espadas e dá chance de a criatura soltar o ovo de invocação ao morrer."
+		"The §aCapturing§r enchantment, from Apothic Spawners, works on swords and gives a chance for the creature to drop its spawn egg on death."
 		""
-		"Use o ovo em um spawner para trocar o tipo de criatura que ele gera."
+		"Use the egg on a spawner to change the type of creature it spawns."
 	]
-	quest.1000000000005005.title: "Capturando Criaturas"
-	task.2000000000001182.title: "Qualquer Ovo de Invocação"
+	quest.1000000000005005.title: "Capturing Creatures"
+	task.2000000000001182.title: "Any Spawn Egg"
 }
