@@ -1,0 +1,8 @@
+name = "FTB Quests Lang Splitter"
+filename = "ftbquestslangsplitter-1.0.7.jar"
+side = "both"
+
+[download]
+url = "https://github.com/CristhianDeJesusAlmeida/guardar-jar/raw/refs/heads/main/ftbquestslangsplitter-1.0.7.jar"
+hash-format = "sha256"
+hash = "824743d598dd4dc1b61c0a8fe756e828db5961238151ddec5b4f99c485488ad3"

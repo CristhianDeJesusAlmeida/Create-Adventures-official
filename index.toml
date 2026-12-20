@@ -958,6 +958,11 @@ hash = "ce69874826195a0aed63a54128c8656b80e564cd32db59c1f9cfe3367150fd5e"
 metafile = true
 
 [[files]]
+file = "mods/ftb-quests-lang-splitter.pw.toml"
+hash = "00c99b5482717631e5381245f699089ecfbb2ff97b232b70a29b58afb512da99"
+metafile = true
+
+[[files]]
 file = "mods/ftb-quests-optimizer.pw.toml"
 hash = "96dcf3ac4d2780468b34de83620540d85e9c37fa8531816c68ee4da5788c4020"
 metafile = true
