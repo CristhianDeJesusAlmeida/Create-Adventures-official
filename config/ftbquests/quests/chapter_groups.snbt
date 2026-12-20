@@ -2,27 +2,21 @@
 	chapter_groups: [
 		{
 			id: "A1C0000000000001"
-			title: "Create"
 		}
 		{
 			id: "A1C0000000000002"
-			title: "Tecnologia e Energia"
 		}
 		{
 			id: "A1C0000000000003"
-			title: "Armazenamento e ME"
 		}
 		{
 			id: "A1C0000000000004"
-			title: "Magia"
 		}
 		{
 			id: "A1C0000000000005"
-			title: "Aventura e Combate"
 		}
 		{
 			id: "A1C0000000000006"
-			title: "Culinária e Decoração"
 		}
 	]
 }
