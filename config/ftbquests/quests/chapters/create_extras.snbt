@@ -1629,50 +1629,6 @@
 			]
 		}
 		{
-			title: "Catalisador de Purificação"
-			dependencies: [
-				"20000000910030"
-			]
-			dependency_requirement: "all_completed"
-			icon: {
-				id: "create_connected:fan_purifying_catalyst"
-			}
-			id: "20000000910037"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					count: 4
-					id: "3000000091100072"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "3000000091100073"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			size: 1.0d
-			x: 5.2d
-			y: 18.6d
-			description: [
-				"Purifica itens."
-			]
-			tasks: [
-				{
-					id: "3000000091000036"
-					item: {
-						count: 1
-						id: "create_connected:fan_purifying_catalyst"
-					}
-					type: "item"
-				}
-			]
-		}
-		{
 			title: "Catalisador de Murchamento"
 			dependencies: [
 				"20000000910030"

@@ -1160,50 +1160,6 @@
 			]
 		}
 		{
-			title: "Arandela de Cobre"
-			dependencies: [
-				"20000000930025"
-			]
-			dependency_requirement: "all_completed"
-			icon: {
-				id: "supplementaries:copper_sconce"
-			}
-			id: "20000000930027"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					count: 4
-					id: "3000000093100052"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "3000000093100053"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			size: 1.0d
-			x: 2.6d
-			y: 19.9d
-			description: [
-				"Arandela de cobre."
-			]
-			tasks: [
-				{
-					id: "3000000093000026"
-					item: {
-						count: 1
-						id: "supplementaries:copper_sconce"
-					}
-					type: "item"
-				}
-			]
-		}
-		{
 			title: "Lâmpada de Pedra"
 			dependencies: [
 				"1000000000940001"

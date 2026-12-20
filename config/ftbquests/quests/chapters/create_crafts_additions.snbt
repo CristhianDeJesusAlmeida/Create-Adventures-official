@@ -1217,50 +1217,6 @@
 			]
 		}
 		{
-			title: "Adaptador Digital"
-			dependencies: [
-				"20000000900024"
-			]
-			dependency_requirement: "all_completed"
-			icon: {
-				id: "createaddition:digital_adapter"
-			}
-			id: "20000000900028"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					count: 4
-					id: "3000000090100054"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "3000000090100055"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			size: 1.0d
-			x: 15.0d
-			y: 18.6d
-			description: [
-				"Controla máquinas Create por computador."
-			]
-			tasks: [
-				{
-					id: "3000000090000027"
-					item: {
-						count: 1
-						id: "createaddition:digital_adapter"
-					}
-					type: "item"
-				}
-			]
-		}
-		{
 			title: "Interface de Energia Portátil"
 			dependencies: [
 				"2000000000003061"

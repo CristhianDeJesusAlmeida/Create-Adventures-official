@@ -70,7 +70,7 @@ hash = "d4384f9f6a8eb78020c9c951d2a296265b09d947a3ef5770aaf6d01490948815"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_crafts_additions.snbt"
-hash = "ad17d7d16d0eb19977539f27110b5a397ae5433bc40e72297fb658a2b6bb7ae4"
+hash = "f2ce361074b12d70c83159f380904ab071401187e52f39c399e0ead55c35045c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_diesel_generators.snbt"
@@ -82,7 +82,7 @@ hash = "1f7cbb782377b4c6621a055ae8b01d264f2f850be0b75f7e3e9ba5f152e5354d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_extras.snbt"
-hash = "9c43ef56292672a9f8bd28e1d132d3ea093ac67547526c3082df0c4ac96b4789"
+hash = "013fb39a79897335ce465d3938af57f3e497616763301734cfeb5c837e8769ae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_new_age.snbt"
@@ -158,7 +158,7 @@ hash = "7a88d5ab8db09c451e08b2eeca3918db8cabaaef7a52b784fd0d02a20d843c71"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/supplementaries.snbt"
-hash = "7a90520f7598eb9c2af23e61d295b4be61b7bbd1af7b0e888424f01c2e5ab4b7"
+hash = "5b19c87ca32d980c0a07414a4d9e7f7f60b6c3e5586e785f4119247d637abaac"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
