@@ -1,78 +1,78 @@
 {
 	quest.1000000000950001.quest_desc: [
-		"A areia de almas atrasa quem anda nela e dá a base de várias construções. Procure nos vales de almas."
+		"Soul sand slows anyone walking on it and is the base of several builds. Look in the soul sand valleys."
 	]
-	quest.1000000000950001.title: "Areia de Almas"
+	quest.1000000000950001.title: "Soul Sand"
 	quest.1000000000950002.quest_desc: [
-		"O quartzo do Nether aparece no minério das paredes e é usado em redstone e em blocos de construção."
+		"Nether quartz shows up as ore in the walls and is used in redstone and building blocks."
 	]
-	quest.1000000000950002.title: "Quartzo do Nether"
+	quest.1000000000950002.title: "Nether Quartz"
 	quest.1000000000950003.quest_desc: [
-		"O pó de glowstone amplifica poções e ilumina bem. Ele cai das pedras brilhantes penduradas no teto."
+		"Glowstone dust amplifies potions and lights things up well. It drops from the glowing stones hanging from the ceiling."
 	]
 	quest.1000000000950003.title: "Glowstone"
 	quest.1000000000950004.quest_desc: [
-		"O ouro é a moeda dos piglins e entra em várias receitas. No Nether ele aparece muito."
+		"Gold is the piglins' currency and goes into many recipes. It is common in the Nether."
 	]
-	quest.1000000000950004.title: "Ouro"
+	quest.1000000000950004.title: "Gold"
 	quest.1000000000950005.quest_desc: [
-		"A âncora define o seu ponto de renascimento no Nether. Obsidiana chorosa, dos baús dos bastiões, é a chave."
+		"The anchor sets your respawn point in the Nether. Crying obsidian, from bastion chests, is the key."
 	]
-	quest.1000000000950005.title: "Âncora de Renascimento"
+	quest.1000000000950005.title: "Respawn Anchor"
 	quest.1000000000950006.quest_desc: [
-		"Os esqueletos do Wither vivem nas fortalezas. Leve uma espada com saque e fique atento: o crânio é raro."
+		"Wither skeletons live in the fortresses. Bring a sword with looting and stay alert: the skull is rare."
 	]
-	quest.1000000000950006.title: "Crânio de Wither"
+	quest.1000000000950006.title: "Wither Skull"
 	quest.1000000000950007.quest_desc: [
-		"Três crânios e areia de almas chamam o Wither. Faça isso longe da base, em campo aberto, e com armadura boa. Ele destrói blocos ao redor."
+		"Three skulls and soul sand summon the Wither. Do it far from your base, in the open, and with good armor. It destroys blocks around it."
 	]
-	quest.1000000000950007.title: "Convocar o Wither"
+	quest.1000000000950007.title: "Summon the Wither"
 	quest.1000000000950008.quest_desc: [
-		"A estrela do Nether, o vidro e a obsidiana dão o farol. Monte uma pirâmide de blocos de ferro, ouro ou diamante para ele funcionar."
+		"A nether star, glass and obsidian make the beacon. Build a pyramid of iron, gold or diamond blocks for it to work."
 	]
-	quest.1000000000950008.title: "Farol"
+	quest.1000000000950008.title: "Beacon"
 	quest.2000000000091001.quest_desc: [
-		"A obsidiana nasce quando a água encontra uma fonte de lava parada, e só uma picareta de diamante a quebra. Dez blocos bastam para o portal."
+		"Obsidian forms when water meets a still lava source, and only a diamond pickaxe can break it. Ten blocks are enough for the portal."
 	]
-	quest.2000000000091001.title: "Obsidiana"
+	quest.2000000000091001.title: "Obsidian"
 	quest.2000000000091002.quest_desc: [
-		"Um lingote de ferro e um sílex dão o isqueiro, que acende o portal. Sílex sai ao quebrar cascalho."
+		"An iron ingot and a piece of flint make a flint and steel, which lights the portal. Flint drops from breaking gravel."
 	]
-	quest.2000000000091002.title: "Isqueiro"
+	quest.2000000000091002.title: "Flint and Steel"
 	quest.2000000000091003.quest_desc: [
-		"Os piglins ficam hostis com quem aparece sem ouro. Vista ao menos uma peça de armadura de ouro antes de entrar."
+		"Piglins turn hostile to anyone who shows up without gold. Wear at least one piece of golden armor before going in."
 	]
-	quest.2000000000091003.title: "Armadura de Ouro"
+	quest.2000000000091003.title: "Golden Armor"
 	quest.2000000000091004.quest_desc: [
-		"Monte a moldura, acenda o portal e atravesse. Leve blocos, comida e água, porque lava e ghasts não perdoam."
+		"Build the frame, light the portal and step through. Bring blocks, food and water, because lava and ghasts show no mercy."
 	]
-	quest.2000000000091004.title: "Portal do Nether"
+	quest.2000000000091004.title: "Nether Portal"
 	quest.2000000000091005.quest_desc: [
-		"As fortalezas são grandes construções de tijolos do Nether, cheias de blazes e de verrugas."
+		"Fortresses are large Nether brick structures, full of blazes and warts."
 	]
-	quest.2000000000091005.title: "Fortaleza do Nether"
+	quest.2000000000091005.title: "Nether Fortress"
 	quest.2000000000091006.quest_desc: [
-		"Os blazes patrulham as fortalezas. Leve um arco e proteção contra fogo, e junte hastes para poções e olhos de ender."
+		"Blazes patrol the fortresses. Bring a bow and fire protection, and collect rods for potions and eyes of ender."
 	]
-	quest.2000000000091006.title: "Hastes de Blaze"
+	quest.2000000000091006.title: "Blaze Rods"
 	quest.2000000000091007.quest_desc: [
-		"Os bastiões guardam tesouros e são cheios de piglins. Vá bem equipado e com ouro vestido."
+		"Bastions guard treasure and are full of piglins. Go well equipped and wearing gold."
 	]
-	quest.2000000000091007.title: "Bastião"
+	quest.2000000000091007.title: "Bastion"
 	quest.2000000000091008.quest_desc: [
-		"A verruga cresce na areia de almas dentro das fortalezas e é a base de quase todas as poções."
+		"Wart grows on soul sand inside fortresses and is the base of almost every potion."
 	]
-	quest.2000000000091008.title: "Verruga do Nether"
+	quest.2000000000091008.title: "Nether Wart"
 	quest.2000000000091009.quest_desc: [
-		"Com uma haste de blaze e uma verruga você monta o seu suporte de poções e prepara a primeira poção."
+		"With a blaze rod and a wart you can build your brewing stand and make your first potion."
 	]
-	quest.2000000000091009.title: "Cervejaria Local"
+	quest.2000000000091009.title: "Local Brewery"
 	quest.2000000000091010.quest_desc: [
-		"Os detritos antigos são raros e ficam bem fundo no Nether. Leve a picareta de diamante e muita paciência."
+		"Ancient debris is rare and sits deep in the Nether. Bring a diamond pickaxe and plenty of patience."
 	]
-	quest.2000000000091010.title: "Detritos Antigos"
+	quest.2000000000091010.title: "Ancient Debris"
 	quest.2000000000091011.quest_desc: [
-		"Funda os detritos para obter fragmentos e combine-os com ouro. A netherita é o melhor material do jogo base."
+		"Smelt the debris to get scraps and combine them with gold. Netherite is the best material in the base game."
 	]
-	quest.2000000000091011.title: "Lingote de Netherita"
+	quest.2000000000091011.title: "Netherite Ingot"
 }

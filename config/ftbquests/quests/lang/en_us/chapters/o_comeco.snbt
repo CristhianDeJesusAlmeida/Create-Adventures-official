@@ -1,124 +1,124 @@
 {
 	quest.1000000000000003.quest_desc: [
-		"O andesito é a pedra que abre o §2Create§r. Ele aparece em cavernas e também pode ser feito misturando diorito e pedregulho."
+		"Andesite is the stone that opens up §2Create§r. It shows up in caves and can also be made by mixing diorite and cobblestone."
 		""
-		"Ao completar esta quest, o capítulo §2Create§r continua a partir daqui."
+		"Once you complete this quest, the §2Create§r chapter continues from here."
 	]
-	quest.1000000000000003.title: "Andesito: a Porta do Create"
+	quest.1000000000000003.title: "Andesite: the Gateway to Create"
 	quest.1000000000000004.quest_desc: [
-		"Toda jornada começa com madeira. Reúna troncos de qualquer árvore, faça tábuas e monte a sua bancada de trabalho."
+		"Every journey starts with wood. Gather logs from any tree, make planks and build your crafting table."
 		""
-		"Os biomas daqui têm árvores bem variadas, e qualquer madeira serve."
+		"The biomes here have a wide variety of trees, and any wood will do."
 	]
-	quest.1000000000000004.title: "A Primeira Bancada"
+	quest.1000000000000004.title: "The First Workbench"
 	quest.1000000000000005.quest_desc: [
-		"Com a picareta de madeira, colete pedra e faça uma ferramenta melhor. Ela abre caminho para o carvão e para o ferro."
+		"With the wooden pickaxe, collect stone and make a better tool. It opens the way to coal and iron."
 	]
-	quest.1000000000000005.title: "Picareta de Pedra"
+	quest.1000000000000005.title: "Stone Pickaxe"
 	quest.1000000000000006.quest_desc: [
-		"Cozinhe comida, funda minérios e faça vidro. Mais adiante você vai trocar a fornalha por máquinas, mas ela continua útil durante todo o jogo."
+		"Cook food, smelt ores and make glass. Later you will swap the furnace for machines, but it stays useful throughout the game."
 	]
-	quest.1000000000000006.title: "Fornalha"
+	quest.1000000000000006.title: "Furnace"
 	quest.1000000000000007.quest_desc: [
-		"O ferro é a base de ferramentas, armas e de muitas receitas dos mods. Procure em cavernas e nas encostas das montanhas e funda os minérios na fornalha."
+		"Iron is the base of tools, weapons and many mod recipes. Look in caves and on mountainsides, and smelt the ores in the furnace."
 	]
-	quest.1000000000000007.title: "Primeiro Ferro"
+	quest.1000000000000007.title: "First Iron"
 	quest.1000000000007701.quest_desc: [
-		"Este mundo tem criaturas perigosas, e várias são bem mais fortes que as do jogo base. Vista uma armadura antes de se afastar da base."
+		"This world has dangerous creatures, and many are much stronger than the ones in the base game. Put on armor before you leave your base."
 		""
-		"O §cEpic Fight§r muda o combate corpo a corpo. Treine os ataques da sua arma antes de encarar chefes."
+		"§cEpic Fight§r changes melee combat. Practice your weapon's attacks before facing bosses."
 	]
-	quest.1000000000007701.title: "Equipamento de Combate"
+	quest.1000000000007701.title: "Combat Gear"
 	quest.1000000000007702.quest_desc: [
-		"O §aEscudo§r bloqueia flechas e ataques corpo a corpo. Vale muito a pena nos primeiros combates."
+		"The §aShield§r blocks arrows and melee attacks. It is well worth having in your first fights."
 	]
-	quest.1000000000007702.title: "Escudo"
+	quest.1000000000007702.title: "Shield"
 	quest.1000000000007703.quest_desc: [
-		"Dormir passa a noite e define o seu ponto de renascimento. Faça uma cama com lã e tábuas."
+		"Sleeping skips the night and sets your respawn point. Make a bed from wool and planks."
 	]
-	quest.1000000000007703.title: "Uma Cama para Chamar de Sua"
+	quest.1000000000007703.title: "A Bed to Call Your Own"
 	quest.1000000000007704.quest_desc: [
-		"Plante trigo e faça pão. Com o §6Farmer's Delight§r no pack, há muitas outras receitas de cozinha para explorar."
+		"Plant wheat and bake bread. With §6Farmer's Delight§r in the pack, there are many more cooking recipes to explore."
 	]
-	quest.1000000000007704.title: "Comida na Mesa"
+	quest.1000000000007704.title: "Food on the Table"
 	quest.1000000000007705.quest_desc: [
-		"Em pouco tempo você terá itens demais. Comece com um baú e, quando puder, passe para o §6Storage Drawers§r e o §6Functional Storage§r, que guardam muito mais em menos espaço."
+		"Before long you will have too many items. Start with a chest and, when you can, move on to §6Storage Drawers§r and §6Functional Storage§r, which hold far more in less space."
 	]
-	quest.1000000000007705.title: "Organização"
+	quest.1000000000007705.title: "Organization"
 	quest.1000000000940001.quest_desc: [
-		"Monstros nascem no escuro. Faça tochas com carvão e gravetos e ilumine a sua base e as cavernas."
+		"Monsters spawn in the dark. Make torches from coal and sticks and light up your base and the caves."
 		""
-		"Carvão aparece em quase toda caverna. Também dá para fazer carvão vegetal queimando troncos."
+		"Coal shows up in almost every cave. You can also make charcoal by smelting logs."
 	]
-	quest.1000000000940001.title: "Luz nas Cavernas"
+	quest.1000000000940001.title: "Light in the Caves"
 	quest.1000000000940002.quest_desc: [
-		"O cobre é comum e muito usado nos mods, principalmente no §2Create§r. Funda o minério bruto na fornalha."
+		"Copper is common and widely used in the mods, especially §2Create§r. Smelt the raw ore in the furnace."
 	]
-	quest.1000000000940002.title: "Cobre"
+	quest.1000000000940002.title: "Copper"
 	quest.1000000000940003.quest_desc: [
-		"A redstone leva energia e sinal a mecanismos. Ela fica um pouco abaixo da camada do ferro, em cavernas profundas."
+		"Redstone carries power and signals to mechanisms. It is found a bit below the iron layer, in deep caves."
 	]
-	quest.1000000000940003.title: "Pó de Redstone"
+	quest.1000000000940003.title: "Redstone Dust"
 	quest.1000000000940004.quest_desc: [
-		"O lápis-lazúli é o combustível dos encantamentos. Junte bastante antes de usar a mesa de encantamento."
+		"Lapis lazuli is the fuel for enchanting. Collect plenty before using the enchanting table."
 	]
-	quest.1000000000940004.title: "Lápis-lazúli"
+	quest.1000000000940004.title: "Lapis Lazuli"
 	quest.1000000000940005.quest_desc: [
-		"A bússola aponta para o ponto de nascimento do mundo. Ela ajuda a voltar para casa quando você se perde."
+		"The compass points to the world spawn. It helps you get home when you are lost."
 	]
-	quest.1000000000940005.title: "Bússola"
+	quest.1000000000940005.title: "Compass"
 	quest.1000000000940006.quest_desc: [
-		"Uma vara de pesca rende comida, encantamentos e itens raros, e ainda ajuda com a sede e a fome."
+		"A fishing rod gives you food, enchantments and rare items, and also helps with thirst and hunger."
 	]
-	quest.1000000000940006.title: "Pescaria"
+	quest.1000000000940006.title: "Fishing"
 	quest.1000000000940007.quest_desc: [
-		"Carne crua sacia pouco. Cozinhe na fornalha para recuperar muito mais fome."
+		"Raw meat barely fills you up. Cook it in the furnace to restore much more hunger."
 	]
-	quest.1000000000940007.title: "Carne Cozida"
+	quest.1000000000940007.title: "Cooked Meat"
 	quest.1000000000940008.quest_desc: [
-		"A tesoura tosquia ovelhas sem machucá-las e colhe folhas, teias e vinhas."
+		"Shears sheer sheep without hurting them and harvest leaves, cobwebs and vines."
 	]
-	quest.1000000000940008.title: "Tesoura"
+	quest.1000000000940008.title: "Shears"
 	quest.1000000000940009.quest_desc: [
-		"Um arco permite atacar de longe. Você vai precisar dele contra blazes e para o Fim."
+		"A bow lets you attack from a distance. You will need it against blazes and for the End."
 		""
-		"Flechas pedem sílex, graveto e pena."
+		"Arrows call for flint, a stick and a feather."
 	]
-	quest.1000000000940009.title: "Arco e Flecha"
+	quest.1000000000940009.title: "Bow and Arrow"
 	quest.1000000000940010.quest_desc: [
-		"O peitoral de ferro é um bom salto de proteção. Complete o conjunto antes de explorar o Nether."
+		"The iron chestplate is a big step up in protection. Complete the set before exploring the Nether."
 	]
-	quest.1000000000940010.title: "Armadura de Ferro"
+	quest.1000000000940010.title: "Iron Armor"
 	quest.1000000000940011.quest_desc: [
-		"Os aldeões trocam itens por esmeraldas. Vale a pena montar uma vila de troca para conseguir livros encantados e ferramentas."
+		"Villagers trade items for emeralds. It is worth setting up a trading village to get enchanted books and tools."
 	]
-	quest.1000000000940011.title: "Negociando com Aldeões"
+	quest.1000000000940011.title: "Trading with Villagers"
 	quest.1000000000940012.quest_desc: [
-		"Coloque um item e lápis-lazúli na mesa de encantamento e escolha uma opção. Este mundo tem o §6Apothic Enchanting§r, que vai bem além disso."
+		"Put an item and lapis lazuli in the enchanting table and choose an option. This world has §6Apothic Enchanting§r, which goes well beyond that."
 	]
-	quest.1000000000940012.title: "Primeiro Encantamento"
+	quest.1000000000940012.title: "First Enchantment"
 	quest.1000000000940013.quest_desc: [
-		"Estantes ao redor da mesa liberam encantamentos mais fortes. Pegue livros de papel e couro e monte um quadrado de estantes."
+		"Bookshelves around the table unlock stronger enchantments. Get paper and leather for books and build a ring of shelves."
 	]
-	quest.1000000000940013.title: "Estantes de Livros"
+	quest.1000000000940013.title: "Bookshelves"
 	quest.1000000000940014.quest_desc: [
-		"A bigorna combina encantamentos, conserta itens e renomeia equipamentos. É feita com blocos de ferro."
+		"The anvil combines enchantments, repairs items and renames gear. It is made from iron blocks."
 	]
-	quest.1000000000940014.title: "Bigorna"
+	quest.1000000000940014.title: "Anvil"
 	quest.2000000000093001.quest_desc: [
-		"Um balde de água salva a sua vida perto de lava e abre caminho para muita coisa. Faça um com três lingotes de ferro."
+		"A bucket of water saves your life near lava and opens the way to a lot of things. Make one from three iron ingots."
 	]
-	quest.2000000000093001.title: "Balde"
+	quest.2000000000093001.title: "Bucket"
 	quest.2000000000093002.quest_desc: [
-		"Os diamantes ficam bem fundo, perto da lava. Leve água, tenha cuidado e use a picareta de ferro."
+		"Diamonds sit deep underground, near the lava. Bring water, be careful and use the iron pickaxe."
 	]
-	quest.2000000000093002.title: "Diamantes!"
+	quest.2000000000093002.title: "Diamonds!"
 	quest.2000000000093003.quest_desc: [
-		"Ela é a única que minera obsidiana, a chave do Nether. A próxima etapa da sua jornada começa aqui."
+		"It is the only one that mines obsidian, the key to the Nether. The next stage of your journey starts here."
 	]
-	quest.2000000000093003.title: "Picareta de Diamante"
+	quest.2000000000093003.title: "Diamond Pickaxe"
 	quest.2000000000093004.quest_desc: [
-		"Quatro blocos de obsidiana, dois diamantes e um livro formam a mesa de encantamento. Este pack tem o §6Apothic Enchanting§r, que amplia muito esse sistema: o capítulo dele explica as estantes."
+		"Four obsidian blocks, two diamonds and a book make the enchanting table. This pack has §6Apothic Enchanting§r, which expands that system a lot: its chapter explains the shelves."
 	]
-	quest.2000000000093004.title: "Mesa de Encantamento"
+	quest.2000000000093004.title: "Enchanting Table"
 }

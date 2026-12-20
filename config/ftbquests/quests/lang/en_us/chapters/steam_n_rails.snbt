@@ -1,150 +1,150 @@
 {
 	quest.2000000000890001.quest_desc: [
-		"Trilho de madeira do Steam 'n' Rails. Existem versões para cada madeira."
+		"Wooden track from Steam 'n' Rails. There are versions for every wood."
 	]
-	quest.2000000000890001.title: "Trilho de Carvalho"
+	quest.2000000000890001.title: "Oak Track"
 	quest.2000000000890002.quest_desc: [
-		"Bitola estreita, para trens menores."
+		"Narrow gauge, for smaller trains."
 	]
-	quest.2000000000890002.title: "Trilho Estreito de Carvalho"
+	quest.2000000000890002.title: "Narrow Oak Track"
 	quest.2000000000890003.quest_desc: [
-		"Bitola larga, para trens maiores."
+		"Wide gauge, for larger trains."
 	]
-	quest.2000000000890003.title: "Trilho Largo de Carvalho"
+	quest.2000000000890003.title: "Wide Oak Track"
 	quest.2000000000890004.quest_desc: [
-		"Trilho limpo, sem dormentes."
+		"Clean track with no ties."
 	]
-	quest.2000000000890004.title: "Trilho sem Dormentes"
+	quest.2000000000890004.title: "Tieless Track"
 	quest.2000000000890005.quest_desc: [
-		"Bitola estreita sem dormentes."
+		"Narrow gauge with no ties."
 	]
-	quest.2000000000890005.title: "Trilho sem Dormentes Estreito"
+	quest.2000000000890005.title: "Narrow Tieless Track"
 	quest.2000000000890006.quest_desc: [
-		"Bitola larga sem dormentes."
+		"Wide gauge with no ties."
 	]
-	quest.2000000000890006.title: "Trilho sem Dormentes Largo"
+	quest.2000000000890006.title: "Wide Tieless Track"
 	quest.2000000000890007.quest_desc: [
-		"Trilho que aparece só quando o trem passa."
+		"Track that appears only when the train passes."
 	]
-	quest.2000000000890007.title: "Trilho Fantasma"
+	quest.2000000000890007.title: "Phantom Track"
 	quest.2000000000890008.quest_desc: [
-		"Trilho que liga pontos distantes."
+		"Track that links distant points."
 	]
-	quest.2000000000890008.title: "Trilho do Ender"
+	quest.2000000000890008.title: "Ender Track"
 	quest.2000000000890009.quest_desc: [
-		"Trilho único, para monotrilhos."
+		"A single rail, for monorails."
 	]
-	quest.2000000000890009.title: "Trilho Monotrilho"
+	quest.2000000000890009.title: "Monorail Track"
 	quest.2000000000890010.quest_desc: [
-		"Peça visual para a caldeira da locomotiva."
+		"Visual piece for the locomotive's boiler."
 	]
-	quest.2000000000890010.title: "Caldeira de Locometal"
+	quest.2000000000890010.title: "Locometal Boiler"
 	quest.2000000000890011.quest_desc: [
-		"Frente da locomotiva."
+		"Front of the locomotive."
 	]
-	quest.2000000000890011.title: "Caixa de Fumaça de Locometal"
+	quest.2000000000890011.title: "Locometal Smokebox"
 	quest.2000000000890012.quest_desc: [
-		"Roda das locomotivas a vapor."
+		"Wheel of steam locomotives."
 	]
-	quest.2000000000890012.title: "Volante de Locometal"
+	quest.2000000000890012.title: "Locometal Flywheel"
 	quest.2000000000890013.quest_desc: [
-		"Pilar de locometal."
+		"A locometal pillar."
 	]
-	quest.2000000000890013.title: "Pilar de Locometal"
+	quest.2000000000890013.title: "Locometal Pillar"
 	quest.2000000000890014.quest_desc: [
-		"Ventilação de locometal."
+		"A locometal vent."
 	]
-	quest.2000000000890014.title: "Ventilação de Locometal"
+	quest.2000000000890014.title: "Locometal Vent"
 	quest.2000000000890015.quest_desc: [
-		"Chaminé para locomotivas a lenha."
+		"Chimney for wood-fired locomotives."
 	]
-	quest.2000000000890015.title: "Chaminé a Lenha"
+	quest.2000000000890015.title: "Woodburner Chimney"
 	quest.2000000000890016.quest_desc: [
-		"Chaminé para locomotivas a carvão."
+		"Chimney for coal-fired locomotives."
 	]
-	quest.2000000000890016.title: "Chaminé a Carvão"
+	quest.2000000000890016.title: "Coalburner Chimney"
 	quest.2000000000890017.quest_desc: [
-		"Chaminé para locomotivas a óleo."
+		"Chimney for oil-fired locomotives."
 	]
-	quest.2000000000890017.title: "Chaminé a Óleo"
+	quest.2000000000890017.title: "Oilburner Chimney"
 	quest.2000000000890018.quest_desc: [
-		"Chaminé de linhas aerodinâmicas."
+		"Chimney with aerodynamic lines."
 	]
-	quest.2000000000890018.title: "Chaminé Aerodinâmica"
+	quest.2000000000890018.title: "Streamlined Chimney"
 	quest.2000000000890019.quest_desc: [
-		"Chaminé longa."
+		"A tall chimney."
 	]
-	quest.2000000000890019.title: "Chaminé Dupla"
+	quest.2000000000890019.title: "Long Chimney"
 	quest.2000000000890020.quest_desc: [
-		"Chaminé estilo cabine."
+		"A caboose-style chimney."
 	]
-	quest.2000000000890020.title: "Chaminé Estilo Cabine"
+	quest.2000000000890020.title: "Caboose-Style Chimney"
 	quest.2000000000890021.quest_desc: [
-		"Chaminé das locomotivas a diesel."
+		"Chimney of diesel locomotives."
 	]
-	quest.2000000000890021.title: "Ventilador do Radiador"
+	quest.2000000000890021.title: "Radiator Fan"
 	quest.2000000000890022.quest_desc: [
-		"Guarda o combustível da locomotiva."
+		"Holds the locomotive's fuel."
 	]
-	quest.2000000000890022.title: "Tanque de Combustível"
+	quest.2000000000890022.title: "Fuel Tank"
 	quest.2000000000890023.quest_desc: [
-		"Abastece a locomotiva por fora."
+		"Refuels the locomotive from outside."
 	]
-	quest.2000000000890023.title: "Interface de Combustível Portátil"
+	quest.2000000000890023.title: "Portable Fuel Interface"
 	quest.2000000000890024.quest_desc: [
-		"Chama os condutores do trem."
+		"Calls the train's conductors."
 	]
-	quest.2000000000890024.title: "Apito do Condutor"
+	quest.2000000000890024.title: "Conductor Whistle"
 	quest.2000000000890025.quest_desc: [
-		"Sinal de trilho, mostra se a via está livre."
+		"Track signal that shows whether the line is clear."
 	]
-	quest.2000000000890025.title: "Semáforo"
+	quest.2000000000890025.title: "Semaphore"
 	quest.2000000000890026.quest_desc: [
-		"Mostra a via à distância."
+		"Shows the line from a distance."
 	]
-	quest.2000000000890026.title: "Lente Remota"
+	quest.2000000000890026.title: "Remote Lens"
 	quest.2000000000890027.quest_desc: [
-		"Para-choque no fim da via."
+		"A buffer at the end of the line."
 	]
-	quest.2000000000890027.title: "Para-choque Pequeno"
+	quest.2000000000890027.title: "Small Buffer"
 	quest.2000000000890028.quest_desc: [
-		"Para-choque no fim da via."
+		"A buffer at the end of the line."
 	]
-	quest.2000000000890028.title: "Para-choque"
+	quest.2000000000890028.title: "Buffer"
 	quest.2000000000890029.quest_desc: [
-		"O maior para-choque."
+		"The largest buffer."
 	]
-	quest.2000000000890029.title: "Para-choque Grande"
+	quest.2000000000890029.title: "Large Buffer"
 	quest.2000000000890030.quest_desc: [
-		"Liga os vagões por engate."
+		"Couples cars together."
 	]
-	quest.2000000000890030.title: "Engate Link and Pin"
+	quest.2000000000890030.title: "Link and Pin Coupler"
 	quest.2000000000890031.quest_desc: [
-		"Engate de madeira entre os vagões."
+		"A wooden coupler between cars."
 	]
-	quest.2000000000890031.title: "Engate de Madeira"
+	quest.2000000000890031.title: "Wooden Coupler"
 	quest.2000000000890032.quest_desc: [
-		"Engate que copia o bloco ao lado."
+		"A coupler that copies the neighboring block."
 	]
-	quest.2000000000890032.title: "Engate Copycat"
+	quest.2000000000890032.title: "Copycat Coupler"
 	quest.2000000000890033.quest_desc: [
-		"Carrinho que corre nos trilhos e vai por força humana."
+		"A cart that runs on tracks and moves by muscle power."
 	]
-	quest.2000000000890033.title: "Carrinho de Mão"
+	quest.2000000000890033.title: "Handcar"
 	quest.2000000000890034.quest_desc: [
-		"Vagonete com uma bancada."
+		"A minecart with a crafting table."
 	]
-	quest.2000000000890034.title: "Vagonete com Bancada"
+	quest.2000000000890034.title: "Workbench Minecart"
 	quest.2000000000890035.quest_desc: [
-		"Vagonete que toca música."
+		"A minecart that plays music."
 	]
-	quest.2000000000890035.title: "Vagonete com Jukebox"
+	quest.2000000000890035.title: "Jukebox Minecart"
 	quest.2000000000890036.quest_desc: [
-		"Pinta as peças de locometal."
+		"Paints locometal pieces."
 	]
-	quest.2000000000890036.title: "Pincel"
+	quest.2000000000890036.title: "Brush"
 	quest.2000000000890037.quest_desc: [
-		"Guarda tinta."
+		"Holds paint."
 	]
-	quest.2000000000890037.title: "Jarra de Tinta Vazia"
+	quest.2000000000890037.title: "Empty Paint Jar"
 }

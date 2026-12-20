@@ -1,290 +1,290 @@
 {
 	quest.2000000000830001.quest_desc: [
-		"Material base do Advanced AE. Ele abre a computação quântica."
+		"Base material of Advanced AE. It opens up quantum computing."
 	]
-	quest.2000000000830001.title: "Liga Quântica"
+	quest.2000000000830001.title: "Quantum Alloy"
 	quest.2000000000830002.quest_desc: [
-		"Pó feito no inscritor, usado nos processadores quânticos."
+		"Dust made in the inscriber, used in quantum processors."
 	]
-	quest.2000000000830002.title: "Pó Infundido Quântico"
+	quest.2000000000830002.title: "Quantum Infused Dust"
 	quest.2000000000830003.quest_desc: [
-		"Molde do inscritor para o processador quântico."
+		"Inscriber mold for the quantum processor."
 	]
-	quest.2000000000830003.title: "Prensa de Processador Quântico"
+	quest.2000000000830003.title: "Quantum Processor Press"
 	quest.2000000000830004.quest_desc: [
-		"Impresso no inscritor com a prensa quântica."
+		"Printed in the inscriber with the quantum press."
 	]
-	quest.2000000000830004.title: "Circuito Quântico Impresso"
+	quest.2000000000830004.title: "Printed Quantum Circuit"
 	quest.2000000000830005.quest_desc: [
-		"O processador mais avançado, base das peças da rede quântica."
+		"The most advanced processor, the base of the quantum network parts."
 	]
-	quest.2000000000830005.title: "Processador Quântico"
+	quest.2000000000830005.title: "Quantum Processor"
 	quest.2000000000830006.quest_desc: [
-		"Máquina do Advanced AE para reações que usam energia e fluidos."
+		"Advanced AE machine for reactions that use energy and fluids."
 	]
-	quest.2000000000830006.title: "Câmara de Reação"
+	quest.2000000000830006.title: "Reaction Chamber"
 	quest.2000000000830007.quest_desc: [
-		"Peça usada nos armazenamentos do computador quântico."
+		"Part used in the quantum computer's storage."
 	]
-	quest.2000000000830007.title: "Componente de Armazenamento Quântico"
+	quest.2000000000830007.title: "Quantum Storage Component"
 	quest.2000000000830008.quest_desc: [
-		"O núcleo do computador de crafting quântico."
+		"The core of the quantum crafting computer."
 	]
-	quest.2000000000830008.title: "Núcleo do Computador Quântico"
+	quest.2000000000830008.title: "Quantum Computer Core"
 	quest.2000000000830009.quest_desc: [
-		"Parede do computador de crafting quântico."
+		"Wall of the quantum crafting computer."
 	]
-	quest.2000000000830009.title: "Vidro Estrutural Quântico"
+	quest.2000000000830009.title: "Quantum Structural Glass"
 	quest.2000000000830010.quest_desc: [
-		"Aumenta a capacidade do computador quântico."
+		"Increases the quantum computer's capacity."
 	]
-	quest.2000000000830010.title: "Unidade de Crafting Quântica"
+	quest.2000000000830010.title: "Quantum Crafting Unit"
 	quest.2000000000830011.quest_desc: [
-		"Acelera o crafting do computador quântico."
+		"Speeds up crafting in the quantum computer."
 	]
-	quest.2000000000830011.title: "Acelerador do Computador Quântico"
+	quest.2000000000830011.title: "Quantum Computer Accelerator"
 	quest.2000000000830012.quest_desc: [
-		"Permite vários crafts ao mesmo tempo."
+		"Allows several crafts at the same time."
 	]
-	quest.2000000000830012.title: "Multi-Threader Quântico"
+	quest.2000000000830012.title: "Quantum Multi-Threader"
 	quest.2000000000830013.quest_desc: [
-		"Armazenamento de crafting enorme."
+		"Enormous crafting storage."
 	]
-	quest.2000000000830013.title: "Armazenamento Quântico de 128M"
+	quest.2000000000830013.title: "128M Quantum Storage"
 	quest.2000000000830014.quest_desc: [
-		"O maior armazenamento de crafting."
+		"The largest crafting storage."
 	]
-	quest.2000000000830014.title: "Armazenamento Quântico de 256M"
+	quest.2000000000830014.title: "256M Quantum Storage"
 	quest.2000000000830015.quest_desc: [
-		"Liga computadores quânticos em rede."
+		"Links quantum computers into a network."
 	]
-	quest.2000000000830015.title: "Emaranhador de Dados Quântico"
+	quest.2000000000830015.title: "Quantum Data Entangler"
 	quest.2000000000830016.quest_desc: [
-		"Faz crafting direto na rede."
+		"Crafts directly on the network."
 	]
-	quest.2000000000830016.title: "Crafter Quântico"
+	quest.2000000000830016.title: "Quantum Crafter"
 	quest.2000000000830017.quest_desc: [
-		"Terminal para controlar o crafter quântico."
+		"Terminal for controlling the quantum crafter."
 	]
-	quest.2000000000830017.title: "Terminal do Crafter Quântico"
+	quest.2000000000830017.title: "Quantum Crafter Terminal"
 	quest.2000000000830018.quest_desc: [
-		"Versão portátil do terminal."
+		"Portable version of the terminal."
 	]
-	quest.2000000000830018.title: "Terminal Sem Fio do Crafter Quântico"
+	quest.2000000000830018.title: "Wireless Quantum Crafter Terminal"
 	quest.2000000000830019.quest_desc: [
-		"Provedor com muito mais slots de padrão."
+		"Provider with many more pattern slots."
 	]
-	quest.2000000000830019.title: "Provedor de Padrões Avançado Estendido"
+	quest.2000000000830019.title: "Extended Advanced Pattern Provider"
 	quest.2000000000830020.quest_desc: [
-		"Versão compacta do provedor avançado."
+		"Compact version of the advanced provider."
 	]
-	quest.2000000000830020.title: "Provedor de Padrões Avançado"
+	quest.2000000000830020.title: "Advanced Pattern Provider"
 	quest.2000000000830021.quest_desc: [
-		"Melhora um provedor de padrões comum."
+		"Upgrades a regular pattern provider."
 	]
-	quest.2000000000830021.title: "Melhoria do Provedor Avançado"
+	quest.2000000000830021.title: "Advanced Provider Upgrade"
 	quest.2000000000830022.quest_desc: [
-		"Aumenta os slots do provedor avançado."
+		"Increases the advanced provider's slots."
 	]
-	quest.2000000000830022.title: "Melhoria de Capacidade do Provedor"
+	quest.2000000000830022.title: "Provider Capacity Upgrade"
 	quest.2000000000830023.quest_desc: [
-		"Codifica padrões com mais opções."
+		"Encodes patterns with more options."
 	]
-	quest.2000000000830023.title: "Codificador de Padrões Avançado"
+	quest.2000000000830023.title: "Advanced Pattern Encoder"
 	quest.2000000000830024.quest_desc: [
-		"Barramento com mais velocidade e filtros."
+		"A bus with more speed and filters."
 	]
-	quest.2000000000830024.title: "Barramento de E/S Avançado ME"
+	quest.2000000000830024.title: "ME Advanced I/O Bus"
 	quest.2000000000830025.quest_desc: [
-		"Barramento duplo que importa e exporta."
+		"A dual bus that imports and exports."
 	]
-	quest.2000000000830025.title: "Barramento de Importação e Exportação ME"
+	quest.2000000000830025.title: "ME Import and Export Bus"
 	quest.2000000000830026.quest_desc: [
-		"Exporta só até atingir uma quantidade."
+		"Exports only until a set amount is reached."
 	]
-	quest.2000000000830026.title: "Barramento de Exportação de Estoque ME"
+	quest.2000000000830026.title: "ME Stock Export Bus"
 	quest.2000000000830027.quest_desc: [
-		"Mostra quantos itens passam por segundo."
+		"Shows how many items pass per second."
 	]
-	quest.2000000000830027.title: "Monitor de Vazão ME"
+	quest.2000000000830027.title: "ME Throughput Monitor"
 	quest.2000000000830028.quest_desc: [
-		"Ajusta o monitor de vazão."
+		"Adjusts the throughput monitor."
 	]
-	quest.2000000000830028.title: "Configurador do Monitor de Vazão"
+	quest.2000000000830028.title: "Throughput Monitor Configurator"
 	quest.2000000000830029.quest_desc: [
-		"Base das placas que dão poderes às armas e armaduras quânticas."
+		"Base of the plates that give powers to quantum weapons and armor."
 	]
-	quest.2000000000830029.title: "Base de Melhoria Quântica"
+	quest.2000000000830029.title: "Quantum Upgrade Base"
 	quest.2000000000830030.quest_desc: [
-		"Recarrega itens a partir da rede."
+		"Recharges items from the network."
 	]
-	quest.2000000000830030.title: "Placa de Recarga ME"
+	quest.2000000000830030.title: "ME Recharge Plate"
 	quest.2000000000830031.quest_desc: [
-		"Armadura que aceita placas de melhoria."
+		"Armor that accepts upgrade plates."
 	]
-	quest.2000000000830031.title: "Capacete Quântico"
+	quest.2000000000830031.title: "Quantum Helmet"
 	quest.2000000000830032.quest_desc: [
-		"Armadura que aceita placas de melhoria."
+		"Armor that accepts upgrade plates."
 	]
-	quest.2000000000830032.title: "Peitoral Quântico"
+	quest.2000000000830032.title: "Quantum Chestplate"
 	quest.2000000000830033.quest_desc: [
-		"Armadura que aceita placas de melhoria."
+		"Armor that accepts upgrade plates."
 	]
-	quest.2000000000830033.title: "Calças Quânticas"
+	quest.2000000000830033.title: "Quantum Leggings"
 	quest.2000000000830034.quest_desc: [
-		"Armadura que aceita placas de melhoria."
+		"Armor that accepts upgrade plates."
 	]
-	quest.2000000000830034.title: "Botas Quânticas"
+	quest.2000000000830034.title: "Quantum Boots"
 	quest.2000000000830035.quest_desc: [
-		"Permite voar com a armadura quântica."
+		"Lets you fly in quantum armor."
 	]
-	quest.2000000000830035.title: "Placa de Voo"
+	quest.2000000000830035.title: "Flight Plate"
 	quest.2000000000830036.quest_desc: [
-		"Atrai itens próximos."
+		"Attracts nearby items."
 	]
-	quest.2000000000830036.title: "Placa de Ímã"
+	quest.2000000000830036.title: "Magnet Plate"
 	quest.2000000000830037.quest_desc: [
-		"Enxerga no escuro."
+		"See in the dark."
 	]
-	quest.2000000000830037.title: "Placa de Visão Noturna"
+	quest.2000000000830037.title: "Night Vision Plate"
 	quest.2000000000830038.quest_desc: [
-		"Uma bancada na armadura."
+		"A crafting table in your armor."
 	]
-	quest.2000000000830038.title: "Placa de Bancada Portátil"
+	quest.2000000000830038.title: "Portable Workbench Plate"
 	quest.2000000000830039.quest_desc: [
-		"Estrutura usada nas máquinas do ExtendedAE."
+		"Frame used in ExtendedAE machines."
 	]
-	quest.2000000000830039.title: "Estrutura de Máquina Estendida"
+	quest.2000000000830039.title: "Extended Machine Frame"
 	quest.2000000000830040.quest_desc: [
-		"Bloco de silício para armazenar e fabricar."
+		"A silicon block for storage and crafting."
 	]
-	quest.2000000000830040.title: "Bloco de Silício"
+	quest.2000000000830040.title: "Silicon Block"
 	quest.2000000000830041.quest_desc: [
-		"Impresso no inscritor."
+		"Printed in the inscriber."
 	]
-	quest.2000000000830041.title: "Circuito Concorrente Impresso"
+	quest.2000000000830041.title: "Printed Concurrent Circuit"
 	quest.2000000000830042.quest_desc: [
-		"Processador usado nas máquinas estendidas."
+		"Processor used in the extended machines."
 	]
-	quest.2000000000830042.title: "Processador Concorrente"
+	quest.2000000000830042.title: "Concurrent Processor"
 	quest.2000000000830043.quest_desc: [
-		"Monta cristais e peças maiores na rede."
+		"Assembles crystals and larger parts on the network."
 	]
-	quest.2000000000830043.title: "Montador de Cristal"
+	quest.2000000000830043.title: "Crystal Assembler"
 	quest.2000000000830044.quest_desc: [
-		"Provedor com mais slots de padrão."
+		"Provider with more pattern slots."
 	]
-	quest.2000000000830044.title: "Provedor de Padrões Estendido"
+	quest.2000000000830044.title: "Extended Pattern Provider"
 	quest.2000000000830045.quest_desc: [
-		"Interface com mais slots."
+		"Interface with more slots."
 	]
-	quest.2000000000830045.title: "Interface Estendida"
+	quest.2000000000830045.title: "Extended Interface"
 	quest.2000000000830046.quest_desc: [
-		"Interface com ainda mais slots."
+		"Interface with even more slots."
 	]
-	quest.2000000000830046.title: "Interface Gigante"
+	quest.2000000000830046.title: "Giant Interface"
 	quest.2000000000830047.quest_desc: [
-		"Guarda ingredientes para o crafting."
+		"Stores ingredients for crafting."
 	]
-	quest.2000000000830047.title: "Buffer de Ingredientes"
+	quest.2000000000830047.title: "Ingredient Buffer"
 	quest.2000000000830048.quest_desc: [
-		"Melhora barramentos de importação e exportação."
+		"Upgrades import and export buses."
 	]
-	quest.2000000000830048.title: "Melhoria de Barramento de E/S"
+	quest.2000000000830048.title: "I/O Bus Upgrade"
 	quest.2000000000830049.quest_desc: [
-		"Aumenta os slots do drive."
+		"Increases the drive's slots."
 	]
-	quest.2000000000830049.title: "Melhoria de Drive"
+	quest.2000000000830049.title: "Drive Upgrade"
 	quest.2000000000830050.quest_desc: [
-		"Melhora o terminal de acesso a padrões."
+		"Upgrades the pattern access terminal."
 	]
-	quest.2000000000830050.title: "Melhoria do Terminal de Padrões"
+	quest.2000000000830050.title: "Pattern Terminal Upgrade"
 	quest.2000000000830051.quest_desc: [
-		"Acessa padrões à distância."
+		"Access patterns remotely."
 	]
-	quest.2000000000830051.title: "Terminal Sem Fio de Padrões Estendido"
+	quest.2000000000830051.title: "Extended Wireless Pattern Terminal"
 	quest.2000000000830052.quest_desc: [
-		"Liga redes sem fio."
+		"Links wireless networks."
 	]
-	quest.2000000000830052.title: "Melhoria de Conector Sem Fio"
+	quest.2000000000830052.title: "Wireless Connector Upgrade"
 	quest.2000000000830053.quest_desc: [
-		"Estrutura da matriz de montagem."
+		"Structure of the assembler matrix."
 	]
-	quest.2000000000830053.title: "Moldura da Matriz de Montagem"
+	quest.2000000000830053.title: "Assembler Matrix Frame"
 	quest.2000000000830054.quest_desc: [
-		"Vidro da matriz."
+		"Glass of the matrix."
 	]
-	quest.2000000000830054.title: "Vidro da Matriz de Montagem"
+	quest.2000000000830054.title: "Assembler Matrix Glass"
 	quest.2000000000830055.quest_desc: [
-		"Parede da matriz."
+		"Wall of the matrix."
 	]
-	quest.2000000000830055.title: "Parede da Matriz de Montagem"
+	quest.2000000000830055.title: "Assembler Matrix Wall"
 	quest.2000000000830056.quest_desc: [
-		"Pó que alimenta a linha de cristais Entro."
+		"Dust that feeds the Entro crystal line."
 	]
-	quest.2000000000830056.title: "Pó de Entro"
+	quest.2000000000830056.title: "Entro Dust"
 	quest.2000000000830057.quest_desc: [
-		"Semente que cresce em cristal."
+		"A seed that grows into crystal."
 	]
-	quest.2000000000830057.title: "Semente de Entro"
+	quest.2000000000830057.title: "Entro Seed"
 	quest.2000000000830058.quest_desc: [
-		"Cristal usado nas peças avançadas."
+		"Crystal used in the advanced parts."
 	]
-	quest.2000000000830058.title: "Cristal de Entro"
+	quest.2000000000830058.title: "Entro Crystal"
 	quest.2000000000830059.quest_desc: [
-		"Barra que sai do cristal de Entro."
+		"An ingot made from Entro crystal."
 	]
-	quest.2000000000830059.title: "Barra Infundida de Entro"
+	quest.2000000000830059.title: "Entro Infused Ingot"
 	quest.2000000000830060.quest_desc: [
-		"Bloco de cristal de Entro."
+		"A block of Entro crystal."
 	]
-	quest.2000000000830060.title: "Bloco de Entro"
+	quest.2000000000830060.title: "Entro Block"
 	quest.2000000000830061.quest_desc: [
-		"Exporta quantidades exatas."
+		"Exports exact amounts."
 	]
-	quest.2000000000830061.title: "Barramento de Exportação Preciso ME"
+	quest.2000000000830061.title: "ME Precise Export Bus"
 	quest.2000000000830062.quest_desc: [
-		"Armazenamento com filtro exato."
+		"Storage with exact filtering."
 	]
-	quest.2000000000830062.title: "Barramento de Armazenamento Preciso ME"
+	quest.2000000000830062.title: "ME Precise Storage Bus"
 	quest.2000000000830063.quest_desc: [
-		"Exporta itens por tag."
+		"Exports items by tag."
 	]
-	quest.2000000000830063.title: "Barramento de Exportação por Tag ME"
+	quest.2000000000830063.title: "ME Tag Export Bus"
 	quest.2000000000830064.quest_desc: [
-		"Filtra armazenamento por tag."
+		"Filters storage by tag."
 	]
-	quest.2000000000830064.title: "Barramento de Armazenamento por Tag ME"
+	quest.2000000000830064.title: "ME Tag Storage Bus"
 	quest.2000000000830065.quest_desc: [
-		"Exporta quando atinge um limite."
+		"Exports once a threshold is reached."
 	]
-	quest.2000000000830065.title: "Barramento de Exportação por Limite ME"
+	quest.2000000000830065.title: "ME Threshold Export Bus"
 	quest.2000000000830066.quest_desc: [
-		"Emite sinal por faixa de quantidade."
+		"Emits a signal across a range of amounts."
 	]
-	quest.2000000000830066.title: "Emissor de Nível por Limite ME"
+	quest.2000000000830066.title: "ME Threshold Level Emitter"
 	quest.2000000000830067.quest_desc: [
-		"Filtra pelo mod de origem."
+		"Filters by source mod."
 	]
-	quest.2000000000830067.title: "Barramento de Armazenamento por Mod ME"
+	quest.2000000000830067.title: "ME Mod Storage Bus"
 	quest.2000000000830068.quest_desc: [
-		"Exporta tudo de um mod."
+		"Exports everything from one mod."
 	]
-	quest.2000000000830068.title: "Barramento de Exportação por Mod ME"
+	quest.2000000000830068.title: "ME Mod Export Bus"
 	quest.2000000000830069.quest_desc: [
-		"Destrói o que entra nela."
+		"Destroys whatever goes into it."
 	]
-	quest.2000000000830069.title: "Célula de Vazio ME"
+	quest.2000000000830069.title: "ME Void Cell"
 	quest.2000000000830070.quest_desc: [
-		"Altera padrões em lote."
+		"Edits patterns in bulk."
 	]
-	quest.2000000000830070.title: "Modificador de Padrões"
+	quest.2000000000830070.title: "Pattern Modifier"
 	quest.2000000000830071.quest_desc: [
-		"Copia configurações entre peças."
+		"Copies settings between parts."
 	]
-	quest.2000000000830071.title: "Modificador de Configuração"
+	quest.2000000000830071.title: "Configuration Modifier"
 	quest.2000000000830072.quest_desc: [
-		"Move peças da rede sem perder o conteúdo."
+		"Moves network parts without losing their contents."
 	]
-	quest.2000000000830072.title: "Fita de Empacotamento ME"
+	quest.2000000000830072.title: "ME Packing Tape"
 }

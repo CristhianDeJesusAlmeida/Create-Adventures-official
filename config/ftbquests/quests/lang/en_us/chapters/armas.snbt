@@ -1,258 +1,258 @@
 {
 	quest.20000000920001.quest_desc: [
-		"Arma de arremesso que volta para a mão. Faça com ferro e uma barra."
+		"A throwing weapon that returns to your hand. Craft it from iron and a rod."
 	]
-	quest.20000000920001.title: "Chakram de Ferro"
+	quest.20000000920001.title: "Iron Chakram"
 	quest.20000000920002.quest_desc: [
-		"Espada pesada de duas mãos. Faça com ferro e uma barra."
+		"A heavy two-handed sword. Craft it from iron and a rod."
 	]
-	quest.20000000920002.title: "Claymore de Ferro"
+	quest.20000000920002.title: "Iron Claymore"
 	quest.20000000920003.quest_desc: [
-		"Sabre curvo e rápido. Faça com ferro e uma barra."
+		"A curved, fast sabre. Craft it from iron and a rod."
 	]
-	quest.20000000920003.title: "Sabre de Ferro"
+	quest.20000000920003.title: "Iron Sabre"
 	quest.20000000920004.quest_desc: [
-		"Lâmina longa de haste. Faça com ferro e uma barra."
+		"A long polearm blade. Craft it from iron and a rod."
 	]
-	quest.20000000920004.title: "Glaive de Ferro"
+	quest.20000000920004.title: "Iron Glaive"
 	quest.20000000920005.quest_desc: [
-		"Machado enorme, lento e muito forte. Faça com ferro e uma barra."
+		"A huge axe, slow and very strong. Craft it from iron and a rod."
 	]
-	quest.20000000920005.title: "Machado Grande de Ferro"
+	quest.20000000920005.title: "Iron Greataxe"
 	quest.20000000920006.quest_desc: [
-		"Martelo pesado que atordoa. Faça com ferro e uma barra."
+		"A heavy hammer that stuns. Craft it from iron and a rod."
 	]
-	quest.20000000920006.title: "Martelo Grande de Ferro"
+	quest.20000000920006.title: "Iron Greathammer"
 	quest.20000000920007.quest_desc: [
-		"Alabarda, com alcance e dano. Faça com ferro e uma barra."
+		"A halberd with reach and damage. Craft it from iron and a rod."
 	]
-	quest.20000000920007.title: "Alabarda de Ferro"
+	quest.20000000920007.title: "Iron Halberd"
 	quest.20000000920008.quest_desc: [
-		"Lâmina fina e rápida. Faça com ferro e uma barra."
+		"A thin, fast blade. Craft it from iron and a rod."
 	]
-	quest.20000000920008.title: "Katana de Ferro"
+	quest.20000000920008.title: "Iron Katana"
 	quest.20000000920009.quest_desc: [
-		"Espada longa, equilibrada. Faça com ferro e uma barra."
+		"A balanced longsword. Craft it from iron and a rod."
 	]
-	quest.20000000920009.title: "Espada Longa de Ferro"
+	quest.20000000920009.title: "Iron Longsword"
 	quest.20000000920010.quest_desc: [
-		"Florete, ágil e preciso. Faça com ferro e uma barra."
+		"A rapier, agile and precise. Craft it from iron and a rod."
 	]
-	quest.20000000920010.title: "Florete de Ferro"
+	quest.20000000920010.title: "Iron Rapier"
 	quest.20000000920011.quest_desc: [
-		"Par de adagas curtas. Faça com ferro e uma barra."
+		"A pair of short daggers. Craft it from iron and a rod."
 	]
-	quest.20000000920011.title: "Sai de Ferro"
+	quest.20000000920011.title: "Iron Sai"
 	quest.20000000920012.quest_desc: [
-		"Foice de ceifar, com alcance. Faça com ferro e uma barra."
+		"A reaping scythe with reach. Craft it from iron and a rod."
 	]
-	quest.20000000920012.title: "Foice de Ferro"
+	quest.20000000920012.title: "Iron Scythe"
 	quest.20000000920013.quest_desc: [
-		"Lança com bom alcance. Faça com ferro e uma barra."
+		"A spear with good reach. Craft it from iron and a rod."
 	]
-	quest.20000000920013.title: "Lança de Ferro"
+	quest.20000000920013.title: "Iron Spear"
 	quest.20000000920014.quest_desc: [
-		"Lâmina dupla, para ataques rápidos. Faça com ferro e uma barra."
+		"A double blade for fast attacks. Craft it from iron and a rod."
 	]
-	quest.20000000920014.title: "Lâmina Dupla de Ferro"
+	quest.20000000920014.title: "Iron Twinblade"
 	quest.20000000920015.quest_desc: [
-		"Glaive de guerra, rápida e leve. Faça com ferro e uma barra."
+		"A war glaive, quick and light. Craft it from iron and a rod."
 	]
-	quest.20000000920015.title: "Glaive de Guerra de Ferro"
+	quest.20000000920015.title: "Iron Warglaive"
 	quest.20000000920016.quest_desc: [
-		"Versão de ouro desta arma, mais forte."
+		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920016.title: "Espada Longa de Ouro"
+	quest.20000000920016.title: "Golden Longsword"
 	quest.20000000920017.quest_desc: [
-		"Versão de ouro desta arma, mais forte."
+		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920017.title: "Claymore de Ouro"
+	quest.20000000920017.title: "Golden Claymore"
 	quest.20000000920018.quest_desc: [
-		"Versão de ouro desta arma, mais forte."
+		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920018.title: "Katana de Ouro"
+	quest.20000000920018.title: "Golden Katana"
 	quest.20000000920019.quest_desc: [
-		"Versão de ouro desta arma, mais forte."
+		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920019.title: "Machado Grande de Ouro"
+	quest.20000000920019.title: "Golden Greataxe"
 	quest.20000000920020.quest_desc: [
-		"Versão de ouro desta arma, mais forte."
+		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920020.title: "Florete de Ouro"
+	quest.20000000920020.title: "Golden Rapier"
 	quest.20000000920021.quest_desc: [
-		"Versão de diamante desta arma, mais forte."
+		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920021.title: "Espada Longa de Diamante"
+	quest.20000000920021.title: "Diamond Longsword"
 	quest.20000000920022.quest_desc: [
-		"Versão de diamante desta arma, mais forte."
+		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920022.title: "Claymore de Diamante"
+	quest.20000000920022.title: "Diamond Claymore"
 	quest.20000000920023.quest_desc: [
-		"Versão de diamante desta arma, mais forte."
+		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920023.title: "Katana de Diamante"
+	quest.20000000920023.title: "Diamond Katana"
 	quest.20000000920024.quest_desc: [
-		"Versão de diamante desta arma, mais forte."
+		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920024.title: "Machado Grande de Diamante"
+	quest.20000000920024.title: "Diamond Greataxe"
 	quest.20000000920025.quest_desc: [
-		"Versão de diamante desta arma, mais forte."
+		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920025.title: "Florete de Diamante"
+	quest.20000000920025.title: "Diamond Rapier"
 	quest.20000000920026.quest_desc: [
-		"Versão de netherita desta arma, mais forte."
+		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920026.title: "Espada Longa de Netherita"
+	quest.20000000920026.title: "Netherite Longsword"
 	quest.20000000920027.quest_desc: [
-		"Versão de netherita desta arma, mais forte."
+		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920027.title: "Claymore de Netherita"
+	quest.20000000920027.title: "Netherite Claymore"
 	quest.20000000920028.quest_desc: [
-		"Versão de netherita desta arma, mais forte."
+		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920028.title: "Katana de Netherita"
+	quest.20000000920028.title: "Netherite Katana"
 	quest.20000000920029.quest_desc: [
-		"Versão de netherita desta arma, mais forte."
+		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920029.title: "Machado Grande de Netherita"
+	quest.20000000920029.title: "Netherite Greataxe"
 	quest.20000000920030.quest_desc: [
-		"Versão de netherita desta arma, mais forte."
+		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920030.title: "Florete de Netherita"
+	quest.20000000920030.title: "Netherite Rapier"
 	quest.20000000920031.quest_desc: [
-		"Gema usada para melhorar armas para a netherita."
+		"A gem used to upgrade weapons to netherite."
 	]
-	quest.20000000920031.title: "Gema Fundida no Nether"
+	quest.20000000920031.title: "Nether-Fused Gem"
 	quest.20000000920032.quest_desc: [
-		"Gema que concede poderes rúnicos às armas."
+		"A gem that grants runic powers to weapons."
 	]
-	quest.20000000920032.title: "Gema Fundida em Runas"
+	quest.20000000920032.title: "Rune-Fused Gem"
 	quest.20000000920033.quest_desc: [
-		"Bancada para forjar armas rúnicas."
+		"A bench for forging runic weapons."
 	]
-	quest.20000000920033.title: "Forja Rúnica"
+	quest.20000000920033.title: "Runic Forge"
 	quest.20000000920034.quest_desc: [
-		"Arma rúnica, com habilidade especial."
+		"A runic weapon with a special ability."
 	]
-	quest.20000000920034.title: "Espada Longa Rúnica"
+	quest.20000000920034.title: "Runic Longsword"
 	quest.20000000920035.quest_desc: [
-		"Arma rúnica, com habilidade especial."
+		"A runic weapon with a special ability."
 	]
-	quest.20000000920035.title: "Claymore Rúnica"
+	quest.20000000920035.title: "Runic Claymore"
 	quest.20000000920036.quest_desc: [
-		"Arma rúnica, com habilidade especial."
+		"A runic weapon with a special ability."
 	]
-	quest.20000000920036.title: "Katana Rúnica"
+	quest.20000000920036.title: "Runic Katana"
 	quest.20000000920037.quest_desc: [
-		"Arma rúnica, com habilidade especial."
+		"A runic weapon with a special ability."
 	]
-	quest.20000000920037.title: "Machado Grande Rúnica"
+	quest.20000000920037.title: "Runic Greataxe"
 	quest.20000000920038.quest_desc: [
-		"Arma rúnica, com habilidade especial."
+		"A runic weapon with a special ability."
 	]
-	quest.20000000920038.title: "Florete Rúnica"
+	quest.20000000920038.title: "Runic Rapier"
 	quest.20000000920039.quest_desc: [
-		"Arma rúnica, com habilidade especial."
+		"A runic weapon with a special ability."
 	]
-	quest.20000000920039.title: "Foice Rúnica"
+	quest.20000000920039.title: "Runic Scythe"
 	quest.20000000920040.quest_desc: [
-		"Resquício de um mundo antigo, base de armas únicas."
+		"A remnant of an ancient world, the base of unique weapons."
 	]
-	quest.20000000920040.title: "Resquício Contido"
+	quest.20000000920040.title: "Contained Remnant"
 	quest.20000000920041.quest_desc: [
-		"Resquício melhorado."
+		"An upgraded remnant."
 	]
-	quest.20000000920041.title: "Resquício Fortalecido"
+	quest.20000000920041.title: "Strengthened Remnant"
 	quest.20000000920042.quest_desc: [
-		"Arma única, que invoca a maré."
+		"A unique weapon that summons the tide."
 	]
 	quest.20000000920042.title: "Dreadtide"
 	quest.20000000920043.quest_desc: [
-		"Uma espada em um palito. Sim."
+		"A sword on a stick. Yes."
 	]
-	quest.20000000920043.title: "Espada em um Palito"
+	quest.20000000920043.title: "Sword on a Stick"
 	quest.20000000920044.quest_desc: [
-		"Cajado simples do Weapons of Miracles."
+		"A simple staff from Weapons of Miracles."
 	]
-	quest.20000000920044.title: "Cajado de Madeira"
+	quest.20000000920044.title: "Wooden Staff"
 	quest.20000000920045.quest_desc: [
-		"Cajado de pedra."
+		"A stone staff."
 	]
-	quest.20000000920045.title: "Cajado de Pedra"
+	quest.20000000920045.title: "Stone Staff"
 	quest.20000000920046.quest_desc: [
-		"Cajado de ferro."
+		"An iron staff."
 	]
-	quest.20000000920046.title: "Cajado de Ferro"
+	quest.20000000920046.title: "Iron Staff"
 	quest.20000000920047.quest_desc: [
-		"Cajado de ouro."
+		"A gold staff."
 	]
-	quest.20000000920047.title: "Cajado de Ouro"
+	quest.20000000920047.title: "Golden Staff"
 	quest.20000000920048.quest_desc: [
-		"Cajado de diamante."
+		"A diamond staff."
 	]
-	quest.20000000920048.title: "Cajado de Diamante"
+	quest.20000000920048.title: "Diamond Staff"
 	quest.20000000920049.quest_desc: [
-		"Cajado de netherita."
+		"A netherite staff."
 	]
-	quest.20000000920049.title: "Cajado de Netherita"
+	quest.20000000920049.title: "Netherite Staff"
 	quest.20000000920050.quest_desc: [
-		"Machado pesado."
+		"A heavy axe."
 	]
-	quest.20000000920050.title: "Machado Grande de Ferro (Miracles)"
+	quest.20000000920050.title: "Iron Greataxe (Miracles)"
 	quest.20000000920051.quest_desc: [
-		"Machado de ouro."
+		"A gold axe."
 	]
-	quest.20000000920051.title: "Machado Grande de Ouro (Miracles)"
+	quest.20000000920051.title: "Golden Greataxe (Miracles)"
 	quest.20000000920052.quest_desc: [
-		"Machado de diamante."
+		"A diamond axe."
 	]
-	quest.20000000920052.title: "Machado Grande de Diamante (Miracles)"
+	quest.20000000920052.title: "Diamond Greataxe (Miracles)"
 	quest.20000000920053.quest_desc: [
-		"Machado de netherita."
+		"A netherite axe."
 	]
-	quest.20000000920053.title: "Machado Grande de Netherita (Miracles)"
+	quest.20000000920053.title: "Netherite Greataxe (Miracles)"
 	quest.20000000920054.quest_desc: [
-		"Acessório de ouro."
+		"A gold accessory."
 	]
-	quest.20000000920054.title: "Monóculo Dourado"
+	quest.20000000920054.title: "Golden Monocle"
 	quest.20000000920055.quest_desc: [
-		"Acessório de ouro."
+		"A gold accessory."
 	]
-	quest.20000000920055.title: "Relógio de Bolso Dourado"
+	quest.20000000920055.title: "Golden Pocket Watch"
 	quest.20000000920056.quest_desc: [
-		"Acessório de esmeralda."
+		"An emerald accessory."
 	]
-	quest.20000000920056.title: "Brincos de Esmeralda"
+	quest.20000000920056.title: "Emerald Earrings"
 	quest.20000000920057.quest_desc: [
-		"Coroa, acessório de diamante."
+		"A crown, a diamond accessory."
 	]
-	quest.20000000920057.title: "Coroa de Diamante"
+	quest.20000000920057.title: "Diamond Crown"
 	quest.20000000920058.quest_desc: [
-		"Acessório de netherita."
+		"A netherite accessory."
 	]
-	quest.20000000920058.title: "Máscara de Netherita"
+	quest.20000000920058.title: "Netherite Mask"
 	quest.20000000920059.quest_desc: [
-		"Acessório de netherita."
+		"A netherite accessory."
 	]
-	quest.20000000920059.title: "Cinto de Netherita"
+	quest.20000000920059.title: "Netherite Belt"
 	quest.20000000920060.quest_desc: [
-		"Arma única do Weapons of Miracles."
+		"A unique weapon from Weapons of Miracles."
 	]
 	quest.20000000920060.title: "Antitheus"
 	quest.20000000920061.quest_desc: [
-		"Manoplas com garras."
+		"Clawed gauntlets."
 	]
 	quest.20000000920061.title: "Jabberwocky"
 	quest.20000000920062.quest_desc: [
-		"Arma única."
+		"A unique weapon."
 	]
 	quest.20000000920062.title: "Napoleon"
 	quest.20000000920063.quest_desc: [
-		"Arma única."
+		"A unique weapon."
 	]
 	quest.20000000920063.title: "Satsujin"
 	quest.20000000920064.quest_desc: [
-		"Arma única, de luz."
+		"A unique weapon, made of light."
 	]
 	quest.20000000920064.title: "Solar"
 }

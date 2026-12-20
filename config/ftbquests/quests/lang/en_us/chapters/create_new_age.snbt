@@ -1,174 +1,174 @@
 {
 	quest.2000000000800001.quest_desc: [
-		"O tório é um minério radioativo. Ele é a base da energia nuclear do Create New Age."
+		"Thorium is a radioactive ore. It is the base of Create New Age's nuclear power."
 	]
-	quest.2000000000800001.title: "Tório"
+	quest.2000000000800001.title: "Thorium"
 	quest.2000000000800002.quest_desc: [
-		"A magnetita é o ímã natural das máquinas elétricas. Procure o minério no subsolo."
+		"Magnetite is the natural magnet of the electric machines. Look for the ore underground."
 	]
-	quest.2000000000800002.title: "Bloco de Magnetita"
+	quest.2000000000800002.title: "Magnetite Block"
 	quest.2000000000800003.quest_desc: [
-		"Corte uma placa de cobre na serra para fazer fios de cobre."
+		"Cut a copper sheet in the saw to make copper wire."
 	]
-	quest.2000000000800003.title: "Fio de Cobre"
+	quest.2000000000800003.title: "Copper Wire"
 	quest.2000000000800004.quest_desc: [
-		"Compactado com calor superaquecido, é a base de todos os circuitos."
+		"Compacted with superheated heat, it is the base of every circuit."
 	]
-	quest.2000000000800004.title: "Circuito em Branco"
+	quest.2000000000800004.title: "Blank Circuit"
 	quest.2000000000800005.quest_desc: [
-		"Use o implantador para colocar fios de cobre no circuito em branco."
+		"Use the deployer to put copper wire onto the blank circuit."
 	]
-	quest.2000000000800005.title: "Circuito de Cobre"
+	quest.2000000000800005.title: "Copper Circuit"
 	quest.2000000000800006.quest_desc: [
-		"Os conectores ligam a sua rede elétrica com fios."
+		"Connectors link your electric network with wires."
 	]
-	quest.2000000000800006.title: "Conector Elétrico"
+	quest.2000000000800006.title: "Electrical Connector"
 	quest.2000000000800007.quest_desc: [
-		"Peça dos motores e geradores que conduz a corrente."
+		"A part of motors and generators that conducts the current."
 	]
-	quest.2000000000800007.title: "Escovas de Carbono"
+	quest.2000000000800007.title: "Carbon Brushes"
 	quest.2000000000800008.quest_desc: [
-		"A bobina transforma movimento em eletricidade."
+		"The coil turns motion into electricity."
 	]
-	quest.2000000000800008.title: "Bobina Geradora"
+	quest.2000000000800008.title: "Generator Coil"
 	quest.2000000000800009.quest_desc: [
-		"Carrega itens com energia. Precisa de um para-raios e de um casing de andesito."
+		"Charges items with energy. Needs a lightning rod and an andesite casing."
 	]
-	quest.2000000000800009.title: "Energizador Básico"
+	quest.2000000000800009.title: "Basic Energizer"
 	quest.2000000000800010.quest_desc: [
-		"Ferro energizado: o primeiro material avançado da cadeia."
+		"Energized iron: the first advanced material in the chain."
 	]
-	quest.2000000000800010.title: "Ferro Supercarregado"
+	quest.2000000000800010.title: "Overcharged Iron"
 	quest.2000000000800011.quest_desc: [
-		"Prense o ferro supercarregado para obter a chapa."
+		"Press the overcharged iron to get the sheet."
 	]
-	quest.2000000000800011.title: "Chapa de Ferro Supercarregado"
+	quest.2000000000800011.title: "Overcharged Iron Sheet"
 	quest.2000000000800012.quest_desc: [
-		"Corte a chapa de ferro supercarregado em fios."
+		"Cut the overcharged iron sheet into wire."
 	]
-	quest.2000000000800012.title: "Fio de Ferro Supercarregado"
+	quest.2000000000800012.title: "Overcharged Iron Wire"
 	quest.2000000000800013.quest_desc: [
-		"Ouro energizado, usado em ímãs e motores melhores."
+		"Energized gold, used in better magnets and motors."
 	]
-	quest.2000000000800013.title: "Ouro Supercarregado"
+	quest.2000000000800013.title: "Overcharged Gold"
 	quest.2000000000800014.quest_desc: [
-		"Prense o ouro supercarregado para obter a chapa."
+		"Press the overcharged gold to get the sheet."
 	]
-	quest.2000000000800014.title: "Chapa de Ouro Supercarregado"
+	quest.2000000000800014.title: "Overcharged Gold Sheet"
 	quest.2000000000800015.quest_desc: [
-		"Corte a chapa de ouro supercarregado em fios."
+		"Cut the overcharged gold sheet into wire."
 	]
-	quest.2000000000800015.title: "Fio de Ouro Supercarregado"
+	quest.2000000000800015.title: "Overcharged Gold Wire"
 	quest.2000000000800016.quest_desc: [
-		"Um energizador mais forte, que usa ouro supercarregado."
+		"A stronger energizer, using overcharged gold."
 	]
-	quest.2000000000800016.title: "Energizador Avançado"
+	quest.2000000000800016.title: "Advanced Energizer"
 	quest.2000000000800017.quest_desc: [
-		"Diamante energizado, usado nos motores mais potentes."
+		"Energized diamond, used in the most powerful motors."
 	]
-	quest.2000000000800017.title: "Diamante Supercarregado"
+	quest.2000000000800017.title: "Overcharged Diamond"
 	quest.2000000000800018.quest_desc: [
-		"Feito por montagem sequencial a partir do diamante supercarregado."
+		"Made by sequenced assembly from overcharged diamond."
 	]
-	quest.2000000000800018.title: "Fio de Diamante Supercarregado"
+	quest.2000000000800018.title: "Overcharged Diamond Wire"
 	quest.2000000000800019.quest_desc: [
-		"O energizador mais forte, com diamante supercarregado."
+		"The strongest energizer, with overcharged diamond."
 	]
-	quest.2000000000800019.title: "Energizador Reforçado"
+	quest.2000000000800019.title: "Reinforced Energizer"
 	quest.2000000000800020.quest_desc: [
-		"Ímã simples feito com bloco de redstone e pepitas de ferro."
+		"A simple magnet made from a redstone block and iron nuggets."
 	]
-	quest.2000000000800020.title: "Ímã de Redstone"
+	quest.2000000000800020.title: "Redstone Magnet"
 	quest.2000000000800021.quest_desc: [
-		"Combina ferro e ouro supercarregados para um campo mais forte."
+		"Combines overcharged iron and gold for a stronger field."
 	]
-	quest.2000000000800021.title: "Ímã em Camadas"
+	quest.2000000000800021.title: "Layered Magnet"
 	quest.2000000000800022.quest_desc: [
-		"Ímã de alto nível, feito de diamante supercarregado e restos de netherite."
+		"A top-tier magnet made of overcharged diamond and netherite scraps."
 	]
-	quest.2000000000800022.title: "Ímã de Netherite"
+	quest.2000000000800022.title: "Netherite Magnet"
 	quest.2000000000800023.quest_desc: [
-		"Magnetita reforçada com ouro e diamante supercarregados."
+		"Magnetite reinforced with overcharged gold and diamond."
 	]
-	quest.2000000000800023.title: "Magnetita Fluxuada"
+	quest.2000000000800023.title: "Fluxed Magnetite"
 	quest.2000000000800024.quest_desc: [
-		"Gera força elétrica a partir de movimento. Ele é a base da energia do Create New Age."
+		"Generates electric power from motion. It is the base of Create New Age's energy."
 	]
-	quest.2000000000800024.title: "Motor Básico"
+	quest.2000000000800024.title: "Basic Motor"
 	quest.2000000000800025.quest_desc: [
-		"Aumenta a potência do motor básico."
+		"Increases the basic motor's output."
 	]
-	quest.2000000000800025.title: "Extensão de Motor Básica"
+	quest.2000000000800025.title: "Basic Motor Extension"
 	quest.2000000000800026.quest_desc: [
-		"Motor com mais saída de energia, em casing de latão."
+		"A motor with more power output, in a brass casing."
 	]
-	quest.2000000000800026.title: "Motor Avançado"
+	quest.2000000000800026.title: "Advanced Motor"
 	quest.2000000000800027.quest_desc: [
-		"Aumenta a potência do motor avançado."
+		"Increases the advanced motor's output."
 	]
-	quest.2000000000800027.title: "Extensão de Motor Avançada"
+	quest.2000000000800027.title: "Advanced Motor Extension"
 	quest.2000000000800028.quest_desc: [
-		"O motor mais potente, feito por crafting mecânico."
+		"The most powerful motor, made by mechanical crafting."
 	]
-	quest.2000000000800028.title: "Motor Reforçado"
+	quest.2000000000800028.title: "Reinforced Motor"
 	quest.2000000000800029.quest_desc: [
-		"Conduz calor entre os aquecedores e as máquinas."
+		"Carries heat between the heaters and the machines."
 	]
-	quest.2000000000800029.title: "Cano de Calor"
+	quest.2000000000800029.title: "Heat Pipe"
 	quest.2000000000800030.quest_desc: [
-		"Converte calor em movimento, sem precisar de combustível elétrico."
+		"Converts heat into motion, with no need for electric fuel."
 	]
-	quest.2000000000800030.title: "Motor Stirling"
+	quest.2000000000800030.title: "Stirling Engine"
 	quest.2000000000800031.quest_desc: [
-		"Capta a luz do sol e a transforma em calor."
+		"Captures sunlight and turns it into heat."
 	]
-	quest.2000000000800031.title: "Placa Solar de Aquecimento Básica"
+	quest.2000000000800031.title: "Basic Solar Heating Plate"
 	quest.2000000000800032.quest_desc: [
-		"Versão melhorada com ferro supercarregado."
+		"Improved version with overcharged iron."
 	]
-	quest.2000000000800032.title: "Placa Solar de Aquecimento Avançada"
+	quest.2000000000800032.title: "Advanced Solar Heating Plate"
 	quest.2000000000800033.quest_desc: [
-		"Gera calor a partir de um queimador de blaze vazio."
+		"Generates heat from an empty blaze burner."
 	]
-	quest.2000000000800033.title: "Aquecedor"
+	quest.2000000000800033.title: "Heater"
 	quest.2000000000800034.quest_desc: [
-		"Move calor entre canos e usa tório."
+		"Moves heat between pipes and uses thorium."
 	]
-	quest.2000000000800034.title: "Bomba de Calor"
+	quest.2000000000800034.title: "Heat Pump"
 	quest.2000000000800035.quest_desc: [
-		"Poste decorativo para iluminar a sua base."
+		"A decorative post to light up your base."
 	]
-	quest.2000000000800035.title: "Poste de Luz"
+	quest.2000000000800035.title: "Lamp Post"
 	quest.2000000000800036.quest_desc: [
-		"Lâmpada ligada por conector elétrico."
+		"A lamp connected by electrical connector."
 	]
-	quest.2000000000800036.title: "Luz de Rua"
+	quest.2000000000800036.title: "Street Light"
 	quest.2000000000800037.quest_desc: [
-		"Obtido ao triturar o tório. Ele é o material do combustível nuclear."
+		"Obtained by crushing thorium. It is the material of nuclear fuel."
 	]
-	quest.2000000000800037.title: "Tório Radioativo"
+	quest.2000000000800037.title: "Radioactive Thorium"
 	quest.2000000000800038.quest_desc: [
-		"Feito por montagem sequencial a partir do tório radioativo."
+		"Made by sequenced assembly from radioactive thorium."
 	]
-	quest.2000000000800038.title: "Combustível Nuclear"
+	quest.2000000000800038.title: "Nuclear Fuel"
 	quest.2000000000800039.quest_desc: [
-		"Feita por montagem sequencial a partir de tijolos."
+		"Made by sequenced assembly from bricks."
 	]
-	quest.2000000000800039.title: "Carcaça do Reator"
+	quest.2000000000800039.title: "Reactor Casing"
 	quest.2000000000800040.quest_desc: [
-		"Vidro reforçado para ver o núcleo do reator."
+		"Reinforced glass for viewing the reactor core."
 	]
-	quest.2000000000800040.title: "Vidro do Reator"
+	quest.2000000000800040.title: "Reactor Glass"
 	quest.2000000000800041.quest_desc: [
-		"Recebe combustível nuclear por funis."
+		"Receives nuclear fuel through hoppers."
 	]
-	quest.2000000000800041.title: "Aceitador de Combustível"
+	quest.2000000000800041.title: "Fuel Acceptor"
 	quest.2000000000800042.quest_desc: [
-		"Libera o calor do reator para os canos."
+		"Releases the reactor's heat into the pipes."
 	]
-	quest.2000000000800042.title: "Ventilação do Reator"
+	quest.2000000000800042.title: "Reactor Vent"
 	quest.2000000000800043.quest_desc: [
-		"A haste de combustível do reator, feita por crafting mecânico."
+		"The reactor's fuel rod, made by mechanical crafting."
 	]
-	quest.2000000000800043.title: "Haste do Reator"
+	quest.2000000000800043.title: "Reactor Rod"
 }

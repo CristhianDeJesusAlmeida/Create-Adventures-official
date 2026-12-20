@@ -1,94 +1,94 @@
 {
 	quest.2000000000810001.quest_desc: [
-		"Gira com força cinética e tritura itens com experiência, transformando-os em experiência líquida."
+		"Spins on kinetic force and grinds items that carry experience, turning them into liquid experience."
 	]
-	quest.2000000000810001.title: "Rebolo Mecânico"
+	quest.2000000000810001.title: "Mechanical Grindstone"
 	quest.2000000000810002.quest_desc: [
-		"Comprima experiência líquida numa bacia com a prensa para obter o bloco sólido."
+		"Compress liquid experience in a basin with the press to get the solid block."
 	]
-	quest.2000000000810002.title: "Bloco de Experiência"
+	quest.2000000000810002.title: "Experience Block"
 	quest.2000000000810003.quest_desc: [
-		"Ovos, açúcar e lápis-lazúli compactados na bacia."
+		"Eggs, sugar and lapis lazuli compacted in the basin."
 	]
-	quest.2000000000810003.title: "Base de Bolo de Experiência"
+	quest.2000000000810003.title: "Experience Cake Base"
 	quest.2000000000810004.quest_desc: [
-		"Encha a base com experiência líquida usando o bico dosador."
+		"Fill the base with liquid experience using the spout."
 	]
-	quest.2000000000810004.title: "Bolo de Experiência"
+	quest.2000000000810004.title: "Experience Cake"
 	quest.2000000000810005.quest_desc: [
-		"Corte o bolo em fatias. Cada uma devolve experiência ao ser comida."
+		"Cut the cake into slices. Each one returns experience when eaten."
 	]
-	quest.2000000000810005.title: "Fatia de Bolo de Experiência"
+	quest.2000000000810005.title: "Experience Cake Slice"
 	quest.2000000000810006.quest_desc: [
-		"Copia o encantamento de um livro para outro item. Precisa de um bico dosador."
+		"Copies the enchantment from a book onto another item. Needs a spout."
 	]
-	quest.2000000000810006.title: "Impressora"
+	quest.2000000000810006.title: "Printer"
 	quest.2000000000810007.quest_desc: [
-		"Um queimador de blaze com mesa de encantamento: encanta itens com experiência líquida."
+		"A blaze burner with an enchanting table: enchants items using liquid experience."
 	]
-	quest.2000000000810007.title: "Encantador de Blaze"
+	quest.2000000000810007.title: "Blaze Enchanter"
 	quest.2000000000810008.quest_desc: [
-		"Um queimador de blaze com bigorna: conserta e combina itens com experiência líquida."
+		"A blaze burner with an anvil: repairs and combines items using liquid experience."
 	]
-	quest.2000000000810008.title: "Forjador de Blaze"
+	quest.2000000000810008.title: "Blaze Forger"
 	quest.2000000000810009.quest_desc: [
-		"Uma lanterna que guarda experiência líquida."
+		"A lantern that stores liquid experience."
 	]
-	quest.2000000000810009.title: "Lanterna de Experiência"
+	quest.2000000000810009.title: "Experience Lantern"
 	quest.2000000000810010.quest_desc: [
-		"Escotilha de fluido usada para ligar a experiência às máquinas."
+		"A fluid hatch used to connect experience to the machines."
 	]
-	quest.2000000000810010.title: "Escotilha de Experiência"
+	quest.2000000000810010.title: "Experience Hatch"
 	quest.2000000000810011.quest_desc: [
-		"Prense um bloco de experiência para obter o molde usado na impressora."
+		"Press an experience block to get the mold used in the printer."
 	]
-	quest.2000000000810011.title: "Molde de Encantamento"
+	quest.2000000000810011.title: "Enchantment Mold"
 	quest.2000000000810012.quest_desc: [
-		"Bloco raro de experiência concentrada, usado em moldes avançados."
+		"A rare block of concentrated experience, used in advanced molds."
 	]
-	quest.2000000000810012.title: "Bloco de Super Experiência"
+	quest.2000000000810012.title: "Hyper Experience Block"
 	quest.2000000000810013.quest_desc: [
-		"Cada bloco de super experiência vira 9 pepitas."
+		"Each hyper experience block turns into 9 nuggets."
 	]
-	quest.2000000000810013.title: "Pepita de Super Experiência"
+	quest.2000000000810013.title: "Hyper Experience Nugget"
 	quest.2000000000810014.quest_desc: [
-		"Prense um bloco de super experiência para obter o molde."
+		"Press a hyper experience block to get the mold."
 	]
-	quest.2000000000810014.title: "Molde de Super Encantamento"
+	quest.2000000000810014.title: "Hyper Enchantment Mold"
 	quest.2000000000810015.quest_desc: [
-		"Infunde fluidos nos itens do Apothic Enchanting."
+		"Infuses fluids into Apothic Enchanting items."
 	]
-	quest.2000000000810015.title: "Infusor"
+	quest.2000000000810015.title: "Infuser"
 	quest.2000000000810016.quest_desc: [
-		"Montagem sequencial a partir da estante do Fim com pérola."
+		"Sequenced assembly starting from the pearl End shelf."
 	]
-	quest.2000000000810016.title: "Estante de Latão"
+	quest.2000000000810016.title: "Brass Bookshelf"
 	quest.2000000000810017.quest_desc: [
-		"Bolsa que guarda itens e se liga ao Apothic Enchanting."
+		"A bag that stores items and ties into Apothic Enchanting."
 	]
-	quest.2000000000810017.title: "Bolsa Tecida do Ender"
+	quest.2000000000810017.title: "Ender Woven Bag"
 	quest.2000000000810018.quest_desc: [
-		"Peça central das máquinas de afixos do Apotheosis."
+		"Central piece of the Apotheosis affix machines."
 	]
-	quest.2000000000810018.title: "Aumentador de Afixos"
+	quest.2000000000810018.title: "Affix Amplifier"
 	quest.2000000000810019.quest_desc: [
-		"Melhoria do queimador de blaze para trabalhar afixos do Apotheosis."
+		"Blaze burner upgrade for working Apotheosis affixes."
 	]
-	quest.2000000000810019.title: "Compositor de Blaze"
+	quest.2000000000810019.title: "Blaze Composer"
 	quest.2000000000810020.quest_desc: [
-		"Corta gemas do Apotheosis usando poeira cristalina."
+		"Cuts Apotheosis gems using crystalline dust."
 	]
-	quest.2000000000810020.title: "Lapidador de Gemas"
+	quest.2000000000810020.title: "Gem Cutter"
 	quest.2000000000810021.quest_desc: [
-		"Montagem sequencial para o primeiro nível de afixos."
+		"Sequenced assembly for the first affix tier."
 	]
-	quest.2000000000810021.title: "Molde de Afixo de Latão"
+	quest.2000000000810021.title: "Brass Affix Mold"
 	quest.2000000000810022.quest_desc: [
-		"Montagem sequencial para o nível intermediário de afixos."
+		"Sequenced assembly for the middle affix tier."
 	]
-	quest.2000000000810022.title: "Molde de Afixo de Cristal"
+	quest.2000000000810022.title: "Crystal Affix Mold"
 	quest.2000000000810023.quest_desc: [
-		"Montagem sequencial para o nível mais alto de afixos."
+		"Sequenced assembly for the highest affix tier."
 	]
-	quest.2000000000810023.title: "Molde de Afixo Apoteótico"
+	quest.2000000000810023.title: "Apotheotic Affix Mold"
 }

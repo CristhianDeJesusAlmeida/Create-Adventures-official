@@ -1,178 +1,178 @@
 {
 	quest.20000000900001.quest_desc: [
-		"O fio de cobre é a base da eletricidade do Crafts & Additions. Faça no laminador ou no cortador."
+		"Copper wire is the base of Crafts & Additions electricity. Make it in the rolling mill or the cutter."
 	]
-	quest.20000000900001.title: "Fio de Cobre"
+	quest.20000000900001.title: "Copper Wire"
 	quest.20000000900002.quest_desc: [
-		"Barra fina de cobre para fabricar peças."
+		"A thin copper rod for making parts."
 	]
-	quest.20000000900002.title: "Barra de Cobre"
+	quest.20000000900002.title: "Copper Rod"
 	quest.20000000900003.quest_desc: [
-		"Barra de ferro, usada em peças elétricas."
+		"An iron rod, used in electrical parts."
 	]
-	quest.20000000900003.title: "Barra de Ferro"
+	quest.20000000900003.title: "Iron Rod"
 	quest.20000000900004.quest_desc: [
-		"Barra de latão, para peças mais resistentes."
+		"A brass rod, for sturdier parts."
 	]
-	quest.20000000900004.title: "Barra de Latão"
+	quest.20000000900004.title: "Brass Rod"
 	quest.20000000900005.quest_desc: [
-		"Barra de ouro, para bobinas e peças."
+		"A gold rod, for coils and parts."
 	]
-	quest.20000000900005.title: "Barra de Ouro"
+	quest.20000000900005.title: "Gold Rod"
 	quest.20000000900006.quest_desc: [
-		"Fio de ferro."
+		"Iron wire."
 	]
-	quest.20000000900006.title: "Fio de Ferro"
+	quest.20000000900006.title: "Iron Wire"
 	quest.20000000900007.quest_desc: [
-		"Fio de ouro, que conduz melhor."
+		"Gold wire, which conducts better."
 	]
-	quest.20000000900007.title: "Fio de Ouro"
+	quest.20000000900007.title: "Gold Wire"
 	quest.20000000900008.quest_desc: [
-		"Liga de ouro e prata (eletro), que resiste a mais corrente."
+		"A gold and silver alloy (electrum) that withstands more current."
 	]
-	quest.20000000900008.title: "Electro"
+	quest.20000000900008.title: "Electrum"
 	quest.20000000900009.quest_desc: [
-		"Pepita de electro."
+		"An electrum nugget."
 	]
-	quest.20000000900009.title: "Pepita de Electro"
+	quest.20000000900009.title: "Electrum Nugget"
 	quest.20000000900010.quest_desc: [
-		"Chapa de electro."
+		"An electrum sheet."
 	]
-	quest.20000000900010.title: "Chapa de Electro"
+	quest.20000000900010.title: "Electrum Sheet"
 	quest.20000000900011.quest_desc: [
-		"Barra de electro."
+		"An electrum rod."
 	]
-	quest.20000000900011.title: "Barra de Electro"
+	quest.20000000900011.title: "Electrum Rod"
 	quest.20000000900012.quest_desc: [
-		"Fio de electro, o mais eficiente."
+		"Electrum wire, the most efficient."
 	]
-	quest.20000000900012.title: "Fio de Electro"
+	quest.20000000900012.title: "Electrum Wire"
 	quest.20000000900013.quest_desc: [
-		"Chapa de zinco."
+		"A zinc sheet."
 	]
-	quest.20000000900013.title: "Chapa de Zinco"
+	quest.20000000900013.title: "Zinc Sheet"
 	quest.20000000900014.quest_desc: [
-		"Máquina que transforma lingotes em fios e barras."
+		"A machine that turns ingots into wires and rods."
 	]
-	quest.20000000900014.title: "Laminador"
+	quest.20000000900014.title: "Rolling Mill"
 	quest.20000000900015.quest_desc: [
-		"Suporte para enrolar fio."
+		"A holder for winding wire."
 	]
-	quest.20000000900015.title: "Bobina Vazia"
+	quest.20000000900015.title: "Empty Spool"
 	quest.20000000900016.quest_desc: [
-		"Bobina com fio de cobre, usada em motores."
+		"A spool of copper wire, used in motors."
 	]
-	quest.20000000900016.title: "Bobina de Cobre"
+	quest.20000000900016.title: "Copper Spool"
 	quest.20000000900017.quest_desc: [
-		"Bobina com fio de ouro."
+		"A spool of gold wire."
 	]
-	quest.20000000900017.title: "Bobina de Ouro"
+	quest.20000000900017.title: "Gold Spool"
 	quest.20000000900018.quest_desc: [
-		"Bobina com fio de electro."
+		"A spool of electrum wire."
 	]
-	quest.20000000900018.title: "Bobina de Electro"
+	quest.20000000900018.title: "Electrum Spool"
 	quest.20000000900019.quest_desc: [
-		"Gira usando eletricidade. Substitui o motor de manivela em várias máquinas."
+		"Spins using electricity. Replaces the hand crank in many machines."
 	]
-	quest.20000000900019.title: "Motor Elétrico"
+	quest.20000000900019.title: "Electric Motor"
 	quest.20000000900020.quest_desc: [
-		"Gera eletricidade a partir da rotação do Create."
+		"Generates electricity from Create's rotation."
 	]
-	quest.20000000900020.title: "Alternador"
+	quest.20000000900020.title: "Alternator"
 	quest.20000000900021.quest_desc: [
-		"Motor de precisão, que controla a velocidade e o sentido."
+		"A precision motor that controls speed and direction."
 	]
-	quest.20000000900021.title: "Servomotor"
+	quest.20000000900021.title: "Servo Motor"
 	quest.20000000900022.quest_desc: [
-		"Guarda um pouco de energia."
+		"Stores a little energy."
 	]
 	quest.20000000900022.title: "Capacitor"
 	quest.20000000900023.quest_desc: [
-		"Banco de energia em várias camadas."
+		"A multi-layer energy bank."
 	]
-	quest.20000000900023.title: "Acumulador"
+	quest.20000000900023.title: "Accumulator"
 	quest.20000000900024.quest_desc: [
-		"Liga os blocos elétricos com cabos."
+		"Links electrical blocks with cables."
 	]
-	quest.20000000900024.title: "Conector Pequeno"
+	quest.20000000900024.title: "Small Connector"
 	quest.20000000900025.quest_desc: [
-		"Conector para correntes maiores."
+		"A connector for higher currents."
 	]
-	quest.20000000900025.title: "Conector Grande"
+	quest.20000000900025.title: "Large Connector"
 	quest.20000000900026.quest_desc: [
-		"Conector com luz."
+		"A connector with a light."
 	]
-	quest.20000000900026.title: "Conector Pequeno com Luz"
+	quest.20000000900026.title: "Small Light Connector"
 	quest.20000000900027.quest_desc: [
-		"Liga ou desliga a energia com um sinal."
+		"Switches power on or off with a signal."
 	]
-	quest.20000000900027.title: "Relé de Redstone"
+	quest.20000000900027.title: "Redstone Relay"
 	quest.20000000900029.quest_desc: [
-		"Carrega itens em vagões e engenhocas."
+		"Charges items on carts and contraptions."
 	]
-	quest.20000000900029.title: "Interface de Energia Portátil"
+	quest.20000000900029.title: "Portable Energy Interface"
 	quest.20000000900030.quest_desc: [
-		"Dá choque em criaturas e carrega itens."
+		"Shocks creatures and charges items."
 	]
-	quest.20000000900030.title: "Bobina de Tesla"
+	quest.20000000900030.title: "Tesla Coil"
 	quest.20000000900031.quest_desc: [
-		"Bomba que usa eletricidade."
+		"A pump that runs on electricity."
 	]
-	quest.20000000900031.title: "Bomba Elétrica"
+	quest.20000000900031.title: "Electric Pump"
 	quest.20000000900032.quest_desc: [
-		"Pó para lixar e polir."
+		"Dust for sanding and polishing."
 	]
-	quest.20000000900032.title: "Pó de Diamante"
+	quest.20000000900032.title: "Diamond Dust"
 	quest.20000000900033.quest_desc: [
-		"Lixa que acelera o polimento."
+		"Sandpaper that speeds up polishing."
 	]
-	quest.20000000900033.title: "Lixa de Diamante"
+	quest.20000000900033.title: "Diamond Grit Sandpaper"
 	quest.20000000900034.quest_desc: [
-		"Fere quem encosta."
+		"Hurts anyone who touches it."
 	]
-	quest.20000000900034.title: "Arame Farpado"
+	quest.20000000900034.title: "Barbed Wire"
 	quest.20000000900035.quest_desc: [
-		"Resto de plantas, prensado pela máquina. Serve de combustível."
+		"Plant leftovers, pressed by the machine. Works as fuel."
 	]
-	quest.20000000900035.title: "Biomassa"
+	quest.20000000900035.title: "Biomass"
 	quest.20000000900036.quest_desc: [
-		"Biomassa prensada."
+		"Pressed biomass."
 	]
-	quest.20000000900036.title: "Pelota de Biomassa"
+	quest.20000000900036.title: "Biomass Pellet"
 	quest.20000000900037.quest_desc: [
-		"Combustível compacto."
+		"Compact fuel."
 	]
-	quest.20000000900037.title: "Bloco de Biomassa"
+	quest.20000000900037.title: "Biomass Block"
 	quest.20000000900038.quest_desc: [
-		"Combustível líquido feito de plantas."
+		"Liquid fuel made from plants."
 	]
-	quest.20000000900038.title: "Bioetanol"
+	quest.20000000900038.title: "Bioethanol"
 	quest.20000000900039.quest_desc: [
-		"Óleo extraído de sementes."
+		"Oil extracted from seeds."
 	]
-	quest.20000000900039.title: "Óleo de Semente"
+	quest.20000000900039.title: "Seed Oil"
 	quest.20000000900040.quest_desc: [
-		"Canudo para beber."
+		"A drinking straw."
 	]
-	quest.20000000900040.title: "Canudo"
+	quest.20000000900040.title: "Straw"
 	quest.20000000900041.quest_desc: [
-		"Massa de bolo, para a receita da máquina."
+		"Cake batter, for the machine recipe."
 	]
-	quest.20000000900041.title: "Base de Bolo"
+	quest.20000000900041.title: "Cake Base"
 	quest.20000000900042.quest_desc: [
-		"Base de bolo pronta."
+		"A finished cake base."
 	]
-	quest.20000000900042.title: "Base de Bolo Assada"
+	quest.20000000900042.title: "Baked Cake Base"
 	quest.20000000900043.quest_desc: [
-		"Bolo de chocolate, feito no esquema de bolos."
+		"A chocolate cake, made in the cake setup."
 	]
-	quest.20000000900043.title: "Bolo de Chocolate"
+	quest.20000000900043.title: "Chocolate Cake"
 	quest.20000000900044.quest_desc: [
-		"Bolo de mel."
+		"A honey cake."
 	]
-	quest.20000000900044.title: "Bolo de Mel"
+	quest.20000000900044.title: "Honey Cake"
 	quest.20000000900045.quest_desc: [
-		"Amuleto de electro."
+		"An electrum amulet."
 	]
-	quest.20000000900045.title: "Amuleto de Ouro Pálido"
+	quest.20000000900045.title: "Pale Gold Amulet"
 }

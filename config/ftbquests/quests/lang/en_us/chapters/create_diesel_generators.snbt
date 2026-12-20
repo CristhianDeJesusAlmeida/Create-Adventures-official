@@ -1,118 +1,118 @@
 {
 	quest.2000000000840001.quest_desc: [
-		"Serre ou triture madeira para obter lascas. Elas viram combustível sólido e material de construção."
+		"Saw or grind wood to get chips. They become solid fuel and building material."
 	]
-	quest.2000000000840001.title: "Lasca de Madeira"
+	quest.2000000000840001.title: "Wood Chip"
 	quest.2000000000840002.quest_desc: [
-		"Guarda fluidos e combustível para levar na mão."
+		"Holds fluids and fuel to carry in your hand."
 	]
-	quest.2000000000840002.title: "Galão"
+	quest.2000000000840002.title: "Canister"
 	quest.2000000000840003.quest_desc: [
-		"Ferramenta para trabalhos com chapas de metal."
+		"A tool for working with sheet metal."
 	]
-	quest.2000000000840003.title: "Martelo"
+	quest.2000000000840003.title: "Hammer"
 	quest.2000000000840004.quest_desc: [
-		"Corta fios e cabos."
+		"Cuts wires and cables."
 	]
-	quest.2000000000840004.title: "Alicate de Corte"
+	quest.2000000000840004.title: "Wire Cutters"
 	quest.2000000000840005.quest_desc: [
-		"Acende fogo e combustível."
+		"Lights fires and fuel."
 	]
-	quest.2000000000840005.title: "Isqueiro"
+	quest.2000000000840005.title: "Lighter"
 	quest.2000000000840006.quest_desc: [
-		"Cortado de uma chapa. Dá forma a peças prensadas."
+		"Cut from a sheet. Shapes pressed parts."
 	]
-	quest.2000000000840006.title: "Molde"
+	quest.2000000000840006.title: "Mold"
 	quest.2000000000840007.quest_desc: [
-		"Painel de construção feito por moldagem."
+		"A building panel made by molding."
 	]
-	quest.2000000000840007.title: "Painel de Chapa de Metal"
+	quest.2000000000840007.title: "Sheet Metal Panel"
 	quest.2000000000840008.quest_desc: [
-		"Fermenta plantas em grande escala para produzir etanol."
+		"Ferments plants on a large scale to produce ethanol."
 	]
-	quest.2000000000840008.title: "Fermentador em Massa"
+	quest.2000000000840008.title: "Bulk Fermenter"
 	quest.2000000000840009.quest_desc: [
-		"Tampa a bacia para fermentar etanol dentro dela."
+		"Covers the basin so ethanol can ferment inside it."
 	]
-	quest.2000000000840009.title: "Tampa da Bacia"
+	quest.2000000000840009.title: "Basin Lid"
 	quest.2000000000840010.quest_desc: [
-		"Queima combustível líquido para gerar calor."
+		"Burns liquid fuel to produce heat."
 	]
-	quest.2000000000840010.title: "Queimador"
+	quest.2000000000840010.title: "Burner"
 	quest.2000000000840011.quest_desc: [
-		"Mostra onde há petróleo no subsolo."
+		"Shows where there is oil underground."
 	]
-	quest.2000000000840011.title: "Escâner de Petróleo"
+	quest.2000000000840011.title: "Oil Scanner"
 	quest.2000000000840012.quest_desc: [
-		"Fura o solo até o petróleo."
+		"Drills the ground down to the oil."
 	]
-	quest.2000000000840012.title: "Furo de Bomba de Petróleo"
+	quest.2000000000840012.title: "Pumpjack Hole"
 	quest.2000000000840013.quest_desc: [
-		"Gira o braço da bomba."
+		"Turns the pumpjack's arm."
 	]
-	quest.2000000000840013.title: "Rolamento da Bomba"
+	quest.2000000000840013.title: "Pumpjack Bearing"
 	quest.2000000000840014.quest_desc: [
-		"Transforma rotação em movimento de vaivém."
+		"Turns rotation into a back-and-forth motion."
 	]
-	quest.2000000000840014.title: "Manivela da Bomba"
+	quest.2000000000840014.title: "Pumpjack Crank"
 	quest.2000000000840015.quest_desc: [
-		"Parte móvel que puxa o petróleo."
+		"The moving part that draws up the oil."
 	]
-	quest.2000000000840015.title: "Cabeça da Bomba"
+	quest.2000000000840015.title: "Pumpjack Head"
 	quest.2000000000840016.quest_desc: [
-		"Guarda petróleo bruto."
+		"Stores crude oil."
 	]
-	quest.2000000000840016.title: "Barril de Petróleo"
+	quest.2000000000840016.title: "Oil Barrel"
 	quest.2000000000840017.quest_desc: [
-		"Separa o petróleo em diesel, gasolina e outros combustíveis."
+		"Separates oil into diesel, gasoline and other fuels."
 	]
-	quest.2000000000840017.title: "Controlador de Destilação"
+	quest.2000000000840017.title: "Distillation Controller"
 	quest.2000000000840018.quest_desc: [
-		"Peça de todos os motores a diesel."
+		"A part in every diesel engine."
 	]
-	quest.2000000000840018.title: "Pistão do Motor"
+	quest.2000000000840018.title: "Engine Piston"
 	quest.2000000000840019.quest_desc: [
-		"Reduz o ruído do motor."
+		"Reduces engine noise."
 	]
-	quest.2000000000840019.title: "Silenciador do Motor"
+	quest.2000000000840019.title: "Engine Silencer"
 	quest.2000000000840020.quest_desc: [
-		"Aumenta a potência do motor."
+		"Increases the engine's power."
 	]
-	quest.2000000000840020.title: "Turbocompressor"
+	quest.2000000000840020.title: "Turbocharger"
 	quest.2000000000840021.quest_desc: [
-		"Queima combustível líquido para gerar força rotacional."
+		"Burns liquid fuel to generate rotational force."
 	]
-	quest.2000000000840021.title: "Motor a Diesel"
+	quest.2000000000840021.title: "Diesel Engine"
 	quest.2000000000840022.quest_desc: [
-		"Motor maior, feito de módulos."
+		"A larger engine, built from modules."
 	]
-	quest.2000000000840022.title: "Motor a Diesel Modular"
+	quest.2000000000840022.title: "Modular Diesel Engine"
 	quest.2000000000840023.quest_desc: [
-		"O motor mais potente."
+		"The most powerful engine."
 	]
-	quest.2000000000840023.title: "Motor a Diesel Gigante"
+	quest.2000000000840023.title: "Huge Diesel Engine"
 	quest.2000000000840024.quest_desc: [
-		"Espalha fluidos à distância."
+		"Sprays fluids at a distance."
 	]
-	quest.2000000000840024.title: "Pulverizador Químico"
+	quest.2000000000840024.title: "Chemical Sprayer"
 	quest.2000000000840025.quest_desc: [
-		"Vira um lança-chamas com combustível."
+		"Becomes a flamethrower with fuel."
 	]
-	quest.2000000000840025.title: "Pulverizador com Isqueiro"
+	quest.2000000000840025.title: "Sprayer with Lighter"
 	quest.2000000000840026.quest_desc: [
-		"Torre que dispara fluidos em inimigos."
+		"A turret that shoots fluids at enemies."
 	]
-	quest.2000000000840026.title: "Torre Química"
+	quest.2000000000840026.title: "Chemical Turret"
 	quest.2000000000840027.quest_desc: [
-		"Estrada rápida feita com asfalto."
+		"A fast road made from asphalt."
 	]
-	quest.2000000000840027.title: "Bloco de Asfalto"
+	quest.2000000000840027.title: "Asphalt Block"
 	quest.2000000000840028.quest_desc: [
-		"Viga de construção."
+		"A building girder."
 	]
-	quest.2000000000840028.title: "Viga de Andesito"
+	quest.2000000000840028.title: "Andesite Girder"
 	quest.2000000000840029.quest_desc: [
-		"Guarda trilhos e os coloca sozinha."
+		"Holds tracks and lays them by itself."
 	]
-	quest.2000000000840029.title: "Bolsa do Colocador de Trilhos"
+	quest.2000000000840029.title: "Track Layer Satchel"
 }
