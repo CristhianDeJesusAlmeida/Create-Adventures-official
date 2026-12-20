@@ -1086,7 +1086,7 @@
 		{
 			title: "Varinha de Domínio"
 			dependencies: [
-				"2000000000013023"
+				"2000000000013030"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1486,7 +1486,7 @@
 		{
 			title: "Núcleo Arcano"
 			dependencies: [
-				"2000000000013030"
+				"2000000000013002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
