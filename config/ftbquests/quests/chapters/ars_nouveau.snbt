@@ -2151,8 +2151,7 @@
 		{
 			title: "Jarro de Poções"
 			dependencies: [
-				"2000000000013022"
-				"2000000000013030"
+				"2000000000013032"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
