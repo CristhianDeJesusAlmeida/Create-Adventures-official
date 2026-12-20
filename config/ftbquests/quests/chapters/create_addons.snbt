@@ -2148,7 +2148,7 @@
 			]
 		}
 		{
-			title: "Mantenedor de Atitude"
+			title: "Estabilizador de Atitude"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003002"
@@ -2195,7 +2195,7 @@
 			]
 		}
 		{
-			title: "Mantenedor de Altitude"
+			title: "Estabilizador de Altitude"
 			dependencies: [
 				"2000000000003061"
 				"20000000780041"
@@ -2243,7 +2243,7 @@
 			]
 		}
 		{
-			title: "Controle de Voo com Mouse"
+			title: "Terminal de Controle de Voo"
 			dependencies: [
 				"1000000000000007"
 				"1000000000940005"
@@ -2278,7 +2278,7 @@
 			x: 15.0d
 			y: 14.0d
 			description: [
-				"Pilota a aeronave com o mouse."
+				"Terminal onde você controla o voo da aeronave."
 			]
 			tasks: [
 				{
@@ -2923,13 +2923,13 @@
 			]
 		}
 		{
-			title: "Balde de Chocolate Quente"
+			title: "Chocolate Quente"
 			dependencies: [
 				"20000000780057"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "create_confectionery:hot_chocolate_bucket"
+				id: "create_confectionery:hot_chocolate_bottle"
 			}
 			id: "20000000780065"
 			hide_dependency_lines: true
@@ -2953,14 +2953,14 @@
 			x: 2.6d
 			y: 30.3d
 			description: [
-				"Chocolate quente líquido."
+				"Garrafa de chocolate quente, que dá regeneração."
 			]
 			tasks: [
 				{
 					id: "3000000078000064"
 					item: {
 						count: 1
-						id: "create_confectionery:hot_chocolate_bucket"
+						id: "create_confectionery:hot_chocolate_bottle"
 					}
 					type: "item"
 				}
