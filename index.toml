@@ -238,7 +238,7 @@ hash = "f9403ee373d77cc2f71da6eda9d2949b00d607bf4101df1f6a51786efb5fb323"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_addons.snbt"
-hash = "ba1220f13fdca61062a078de87c3924e84e170a73b478126a4b1162e736f86b7"
+hash = "9b23398aaf40900bf3c4e8f75b44f5f390080bf1df2fba682ae868a1fe37519c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_crafts_additions.snbt"
@@ -270,7 +270,7 @@ hash = "ac9a1dce3d4486c5521d636d9c54807201b9659cc1b446dfec66254210176a0b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/electrodynamics.snbt"
-hash = "8e4e05e0a5a3985e0625f882b1c973a63498f90f31ced1226a830f25b71a9bae"
+hash = "ff1a410ed4693c53c8f0fd42e471b89db07e2915965955ac80ba5cb5ba3ecf95"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/epic_fight.snbt"
@@ -294,7 +294,7 @@ hash = "6dbfe5b6fb0e938b2c45dce2ba6767cac94654d1182872fae71c7834f756ab3c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/mekanism.snbt"
-hash = "5819a2a0f9c55524cfed92d36764daac0bd2bf1b7d45c26315880b32a258dfc8"
+hash = "45d2bb9e52c574a4a6ed1d270d1cf8019362d217ce1c4e608389055c254bac96"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/nuclearscience.snbt"

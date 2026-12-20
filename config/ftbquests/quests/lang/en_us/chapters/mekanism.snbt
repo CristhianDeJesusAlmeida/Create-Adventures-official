@@ -1,890 +1,890 @@
 {
 	quest.2000000000097001.quest_desc: [
-		"§eO Metal da Era Industrial§r"
+		"§eThe Metal of the Industrial Age§r"
 		""
-		"O §aÓsmio§r é o metal base do Mekanism e aparece em abundância nas camadas subterrâneas. Colete o §aÓsmio Bruto§r com uma picareta."
+		"§aOsmium§r is Mekanism's base metal and is abundant in underground layers. Collect §aRaw Osmium§r with a pickaxe."
 	]
-	quest.2000000000097001.title: "Minério de Ósmio"
+	quest.2000000000097001.title: "Osmium Ore"
 	quest.2000000000097002.quest_desc: [
-		"§ePronto para a Indústria§r"
+		"§eReady for Industry§r"
 		""
-		"Funda o Ósmio Bruto na fornalha. O lingote de ósmio aparece em quase todas as receitas iniciais do mod."
+		"Smelt Raw Osmium in the furnace. The osmium ingot shows up in almost every early recipe of the mod."
 	]
-	quest.2000000000097002.title: "Lingote de Ósmio"
+	quest.2000000000097002.title: "Osmium Ingot"
 	quest.2000000000097003.quest_desc: [
-		"§eO Coração do Começo§r"
+		"§eThe Heart of the Beginning§r"
 		""
-		"O §aInfusor Metalúrgico§r infunde materiais em metais para criar ligas, circuitos e aço. Quase toda a progressão inicial passa por ele."
+		"The §aMetallurgic Infuser§r infuses materials into metals to make alloys, circuits and steel. Almost all early progression goes through it."
 		""
-		"Receita: ferro, fornalha, lingote de ósmio e redstone."
+		"Recipe: iron, furnace, osmium ingot and redstone."
 	]
-	quest.2000000000097003.title: "Infusor Metalúrgico"
+	quest.2000000000097003.title: "Metallurgic Infuser"
 	quest.2000000000097004.quest_desc: [
-		"§ePrimeira Energia§r"
+		"§eFirst Power§r"
 		""
-		"O §aGerador de Calor§r (módulo Generators) produz energia com combustível ou com lava por perto. É a fonte de energia mais simples."
+		"The §aHeat Generator§r (Generators module) produces energy from fuel or from nearby lava. It is the simplest power source."
 	]
-	quest.2000000000097004.title: "Gerador de Calor"
+	quest.2000000000097004.title: "Heat Generator"
 	quest.2000000000097005.quest_desc: [
-		"§eO Primeiro Passo do Aço§r"
+		"§eThe First Step to Steel§r"
 		""
-		"No infusor, o ferro com carbono (carvão ou carvão vegetal) vira §aFerro Enriquecido§r."
+		"In the infuser, iron with carbon (coal or charcoal) becomes §aEnriched Iron§r."
 	]
-	quest.2000000000097005.title: "Ferro Enriquecido"
+	quest.2000000000097005.title: "Enriched Iron"
 	quest.2000000000097006.quest_desc: [
-		"§eResistência Industrial§r"
+		"§eIndustrial Strength§r"
 		""
-		"Infunda mais carbono no ferro enriquecido e funda o resultado para obter o §aLingote de Aço§r."
+		"Infuse more carbon into enriched iron and smelt the result to get the §aSteel Ingot§r."
 	]
-	quest.2000000000097006.title: "Aço"
+	quest.2000000000097006.title: "Steel"
 	quest.2000000000097007.quest_desc: [
-		"§eInteligência Mecânica§r"
+		"§eMechanical Intelligence§r"
 		""
-		"Infunda redstone em um lingote de ósmio para obter o §aCircuito de Controle Básico§r. Os circuitos avançados exigem ligas melhores."
+		"Infuse redstone into an osmium ingot to get the §aBasic Control Circuit§r. Advanced circuits require better alloys."
 	]
-	quest.2000000000097007.title: "Circuito de Controle Básico"
+	quest.2000000000097007.title: "Basic Control Circuit"
 	quest.2000000000097008.quest_desc: [
-		"§eA Base das Máquinas§r"
+		"§eThe Base of Machines§r"
 		""
-		"A §aCarcaça de Aço§r é o coração da maioria das máquinas e blocos do Mekanism."
+		"The §aSteel Casing§r is the heart of most Mekanism machines and blocks."
 	]
-	quest.2000000000097008.title: "Carcaça de Aço"
+	quest.2000000000097008.title: "Steel Casing"
 	quest.2000000000097009.quest_desc: [
-		"§eDobrando o Rendimento§r"
+		"§eDoubling the Yield§r"
 		""
-		"A §aCâmara de Enriquecimento§r transforma minérios em duas poeiras, dobrando o rendimento do processamento."
+		"The §aEnrichment Chamber§r turns ores into two dusts, doubling processing yield."
 	]
-	quest.2000000000097009.title: "Câmara de Enriquecimento"
+	quest.2000000000097009.title: "Enrichment Chamber"
 	quest.2000000000097010.quest_desc: [
-		"Opcional: o carvão passa pela Câmara de Enriquecimento e vira carbono enriquecido, uma fonte de carbono mais concentrada para o Infusor."
+		"Optional: coal goes through the Enrichment Chamber and becomes enriched carbon, a more concentrated carbon source for the Infuser."
 	]
-	quest.2000000000097010.title: "Carbono Enriquecido"
+	quest.2000000000097010.title: "Enriched Carbon"
 	quest.2000000000097011.quest_desc: [
-		"§eCobre e Redstone§r"
+		"§eCopper and Redstone§r"
 		""
-		"No infusor, o cobre com redstone vira §aLiga Infundida§r, usada no Tablet de Energia, no Configurador e em muitas máquinas."
+		"In the infuser, copper with redstone becomes §aInfused Alloy§r, used in the Energy Tablet, the Configurator and many machines."
 	]
-	quest.2000000000097011.title: "Liga Infundida"
+	quest.2000000000097011.title: "Infused Alloy"
 	quest.2000000000097012.quest_desc: [
-		"Circuito de controle avançada. Ele entra nas máquinas e componentes do mesmo nível."
+		"Advanced control circuit. It goes into machines and components of the same tier."
 	]
 	quest.2000000000097013.quest_desc: [
-		"§eMais Resistente§r"
+		"§eTougher§r"
 		""
-		"Infunda diamante em uma Liga Infundida para obter a §aLiga Reforçada§r, usada em máquinas de nível avançado."
+		"Infuse diamond into an Infused Alloy to get the §aReinforced Alloy§r, used in advanced-tier machines."
 	]
-	quest.2000000000097013.title: "Liga Reforçada"
+	quest.2000000000097013.title: "Reinforced Alloy"
 	quest.2000000000097014.quest_desc: [
-		"Circuito de controle elite. Ele entra nas máquinas e componentes do mesmo nível."
+		"Elite control circuit. It goes into machines and components of the same tier."
 	]
 	quest.2000000000097015.quest_desc: [
-		"§eO Topo das Ligas§r"
+		"§eThe Top of the Alloys§r"
 		""
-		"Infunda obsidiana refinada em uma Liga Reforçada para obter a §aLiga Atômica§r, usada em itens de alto nível."
+		"Infuse refined obsidian into a Reinforced Alloy to get the §aAtomic Alloy§r, used in high-tier items."
 	]
-	quest.2000000000097015.title: "Liga Atômica"
+	quest.2000000000097015.title: "Atomic Alloy"
 	quest.2000000000097016.quest_desc: [
-		"Circuito de controle suprema. Ele entra nas máquinas e componentes do mesmo nível."
+		"Ultimate control circuit. It goes into machines and components of the same tier."
 	]
 	quest.2000000000097017.quest_desc: [
-		"Minério bruto de estanho. Funda para obter lingotes ou processe na linha de minérios."
+		"Raw tin ore. Smelt it for ingots or run it through the ore line."
 	]
 	quest.2000000000097018.quest_desc: [
-		"Lingote de estanho. Entra em circuitos, no bronze e em várias receitas do Mekanism."
+		"Tin ingot. Goes into circuits, bronze and several Mekanism recipes."
 	]
 	quest.2000000000097019.quest_desc: [
-		"Liga de cobre e estanho (infusão de estanho). Usada em ferramentas e armaduras de bronze e em várias máquinas."
+		"Copper and tin alloy (tin infusion). Used in bronze tools and armor and in several machines."
 	]
 	quest.2000000000097020.quest_desc: [
-		"Glowstone refinada, feita infundindo osmium com pó de glowstone. Dá ferramentas e armaduras."
+		"Refined glowstone, made by infusing osmium with glowstone dust. Used for tools and armor."
 	]
 	quest.2000000000097021.quest_desc: [
-		"Obsidiana refinada, feita infundindo osmium com pó de obsidiana. A base das ferramentas mais fortes."
+		"Refined obsidian, made by infusing osmium with obsidian dust. The base of the strongest tools."
 	]
 	quest.2000000000097022.quest_desc: [
-		"Minério bruto de chumbo. Funda ou processe para obter lingotes."
+		"Raw lead ore. Smelt or process it to get ingots."
 	]
 	quest.2000000000097023.quest_desc: [
-		"Lingote de chumbo. Entra em receitas de energia e em proteção contra radiação."
+		"Lead ingot. Goes into energy recipes and radiation protection."
 	]
 	quest.2000000000097024.quest_desc: [
-		"Minério bruto de urânio, que é radioativo. Mantenha distância ou use proteção."
+		"Raw uranium ore, which is radioactive. Keep your distance or use protection."
 	]
 	quest.2000000000097025.quest_desc: [
-		"Lingote de urânio. É o combustível de reatores de fissão e base de materiais nucleares."
+		"Uranium ingot. It is the fission reactor's fuel and the base of nuclear materials."
 	]
 	quest.2000000000097026.quest_desc: [
-		"§eReduzindo a Pó§r"
+		"§eReducing to Dust§r"
 		""
-		"O §aTriturador§r reduz itens a poeira (por exemplo, lingotes) e quebra blocos, como pedregulho em cascalho."
+		"The §aCrusher§r reduces items to dust (for example, ingots) and breaks blocks, such as cobblestone into gravel."
 	]
-	quest.2000000000097026.title: "Triturador"
+	quest.2000000000097026.title: "Crusher"
 	quest.2000000000097027.quest_desc: [
-		"§eRendimento 3x§r"
+		"§e3x Yield§r"
 		""
-		"Com oxigênio, a §aCâmara de Purificação§r eleva o rendimento do minério para 3x."
+		"With oxygen, the §aPurification Chamber§r raises ore yield to 3x."
 	]
-	quest.2000000000097027.title: "Câmara de Purificação"
+	quest.2000000000097027.title: "Purification Chamber"
 	quest.2000000000097028.quest_desc: [
-		"Máquina que comprime osmium em materiais refinados, como a glowstone refinada."
+		"Machine that compresses osmium into refined materials, such as refined glowstone."
 	]
 	quest.2000000000097029.quest_desc: [
-		"Combina um pó com pedra para recriar minério."
+		"Combines a dust with stone to recreate ore."
 	]
 	quest.2000000000097030.quest_desc: [
-		"§eFundindo com Energia§r"
+		"§eSmelting with Energy§r"
 		""
-		"A §aFornalha Energizada§r derrete itens usando energia, sem combustível."
+		"The §aEnergized Smelter§r melts items using energy, with no fuel."
 	]
-	quest.2000000000097030.title: "Fornalha Energizada"
+	quest.2000000000097030.title: "Energized Smelter"
 	quest.2000000000097031.quest_desc: [
-		"§eCortes Precisos§r"
+		"§ePrecise Cuts§r"
 		""
-		"A §aSerra de Precisão§r corta madeira com eficiência e ainda rende subprodutos, como serragem."
+		"The §aPrecision Sawmill§r cuts wood efficiently and also yields byproducts, such as sawdust."
 	]
-	quest.2000000000097031.title: "Serra de Precisão"
+	quest.2000000000097031.title: "Precision Sawmill"
 	quest.2000000000097032.quest_desc: [
-		"§eMais Rápido§r"
+		"§eFaster§r"
 		""
-		"O §aUpgrade de Velocidade§r é instalado em máquinas para que trabalhem mais rápido, ao custo de mais energia."
+		"The §aSpeed Upgrade§r is installed in machines so they work faster, at the cost of more energy."
 	]
-	quest.2000000000097032.title: "Upgrade de Velocidade"
+	quest.2000000000097032.title: "Speed Upgrade"
 	quest.2000000000097033.quest_desc: [
-		"§eMais Eficiente§r"
+		"§eMore Efficient§r"
 		""
-		"O §aUpgrade de Energia§r reduz o consumo de energia das máquinas e aumenta a capacidade delas."
+		"The §aEnergy Upgrade§r reduces machines' energy use and increases their capacity."
 	]
-	quest.2000000000097033.title: "Upgrade de Energia"
+	quest.2000000000097033.title: "Energy Upgrade"
 	quest.2000000000097034.quest_desc: [
-		"Melhoria que faz a máquina filtrar itens indesejados."
+		"Upgrade that makes the machine filter out unwanted items."
 	]
 	quest.2000000000097035.quest_desc: [
-		"Melhoria que deixa a máquina silenciosa."
+		"Upgrade that makes the machine silent."
 	]
 	quest.2000000000097036.quest_desc: [
-		"Melhoria química para as máquinas que a aceitam."
+		"Chemical upgrade for the machines that accept it."
 	]
 	quest.2000000000097037.quest_desc: [
-		"Melhoria que faz a máquina gerar pedra."
+		"Upgrade that makes the machine generate stone."
 	]
 	quest.2000000000097038.quest_desc: [
-		"§eEnergia do Sol§r"
+		"§ePower from the Sun§r"
 		""
-		"O §aGerador Solar§r produz energia durante o dia, sem precisar de combustível."
+		"The §aSolar Generator§r produces energy during the day, with no fuel needed."
 	]
-	quest.2000000000097038.title: "Gerador Solar"
+	quest.2000000000097038.title: "Solar Generator"
 	quest.2000000000097039.quest_desc: [
-		"Gerador que queima combustível biológico, como bio-combustível, para gerar energia."
+		"Generator that burns biological fuel, such as bio-fuel, to generate energy."
 	]
 	quest.2000000000097040.quest_desc: [
-		"Combustível feito com sementes e plantas. Alimenta o gerador biológico."
+		"Fuel made from seeds and plants. Powers the bio generator."
 	]
 	quest.2000000000097041.quest_desc: [
-		"§eEnergia dos Ventos§r"
+		"§ePower from the Winds§r"
 		""
-		"O §aGerador Eólico§r produz mais energia quanto mais alto ele estiver. Ótimo para montanhas e torres."
+		"The §aWind Generator§r produces more energy the higher it is. Great for mountains and towers."
 	]
-	quest.2000000000097041.title: "Gerador Eólico"
+	quest.2000000000097041.title: "Wind Generator"
 	quest.2000000000097042.quest_desc: [
-		"Gerador solar mais forte e com melhor eficiência que o solar normal."
+		"Solar generator that is stronger and more efficient than the normal solar one."
 	]
 	quest.2000000000097043.quest_desc: [
-		"§eBateria de Bolso§r"
+		"§ePocket Battery§r"
 		""
-		"O §aTablet de Energia§r é uma bateria portátil que também é ingrediente de várias receitas."
+		"The §aEnergy Tablet§r is a portable battery that is also an ingredient in several recipes."
 	]
-	quest.2000000000097043.title: "Tablet de Energia"
+	quest.2000000000097043.title: "Energy Tablet"
 	quest.2000000000097044.quest_desc: [
-		"§eA Chave das Máquinas§r"
+		"§eThe Machines' Key§r"
 		""
-		"O §aConfigurador§r ajusta de que lado cada máquina recebe e entrega itens, fluidos e energia, e também gira blocos."
+		"The §aConfigurator§r adjusts which side each machine receives and delivers items, fluids and energy on, and also rotates blocks."
 	]
-	quest.2000000000097044.title: "Configurador"
+	quest.2000000000097044.title: "Configurator"
 	quest.2000000000097045.quest_desc: [
-		"§eÁgua em Gases§r"
+		"§eWater into Gases§r"
 		""
-		"O §aSeparador Eletrolítico§r divide água em hidrogênio e oxigênio. Esses gases são a base da química do Mekanism."
+		"The §aElectrolytic Separator§r splits water into hydrogen and oxygen. These gases are the base of Mekanism chemistry."
 	]
-	quest.2000000000097045.title: "Separador Eletrolítico"
+	quest.2000000000097045.title: "Electrolytic Separator"
 	quest.2000000000097046.quest_desc: [
-		"Converte gases em líquidos e líquidos em gases, num só bloco. Muito usado em linhas químicas."
+		"Converts gases into liquids and liquids into gases, in a single block. Widely used in chemical lines."
 	]
 	quest.2000000000097047.quest_desc: [
-		"Bombeia líquidos de fontes no mundo ou de tanques para encanamentos."
+		"Pumps liquids from sources in the world or from tanks into pipes."
 	]
 	quest.2000000000097048.quest_desc: [
-		"§eQuímica de Alto Nível§r"
+		"§eHigh-Level Chemistry§r"
 		""
-		"A §aCâmara de Reação Pressurizada§r combina item, fluido e gás para criar novos itens e gases, como o plástico (HDPE)."
+		"The §aPressurized Reaction Chamber§r combines item, fluid and gas to create new items and gases, such as plastic (HDPE)."
 	]
-	quest.2000000000097048.title: "Câmara de Reação Pressurizada"
+	quest.2000000000097048.title: "Pressurized Reaction Chamber"
 	quest.2000000000097049.quest_desc: [
-		"§eCombinando Gases§r"
+		"§eCombining Gases§r"
 		""
-		"O §aInfusor Químico§r combina dois gases para criar outro, como hidrogênio e cloro para formar ácido clorídrico."
+		"The §aChemical Infuser§r combines two gases to create another, such as hydrogen and chlorine to form hydrochloric acid."
 	]
-	quest.2000000000097049.title: "Infusor Químico"
+	quest.2000000000097049.title: "Chemical Infuser"
 	quest.2000000000097050.quest_desc: [
-		"§eRendimento 4x§r"
+		"§e4x Yield§r"
 		""
-		"Com ácido clorídrico, a §aCâmara de Injeção Química§r eleva o rendimento do minério para 4x."
+		"With hydrochloric acid, the §aChemical Injection Chamber§r raises ore yield to 4x."
 	]
-	quest.2000000000097050.title: "Câmara de Injeção Química"
+	quest.2000000000097050.title: "Chemical Injection Chamber"
 	quest.2000000000097051.quest_desc: [
-		"§eRendimento 5x: Dissolver§r"
+		"§e5x Yield: Dissolve§r"
 		""
-		"Com ácido sulfúrico, a §aCâmara de Dissolução Química§r transforma o minério em lama, o primeiro passo do rendimento 5x."
+		"With sulfuric acid, the §aChemical Dissolution Chamber§r turns ore into slurry, the first step of 5x yield."
 	]
-	quest.2000000000097051.title: "Câmara de Dissolução Química"
+	quest.2000000000097051.title: "Chemical Dissolution Chamber"
 	quest.2000000000097052.quest_desc: [
-		"§eRendimento 5x: Lavar§r"
+		"§e5x Yield: Wash§r"
 		""
-		"O §aLavador Químico§r limpa a lama com água, removendo impurezas."
+		"The §aChemical Washer§r cleans the slurry with water, removing impurities."
 	]
-	quest.2000000000097052.title: "Lavador Químico"
+	quest.2000000000097052.title: "Chemical Washer"
 	quest.2000000000097053.quest_desc: [
-		"§eRendimento 5x: Cristalizar§r"
+		"§e5x Yield: Crystallize§r"
 		""
-		"O §aCristalizador Químico§r transforma a lama limpa em cristais. É o último passo do processamento 5x."
+		"The §aChemical Crystallizer§r turns the clean slurry into crystals. It is the last step of 5x processing."
 	]
-	quest.2000000000097053.title: "Cristalizador Químico"
+	quest.2000000000097053.title: "Chemical Crystallizer"
 	quest.2000000000097054.quest_desc: [
-		"§eDe Sólido para Gás§r"
+		"§eFrom Solid to Gas§r"
 		""
-		"O §aOxidante Químico§r converte itens sólidos em gases. Um exemplo é o enxofre, que vira dióxido de enxofre."
+		"The §aChemical Oxidizer§r converts solid items into gases. One example is sulfur, which becomes sulfur dioxide."
 	]
-	quest.2000000000097054.title: "Oxidante Químico"
+	quest.2000000000097054.title: "Chemical Oxidizer"
 	quest.2000000000097055.quest_desc: [
-		"§eEvaporando Fluidos§r"
+		"§eEvaporating Fluids§r"
 		""
-		"A §aPlanta de Evaporação Térmica§r é um multibloco que evapora fluidos, como transformar água em salmoura."
+		"The §aThermal Evaporation Plant§r is a multiblock that evaporates fluids, such as turning water into brine."
 	]
-	quest.2000000000097055.title: "Evaporação Térmica"
+	quest.2000000000097055.title: "Thermal Evaporation"
 	quest.2000000000097056.quest_desc: [
-		"Controlador da usina de evaporação térmica. Usa calor do sol para evaporar líquidos e fazer sal, salmoura e outros."
+		"Thermal evaporation plant controller. Uses heat from the sun to evaporate liquids and make salt, brine and others."
 	]
 	quest.2000000000097057.quest_desc: [
-		"Válvula de entrada e saída da usina de evaporação térmica."
+		"Input and output valve of the thermal evaporation plant."
 	]
 	quest.2000000000097058.quest_desc: [
-		"Tanque dinâmico de várias camadas, que guarda grandes quantidades de líquido ou gás em uma estrutura multibloco."
+		"Multi-layer dynamic tank, which stores large amounts of liquid or gas in a multiblock structure."
 	]
 	quest.2000000000097059.quest_desc: [
-		"Válvula para ligar tubulações ao tanque dinâmico."
+		"Valve to connect pipes to the dynamic tank."
 	]
 	quest.2000000000097060.quest_desc: [
-		"Bloco de casco da caldeira, parte das estruturas de turbina e caldeira."
+		"Boiler casing block, part of the turbine and boiler structures."
 	]
 	quest.2000000000097061.quest_desc: [
-		"Válvula da caldeira, para entrada de água e saída de vapor."
+		"Boiler valve, for water input and steam output."
 	]
 	quest.2000000000097062.quest_desc: [
-		"Elemento de aquecimento da caldeira, que ferve a água para produzir vapor."
+		"Boiler heating element, which boils water to produce steam."
 	]
 	quest.2000000000097063.quest_desc: [
-		"§eEnergia em Massa§r"
+		"§eEnergy in Bulk§r"
 		""
-		"A §aMatriz de Indução§r é um multibloco que armazena quantidades enormes de energia."
+		"The §aInduction Matrix§r is a multiblock that stores enormous amounts of energy."
 	]
-	quest.2000000000097063.title: "Matriz de Indução"
+	quest.2000000000097063.title: "Induction Matrix"
 	quest.2000000000097064.quest_desc: [
-		"Porta de acesso à matriz de indução, que guarda e distribui energia."
+		"Access port of the induction matrix, which stores and distributes energy."
 	]
 	quest.2000000000097065.quest_desc: [
-		"§eO Fim da Estrada§r"
+		"§eThe End of the Road§r"
 		""
-		"O §aSPS§r (Supercritical Phase Shifter) converte polônio em antimatéria."
+		"The §aSPS§r (Supercritical Phase Shifter) converts polonium into antimatter."
 	]
-	quest.2000000000097065.title: "Processador de Antimatéria"
+	quest.2000000000097065.title: "Antimatter Processor"
 	quest.2000000000097066.quest_desc: [
-		"Porta de acesso ao processador de potência supercrítica, que sintetiza antimatéria."
+		"Access port of the supercritical phase shifter, which synthesizes antimatter."
 	]
 	quest.2000000000097067.quest_desc: [
-		"Máquina avançada que cria matéria exótica usando antimatéria e energia."
+		"Advanced machine that creates exotic matter using antimatter and energy."
 	]
 	quest.2000000000097068.quest_desc: [
-		"Converte gás de neutrons em materiais ao usar a luz solar."
+		"Converts neutron gas into materials using sunlight."
 	]
 	quest.2000000000097069.quest_desc: [
-		"Separa isótopos, e é usado no combustível nuclear."
+		"Separates isotopes, and is used in nuclear fuel."
 	]
 	quest.2000000000097070.quest_desc: [
-		"§eVapor em Eletricidade§r"
+		"§eSteam into Electricity§r"
 		""
-		"A §aTurbina Industrial§r gera grandes quantidades de energia a partir de vapor."
+		"The §aIndustrial Turbine§r generates large amounts of energy from steam."
 	]
-	quest.2000000000097070.title: "Turbina Industrial"
+	quest.2000000000097070.title: "Industrial Turbine"
 	quest.2000000000097071.quest_desc: [
-		"§eEnergia Nuclear§r"
+		"§eNuclear Power§r"
 		""
-		"O §aReator de Fissão§r gera muita energia e calor com combustível nuclear. Cuidado: ele pode explodir se o resfriamento falhar."
+		"The §aFission Reactor§r generates lots of energy and heat from nuclear fuel. Careful: it can explode if cooling fails."
 	]
-	quest.2000000000097071.title: "Reator de Fissão"
+	quest.2000000000097071.title: "Fission Reactor"
 	quest.2000000000097072.quest_desc: [
-		"§eA Energia das Estrelas§r"
+		"§eThe Power of the Stars§r"
 		""
-		"O §aReator de Fusão§r é a fonte de energia mais avançada do Mekanism, alimentada por deutério e trítio com lasers."
+		"The §aFusion Reactor§r is Mekanism's most advanced power source, fueled by deuterium and tritium with lasers."
 	]
-	quest.2000000000097072.title: "Reator de Fusão"
+	quest.2000000000097072.title: "Fusion Reactor"
 	quest.2000000000097073.quest_desc: [
-		"Livro de consulta que mostra as tags de um item, útil para filtros."
+		"Reference book that shows an item's tags, useful for filters."
 	]
 	quest.2000000000097074.quest_desc: [
-		"Ferramenta para guardar e transferir líquidos e gases."
+		"Tool for storing and transferring liquids and gases."
 	]
 	quest.2000000000097075.quest_desc: [
-		"Caixa de papelão que transporta blocos com seus dados, como baús e máquinas, de um lugar a outro."
+		"Cardboard box that carries blocks with their data, such as chests and machines, from one place to another."
 	]
 	quest.2000000000097076.quest_desc: [
-		"Baú pessoal, que só o dono abre."
+		"Personal chest, which only the owner can open."
 	]
 	quest.2000000000097077.quest_desc: [
-		"Barril pessoal, que só o dono abre."
+		"Personal barrel, which only the owner can open."
 	]
 	quest.2000000000097078.quest_desc: [
-		"Mesa de segurança que define quem pode usar blocos protegidos."
+		"Security desk that defines who can use protected blocks."
 	]
 	quest.2000000000097079.quest_desc: [
-		"Placa no chão que carrega os itens de quem pisa nela."
+		"Pad on the floor that charges the items of whoever steps on it."
 	]
 	quest.2000000000097080.quest_desc: [
-		"Lê e mostra o estado de uma rede de cabos e tubos."
+		"Reads and shows the state of a network of cables and pipes."
 	]
 	quest.2000000000097081.quest_desc: [
-		"Salva e copia a configuração de uma máquina para outras do mesmo tipo."
+		"Saves and copies a machine's configuration to others of the same type."
 	]
 	quest.2000000000097082.quest_desc: [
-		"Montador de receitas: guarda uma receita e a fabrica automaticamente."
+		"Recipe assembler: stores a recipe and crafts it automatically."
 	]
 	quest.2000000000097083.quest_desc: [
-		"Mantém chunks carregados e estabiliza a área em volta."
+		"Keeps chunks loaded and stabilizes the surrounding area."
 	]
 	quest.2000000000097084.quest_desc: [
-		"§eCada Item no Seu Lugar§r"
+		"§eEvery Item in Its Place§r"
 		""
-		"O §aOrganizador Logístico§r filtra itens e entrega cada um no lugar certo."
+		"The §aLogistical Sorter§r filters items and delivers each one to the right place."
 	]
-	quest.2000000000097084.title: "Organizador Logístico"
+	quest.2000000000097084.title: "Logistical Sorter"
 	quest.2000000000097085.quest_desc: [
-		"Transportador que só entrega o item ao destino que o aceita."
+		"Transporter that only delivers the item to the destination that accepts it."
 	]
 	quest.2000000000097086.quest_desc: [
-		"Transportador que envia itens conforme o sinal de redstone."
+		"Transporter that sends items according to the redstone signal."
 	]
 	quest.2000000000097087.quest_desc: [
-		"Pelotas de polietileno, feitas a partir de óleo. Servem de base para plásticos."
+		"Polyethylene pellets, made from oil. They are the base for plastics."
 	]
 	quest.2000000000097088.quest_desc: [
-		"Folha de plástico HDPE. Entra em plásticos e em receitas avançadas."
+		"HDPE plastic sheet. Goes into plastics and advanced recipes."
 	]
 	quest.2000000000097089.quest_desc: [
-		"Barra de HDPE, usada em plásticos mais avançados."
+		"HDPE rod, used in more advanced plastics."
 	]
 	quest.2000000000097090.quest_desc: [
-		"Moldura do teletransportador, que forma a estrutura em volta do portal."
+		"Teleporter frame, which forms the structure around the portal."
 	]
 	quest.2000000000097091.quest_desc: [
-		"§ePeça-Chave§r"
+		"§eKey Part§r"
 		""
-		"O §aNúcleo de Teletransporte§r é o componente-chave de todo o teletransporte do Mekanism."
+		"The §aTeleportation Core§r is the key component of all Mekanism teleportation."
 	]
-	quest.2000000000097091.title: "Núcleo de Teletransporte"
+	quest.2000000000097091.title: "Teleportation Core"
 	quest.2000000000097092.quest_desc: [
-		"§eDe Base em Base§r"
+		"§eFrom Base to Base§r"
 		""
-		"Monte dois §aTeletransportadores§r com o mesmo código para viajar instantaneamente entre bases."
+		"Build two §aTeleporters§r with the same code to travel instantly between bases."
 	]
-	quest.2000000000097092.title: "Teletransportador"
+	quest.2000000000097092.title: "Teleporter"
 	quest.2000000000097093.quest_desc: [
-		"§eViagem de Bolso§r"
+		"§ePocket Travel§r"
 		""
-		"O §aTeletransportador Portátil§r leva você a um teletransportador configurado, de qualquer lugar."
+		"The §aPortable Teleporter§r takes you to a configured teleporter, from anywhere."
 	]
-	quest.2000000000097093.title: "Teletransportador Portátil"
+	quest.2000000000097093.title: "Portable Teleporter"
 	quest.2000000000097094.quest_desc: [
-		"Bloco quântico que transmite itens, líquidos e energia sem cabos."
+		"Quantum block that transmits items, liquids and energy without cables."
 	]
 	quest.2000000000097095.quest_desc: [
-		"§eMineração Automática§r"
+		"§eAutomatic Mining§r"
 		""
-		"O §aMinerador Digital§r minera uma área inteira sozinho. Configure filtros para escolher o que coletar."
+		"The §aDigital Miner§r mines an entire area by itself. Set filters to choose what to collect."
 	]
-	quest.2000000000097095.title: "Minerador Digital"
+	quest.2000000000097095.title: "Digital Miner"
 	quest.2000000000097096.quest_desc: [
-		"§eO Ajudante Robótico§r"
+		"§eThe Robotic Helper§r"
 		""
-		"O §aRobit§r é um robô auxiliar com inventário próprio que acompanha você."
+		"The §aRobit§r is a helper robot with its own inventory that follows you around."
 	]
 	quest.2000000000097096.title: "Robit"
 	quest.2000000000097097.quest_desc: [
-		"Dispara um raio de laser que carrega e derrete o que atinge."
+		"Fires a laser beam that charges and melts whatever it hits."
 	]
 	quest.2000000000097098.quest_desc: [
-		"Amplifica o laser e controla o seu foco."
+		"Amplifies the laser and controls its focus."
 	]
 	quest.2000000000097099.quest_desc: [
-		"Puxa itens que tocam no laser até um ponto de coleta."
+		"Pulls items touching the laser to a collection point."
 	]
 	quest.2000000000097100.quest_desc: [
-		"Detecta minérios e blocos abaixo do solo com ondas de vibração."
+		"Detects ores and blocks underground with vibration waves."
 	]
 	quest.2000000000097101.quest_desc: [
-		"Gera as vibrações que o leitor sísmico usa para encontrar minérios."
+		"Generates the vibrations the seismic reader uses to find ores."
 	]
 	quest.2000000000097102.quest_desc: [
-		"§eArmazenamento em Rede§r"
+		"§eNetworked Storage§r"
 		""
-		"O §aDrive QIO§r armazena itens no QIO, o sistema de armazenamento em rede do Mekanism."
+		"The §aQIO Drive§r stores items in the QIO, Mekanism's networked storage system."
 	]
-	quest.2000000000097102.title: "Drive QIO"
+	quest.2000000000097102.title: "QIO Drive"
 	quest.2000000000097103.quest_desc: [
-		"§eTudo ao Alcance§r"
+		"§eEverything Within Reach§r"
 		""
-		"O §aPainel QIO§r permite ver, buscar e retirar tudo o que está guardado nos drives."
+		"The §aQIO Dashboard§r lets you see, search and take out everything stored in the drives."
 	]
-	quest.2000000000097103.title: "Painel QIO"
+	quest.2000000000097103.title: "QIO Dashboard"
 	quest.2000000000097104.quest_desc: [
-		"Importa itens para a rede QIO."
+		"Imports items into the QIO network."
 	]
 	quest.2000000000097105.quest_desc: [
-		"Exporta itens da rede QIO para inventários e máquinas."
+		"Exports items from the QIO network to inventories and machines."
 	]
 	quest.2000000000097106.quest_desc: [
-		"Gera sinais de redstone conforme o conteúdo da rede QIO."
+		"Generates redstone signals according to the QIO network's contents."
 	]
 	quest.2000000000097107.quest_desc: [
-		"Abriga vários drives QIO e forma o centro da rede."
+		"Houses several QIO drives and forms the center of the network."
 	]
 	quest.2000000000097108.quest_desc: [
-		"Drive QIO com muita capacidade, para a rede de armazenamento."
+		"High-capacity QIO drive for the storage network."
 	]
 	quest.2000000000097109.quest_desc: [
-		"Drive QIO com capacidade enorme."
+		"QIO drive with enormous capacity."
 	]
 	quest.2000000000097110.quest_desc: [
-		"Drive QIO com capacidade quase ilimitada. É o melhor drive da rede."
+		"QIO drive with near-unlimited capacity. It is the network's best drive."
 	]
 	quest.2000000000097111.quest_desc: [
-		"Painel QIO portátil, que acessa a rede de armazenamento em qualquer lugar."
+		"Portable QIO dashboard, which accesses the storage network from anywhere."
 	]
 	quest.2000000000097112.quest_desc: [
-		"Fábrica básica de fundição. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic smelting factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097113.quest_desc: [
-		"Fábrica avançada de fundição. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced smelting factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097114.quest_desc: [
-		"Fábrica elite de fundição. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite smelting factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097115.quest_desc: [
-		"Fábrica suprema de fundição. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate smelting factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097116.quest_desc: [
-		"Fábrica básica de enriquecimento. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic enriching factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097117.quest_desc: [
-		"Fábrica avançada de enriquecimento. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced enriching factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097118.quest_desc: [
-		"Fábrica elite de enriquecimento. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite enriching factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097119.quest_desc: [
-		"Fábrica suprema de enriquecimento. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate enriching factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097120.quest_desc: [
-		"Fábrica básica de trituração. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic crushing factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097121.quest_desc: [
-		"Fábrica avançada de trituração. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced crushing factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097122.quest_desc: [
-		"Fábrica elite de trituração. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite crushing factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097123.quest_desc: [
-		"Fábrica suprema de trituração. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate crushing factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097124.quest_desc: [
-		"Fábrica básica de purificação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic purifying factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097125.quest_desc: [
-		"Fábrica avançada de purificação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced purifying factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097126.quest_desc: [
-		"Fábrica elite de purificação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite purifying factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097127.quest_desc: [
-		"Fábrica suprema de purificação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate purifying factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097128.quest_desc: [
-		"Fábrica básica de compressão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic compressing factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097129.quest_desc: [
-		"Fábrica avançada de compressão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced compressing factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097130.quest_desc: [
-		"Fábrica elite de compressão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite compressing factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097131.quest_desc: [
-		"Fábrica suprema de compressão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate compressing factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097132.quest_desc: [
-		"Fábrica básica de combinação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic combining factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097133.quest_desc: [
-		"Fábrica avançada de combinação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced combining factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097134.quest_desc: [
-		"Fábrica elite de combinação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite combining factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097135.quest_desc: [
-		"Fábrica suprema de combinação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate combining factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097136.quest_desc: [
-		"Fábrica básica de infusão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic infusing factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097137.quest_desc: [
-		"Fábrica avançada de infusão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced infusing factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097138.quest_desc: [
-		"Fábrica elite de infusão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite infusing factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097139.quest_desc: [
-		"Fábrica suprema de infusão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate infusing factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097140.quest_desc: [
-		"Fábrica básica de injeção. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic injecting factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097141.quest_desc: [
-		"Fábrica avançada de injeção. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced injecting factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097142.quest_desc: [
-		"Fábrica elite de injeção. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite injecting factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097143.quest_desc: [
-		"Fábrica suprema de injeção. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate injecting factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097144.quest_desc: [
-		"Fábrica básica de serragem. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Basic sawing factory. Processes 3 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097145.quest_desc: [
-		"Fábrica avançada de serragem. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Advanced sawing factory. Processes 5 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097146.quest_desc: [
-		"Fábrica elite de serragem. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Elite sawing factory. Processes 7 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097147.quest_desc: [
-		"Fábrica suprema de serragem. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+		"Ultimate sawing factory. Processes 9 items at the same time and can be improved with upgrades."
 	]
 	quest.2000000000097148.quest_desc: [
-		"§eLevando Energia§r"
+		"§eCarrying Energy§r"
 		""
-		"Os §aCabos Universais§r levam energia entre geradores, cubos de energia e máquinas."
+		"§aUniversal Cables§r carry energy between generators, energy cubes and machines."
 	]
-	quest.2000000000097148.title: "Cabos Universais"
+	quest.2000000000097148.title: "Universal Cables"
 	quest.2000000000097149.quest_desc: [
-		"Cabo universal avançada, que carrega mais energia por tick."
+		"Advanced universal cable, which carries more energy per tick."
 	]
 	quest.2000000000097150.quest_desc: [
-		"Cabo universal elite, que carrega mais energia por tick."
+		"Elite universal cable, which carries more energy per tick."
 	]
 	quest.2000000000097151.quest_desc: [
-		"Cabo universal suprema, que carrega mais energia por tick."
+		"Ultimate universal cable, which carries more energy per tick."
 	]
 	quest.2000000000097152.quest_desc: [
-		"§eLevando Fluidos§r"
+		"§eCarrying Fluids§r"
 		""
-		"Os §aCanos Mecânicos§r transportam fluidos, como água e lava."
+		"§aMechanical Pipes§r carry fluids, such as water and lava."
 	]
-	quest.2000000000097152.title: "Canos Mecânicos"
+	quest.2000000000097152.title: "Mechanical Pipes"
 	quest.2000000000097153.quest_desc: [
-		"Cano mecânico avançada, que leva mais líquido por tick."
+		"Advanced mechanical pipe, which carries more liquid per tick."
 	]
 	quest.2000000000097154.quest_desc: [
-		"Cano mecânico elite, que leva mais líquido por tick."
+		"Elite mechanical pipe, which carries more liquid per tick."
 	]
 	quest.2000000000097155.quest_desc: [
-		"Cano mecânico suprema, que leva mais líquido por tick."
+		"Ultimate mechanical pipe, which carries more liquid per tick."
 	]
 	quest.2000000000097156.quest_desc: [
-		"§eTransportando Gases§r"
+		"§eCarrying Gases§r"
 		""
-		"Os §aTubos Pressurizados§r transportam gases e outros químicos entre máquinas."
+		"§aPressurized Tubes§r carry gases and other chemicals between machines."
 	]
-	quest.2000000000097156.title: "Tubos Pressurizados"
+	quest.2000000000097156.title: "Pressurized Tubes"
 	quest.2000000000097157.quest_desc: [
-		"Tubo pressurizado avançada, que leva mais gás e químicos por tick."
+		"Advanced pressurized tube, which carries more gas and chemicals per tick."
 	]
 	quest.2000000000097158.quest_desc: [
-		"Tubo pressurizado elite, que leva mais gás e químicos por tick."
+		"Elite pressurized tube, which carries more gas and chemicals per tick."
 	]
 	quest.2000000000097159.quest_desc: [
-		"Tubo pressurizado suprema, que leva mais gás e químicos por tick."
+		"Ultimate pressurized tube, which carries more gas and chemicals per tick."
 	]
 	quest.2000000000097160.quest_desc: [
-		"§eItens em Movimento§r"
+		"§eItems on the Move§r"
 		""
-		"O §aTransportador Logístico§r move itens por uma rede. As cores controlam as rotas."
+		"The §aLogistical Transporter§r moves items through a network. Colors control the routes."
 	]
-	quest.2000000000097160.title: "Transportador Logístico"
+	quest.2000000000097160.title: "Logistical Transporter"
 	quest.2000000000097161.quest_desc: [
-		"Transportador logístico avançada, mais rápido para mover itens."
+		"Advanced logistical transporter, faster at moving items."
 	]
 	quest.2000000000097162.quest_desc: [
-		"Transportador logístico elite, mais rápido para mover itens."
+		"Elite logistical transporter, faster at moving items."
 	]
 	quest.2000000000097163.quest_desc: [
-		"Transportador logístico suprema, mais rápido para mover itens."
+		"Ultimate logistical transporter, faster at moving items."
 	]
 	quest.2000000000097164.quest_desc: [
-		"Condutor termodinâmico básica, que leva calor entre máquinas e geradores."
+		"Basic thermodynamic conductor, which carries heat between machines and generators."
 	]
 	quest.2000000000097165.quest_desc: [
-		"Condutor termodinâmico avançada, que leva calor entre máquinas e geradores."
+		"Advanced thermodynamic conductor, which carries heat between machines and generators."
 	]
 	quest.2000000000097166.quest_desc: [
-		"Condutor termodinâmico elite, que leva calor entre máquinas e geradores."
+		"Elite thermodynamic conductor, which carries heat between machines and generators."
 	]
 	quest.2000000000097167.quest_desc: [
-		"Condutor termodinâmico suprema, que leva calor entre máquinas e geradores."
+		"Ultimate thermodynamic conductor, which carries heat between machines and generators."
 	]
 	quest.2000000000097168.quest_desc: [
-		"§eArmazenamento de Energia§r"
+		"§eEnergy Storage§r"
 		""
-		"O §aCubo de Energia§r armazena energia e a distribui para as máquinas ao redor."
+		"The §aEnergy Cube§r stores energy and distributes it to the machines around it."
 	]
-	quest.2000000000097168.title: "Cubo de Energia"
+	quest.2000000000097168.title: "Energy Cube"
 	quest.2000000000097169.quest_desc: [
-		"Cubo de energia avançada, que guarda mais energia e transfere mais rápido."
+		"Advanced energy cube, which stores more energy and transfers faster."
 	]
 	quest.2000000000097170.quest_desc: [
-		"Cubo de energia elite, que guarda mais energia e transfere mais rápido."
+		"Elite energy cube, which stores more energy and transfers faster."
 	]
 	quest.2000000000097171.quest_desc: [
-		"Cubo de energia suprema, que guarda mais energia e transfere mais rápido."
+		"Ultimate energy cube, which stores more energy and transfers faster."
 	]
 	quest.2000000000097172.quest_desc: [
-		"§eUm Item, Muitas Unidades§r"
+		"§eOne Item, Many Units§r"
 		""
-		"A §aCaixa de Armazenamento§r guarda uma enorme quantidade de um único tipo de item."
+		"The §aBin§r stores an enormous amount of a single item type."
 	]
-	quest.2000000000097172.title: "Caixa de Armazenamento"
+	quest.2000000000097172.title: "Bin"
 	quest.2000000000097173.quest_desc: [
-		"Barril avançada, que guarda um único tipo de item em grande quantidade."
+		"Advanced bin, which stores a single item type in large quantity."
 	]
 	quest.2000000000097174.quest_desc: [
-		"Barril elite, que guarda um único tipo de item em grande quantidade."
+		"Elite bin, which stores a single item type in large quantity."
 	]
 	quest.2000000000097175.quest_desc: [
-		"Barril suprema, que guarda um único tipo de item em grande quantidade."
+		"Ultimate bin, which stores a single item type in large quantity."
 	]
 	quest.2000000000097176.quest_desc: [
-		"§eReservatório§r"
+		"§eReservoir§r"
 		""
-		"O §aTanque de Fluidos§r armazena grandes volumes de fluido."
+		"The §aFluid Tank§r stores large volumes of fluid."
 	]
-	quest.2000000000097176.title: "Tanque de Fluidos"
+	quest.2000000000097176.title: "Fluid Tank"
 	quest.2000000000097177.quest_desc: [
-		"Tanque de fluidos avançada, com muito mais capacidade de líquido."
+		"Advanced fluid tank, with far more liquid capacity."
 	]
 	quest.2000000000097178.quest_desc: [
-		"Tanque de fluidos elite, com muito mais capacidade de líquido."
+		"Elite fluid tank, with far more liquid capacity."
 	]
 	quest.2000000000097179.quest_desc: [
-		"Tanque de fluidos suprema, com muito mais capacidade de líquido."
+		"Ultimate fluid tank, with far more liquid capacity."
 	]
 	quest.2000000000097180.quest_desc: [
-		"§eEstoque de Gases§r"
+		"§eGas Stockpile§r"
 		""
-		"O §aTanque Químico§r armazena químicos, como gases, e ajuda a manter as linhas de produção estáveis."
+		"The §aChemical Tank§r stores chemicals, such as gases, and helps keep production lines stable."
 	]
-	quest.2000000000097180.title: "Tanque Químico"
+	quest.2000000000097180.title: "Chemical Tank"
 	quest.2000000000097181.quest_desc: [
-		"Tanque químico avançada, com mais capacidade de gás e químicos."
+		"Advanced chemical tank, with more gas and chemical capacity."
 	]
 	quest.2000000000097182.quest_desc: [
-		"Tanque químico elite, com mais capacidade de gás e químicos."
+		"Elite chemical tank, with more gas and chemical capacity."
 	]
 	quest.2000000000097183.quest_desc: [
-		"Tanque químico suprema, com mais capacidade de gás e químicos."
+		"Ultimate chemical tank, with more gas and chemical capacity."
 	]
 	quest.2000000000097184.quest_desc: [
-		"Célula de indução básica, que guarda energia na matriz de indução."
+		"Basic induction cell, which stores energy in the induction matrix."
 	]
 	quest.2000000000097185.quest_desc: [
-		"Célula de indução avançada, que guarda energia na matriz de indução."
+		"Advanced induction cell, which stores energy in the induction matrix."
 	]
 	quest.2000000000097186.quest_desc: [
-		"Célula de indução elite, que guarda energia na matriz de indução."
+		"Elite induction cell, which stores energy in the induction matrix."
 	]
 	quest.2000000000097187.quest_desc: [
-		"Célula de indução suprema, que guarda energia na matriz de indução."
+		"Ultimate induction cell, which stores energy in the induction matrix."
 	]
 	quest.2000000000097188.quest_desc: [
-		"Provedor de indução básica, que aumenta a taxa de saída da matriz de indução."
+		"Basic induction provider, which raises the induction matrix's output rate."
 	]
 	quest.2000000000097189.quest_desc: [
-		"Provedor de indução avançada, que aumenta a taxa de saída da matriz de indução."
+		"Advanced induction provider, which raises the induction matrix's output rate."
 	]
 	quest.2000000000097190.quest_desc: [
-		"Provedor de indução elite, que aumenta a taxa de saída da matriz de indução."
+		"Elite induction provider, which raises the induction matrix's output rate."
 	]
 	quest.2000000000097191.quest_desc: [
-		"Provedor de indução suprema, que aumenta a taxa de saída da matriz de indução."
+		"Ultimate induction provider, which raises the induction matrix's output rate."
 	]
 	quest.2000000000097192.quest_desc: [
-		"Instalador de nível básica. Melhora uma máquina, cubo ou cabo para o próximo nível."
+		"Basic tier installer. Upgrades a machine, cube or cable to the next tier."
 	]
 	quest.2000000000097193.quest_desc: [
-		"Instalador de nível avançada. Melhora uma máquina, cubo ou cabo para o próximo nível."
+		"Advanced tier installer. Upgrades a machine, cube or cable to the next tier."
 	]
 	quest.2000000000097194.quest_desc: [
-		"Instalador de nível elite. Melhora uma máquina, cubo ou cabo para o próximo nível."
+		"Elite tier installer. Upgrades a machine, cube or cable to the next tier."
 	]
 	quest.2000000000097195.quest_desc: [
-		"Instalador de nível suprema. Melhora uma máquina, cubo ou cabo para o próximo nível."
+		"Ultimate tier installer. Upgrades a machine, cube or cable to the next tier."
 	]
 	quest.2000000000097196.quest_desc: [
-		"§eAos Céus§r"
+		"§eTo the Skies§r"
 		""
-		"O §aJetpack§r permite voar usando hidrogênio como combustível."
+		"The §aJetpack§r lets you fly using hydrogen as fuel."
 	]
 	quest.2000000000097196.title: "Jetpack"
 	quest.2000000000097197.quest_desc: [
-		"Tanque de oxigênio para respirar debaixo d'água."
+		"Oxygen tank for breathing underwater."
 	]
 	quest.2000000000097198.quest_desc: [
-		"§eCorrida Segura§r"
+		"§eSafe Running§r"
 		""
-		"As §aFree Runners§r são botas elétricas que protegem você de dano de queda."
+		"The §aFree Runners§r are electric boots that protect you from fall damage."
 	]
 	quest.2000000000097198.title: "Free Runners"
 	quest.2000000000097199.quest_desc: [
-		"Lança-chamas que usa gás para queimar tudo à frente."
+		"Flamethrower that uses gas to burn everything ahead."
 	]
 	quest.2000000000097200.quest_desc: [
-		"Arco elétrico, que usa energia para disparar flechas com mais força."
+		"Electric bow, which uses energy to fire arrows with more force."
 	]
 	quest.2000000000097201.quest_desc: [
-		"Máscara de proteção contra radiação, parte do traje Hazmat."
+		"Radiation protection mask, part of the Hazmat suit."
 	]
 	quest.2000000000097202.quest_desc: [
-		"Mede o nível de radiação da área."
+		"Measures the area's radiation level."
 	]
 	quest.2000000000097203.quest_desc: [
-		"Cantil para guardar e beber nutrientes."
+		"Canteen for storing and drinking nutrients."
 	]
 	quest.2000000000097204.quest_desc: [
-		"§eA Ferramenta Definitiva§r"
+		"§eThe Ultimate Tool§r"
 		""
-		"O §aDesmontador Atômico§r é uma ferramenta elétrica multiuso, com modos de mineração rápida e em veias."
+		"The §aAtomic Disassembler§r is a multipurpose electric tool, with fast mining and vein mining modes."
 	]
-	quest.2000000000097204.title: "Desmontador Atômico"
+	quest.2000000000097204.title: "Atomic Disassembler"
 	quest.2000000000097205.quest_desc: [
-		"§eA Ferramenta Suprema§r"
+		"§eThe Supreme Tool§r"
 		""
-		"A §aMeka-Tool§r é a ferramenta definitiva do Mekanism, com módulos configuráveis."
+		"The §aMeka-Tool§r is Mekanism's ultimate tool, with configurable modules."
 	]
 	quest.2000000000097205.title: "Meka-Tool"
 	quest.2000000000097206.quest_desc: [
-		"Bancada onde se instalam módulos na armadura MekaSuit e nas ferramentas MekaTool."
+		"Bench where modules are installed on MekaSuit armor and MekaTool tools."
 	]
 	quest.2000000000097207.quest_desc: [
-		"§eA Armadura Suprema§r"
+		"§eThe Supreme Armor§r"
 		""
-		"O §aTraje Meka§r é a armadura mais avançada do Mekanism, com módulos configuráveis."
+		"The §aMekaSuit§r is Mekanism's most advanced armor, with configurable modules."
 	]
-	quest.2000000000097207.title: "Traje Meka"
+	quest.2000000000097207.title: "MekaSuit"
 	quest.2000000000097208.quest_desc: [
-		"Módulo que aumenta a capacidade de energia da MekaSuit ou MekaTool."
+		"Module that increases the MekaSuit or MekaTool's energy capacity."
 	]
 	quest.2000000000097209.quest_desc: [
-		"Módulo de jetpack para a MekaSuit."
+		"Jetpack module for the MekaSuit."
 	]
 	quest.2000000000097210.quest_desc: [
-		"Módulo que atrai itens próximos."
+		"Module that attracts nearby items."
 	]
 	quest.2000000000097211.quest_desc: [
-		"Módulo que aumenta a velocidade de movimento."
+		"Module that increases movement speed."
 	]
 	quest.2000000000097212.quest_desc: [
-		"Módulo que permite voar."
+		"Module that lets you fly."
 	]
 	quest.2000000000097213.quest_desc: [
-		"Módulo que fornece oxigênio para respirar debaixo d'água."
+		"Module that provides oxygen for breathing underwater."
 	]
 	quest.2000000000097214.quest_desc: [
-		"Módulo para a MekaTool que ara e colhe."
+		"MekaTool module that tills and harvests."
 	]
 	quest.2000000000097215.quest_desc: [
-		"Módulo que dá toque suave à MekaTool."
+		"Module that gives the MekaTool Silk Touch."
 	]
 	quest.2000000000097216.quest_desc: [
-		"Módulo que dá fortuna à MekaTool."
+		"Module that gives the MekaTool Fortune."
 	]
 	quest.2000000000097217.quest_desc: [
-		"Módulo que quebra veios inteiros de minério."
+		"Module that breaks entire ore veins."
 	]
 	quest.2000000000097218.quest_desc: [
-		"Módulo que teletransporta para onde você aponta."
+		"Module that teleports you where you point."
 	]
 	quest.2000000000097219.quest_desc: [
-		"Módulo que dá mais pulo e passos mais altos."
+		"Module that gives more jump and higher steps."
 	]
 	quest.2000000000097220.quest_desc: [
-		"Módulo que aumenta a velocidade de mineração."
+		"Module that increases mining speed."
 	]
 	quest.2000000000097221.quest_desc: [
-		"Módulo que aumenta o dano da MekaTool."
+		"Module that increases the MekaTool's damage."
 	]
 	quest.2000000000097222.quest_desc: [
-		"Picareta de bronze, do Mekanism Tools. Boa durabilidade e velocidade."
+		"Bronze pickaxe, from Mekanism Tools. Good durability and speed."
 	]
 	quest.2000000000097223.quest_desc: [
-		"Capacete de bronze, do Mekanism Tools. Faz parte do conjunto de armadura."
+		"Bronze helmet, from Mekanism Tools. Part of the armor set."
 	]
 	quest.2000000000097224.quest_desc: [
-		"Picareta de lápis-lazúli, do Mekanism Tools. Boa durabilidade e velocidade."
+		"Lapis lazuli pickaxe, from Mekanism Tools. Good durability and speed."
 	]
 	quest.2000000000097225.quest_desc: [
-		"Capacete de lápis-lazúli, do Mekanism Tools. Faz parte do conjunto de armadura."
+		"Lapis lazuli helmet, from Mekanism Tools. Part of the armor set."
 	]
 	quest.2000000000097226.quest_desc: [
-		"Picareta de osmium, do Mekanism Tools. Boa durabilidade e velocidade."
+		"Osmium pickaxe, from Mekanism Tools. Good durability and speed."
 	]
 	quest.2000000000097227.quest_desc: [
-		"Capacete de osmium, do Mekanism Tools. Faz parte do conjunto de armadura."
+		"Osmium helmet, from Mekanism Tools. Part of the armor set."
 	]
 	quest.2000000000097228.quest_desc: [
-		"Picareta de glowstone refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+		"Refined glowstone pickaxe, from Mekanism Tools. Good durability and speed."
 	]
 	quest.2000000000097229.quest_desc: [
-		"Capacete de glowstone refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+		"Refined glowstone helmet, from Mekanism Tools. Part of the armor set."
 	]
 	quest.2000000000097230.quest_desc: [
-		"Picareta de obsidiana refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+		"Refined obsidian pickaxe, from Mekanism Tools. Good durability and speed."
 	]
 	quest.2000000000097231.quest_desc: [
-		"Capacete de obsidiana refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+		"Refined obsidian helmet, from Mekanism Tools. Part of the armor set."
 	]
 	quest.2000000000097232.quest_desc: [
-		"Picareta de aço, do Mekanism Tools. Boa durabilidade e velocidade."
+		"Steel pickaxe, from Mekanism Tools. Good durability and speed."
 	]
 	quest.2000000000097233.quest_desc: [
-		"Capacete de aço, do Mekanism Tools. Faz parte do conjunto de armadura."
+		"Steel helmet, from Mekanism Tools. Part of the armor set."
 	]
 	quest.2000000000097234.quest_desc: [
-		"Plástico branco, bloco decorativo do Mekanism."
+		"White plastic, a Mekanism decorative block."
 	]
 	quest.2000000000097235.quest_desc: [
-		"Painel de plástico luminoso para decoração."
+		"Glowing plastic panel for decoration."
 	]
 	quest.2000000000097236.quest_desc: [
-		"Balão de decoração, que pode ser pintado."
+		"Decorative balloon, which can be dyed."
 	]
 	quest.2000000000097237.quest_desc: [
-		"Rádio que fala com outros jogadores no mesmo canal."
+		"Radio that talks to other players on the same channel."
 	]
 	quest.2000000000097238.quest_desc: [
-		"TNT de obsidiana, muito mais forte que a TNT comum."
+		"Obsidian TNT, much stronger than regular TNT."
 	]
 }
