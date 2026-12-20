@@ -1530,7 +1530,6 @@
 		{
 			title: "Livro de Feitiços Aprendiz"
 			dependencies: [
-				"2000000000013030"
 				"2000000000013003"
 			]
 			dependency_requirement: "all_completed"
