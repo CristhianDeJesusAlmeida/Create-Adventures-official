@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "create_new_age"
 	title: "Create New Age"
-	group: "0000000000000002"
+	group: "A1C0000000000001"
 	icon: {
 		id: "create_new_age:basic_motor"
 	}
 	id: "1000000000008000"
 	images: [ ]
-	order_index: 7
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

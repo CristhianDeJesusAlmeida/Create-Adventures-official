@@ -2,12 +2,12 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "ars_nouveau"
-	group: ""
+	group: "A1C0000000000004"
 	icon: {
 		id: "ars_nouveau:novice_spell_book"
 	}
 	id: "1000000000000013"
-	order_index: 7
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

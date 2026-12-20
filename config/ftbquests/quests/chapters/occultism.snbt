@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "occultism"
 	title: "Occultism"
-	group: "0000000000000002"
+	group: "A1C0000000000004"
 	icon: {
 		id: "occultism:dictionary_of_spirits"
 	}
 	id: "1000000000008800"
 	images: [ ]
-	order_index: 15
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

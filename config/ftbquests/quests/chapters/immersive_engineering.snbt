@@ -3,13 +3,13 @@
 	default_quest_shape: ""
 	filename: "immersive_engineering"
 	title: "Immersive Engineering"
-	group: ""
+	group: "A1C0000000000002"
 	icon: {
 		id: "immersiveengineering:hammer"
 	}
 	id: "1000000000000095"
 	images: [ ]
-	order_index: 7
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

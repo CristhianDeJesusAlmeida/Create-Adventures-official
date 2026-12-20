@@ -3,13 +3,13 @@
 	default_quest_shape: "hexagon"
 	filename: "mekanism"
 	title: "Mekanism"
-	group: "0000000000000002"
+	group: "A1C0000000000002"
 	icon: {
 		id: "mekanism:metallurgic_infuser"
 	}
 	id: "1000000000007100"
 	images: [ ]
-	order_index: 2
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

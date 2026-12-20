@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "aventura"
 	title: "Aventura: Chefes e Criaturas"
-	group: "0000000000000002"
+	group: "A1C0000000000005"
 	icon: {
 		id: "cataclysm:the_incinerator"
 	}
 	id: "1000000000007000"
 	images: [ ]
-	order_index: 22
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

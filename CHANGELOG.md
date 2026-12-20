@@ -14,6 +14,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Capítulos novos de quests (ainda sem teste no jogo): Create Crafts & Additions, Create: Extras, Armas (Simply Swords e Weapons of Miracles), Supplementaries, AppFlux e Aventura (Cataclysm, Alex's Mobs e Mowzie's).
 - Mais capítulos de quests (sem teste no jogo): Create Ore Excavation, Ars Nouveau: Addons (Additions, Elemancy, Energistique e Ocultas) e Epic Fight e Cavaleiros (Epic Fight e Epic Knights).
 - Capítulo Create Addons (sem teste no jogo): Stock Bridge, Trading Floor, Pattern Schematics, Cobblestone, Slice and Dice, Jetpack, Offroad, Dreams and Desires, Dragons Plus, Flight Control, Confectionery e Deco.
+- Livro de quests organizado em grupos: Create, Tecnologia e Energia, Armazenamento e ME, Magia, Aventura e Combate, Culinária e Decoração. Introdução e os capítulos do Minecraft ficam no topo, fora de grupo.
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Smooth Loading Screen.
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
 - Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.

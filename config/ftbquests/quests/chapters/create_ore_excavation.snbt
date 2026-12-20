@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "create_ore_excavation"
 	title: "Create Ore Excavation"
-	group: "0000000000000002"
+	group: "A1C0000000000001"
 	icon: {
 		id: "createoreexcavation:drilling_machine"
 	}
 	id: "1000000000009900"
 	images: [ ]
-	order_index: 23
+	order_index: 7
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

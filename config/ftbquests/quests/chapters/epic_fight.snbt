@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "epic_fight"
 	title: "Epic Fight e Cavaleiros"
-	group: "0000000000000002"
+	group: "A1C0000000000005"
 	icon: {
 		id: "epicfight:uchigatana"
 	}
 	id: "1000000000007500"
 	images: [ ]
-	order_index: 25
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

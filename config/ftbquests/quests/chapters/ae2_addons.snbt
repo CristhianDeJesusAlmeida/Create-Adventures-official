@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "ae2_addons"
 	title: "Addons do AE2"
-	group: "0000000000000002"
+	group: "A1C0000000000003"
 	icon: {
 		id: "advanced_ae:quantum_core"
 	}
 	id: "1000000000008300"
 	images: [ ]
-	order_index: 10
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

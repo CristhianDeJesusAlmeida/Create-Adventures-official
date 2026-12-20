@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "appflux"
 	title: "AppFlux"
-	group: "0000000000000002"
+	group: "A1C0000000000003"
 	icon: {
 		id: "appflux:energy_processor"
 	}
 	id: "1000000000009800"
 	images: [ ]
-	order_index: 21
+	order_index: 3
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "actually_additions"
 	title: "Actually Additions"
-	group: "0000000000000002"
+	group: "A1C0000000000002"
 	icon: {
 		id: "actuallyadditions:atomic_reconstructor"
 	}
 	id: "1000000000008600"
 	images: [ ]
-	order_index: 13
+	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

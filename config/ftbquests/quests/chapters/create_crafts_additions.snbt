@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "create_crafts_additions"
 	title: "Create Crafts and Additions"
-	group: "0000000000000002"
+	group: "A1C0000000000001"
 	icon: {
 		id: "createaddition:electric_motor"
 	}
 	id: "1000000000009000"
 	images: [ ]
-	order_index: 17
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

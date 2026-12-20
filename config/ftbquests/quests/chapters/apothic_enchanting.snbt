@@ -3,13 +3,13 @@
 	default_quest_shape: ""
 	filename: "apothic_enchanting"
 	title: "Apothic Enchanting"
-	group: ""
+	group: "A1C0000000000004"
 	icon: {
 		id: "apothic_enchanting:apothic_enchanting_table"
 	}
 	id: "1000000000000090"
 	images: [ ]
-	order_index: 2
+	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "create_enchantment_industry"
 	title: "Create Enchantment Industry"
-	group: "0000000000000002"
+	group: "A1C0000000000001"
 	icon: {
 		id: "create_enchantment_industry:blaze_enchanter"
 	}
 	id: "1000000000008100"
 	images: [ ]
-	order_index: 8
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

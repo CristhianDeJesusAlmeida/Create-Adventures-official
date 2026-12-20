@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "supplementaries"
 	title: "Supplementaries"
-	group: "0000000000000002"
+	group: "A1C0000000000006"
 	icon: {
 		id: "supplementaries:rope"
 	}
 	id: "1000000000009300"
 	images: [ ]
-	order_index: 20
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

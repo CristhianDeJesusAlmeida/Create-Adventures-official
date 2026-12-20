@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "steam_n_rails"
 	title: "Create Steam 'n' Rails"
-	group: "0000000000000002"
+	group: "A1C0000000000001"
 	icon: {
 		id: "railways:locometal_boiler"
 	}
 	id: "1000000000008900"
 	images: [ ]
-	order_index: 16
+	order_index: 6
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

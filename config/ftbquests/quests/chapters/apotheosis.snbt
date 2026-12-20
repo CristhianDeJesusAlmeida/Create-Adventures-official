@@ -3,12 +3,12 @@
 	default_quest_shape: ""
 	filename: "apotheosis"
 	title: "Apotheosis: Spawners"
-	group: "6614EE2378B8AFB9"
+	group: "A1C0000000000004"
 	icon: {
 		id: "minecraft:spawner"
 	}
 	id: "1000000000007001"
-	order_index: 0
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

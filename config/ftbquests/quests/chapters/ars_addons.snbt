@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "ars_addons"
 	title: "Ars Nouveau: Addons"
-	group: "0000000000000002"
+	group: "A1C0000000000004"
 	icon: {
 		id: "ars_additions:warp_index"
 	}
 	id: "1000000000007300"
 	images: [ ]
-	order_index: 24
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

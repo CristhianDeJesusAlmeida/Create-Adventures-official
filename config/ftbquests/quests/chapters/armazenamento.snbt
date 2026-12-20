@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "armazenamento"
 	title: "Armazenamento"
-	group: "0000000000000002"
+	group: "A1C0000000000003"
 	icon: {
 		id: "sophisticatedbackpacks:backpack"
 	}
 	id: "1000000000008200"
 	images: [ ]
-	order_index: 9
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

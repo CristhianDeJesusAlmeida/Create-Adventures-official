@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "culinaria"
 	title: "Culinária"
-	group: "0000000000000002"
+	group: "A1C0000000000006"
 	icon: {
 		id: "farmersdelight:cooking_pot"
 	}
 	id: "1000000000008500"
 	images: [ ]
-	order_index: 12
+	order_index: 0
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

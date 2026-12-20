@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "create_addons"
 	title: "Create Addons"
-	group: "0000000000000002"
+	group: "A1C0000000000001"
 	icon: {
 		id: "dndesires:hydraulic_press"
 	}
 	id: "1000000000007800"
 	images: [ ]
-	order_index: 26
+	order_index: 8
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

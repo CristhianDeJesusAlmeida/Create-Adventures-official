@@ -3,12 +3,12 @@
 	default_quest_shape: "square"
 	filename: "aeronautics"
 	title: "Aeronáutica"
-	group: "345801DAE9BD6E39"
+	group: "A1C0000000000001"
 	icon: {
 		id: "simulated:physics_assembler"
 	}
 	id: "267B3604CFC8AB4D"
-	order_index: 1
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{

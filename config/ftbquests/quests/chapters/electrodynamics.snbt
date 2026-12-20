@@ -2,12 +2,12 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "electrodynamics"
-	group: "0000000000000002"
+	group: "A1C0000000000002"
 	icon: {
 		id: "electrodynamics:coalgenerator"
 	}
 	id: "1000000000007600"
-	order_index: 5
+	order_index: 2
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

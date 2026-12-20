@@ -3,13 +3,13 @@
 	default_quest_shape: "rsquare"
 	filename: "armas"
 	title: "Armas: Simply Swords e Miracles"
-	group: "0000000000000002"
+	group: "A1C0000000000005"
 	icon: {
 		id: "simplyswords:iron_longsword"
 	}
 	id: "1000000000009200"
 	images: [ ]
-	order_index: 19
+	order_index: 1
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [

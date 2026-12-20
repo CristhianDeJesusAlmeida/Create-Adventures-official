@@ -3,12 +3,12 @@
 	default_quest_shape: ""
 	filename: "apotheosis_gear"
 	title: "Apotheosis: Equipamentos"
-	group: "15E5B587D291A4AA"
+	group: "A1C0000000000004"
 	icon: {
 		id: "apotheosis:godforged_pearl"
 	}
 	id: "1000000000001089"
-	order_index: 1
+	order_index: 5
 	progression_mode: "flexible"
 	quest_links: [ ]
 	quests: [
