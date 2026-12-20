@@ -2685,8 +2685,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 34.9d
+			x: 5.2d
+			y: 32.6d
 			description: [
 				"Bombom simples."
 			]
@@ -2730,8 +2730,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 32.6d
+			x: 5.2d
+			y: 30.3d
 			description: [
 				"Barra inteira de chocolate."
 			]
@@ -2774,7 +2774,7 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
+			x: 7.8d
 			y: 30.3d
 			description: [
 				"Barra de chocolate branco."
@@ -2818,7 +2818,7 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
+			x: 7.8d
 			y: 32.6d
 			description: [
 				"Barra de chocolate amargo."
@@ -2862,7 +2862,7 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
+			x: 7.8d
 			y: 34.9d
 			description: [
 				"Barra de chocolate rosado."
@@ -2907,7 +2907,7 @@
 			]
 			size: 1.0d
 			x: 2.6d
-			y: 28.0d
+			y: 29.1d
 			description: [
 				"Caramelo líquido."
 			]
@@ -2923,13 +2923,13 @@
 			]
 		}
 		{
-			title: "Chocolate Quente"
+			title: "Balde de Chocolate Amargo"
 			dependencies: [
 				"20000000780057"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "create_confectionery:hot_chocolate_bottle"
+				id: "create_confectionery:black_chocolate_bucket"
 			}
 			id: "20000000780065"
 			hide_dependency_lines: true
@@ -2951,29 +2951,29 @@
 			]
 			size: 1.0d
 			x: 2.6d
-			y: 30.3d
+			y: 31.4d
 			description: [
-				"Garrafa de chocolate quente, que dá regeneração."
+				"Chocolate amargo líquido."
 			]
 			tasks: [
 				{
 					id: "3000000078000064"
 					item: {
 						count: 1
-						id: "create_confectionery:hot_chocolate_bottle"
+						id: "create_confectionery:black_chocolate_bucket"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Bengala Doce"
+			title: "Balde de Chocolate Branco"
 			dependencies: [
-				"20000000780064"
+				"20000000780057"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "create_confectionery:candy_cane"
+				id: "create_confectionery:white_chocolate_bucket"
 			}
 			id: "20000000780066"
 			hide_dependency_lines: true
@@ -2994,30 +2994,30 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 28.0d
+			x: 2.6d
+			y: 33.8d
 			description: [
-				"Doce de Natal."
+				"Chocolate branco líquido."
 			]
 			tasks: [
 				{
 					id: "3000000078000065"
 					item: {
 						count: 1
-						id: "create_confectionery:candy_cane"
+						id: "create_confectionery:white_chocolate_bucket"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Homem de Gengibre"
+			title: "Balde de Chocolate Ruby"
 			dependencies: [
-				"20000000780068"
+				"20000000780057"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "create_confectionery:gingerbread_man"
+				id: "create_confectionery:ruby_chocolate_bucket"
 			}
 			id: "20000000780067"
 			hide_dependency_lines: true
@@ -3038,30 +3038,30 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 37.2d
+			x: 2.6d
+			y: 36.0d
 			description: [
-				"Biscoito de gengibre."
+				"Chocolate ruby líquido."
 			]
 			tasks: [
 				{
 					id: "3000000078000066"
 					item: {
 						count: 1
-						id: "create_confectionery:gingerbread_man"
+						id: "create_confectionery:ruby_chocolate_bucket"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Massa de Gengibre"
+			title: "Bengala Doce"
 			dependencies: [
-				"20000000780058"
+				"20000000780064"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "create_confectionery:gingerdough"
+				id: "create_confectionery:candy_cane"
 			}
 			id: "20000000780068"
 			hide_dependency_lines: true
@@ -3082,36 +3082,36 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 37.2d
+			x: 7.8d
+			y: 28.0d
 			description: [
-				"Massa para biscoitos de gengibre."
+				"Doce de Natal."
 			]
 			tasks: [
 				{
 					id: "3000000078000067"
 					item: {
 						count: 1
-						id: "create_confectionery:gingerdough"
+						id: "create_confectionery:candy_cane"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Passarela de Andesito"
+			title: "Homem de Gengibre"
 			dependencies: [
-				"2000000000003044"
+				"20000000780070"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:andesite_catwalk"
+				id: "create_confectionery:gingerbread_man"
 			}
 			id: "20000000780069"
 			hide_dependency_lines: true
 			rewards: [
 				{
-					count: 8
+					count: 4
 					id: "3000000078100136"
 					item: {
 						count: 1
@@ -3122,34 +3122,34 @@
 				{
 					id: "3000000078100137"
 					type: "xp_levels"
-					xp_levels: 3
+					xp_levels: 1
 				}
 			]
-			size: 1.5d
-			x: 9.8d
-			y: 28.0d
+			size: 1.0d
+			x: 7.8d
+			y: 37.2d
 			description: [
-				"Passarela decorativa."
+				"Biscoito de gengibre."
 			]
 			tasks: [
 				{
 					id: "3000000078000068"
 					item: {
 						count: 1
-						id: "createdeco:andesite_catwalk"
+						id: "create_confectionery:gingerbread_man"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Grades de Andesito"
+			title: "Massa de Gengibre"
 			dependencies: [
-				"2000000000003044"
+				"20000000780058"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:andesite_bars"
+				id: "create_confectionery:gingerdough"
 			}
 			id: "20000000780070"
 			hide_dependency_lines: true
@@ -3170,37 +3170,36 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 30.3d
+			x: 5.2d
+			y: 34.9d
 			description: [
-				"Grades decorativas de andesito."
+				"Massa para biscoitos de gengibre."
 			]
 			tasks: [
 				{
 					id: "3000000078000069"
 					item: {
 						count: 1
-						id: "createdeco:andesite_bars"
+						id: "create_confectionery:gingerdough"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Porta de Andesito"
+			title: "Passarela de Andesito"
 			dependencies: [
-				"2000000000003001"
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:andesite_door"
+				id: "createdeco:andesite_catwalk"
 			}
 			id: "20000000780071"
 			hide_dependency_lines: true
 			rewards: [
 				{
-					count: 4
+					count: 8
 					id: "3000000078100140"
 					item: {
 						count: 1
@@ -3211,34 +3210,34 @@
 				{
 					id: "3000000078100141"
 					type: "xp_levels"
-					xp_levels: 1
+					xp_levels: 3
 				}
 			]
-			size: 1.0d
-			x: 9.8d
-			y: 32.6d
+			size: 1.5d
+			x: 12.4d
+			y: 28.0d
 			description: [
-				"Porta industrial."
+				"Passarela decorativa."
 			]
 			tasks: [
 				{
 					id: "3000000078000070"
 					item: {
 						count: 1
-						id: "createdeco:andesite_door"
+						id: "createdeco:andesite_catwalk"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Casco de Trem de Andesito"
+			title: "Grades de Andesito"
 			dependencies: [
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:andesite_hull"
+				id: "createdeco:andesite_bars"
 			}
 			id: "20000000780072"
 			hide_dependency_lines: true
@@ -3259,30 +3258,31 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 34.9d
+			x: 12.4d
+			y: 30.3d
 			description: [
-				"Casco para vagões."
+				"Grades decorativas de andesito."
 			]
 			tasks: [
 				{
 					id: "3000000078000071"
 					item: {
 						count: 1
-						id: "createdeco:andesite_hull"
+						id: "createdeco:andesite_bars"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Chapa de Andesito"
+			title: "Porta de Andesito"
 			dependencies: [
+				"2000000000003001"
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:andesite_sheet_metal"
+				id: "createdeco:andesite_door"
 			}
 			id: "20000000780073"
 			hide_dependency_lines: true
@@ -3304,30 +3304,29 @@
 			]
 			size: 1.0d
 			x: 12.4d
-			y: 28.0d
+			y: 32.6d
 			description: [
-				"Chapa metálica para decoração."
+				"Porta industrial."
 			]
 			tasks: [
 				{
 					id: "3000000078000072"
 					item: {
 						count: 1
-						id: "createdeco:andesite_sheet_metal"
+						id: "createdeco:andesite_door"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Suporte de Andesito"
+			title: "Casco de Trem de Andesito"
 			dependencies: [
-				"2000000000003001"
 				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:andesite_support"
+				id: "createdeco:andesite_hull"
 			}
 			id: "20000000780074"
 			hide_dependency_lines: true
@@ -3349,29 +3348,29 @@
 			]
 			size: 1.0d
 			x: 12.4d
-			y: 30.3d
+			y: 34.9d
 			description: [
-				"Viga de suporte decorativa."
+				"Casco para vagões."
 			]
 			tasks: [
 				{
 					id: "3000000078000073"
 					item: {
 						count: 1
-						id: "createdeco:andesite_support"
+						id: "createdeco:andesite_hull"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Passarela de Latão"
+			title: "Chapa de Andesito"
 			dependencies: [
-				"2000000000003061"
+				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:brass_catwalk"
+				id: "createdeco:andesite_sheet_metal"
 			}
 			id: "20000000780075"
 			hide_dependency_lines: true
@@ -3392,30 +3391,31 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 32.6d
+			x: 15.0d
+			y: 28.0d
 			description: [
-				"Passarela decorativa de latão."
+				"Chapa metálica para decoração."
 			]
 			tasks: [
 				{
 					id: "3000000078000074"
 					item: {
 						count: 1
-						id: "createdeco:brass_catwalk"
+						id: "createdeco:andesite_sheet_metal"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Grades de Latão"
+			title: "Suporte de Andesito"
 			dependencies: [
-				"2000000000003061"
+				"2000000000003001"
+				"2000000000003044"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:brass_bars"
+				id: "createdeco:andesite_support"
 			}
 			id: "20000000780076"
 			hide_dependency_lines: true
@@ -3436,30 +3436,30 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 34.9d
+			x: 15.0d
+			y: 30.3d
 			description: [
-				"Grades decorativas de latão."
+				"Viga de suporte decorativa."
 			]
 			tasks: [
 				{
 					id: "3000000078000075"
 					item: {
 						count: 1
-						id: "createdeco:brass_bars"
+						id: "createdeco:andesite_support"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Pilha de Moedas de Latão"
+			title: "Passarela de Latão"
 			dependencies: [
 				"2000000000003061"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:brass_coinstack"
+				id: "createdeco:brass_catwalk"
 			}
 			id: "20000000780077"
 			hide_dependency_lines: true
@@ -3481,29 +3481,29 @@
 			]
 			size: 1.0d
 			x: 15.0d
-			y: 28.0d
+			y: 32.6d
 			description: [
-				"Pilha de moedas decorativa."
+				"Passarela decorativa de latão."
 			]
 			tasks: [
 				{
 					id: "3000000078000076"
 					item: {
 						count: 1
-						id: "createdeco:brass_coinstack"
+						id: "createdeco:brass_catwalk"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Lâmpada Gaiola Azul de Latão"
+			title: "Grades de Latão"
 			dependencies: [
 				"2000000000003061"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:blue_brass_lamp"
+				id: "createdeco:brass_bars"
 			}
 			id: "20000000780078"
 			hide_dependency_lines: true
@@ -3525,29 +3525,29 @@
 			]
 			size: 1.0d
 			x: 15.0d
-			y: 30.3d
+			y: 34.9d
 			description: [
-				"Lâmpada em gaiola de latão."
+				"Grades decorativas de latão."
 			]
 			tasks: [
 				{
 					id: "3000000078000077"
 					item: {
 						count: 1
-						id: "createdeco:blue_brass_lamp"
+						id: "createdeco:brass_bars"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Contêiner Preto"
+			title: "Pilha de Moedas de Latão"
 			dependencies: [
-				"2000000000003044"
+				"2000000000003061"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:black_shipping_container"
+				id: "createdeco:brass_coinstack"
 			}
 			id: "20000000780079"
 			hide_dependency_lines: true
@@ -3568,30 +3568,30 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 32.6d
+			x: 17.6d
+			y: 28.0d
 			description: [
-				"Contêiner decorativo."
+				"Pilha de moedas decorativa."
 			]
 			tasks: [
 				{
 					id: "3000000078000078"
 					item: {
 						count: 1
-						id: "createdeco:black_shipping_container"
+						id: "createdeco:brass_coinstack"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Placa Preta"
+			title: "Lâmpada Gaiola Azul de Latão"
 			dependencies: [
-				"2000000000003044"
+				"2000000000003061"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createdeco:black_placard"
+				id: "createdeco:blue_brass_lamp"
 			}
 			id: "20000000780080"
 			hide_dependency_lines: true
@@ -3612,14 +3612,102 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
+			x: 17.6d
+			y: 30.3d
+			description: [
+				"Lâmpada em gaiola de latão."
+			]
+			tasks: [
+				{
+					id: "3000000078000079"
+					item: {
+						count: 1
+						id: "createdeco:blue_brass_lamp"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Contêiner Preto"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:black_shipping_container"
+			}
+			id: "20000000780081"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100160"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100161"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
+			y: 32.6d
+			description: [
+				"Contêiner decorativo."
+			]
+			tasks: [
+				{
+					id: "3000000078000080"
+					item: {
+						count: 1
+						id: "createdeco:black_shipping_container"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Placa Preta"
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createdeco:black_placard"
+			}
+			id: "20000000780082"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000078100162"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000078100163"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 17.6d
 			y: 34.9d
 			description: [
 				"Placa decorativa."
 			]
 			tasks: [
 				{
-					id: "3000000078000079"
+					id: "3000000078000081"
 					item: {
 						count: 1
 						id: "createdeco:black_placard"
