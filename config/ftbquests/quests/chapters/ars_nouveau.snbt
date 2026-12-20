@@ -239,7 +239,7 @@
 		{
 			title: "Forma: Toque"
 			dependencies: [
-				"2000000000013004"
+				"2000000000013005"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -281,13 +281,13 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 4.0d
 			y: 2.0d
 		}
 		{
 			title: "Forma: Projétil"
 			dependencies: [
-				"2000000000013004"
+				"2000000000013005"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -325,13 +325,13 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 10.0d
 			y: 2.0d
 		}
 		{
 			title: "Forma: Si Mesmo"
 			dependencies: [
-				"2000000000013004"
+				"2000000000013005"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -369,7 +369,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 16.0d
 			y: 2.0d
 		}
 		{
@@ -415,7 +415,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 2.0d
 			y: 4.0d
 		}
 		{
@@ -459,7 +459,7 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 10.0d
 			y: 4.0d
 		}
 		{
@@ -503,7 +503,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 16.0d
 			y: 4.0d
 		}
 		{
@@ -547,7 +547,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 12.0d
 			y: 4.0d
 		}
 		{
@@ -591,7 +591,7 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 4.0d
 			y: 4.0d
 		}
 		{
@@ -635,13 +635,13 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
+			x: 18.0d
 			y: 4.0d
 		}
 		{
 			title: "Efeito: Piscar"
 			dependencies: [
-				"2000000000013008"
+				"2000000000013014"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -679,13 +679,13 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 4.0d
+			x: 18.0d
+			y: 6.0d
 		}
 		{
 			title: "Efeito: Explosão"
 			dependencies: [
-				"2000000000013007"
+				"2000000000013012"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -723,13 +723,13 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 4.0d
+			x: 12.0d
+			y: 6.0d
 		}
 		{
 			title: "Efeito: Raio"
 			dependencies: [
-				"2000000000013007"
+				"2000000000013010"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -767,8 +767,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 4.0d
+			x: 10.0d
+			y: 6.0d
 		}
 		{
 			title: "Efeito: Crescimento"
@@ -811,7 +811,7 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
+			x: 6.0d
 			y: 4.0d
 		}
 		{
@@ -855,14 +855,13 @@
 					type: "item"
 				}
 			]
-			x: 24.0d
+			x: 8.0d
 			y: 4.0d
 		}
 		{
 			title: "Aumentos"
 			dependencies: [
-				"2000000000013009"
-				"2000000000013010"
+				"2000000000013007"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -920,8 +919,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 12.0d
+			y: 2.0d
 		}
 		{
 			title: "Propagadores"
@@ -991,8 +990,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 14.0d
+			y: 2.0d
 		}
 		{
 			title: "Jarro de Source"
@@ -1038,7 +1037,7 @@
 				}
 			]
 			x: 2.0d
-			y: 8.0d
+			y: 9.0d
 		}
 		{
 			title: "Relé de Source"
@@ -1082,12 +1081,12 @@
 				}
 			]
 			x: 4.0d
-			y: 8.0d
+			y: 9.0d
 		}
 		{
 			title: "Varinha de Domínio"
 			dependencies: [
-				"2000000000013022"
+				"2000000000013023"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1126,12 +1125,12 @@
 				}
 			]
 			x: 6.0d
-			y: 8.0d
+			y: 9.0d
 		}
 		{
 			title: "Elo de Source Agronômico"
 			dependencies: [
-				"2000000000013023"
+				"2000000000013022"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1171,13 +1170,13 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 8.0d
+			x: 2.0d
+			y: 11.0d
 		}
 		{
 			title: "Elo de Source Vitálico"
 			dependencies: [
-				"2000000000013023"
+				"2000000000013022"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1215,13 +1214,13 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 8.0d
+			x: 4.0d
+			y: 11.0d
 		}
 		{
 			title: "Elo de Source Vulcânico"
 			dependencies: [
-				"2000000000013023"
+				"2000000000013022"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1259,13 +1258,13 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 8.0d
+			x: 6.0d
+			y: 11.0d
 		}
 		{
 			title: "Elo de Source Alquímico"
 			dependencies: [
-				"2000000000013023"
+				"2000000000013022"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1303,13 +1302,13 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 8.0d
+			x: 8.0d
+			y: 11.0d
 		}
 		{
 			title: "Elo de Source Micelial"
 			dependencies: [
-				"2000000000013023"
+				"2000000000013022"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1347,14 +1346,13 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 8.0d
+			x: 10.0d
+			y: 11.0d
 		}
 		{
 			title: "Aparato de Encantamento"
 			dependencies: [
-				"2000000000013002"
-				"2000000000013004"
+				"2000000000013031"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1394,13 +1392,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 10.0d
+			x: 4.0d
+			y: 13.0d
 		}
 		{
 			title: "Pedestal Arcano"
 			dependencies: [
-				"2000000000013030"
+				"2000000000013002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1438,13 +1436,13 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 10.0d
+			x: 2.0d
+			y: 13.0d
 		}
 		{
 			title: "Câmara de Imbuição"
 			dependencies: [
-				"2000000000013031"
+				"2000000000013022"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1482,8 +1480,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 10.0d
+			x: 8.0d
+			y: 13.0d
 		}
 		{
 			title: "Núcleo Arcano"
@@ -1526,8 +1524,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 10.0d
+			x: 6.0d
+			y: 13.0d
 		}
 		{
 			title: "Livro de Feitiços Aprendiz"
@@ -1572,7 +1570,7 @@
 				}
 			]
 			x: 10.0d
-			y: 10.0d
+			y: 13.0d
 		}
 		{
 			title: "Livro de Feitiços Arquimago"
@@ -1616,12 +1614,12 @@
 				}
 			]
 			x: 12.0d
-			y: 10.0d
+			y: 13.0d
 		}
 		{
 			title: "Mesa de Alteração"
 			dependencies: [
-				"2000000000013030"
+				"2000000000013004"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1660,12 +1658,12 @@
 				}
 			]
 			x: 14.0d
-			y: 10.0d
+			y: 13.0d
 		}
 		{
 			title: "Coroa do Alquimista"
 			dependencies: [
-				"2000000000013036"
+				"2000000000013030"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1704,7 +1702,7 @@
 				}
 			]
 			x: 16.0d
-			y: 10.0d
+			y: 13.0d
 		}
 		{
 			title: "Amuleto de Starbuncle"
@@ -1751,12 +1749,12 @@
 				}
 			]
 			x: 2.0d
-			y: 12.0d
+			y: 15.0d
 		}
 		{
 			title: "Amuleto de Whirlisprig"
 			dependencies: [
-				"2000000000013038"
+				"2000000000013030"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1795,12 +1793,12 @@
 				}
 			]
 			x: 4.0d
-			y: 12.0d
+			y: 15.0d
 		}
 		{
 			title: "Amuleto de Drygmy"
 			dependencies: [
-				"2000000000013038"
+				"2000000000013030"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1839,12 +1837,12 @@
 				}
 			]
 			x: 6.0d
-			y: 12.0d
+			y: 15.0d
 		}
 		{
 			title: "Amuleto de Wixie"
 			dependencies: [
-				"2000000000013038"
+				"2000000000013030"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1883,12 +1881,12 @@
 				}
 			]
 			x: 8.0d
-			y: 12.0d
+			y: 15.0d
 		}
 		{
 			title: "Amuleto de Golem de Ametista"
 			dependencies: [
-				"2000000000013038"
+				"2000000000013030"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1927,12 +1925,12 @@
 				}
 			]
 			x: 10.0d
-			y: 12.0d
+			y: 15.0d
 		}
 		{
 			title: "Varinha Rabdomante"
 			dependencies: [
-				"2000000000013030"
+				"2000000000013002"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1973,7 +1971,7 @@
 				}
 			]
 			x: 2.0d
-			y: 14.0d
+			y: 17.0d
 		}
 		{
 			title: "Espada do Encantador"
@@ -2017,7 +2015,7 @@
 				}
 			]
 			x: 4.0d
-			y: 14.0d
+			y: 17.0d
 		}
 		{
 			title: "Escudo do Encantador"
@@ -2061,7 +2059,7 @@
 				}
 			]
 			x: 6.0d
-			y: 14.0d
+			y: 17.0d
 		}
 		{
 			title: "Pergaminho de Teletransporte"
@@ -2105,13 +2103,12 @@
 				}
 			]
 			x: 8.0d
-			y: 14.0d
+			y: 17.0d
 		}
 		{
 			title: "Jarro de Criaturas"
 			dependencies: [
 				"2000000000013022"
-				"2000000000013030"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -2150,7 +2147,7 @@
 				}
 			]
 			x: 10.0d
-			y: 14.0d
+			y: 17.0d
 		}
 		{
 			title: "Jarro de Poções"
@@ -2195,7 +2192,7 @@
 				}
 			]
 			x: 12.0d
-			y: 14.0d
+			y: 17.0d
 		}
 		{
 			title: "Mistura de Poções"
@@ -2239,14 +2236,13 @@
 				}
 			]
 			x: 14.0d
-			y: 14.0d
+			y: 17.0d
 		}
 		{
 			title: "Braseiro Ritual"
 			dependencies: [
 				"2000000000013031"
 				"2000000000013030"
-				"2000000000013035"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -2287,7 +2283,7 @@
 				}
 			]
 			x: 16.0d
-			y: 14.0d
+			y: 17.0d
 		}
 	]
 	title: "Ars Nouveau"

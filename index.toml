@@ -54,7 +54,7 @@ hash = "6c4a2afc87b363dd8e11e13c063553e2ba1cfc89aac875a4082fbb32518f7acd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "b90f56efc7f12ce492a8d7f0df53ddd39aee82860d7c085ec3ddebc6747d6992"
+hash = "15184d25ae238a8d0f687a4fa51bc389d45009592acf52ce33bcf07881890ae9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aventura.snbt"
