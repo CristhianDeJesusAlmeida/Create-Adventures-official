@@ -1,356 +1,356 @@
 {
 	quest.1000000000007201.quest_desc: [
-		"§eO Metal-Chave do Começo§r"
+		"§eThe Key Early Metal§r"
 		""
-		"O §aNíquel§r aparece em várias receitas de máquinas e ligas do início do jogo. Procure em cavernas e em pedregulhos de minério na superfície."
+		"§aNickel§r appears in many early machine and alloy recipes. Look in caves and in ore boulders on the surface."
 	]
-	quest.1000000000007201.title: "Níquel"
+	quest.1000000000007201.title: "Nickel"
 	quest.1000000000007202.quest_desc: [
-		"A §aBobina Magnética§r é um componente básico de geradores e máquinas do Oritech."
+		"The §aMagnetic Coil§r is a basic component of Oritech's generators and machines."
 	]
-	quest.1000000000007202.title: "Bobina Magnética"
+	quest.1000000000007202.title: "Magnetic Coil"
 	quest.1000000000007203.quest_desc: [
-		"§eSua Primeira Energia§r"
+		"§eYour First Power§r"
 		""
-		"O §aGerador Básico§r queima combustíveis comuns de fornalha e gera 32 RF/t, o suficiente para as primeiras máquinas."
+		"The §aBasic Generator§r burns ordinary furnace fuels and generates 32 RF/t, enough for the first machines."
 	]
-	quest.1000000000007203.title: "Gerador Básico"
+	quest.1000000000007203.title: "Basic Generator"
 	quest.1000000000007204.quest_desc: [
-		"A §aFornalha Elétrica§r funde itens usando energia. É um ótimo primeiro upgrade de conveniência."
+		"The §aElectric Furnace§r smelts items using energy. It is a great first convenience upgrade."
 	]
-	quest.1000000000007204.title: "Fornalha Elétrica"
+	quest.1000000000007204.title: "Electric Furnace"
 	quest.1000000000007205.quest_desc: [
-		"O §aAço§r pode ser feito à mão com ferro e carvão, mas sai caro. Assim que puder, passe para o Pulverizador e a Fundição."
+		"§aSteel§r can be made by hand with iron and coal, but it is costly. As soon as you can, move on to the Pulverizer and the Foundry."
 	]
-	quest.1000000000007205.title: "Aço"
+	quest.1000000000007205.title: "Steel"
 	quest.1000000000007206.quest_desc: [
-		"O §aPulverizador§r tritura itens e minérios em pó. Ele é a base do processamento de metais."
+		"The §aPulverizer§r grinds items and ores into dust. It is the base of metal processing."
 	]
-	quest.1000000000007206.title: "Pulverizador"
+	quest.1000000000007206.title: "Pulverizer"
 	quest.1000000000007207.quest_desc: [
-		"A §aFundição§r produz ligas a partir de pós e lingotes, e é bem mais eficiente que fabricar à mão."
+		"The §aFoundry§r makes alloys from dusts and ingots, and is far more efficient than hand crafting."
 	]
-	quest.1000000000007207.title: "Fundição"
+	quest.1000000000007207.title: "Foundry"
 	quest.1000000000007208.quest_desc: [
-		"§eO Próximo Grande Passo§r"
+		"§eThe Next Big Step§r"
 		""
-		"O §aMontador§r fabrica componentes automaticamente em uma grade 2x2 e é necessário para várias peças que não podem ser feitas à mão."
+		"The §aAssembler§r crafts components automatically on a 2x2 grid and is needed for several parts that cannot be made by hand."
 	]
-	quest.1000000000007208.title: "Montador"
+	quest.1000000000007208.title: "Assembler"
 	quest.1000000000007209.quest_desc: [
-		"A §aCentrífuga§r faz conversões de recursos, como aglomerados de minério e fibra de carbono. Mais tarde, com o addon certo, ela processa fluidos."
+		"The §aCentrifuge§r does resource conversions, such as ore clumps and carbon fiber. Later, with the right add-on, it processes fluids."
 	]
-	quest.1000000000007209.title: "Centrífuga"
+	quest.1000000000007209.title: "Centrifuge"
 	quest.1000000000007210.quest_desc: [
-		"A §aForja de Fragmentos§r quebra minérios em aglomerados e aglomerados pequenos. Nove pequenos formam um grande, que a Centrífuga transforma em pó."
+		"The §aShard Forge§r breaks ores into clumps and small clumps. Nine small ones make a large one, which the Centrifuge turns into dust."
 	]
-	quest.1000000000007210.title: "Forja de Fragmentos"
+	quest.1000000000007210.title: "Shard Forge"
 	quest.1000000000007211.quest_desc: [
-		"O §aArmazenamento de Energia Portátil§r guarda energia para a sua base e pode ser ligado a cabos."
+		"The §aPortable Energy Storage§r stores energy for your base and can be connected to cables."
 	]
-	quest.1000000000007211.title: "Armazenamento de Energia Portátil"
+	quest.1000000000007211.title: "Portable Energy Storage"
 	quest.1000000000007212.quest_desc: [
-		"A §aBateria Básica§r armazena energia e aparece em várias receitas."
+		"The §aBasic Battery§r stores energy and appears in several recipes."
 	]
-	quest.1000000000007212.title: "Bateria Básica"
+	quest.1000000000007212.title: "Basic Battery"
 	quest.1000000000007213.quest_desc: [
-		"Os §aCabos de Energia§r levam energia entre geradores e máquinas."
+		"§aEnergy Cables§r carry energy between generators and machines."
 	]
-	quest.1000000000007213.title: "Cabos de Energia"
+	quest.1000000000007213.title: "Energy Cables"
 	quest.1000000000007214.quest_desc: [
-		"O §aPainel Solar§r gera energia durante o dia, sem precisar de combustível."
+		"The §aSolar Panel§r generates energy during the day, with no fuel needed."
 	]
-	quest.1000000000007214.title: "Painel Solar"
+	quest.1000000000007214.title: "Solar Panel"
 	quest.1000000000007215.quest_desc: [
-		"O §aGerador de Biomassa§r produz energia com biocombustível, a base de fazendas sustentáveis."
+		"The §aBiomass Generator§r produces energy from biofuel, the basis of sustainable farms."
 	]
-	quest.1000000000007215.title: "Gerador de Biomassa"
+	quest.1000000000007215.title: "Biomass Generator"
 	quest.1000000000007216.quest_desc: [
-		"O §aGerador de Combustível§r queima combustíveis fósseis para gerar energia."
+		"The §aFuel Generator§r burns fossil fuels to generate energy."
 	]
-	quest.1000000000007216.title: "Gerador de Combustível"
+	quest.1000000000007216.title: "Fuel Generator"
 	quest.1000000000007217.quest_desc: [
-		"O §aGerador de Lava§r gera energia a partir de lava."
+		"The §aLava Generator§r generates energy from lava."
 	]
-	quest.1000000000007217.title: "Gerador de Lava"
+	quest.1000000000007217.title: "Lava Generator"
 	quest.1000000000007218.quest_desc: [
-		"O §aMotor a Vapor§r gera energia a partir de vapor."
+		"The §aSteam Engine§r generates energy from steam."
 	]
-	quest.1000000000007218.title: "Motor a Vapor"
+	quest.1000000000007218.title: "Steam Engine"
 	quest.1000000000007219.quest_desc: [
-		"A §aBateria Avançada§r guarda muito mais energia que a básica e aparece em receitas de nível superior."
+		"The §aAdvanced Battery§r stores far more energy than the basic one and appears in higher-tier recipes."
 	]
-	quest.1000000000007219.title: "Bateria Avançada"
+	quest.1000000000007219.title: "Advanced Battery"
 	quest.1000000000007220.quest_desc: [
-		"O §aPlástico§r pode ser produzido com itens de fazenda ou por meio do processamento de petróleo."
+		"§aPlastic§r can be produced from farm items or by processing oil."
 	]
-	quest.1000000000007220.title: "Plástico"
+	quest.1000000000007220.title: "Plastic"
 	quest.1000000000007221.quest_desc: [
-		"O §aSilício§r é a base dos chips e dos componentes eletrônicos do Oritech."
+		"§aSilicon§r is the base of Oritech's chips and electronic components."
 	]
-	quest.1000000000007221.title: "Silício"
+	quest.1000000000007221.title: "Silicon"
 	quest.1000000000007222.quest_desc: [
-		"O §aWafer de Silício§r é usado para fabricar processadores."
+		"The §aSilicon Wafer§r is used to make processors."
 	]
-	quest.1000000000007222.title: "Wafer de Silício"
+	quest.1000000000007222.title: "Silicon Wafer"
 	quest.1000000000007223.quest_desc: [
-		"A §aUnidade de Processamento§r é um componente eletrônico central das máquinas avançadas."
+		"The §aProcessing Unit§r is a core electronic component of advanced machines."
 	]
-	quest.1000000000007223.title: "Unidade de Processamento"
+	quest.1000000000007223.title: "Processing Unit"
 	quest.1000000000007224.quest_desc: [
-		"O §aMotor§r é um componente mecânico usado em máquinas e equipamentos."
+		"The §aMotor§r is a mechanical component used in machines and equipment."
 	]
 	quest.1000000000007224.title: "Motor"
 	quest.1000000000007225.quest_desc: [
-		"A §aFibra de Carbono§r é produzida na Centrífuga e usada em componentes leves e resistentes."
+		"§aCarbon Fiber§r is produced in the Centrifuge and used in light, strong components."
 	]
-	quest.1000000000007225.title: "Fibra de Carbono"
+	quest.1000000000007225.title: "Carbon Fiber"
 	quest.1000000000007226.quest_desc: [
-		"A §aFolha de Carbono Reforçada§r é um material resistente usado em receitas avançadas."
+		"The §aReinforced Carbon Sheet§r is a sturdy material used in advanced recipes."
 	]
-	quest.1000000000007226.title: "Folha de Carbono Reforçada"
+	quest.1000000000007226.title: "Reinforced Carbon Sheet"
 	quest.1000000000007227.quest_desc: [
-		"O §aElectrum§r é uma liga inicial. Dá para fazer à mão, mas rende mais na Fundição."
+		"§aElectrum§r is an early alloy. You can make it by hand, but it yields more in the Foundry."
 	]
 	quest.1000000000007227.title: "Electrum"
 	quest.1000000000007228.quest_desc: [
-		"A §aAdamantita§r é outra liga inicial que também pode ser feita à mão, mas rende mais na Fundição."
+		"§aAdamant§r is another early alloy that can also be made by hand, but yields more in the Foundry."
 	]
-	quest.1000000000007228.title: "Adamantita"
+	quest.1000000000007228.title: "Adamant"
 	quest.1000000000007229.quest_desc: [
-		"O §aBioaço§r é uma liga avançada do Oritech. Veja a receita no JEI."
+		"§aBiosteel§r is an advanced Oritech alloy. See the recipe in JEI."
 	]
-	quest.1000000000007229.title: "Bioaço"
+	quest.1000000000007229.title: "Biosteel"
 	quest.1000000000007230.quest_desc: [
-		"A §aPlatina§r vem como subproduto do processamento de níquel e é uma das principais fontes no início."
+		"§aPlatinum§r comes as a byproduct of nickel processing and is one of the main early sources."
 	]
-	quest.1000000000007230.title: "Platina"
+	quest.1000000000007230.title: "Platinum"
 	quest.1000000000007231.quest_desc: [
-		"§eMáquinas que Viram Sistemas§r"
+		"§eMachines That Become Systems§r"
 		""
-		"O §aLaser Enderiano§r é a base de várias cadeias avançadas, como a produção de fluxita. Ele também alimenta a Forja Atômica."
+		"The §aEnder Laser§r is the base of several advanced chains, such as fluxite production. It also powers the Atomic Forge."
 	]
-	quest.1000000000007231.title: "Laser Enderiano"
+	quest.1000000000007231.title: "Ender Laser"
 	quest.1000000000007232.quest_desc: [
-		"O §aDesignador de Alvo§r define onde o laser deve atirar."
+		"The §aTarget Designator§r sets where the laser should fire."
 	]
-	quest.1000000000007232.title: "Designador de Alvo"
+	quest.1000000000007232.title: "Target Designator"
 	quest.1000000000007233.quest_desc: [
-		"A §aFluxita§r é obtida usando o Laser Enderiano com o Designador de Alvo em aglomerados de ametista. Muitas máquinas fortes exigem fluxita."
+		"§aFluxite§r is obtained by using the Ender Laser with the Target Designator on amethyst clusters. Many strong machines require fluxite."
 	]
-	quest.1000000000007233.title: "Fluxita"
+	quest.1000000000007233.title: "Fluxite"
 	quest.1000000000007234.quest_desc: [
-		"A §aForja Atômica§r é uma máquina de processamento avançada alimentada por lasers."
+		"The §aAtomic Forge§r is an advanced processing machine powered by lasers."
 	]
-	quest.1000000000007234.title: "Forja Atômica"
+	quest.1000000000007234.title: "Atomic Forge"
 	quest.1000000000007235.quest_desc: [
-		"A §aEnergita§r é uma liga avançada, usada em receitas de energia e de máquinas de alto nível."
+		"§aEnergite§r is an advanced alloy, used in energy recipes and high-tier machines."
 	]
-	quest.1000000000007235.title: "Energita"
+	quest.1000000000007235.title: "Energite"
 	quest.1000000000007236.quest_desc: [
-		"O §aDuratium§r é uma liga avançada e resistente."
+		"§aDuratium§r is an advanced, sturdy alloy."
 	]
 	quest.1000000000007236.title: "Duratium"
 	quest.1000000000007237.quest_desc: [
-		"O §aPrometeu§r é um dos metais mais avançados e é usado nas ferramentas de topo, como a picareta e o machado."
+		"§aPromethium§r is one of the most advanced metals and is used in top-tier tools, like the pickaxe and the axe."
 	]
-	quest.1000000000007237.title: "Prometeu"
+	quest.1000000000007237.title: "Promethium"
 	quest.1000000000007238.quest_desc: [
-		"A §aChave de Cano§r configura as conexões entre canos e máquinas."
+		"The §aPipe Wrench§r configures the connections between pipes and machines."
 	]
-	quest.1000000000007238.title: "Chave de Cano"
+	quest.1000000000007238.title: "Pipe Wrench"
 	quest.1000000000007239.quest_desc: [
-		"O §aCano de Itens§r move itens entre máquinas e inventários."
+		"The §aItem Pipe§r moves items between machines and inventories."
 	]
-	quest.1000000000007239.title: "Cano de Itens"
+	quest.1000000000007239.title: "Item Pipe"
 	quest.1000000000007240.quest_desc: [
-		"O §aCano de Fluidos§r transporta fluidos, como água e petróleo."
+		"The §aFluid Pipe§r carries fluids, such as water and oil."
 	]
-	quest.1000000000007240.title: "Cano de Fluidos"
+	quest.1000000000007240.title: "Fluid Pipe"
 	quest.1000000000007241.quest_desc: [
-		"O §aFiltro de Itens§r escolhe quais itens podem passar por uma linha de canos."
+		"The §aItem Filter§r chooses which items can pass through a line of pipes."
 	]
-	quest.1000000000007241.title: "Filtro de Itens"
+	quest.1000000000007241.title: "Item Filter"
 	quest.1000000000007242.quest_desc: [
-		"A §aBomba§r extrai fluidos do mundo, como água e petróleo bruto."
+		"The §aPump§r extracts fluids from the world, such as water and crude oil."
 	]
-	quest.1000000000007242.title: "Bomba"
+	quest.1000000000007242.title: "Pump"
 	quest.1000000000007243.quest_desc: [
-		"O §aTanque de Fluidos Portátil§r armazena fluidos e pode ser carregado com o conteúdo."
+		"The §aPortable Fluid Tank§r stores fluids and can be carried with its contents."
 	]
-	quest.1000000000007243.title: "Tanque de Fluidos Portátil"
+	quest.1000000000007243.title: "Portable Fluid Tank"
 	quest.1000000000007244.quest_desc: [
-		"O §aPoste de Energia§r ajuda a levar energia por distâncias maiores."
+		"The §aEnergy Pylon§r helps carry energy over longer distances."
 	]
-	quest.1000000000007244.title: "Poste de Energia"
+	quest.1000000000007244.title: "Energy Pylon"
 	quest.1000000000007245.quest_desc: [
-		"§eMelhorando Máquinas§r"
+		"§eUpgrading Machines§r"
 		""
-		"O §aAddon de Velocidade§r faz a máquina trabalhar mais rápido, ao custo de mais energia. As máquinas do Oritech são melhoradas com addons colocados ao lado delas."
+		"The §aSpeed Addon§r makes the machine work faster, at the cost of more energy. Oritech machines are upgraded with addons placed next to them."
 	]
-	quest.1000000000007245.title: "Addon de Velocidade"
+	quest.1000000000007245.title: "Speed Addon"
 	quest.1000000000007246.quest_desc: [
-		"O §aAddon de Eficiência§r reduz o consumo de energia da máquina."
+		"The §aEfficiency Addon§r reduces the machine's energy use."
 	]
-	quest.1000000000007246.title: "Addon de Eficiência"
+	quest.1000000000007246.title: "Efficiency Addon"
 	quest.1000000000007247.quest_desc: [
-		"O §aAddon de Capacitor§r aumenta a energia que a máquina consegue armazenar."
+		"The §aCapacitor Addon§r increases the energy the machine can store."
 	]
-	quest.1000000000007247.title: "Addon de Capacitor"
+	quest.1000000000007247.title: "Capacitor Addon"
 	quest.1000000000007248.quest_desc: [
-		"O §aAddon de Aceitador§r melhora a entrada de energia da máquina."
+		"The §aAcceptor Addon§r improves the machine's energy input."
 	]
-	quest.1000000000007248.title: "Addon de Aceitador"
+	quest.1000000000007248.title: "Acceptor Addon"
 	quest.1000000000007249.quest_desc: [
-		"O §aAddon de Câmara de Processamento Auxiliar§r permite que a Centrífuga processe receitas normais e de fluidos."
+		"The §aAuxiliary Processing Chamber Addon§r lets the Centrifuge process both normal and fluid recipes."
 	]
-	quest.1000000000007249.title: "Câmara de Processamento Auxiliar"
+	quest.1000000000007249.title: "Auxiliary Processing Chamber"
 	quest.1000000000007250.quest_desc: [
-		"O §aAddon de Fluidos§r dá à máquina entrada e saída de fluidos."
+		"The §aFluid Addon§r gives the machine fluid input and output."
 	]
-	quest.1000000000007250.title: "Addon de Fluidos"
+	quest.1000000000007250.title: "Fluid Addon"
 	quest.1000000000007251.quest_desc: [
-		"O §aAddon de Unidade de Controle§r permite controlar a máquina com sinais de redstone."
+		"The §aControl Unit Addon§r lets you control the machine with redstone signals."
 	]
-	quest.1000000000007251.title: "Addon de Controle"
+	quest.1000000000007251.title: "Control Addon"
 	quest.1000000000007252.quest_desc: [
-		"O §aCoração da Máquina§r reúne efeitos de addons em um só item, para as máquinas mais avançadas."
+		"The §aMachine Core§r gathers addon effects into a single item, for the most advanced machines."
 	]
-	quest.1000000000007252.title: "Coração da Máquina"
+	quest.1000000000007252.title: "Machine Core"
 	quest.1000000000007253.quest_desc: [
-		"§eMetais Renováveis§r"
+		"§eRenewable Metals§r"
 		""
-		"O §aExtrator de Bedrock§r extrai metais de nós de recurso encontrados no mundo, de forma renovável."
+		"The §aBedrock Extractor§r extracts metals from resource nodes found in the world, renewably."
 	]
-	quest.1000000000007253.title: "Extrator de Bedrock"
+	quest.1000000000007253.title: "Bedrock Extractor"
 	quest.1000000000007254.quest_desc: [
-		"O §aCortador de Árvores§r derruba árvores automaticamente."
+		"The §aTree Cutter§r fells trees automatically."
 	]
-	quest.1000000000007254.title: "Cortador de Árvores"
+	quest.1000000000007254.title: "Tree Cutter"
 	quest.1000000000007255.quest_desc: [
-		"O §aBloco Destruidor§r quebra blocos automaticamente."
+		"The §aDestroyer Block§r breaks blocks automatically."
 	]
-	quest.1000000000007255.title: "Bloco Destruidor"
+	quest.1000000000007255.title: "Destroyer Block"
 	quest.1000000000007256.quest_desc: [
-		"O §aBloco Colocador§r coloca blocos automaticamente."
+		"The §aPlacer Block§r places blocks automatically."
 	]
-	quest.1000000000007256.title: "Bloco Colocador"
+	quest.1000000000007256.title: "Placer Block"
 	quest.1000000000007257.quest_desc: [
-		"O §aBloco Fertilizante§r aplica fertilizante em plantações automaticamente."
+		"The §aFertilizer Block§r applies fertilizer to crops automatically."
 	]
-	quest.1000000000007257.title: "Bloco Fertilizante"
+	quest.1000000000007257.title: "Fertilizer Block"
 	quest.1000000000007258.quest_desc: [
-		"O §aPorto de Drones§r usa drones para transportar itens por longas distâncias."
+		"The §aDrone Port§r uses drones to carry items over long distances."
 	]
-	quest.1000000000007258.title: "Porto de Drones"
+	quest.1000000000007258.title: "Drone Port"
 	quest.1000000000007259.quest_desc: [
-		"O §aCarregador de Equipamento§r recarrega as ferramentas e armaduras elétricas."
+		"The §aGear Charger§r recharges electric tools and armor."
 	]
-	quest.1000000000007259.title: "Carregador de Equipamento"
+	quest.1000000000007259.title: "Gear Charger"
 	quest.1000000000007260.quest_desc: [
-		"A §aFuradeira de Mão§r é uma ferramenta elétrica de mineração."
+		"The §aHand Drill§r is an electric mining tool."
 	]
-	quest.1000000000007260.title: "Furadeira de Mão"
+	quest.1000000000007260.title: "Hand Drill"
 	quest.1000000000007261.quest_desc: [
-		"A §aMotosserra§r é uma ferramenta elétrica para cortar madeira."
+		"The §aChainsaw§r is an electric tool for cutting wood."
 	]
-	quest.1000000000007261.title: "Motosserra"
+	quest.1000000000007261.title: "Chainsaw"
 	quest.1000000000007262.quest_desc: [
-		"O §aLaser Portátil§r é uma versão de mão do laser."
+		"The §aPortable Laser§r is a handheld version of the laser."
 	]
-	quest.1000000000007262.title: "Laser Portátil"
+	quest.1000000000007262.title: "Portable Laser"
 	quest.1000000000007263.quest_desc: [
-		"A §aMaça Elétrica§r é uma arma corpo a corpo elétrica."
+		"The §aElectric Mace§r is an electric melee weapon."
 	]
-	quest.1000000000007263.title: "Maça Elétrica"
+	quest.1000000000007263.title: "Electric Mace"
 	quest.1000000000007264.quest_desc: [
-		"O §aExotraje§r é a armadura elétrica do Oritech."
+		"The §aExosuit§r is Oritech's electric armor."
 	]
-	quest.1000000000007264.title: "Exotraje"
+	quest.1000000000007264.title: "Exosuit"
 	quest.1000000000007265.quest_desc: [
-		"O §aJetpack§r permite voar."
+		"The §aJetpack§r lets you fly."
 	]
 	quest.1000000000007265.title: "Jetpack"
 	quest.1000000000007266.quest_desc: [
-		"A §aPicareta de Prometeu§r é uma das ferramentas mais avançadas do Oritech."
+		"The §aPromethium Pickaxe§r is one of Oritech's most advanced tools."
 	]
-	quest.1000000000007266.title: "Picareta de Prometeu"
+	quest.1000000000007266.title: "Promethium Pickaxe"
 	quest.1000000000007267.quest_desc: [
-		"§eAprimoramentos Cibernéticos§r"
+		"§eCybernetic Enhancements§r"
 		""
-		"A §aEstação de Pesquisa Básica§r desbloqueia as primeiras melhorias cibernéticas para o jogador."
+		"The §aBasic Research Station§r unlocks the first cybernetic upgrades for the player."
 	]
-	quest.1000000000007267.title: "Estação de Pesquisa Básica"
+	quest.1000000000007267.title: "Basic Research Station"
 	quest.1000000000007268.quest_desc: [
-		"A §aEstação de Pesquisa Quântica§r desbloqueia melhorias mais avançadas."
+		"The §aQuantum Research Station§r unlocks more advanced upgrades."
 	]
-	quest.1000000000007268.title: "Estação de Pesquisa Quântica"
+	quest.1000000000007268.title: "Quantum Research Station"
 	quest.1000000000007269.quest_desc: [
-		"A §aEstação de Pesquisa Arcana§r desbloqueia melhorias arcanas."
+		"The §aArcane Research Station§r unlocks arcane upgrades."
 	]
-	quest.1000000000007269.title: "Estação de Pesquisa Arcana"
+	quest.1000000000007269.title: "Arcane Research Station"
 	quest.1000000000007270.quest_desc: [
-		"O §aCentro de Aumento Cibernético§r aplica as melhorias cibernéticas no jogador."
+		"The §aCybernetic Augmentation Center§r applies the cybernetic upgrades to the player."
 	]
-	quest.1000000000007270.title: "Centro de Aumento Cibernético"
+	quest.1000000000007270.title: "Cybernetic Augmentation Center"
 	quest.1000000000007271.quest_desc: [
-		"O §aEncantador Estabilizado§r é o encantador do Oritech, um parente avançado da mesa de encantamento."
+		"The §aStabilized Enchanter§r is Oritech's enchanter, an advanced relative of the enchanting table."
 	]
-	quest.1000000000007271.title: "Encantador Estabilizado"
+	quest.1000000000007271.title: "Stabilized Enchanter"
 	quest.1000000000007272.quest_desc: [
-		"§eEnergia Nuclear§r"
+		"§eNuclear Power§r"
 		""
-		"O §aPellet de Urânio§r é o combustível do reator, feito do processamento do urânio."
+		"The §aUranium Pellet§r is the reactor's fuel, made from processing uranium."
 	]
-	quest.1000000000007272.title: "Pellet de Urânio"
+	quest.1000000000007272.title: "Uranium Pellet"
 	quest.1000000000007273.quest_desc: [
-		"O §aControlador do Reator Nuclear§r é o centro de um reator de tamanho variável. Estude o projeto antes de ligar."
+		"The §aNuclear Reactor Controller§r is the center of a reactor of variable size. Study the design before turning it on."
 	]
-	quest.1000000000007273.title: "Controlador do Reator"
+	quest.1000000000007273.title: "Reactor Controller"
 	quest.1000000000007274.quest_desc: [
-		"A §aParede do Reator§r forma a estrutura externa do reator."
+		"The §aReactor Wall§r forms the reactor's outer structure."
 	]
-	quest.1000000000007274.title: "Parede do Reator"
+	quest.1000000000007274.title: "Reactor Wall"
 	quest.1000000000007275.quest_desc: [
-		"A §aHaste de Combustível§r abriga o combustível do reator."
+		"The §aFuel Rod§r houses the reactor's fuel."
 	]
-	quest.1000000000007275.title: "Haste de Combustível"
+	quest.1000000000007275.title: "Fuel Rod"
 	quest.1000000000007276.quest_desc: [
-		"A §aPorta de Combustível§r é por onde o combustível entra no reator."
+		"The §aFuel Port§r is where fuel enters the reactor."
 	]
-	quest.1000000000007276.title: "Porta de Combustível"
+	quest.1000000000007276.title: "Fuel Port"
 	quest.1000000000007277.quest_desc: [
-		"A §aPorta de Energia§r é por onde a energia sai do reator."
+		"The §aEnergy Port§r is where energy leaves the reactor."
 	]
-	quest.1000000000007277.title: "Porta de Energia"
+	quest.1000000000007277.title: "Energy Port"
 	quest.1000000000007278.quest_desc: [
-		"O §aCano de Calor§r move calor dentro do reator."
+		"The §aHeat Pipe§r moves heat inside the reactor."
 	]
-	quest.1000000000007278.title: "Cano de Calor"
+	quest.1000000000007278.title: "Heat Pipe"
 	quest.1000000000007279.quest_desc: [
-		"O §aRefletor de Nêutrons§r ajuda a aumentar o rendimento do reator."
+		"The §aNeutron Reflector§r helps increase the reactor's output."
 	]
-	quest.1000000000007279.title: "Refletor de Nêutrons"
+	quest.1000000000007279.title: "Neutron Reflector"
 	quest.1000000000007280.quest_desc: [
-		"§eFísica de Partículas§r"
+		"§eParticle Physics§r"
 		""
-		"O §aControlador do Acelerador§r é o centro do acelerador de partículas, um multibloco do Oritech."
+		"The §aAccelerator Controller§r is the center of the particle accelerator, an Oritech multiblock."
 	]
-	quest.1000000000007280.title: "Controlador do Acelerador"
+	quest.1000000000007280.title: "Accelerator Controller"
 	quest.1000000000007281.quest_desc: [
-		"O §aMotor do Acelerador§r acelera as partículas dentro do anel."
+		"The §aAccelerator Motor§r speeds up the particles inside the ring."
 	]
-	quest.1000000000007281.title: "Motor do Acelerador"
+	quest.1000000000007281.title: "Accelerator Motor"
 	quest.1000000000007282.quest_desc: [
-		"O §aAnel Guia§r forma o caminho circular das partículas."
+		"The §aGuide Ring§r forms the circular path of the particles."
 	]
-	quest.1000000000007282.title: "Anel Guia do Acelerador"
+	quest.1000000000007282.title: "Accelerator Guide Ring"
 	quest.1000000000007283.quest_desc: [
-		"O §aSensor de Velocidade§r mede a velocidade das partículas no acelerador."
+		"The §aSpeed Sensor§r measures the speed of the particles in the accelerator."
 	]
-	quest.1000000000007283.title: "Sensor de Velocidade do Acelerador"
+	quest.1000000000007283.title: "Accelerator Speed Sensor"
 	quest.1000000000007284.quest_desc: [
-		"O §aColetor de Táquions§r faz parte do acelerador de partículas."
+		"The §aTachyon Collector§r is part of the particle accelerator."
 	]
-	quest.1000000000007284.title: "Coletor de Táquions"
+	quest.1000000000007284.title: "Tachyon Collector"
 }

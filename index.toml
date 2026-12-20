@@ -298,7 +298,7 @@ hash = "5819a2a0f9c55524cfed92d36764daac0bd2bf1b7d45c26315880b32a258dfc8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/nuclearscience.snbt"
-hash = "b0055cef6b54f48abd13aa997e1deb6b50ec24805fde2beb2451452f0fba4c0b"
+hash = "089d1a20f440d0f7dd3c844bfeba1f5c11d1b8966b42abf019fbd95d8e201ad3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_comeco.snbt"
@@ -318,11 +318,11 @@ hash = "e2222597381c72c87bfeb09d182b7c838a073f4187979c01db4847df68a89a5a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/oritech.snbt"
-hash = "95c5d718a0bf1a21dd360644fd7d3ed56d87fe8223af8f7927cb595f23e5e659"
+hash = "60dba637706cb483ed275a9c9f7bc6452402ed505f6575bd13ce7409d0fcdf29"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt"
-hash = "392f31d8fa0328b1834d8819c4170d3698980b6f06a150c4ce52ad0e95c04242"
+hash = "40a456d4debb20fb5c11fd1fae6f7fb3c407487a099034d3b7767bed49426dbb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/steam_n_rails.snbt"

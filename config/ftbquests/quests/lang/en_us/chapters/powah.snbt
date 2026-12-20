@@ -1,331 +1,331 @@
 {
 	quest.2000000000094001.quest_desc: [
-		"A pasta dielétrica é a base de quase tudo no Powah: carcaças, hastes e cabos dependem dela."
+		"Dielectric paste is the base of almost everything in Powah: casings, rods and cables all depend on it."
 	]
-	quest.2000000000094001.title: "Pasta Dielétrica"
+	quest.2000000000094001.title: "Dielectric Paste"
 	quest.2000000000094002.quest_desc: [
-		"A carcaça é o corpo dos geradores, das células e do Orbe de Energização."
+		"The casing is the body of generators, cells and the Energizing Orb."
 	]
-	quest.2000000000094002.title: "Carcaça Dielétrica"
+	quest.2000000000094002.title: "Dielectric Casing"
 	quest.2000000000094003.quest_desc: [
-		"As hastes isolam e conectam as peças. Você precisa da vertical e da horizontal."
+		"Rods insulate and connect the parts. You need both the vertical and the horizontal one."
 	]
-	quest.2000000000094003.title: "Hastes Dielétricas"
+	quest.2000000000094003.title: "Dielectric Rods"
 	quest.2000000000094004.quest_desc: [
-		"A haste manda energia para o Orbe. Só as hastes precisam de energia; o Orbe não."
+		"The rod sends energy to the Orb. Only the rods need energy; the Orb does not."
 	]
-	quest.2000000000094004.title: "Haste de Energização"
+	quest.2000000000094004.title: "Energizing Rod"
 	quest.2000000000094005.quest_desc: [
-		"O Orbe é a porta de entrada para tudo acima do tier inicial. Coloque-o e deixe hastes energizadas por perto."
+		"The Orb is the gateway to everything above the starter tier. Place it and leave energized rods nearby."
 	]
-	quest.2000000000094005.title: "Orbe de Energização"
+	quest.2000000000094005.title: "Energizing Orb"
 	quest.2000000000094006.quest_desc: [
-		"O aço energizado é feito no Orbe a partir de ferro e ouro, e abre as máquinas mais avançadas."
+		"Energized steel is made in the Orb from iron and gold, and unlocks the most advanced machines."
 	]
-	quest.2000000000094006.title: "Aço Energizado"
+	quest.2000000000094006.title: "Energized Steel"
 	quest.2000000000094007.quest_desc: [
-		"A chave serve para configurar e retirar as máquinas do mod."
+		"The wrench configures and picks up the mod's machines."
 	]
-	quest.2000000000094007.title: "Chave Inglesa do Powah"
+	quest.2000000000094007.title: "Powah Wrench"
 	quest.2000000000094008.quest_desc: [
-		"A uraninita bruta vem do minério de uraninita, que gera no subsolo do Overworld."
+		"Raw uraninite comes from uraninite ore, which generates underground in the Overworld."
 	]
-	quest.2000000000094008.title: "Uraninita Bruta"
+	quest.2000000000094008.title: "Raw Uraninite"
 	quest.2000000000094009.quest_desc: [
-		"O gelo seco é um material do Powah que gera em biomas do Overworld."
+		"Dry ice is a Powah material that generates in Overworld biomes."
 	]
-	quest.2000000000094009.title: "Gelo Seco"
+	quest.2000000000094009.title: "Dry Ice"
 	quest.2000000000094010.quest_desc: [
-		"A uraninita é feita no Orbe de Energização a partir do minério e alimenta o Reator."
+		"Uraninite is made in the Energizing Orb from the ore and fuels the Reactor."
 	]
-	quest.2000000000094010.title: "Uraninita"
+	quest.2000000000094010.title: "Uraninite"
 	quest.2000000000094011.quest_desc: [
-		"O cristal blazing é feito no Orbe e abre o tier Blazing."
+		"The blazing crystal is made in the Orb and unlocks the Blazing tier."
 	]
-	quest.2000000000094011.title: "Cristal Blazing"
+	quest.2000000000094011.title: "Blazing Crystal"
 	quest.2000000000094012.quest_desc: [
-		"O próximo cristal da escada de materiais do Powah."
+		"The next crystal in Powah's material ladder."
 	]
-	quest.2000000000094012.title: "Cristal Niotic"
+	quest.2000000000094012.title: "Niotic Crystal"
 	quest.2000000000094013.quest_desc: [
-		"O penúltimo cristal da escada."
+		"The second-to-last crystal in the ladder."
 	]
-	quest.2000000000094013.title: "Cristal Spirited"
+	quest.2000000000094013.title: "Spirited Crystal"
 	quest.2000000000094014.quest_desc: [
-		"O cristal do tier mais alto do Powah."
+		"The crystal of Powah's highest tier."
 	]
-	quest.2000000000094014.title: "Cristal Nitro"
+	quest.2000000000094014.title: "Nitro Crystal"
 	quest.2000000000094015.quest_desc: [
-		"Furnator Inicial. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+		"Starter Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094016.quest_desc: [
-		"Furnator Básico. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+		"Basic Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094017.quest_desc: [
-		"Furnator Reforçado. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+		"Hardened Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094018.quest_desc: [
-		"Furnator Flamejante. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+		"Blazing Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094019.quest_desc: [
-		"Furnator Niótico. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+		"Niotic Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094020.quest_desc: [
-		"Furnator Espiritual. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+		"Spirited Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094021.quest_desc: [
-		"Furnator Nitro. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+		"Nitro Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094022.quest_desc: [
-		"Magmator Inicial. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+		"Starter Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094023.quest_desc: [
-		"Magmator Básico. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+		"Basic Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094024.quest_desc: [
-		"Magmator Reforçado. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+		"Hardened Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094025.quest_desc: [
-		"Magmator Flamejante. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+		"Blazing Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094026.quest_desc: [
-		"Magmator Niótico. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+		"Niotic Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094027.quest_desc: [
-		"Magmator Espiritual. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+		"Spirited Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094028.quest_desc: [
-		"Magmator Nitro. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+		"Nitro Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094029.quest_desc: [
-		"Painel Solar Inicial. Gera energia durante o dia. Níveis mais altos rendem mais."
+		"Starter Solar Panel. Generates energy during the day. Higher tiers yield more."
 	]
 	quest.2000000000094030.quest_desc: [
-		"Painel Solar Básico. Gera energia durante o dia. Níveis mais altos rendem mais."
+		"Basic Solar Panel. Generates energy during the day. Higher tiers yield more."
 	]
 	quest.2000000000094031.quest_desc: [
-		"Painel Solar Reforçado. Gera energia durante o dia. Níveis mais altos rendem mais."
+		"Hardened Solar Panel. Generates energy during the day. Higher tiers yield more."
 	]
 	quest.2000000000094032.quest_desc: [
-		"Painel Solar Flamejante. Gera energia durante o dia. Níveis mais altos rendem mais."
+		"Blazing Solar Panel. Generates energy during the day. Higher tiers yield more."
 	]
 	quest.2000000000094033.quest_desc: [
-		"Painel Solar Niótico. Gera energia durante o dia. Níveis mais altos rendem mais."
+		"Niotic Solar Panel. Generates energy during the day. Higher tiers yield more."
 	]
 	quest.2000000000094034.quest_desc: [
-		"Painel Solar Espiritual. Gera energia durante o dia. Níveis mais altos rendem mais."
+		"Spirited Solar Panel. Generates energy during the day. Higher tiers yield more."
 	]
 	quest.2000000000094035.quest_desc: [
-		"Painel Solar Nitro. Gera energia durante o dia. Níveis mais altos rendem mais."
+		"Nitro Solar Panel. Generates energy during the day. Higher tiers yield more."
 	]
 	quest.2000000000094036.quest_desc: [
-		"Gerador Termoelétrico Inicial. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+		"Starter Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094037.quest_desc: [
-		"Gerador Termoelétrico Básico. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+		"Basic Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094038.quest_desc: [
-		"Gerador Termoelétrico Reforçado. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+		"Hardened Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094039.quest_desc: [
-		"Gerador Termoelétrico Flamejante. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+		"Blazing Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094040.quest_desc: [
-		"Gerador Termoelétrico Niótico. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+		"Niotic Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094041.quest_desc: [
-		"Gerador Termoelétrico Espiritual. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+		"Spirited Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094042.quest_desc: [
-		"Gerador Termoelétrico Nitro. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+		"Nitro Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 	]
 	quest.2000000000094043.quest_desc: [
-		"Reator Inicial. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+		"Starter Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 	]
 	quest.2000000000094044.quest_desc: [
-		"Reator Básico. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+		"Basic Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 	]
 	quest.2000000000094045.quest_desc: [
-		"Reator Reforçado. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+		"Hardened Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 	]
 	quest.2000000000094046.quest_desc: [
-		"Reator Flamejante. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+		"Blazing Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 	]
 	quest.2000000000094047.quest_desc: [
-		"Reator Niótico. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+		"Niotic Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 	]
 	quest.2000000000094048.quest_desc: [
-		"Reator Espiritual. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+		"Spirited Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 	]
 	quest.2000000000094049.quest_desc: [
-		"Reator Nitro. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+		"Nitro Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 	]
 	quest.2000000000094050.quest_desc: [
-		"Célula de Energia Inicial. Guarda energia. Níveis mais altos rendem mais."
+		"Starter Energy Cell. Stores energy. Higher tiers yield more."
 	]
 	quest.2000000000094051.quest_desc: [
-		"Célula de Energia Básico. Guarda energia. Níveis mais altos rendem mais."
+		"Basic Energy Cell. Stores energy. Higher tiers yield more."
 	]
 	quest.2000000000094052.quest_desc: [
-		"Célula de Energia Reforçado. Guarda energia. Níveis mais altos rendem mais."
+		"Hardened Energy Cell. Stores energy. Higher tiers yield more."
 	]
 	quest.2000000000094053.quest_desc: [
-		"Célula de Energia Flamejante. Guarda energia. Níveis mais altos rendem mais."
+		"Blazing Energy Cell. Stores energy. Higher tiers yield more."
 	]
 	quest.2000000000094054.quest_desc: [
-		"Célula de Energia Niótico. Guarda energia. Níveis mais altos rendem mais."
+		"Niotic Energy Cell. Stores energy. Higher tiers yield more."
 	]
 	quest.2000000000094055.quest_desc: [
-		"Célula de Energia Espiritual. Guarda energia. Níveis mais altos rendem mais."
+		"Spirited Energy Cell. Stores energy. Higher tiers yield more."
 	]
 	quest.2000000000094056.quest_desc: [
-		"Célula de Energia Nitro. Guarda energia. Níveis mais altos rendem mais."
+		"Nitro Energy Cell. Stores energy. Higher tiers yield more."
 	]
 	quest.2000000000094057.quest_desc: [
-		"Bateria Inicial. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+		"Starter Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 	]
 	quest.2000000000094058.quest_desc: [
-		"Bateria Básico. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+		"Basic Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 	]
 	quest.2000000000094059.quest_desc: [
-		"Bateria Reforçado. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+		"Hardened Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 	]
 	quest.2000000000094060.quest_desc: [
-		"Bateria Flamejante. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+		"Blazing Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 	]
 	quest.2000000000094061.quest_desc: [
-		"Bateria Niótico. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+		"Niotic Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 	]
 	quest.2000000000094062.quest_desc: [
-		"Bateria Espiritual. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+		"Spirited Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 	]
 	quest.2000000000094063.quest_desc: [
-		"Bateria Nitro. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+		"Nitro Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 	]
 	quest.2000000000094064.quest_desc: [
-		"Célula Ender Inicial. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+		"Starter Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 	]
 	quest.2000000000094065.quest_desc: [
-		"Célula Ender Básico. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+		"Basic Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 	]
 	quest.2000000000094066.quest_desc: [
-		"Célula Ender Reforçado. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+		"Hardened Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 	]
 	quest.2000000000094067.quest_desc: [
-		"Célula Ender Flamejante. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+		"Blazing Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 	]
 	quest.2000000000094068.quest_desc: [
-		"Célula Ender Niótico. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+		"Niotic Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 	]
 	quest.2000000000094069.quest_desc: [
-		"Célula Ender Espiritual. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+		"Spirited Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 	]
 	quest.2000000000094070.quest_desc: [
-		"Célula Ender Nitro. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+		"Nitro Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 	]
 	quest.2000000000094071.quest_desc: [
-		"Cabo de Energia Inicial. Leva energia entre blocos. Níveis mais altos rendem mais."
+		"Starter Energy Cable. Carries energy between blocks. Higher tiers yield more."
 	]
 	quest.2000000000094072.quest_desc: [
-		"Cabo de Energia Básico. Leva energia entre blocos. Níveis mais altos rendem mais."
+		"Basic Energy Cable. Carries energy between blocks. Higher tiers yield more."
 	]
 	quest.2000000000094073.quest_desc: [
-		"Cabo de Energia Reforçado. Leva energia entre blocos. Níveis mais altos rendem mais."
+		"Hardened Energy Cable. Carries energy between blocks. Higher tiers yield more."
 	]
 	quest.2000000000094074.quest_desc: [
-		"Cabo de Energia Flamejante. Leva energia entre blocos. Níveis mais altos rendem mais."
+		"Blazing Energy Cable. Carries energy between blocks. Higher tiers yield more."
 	]
 	quest.2000000000094075.quest_desc: [
-		"Cabo de Energia Niótico. Leva energia entre blocos. Níveis mais altos rendem mais."
+		"Niotic Energy Cable. Carries energy between blocks. Higher tiers yield more."
 	]
 	quest.2000000000094076.quest_desc: [
-		"Cabo de Energia Espiritual. Leva energia entre blocos. Níveis mais altos rendem mais."
+		"Spirited Energy Cable. Carries energy between blocks. Higher tiers yield more."
 	]
 	quest.2000000000094077.quest_desc: [
-		"Cabo de Energia Nitro. Leva energia entre blocos. Níveis mais altos rendem mais."
+		"Nitro Energy Cable. Carries energy between blocks. Higher tiers yield more."
 	]
 	quest.2000000000094078.quest_desc: [
-		"Ender Gate Inicial. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+		"Starter Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 	]
 	quest.2000000000094079.quest_desc: [
-		"Ender Gate Básico. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+		"Basic Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 	]
 	quest.2000000000094080.quest_desc: [
-		"Ender Gate Reforçado. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+		"Hardened Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 	]
 	quest.2000000000094081.quest_desc: [
-		"Ender Gate Flamejante. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+		"Blazing Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 	]
 	quest.2000000000094082.quest_desc: [
-		"Ender Gate Niótico. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+		"Niotic Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 	]
 	quest.2000000000094083.quest_desc: [
-		"Ender Gate Espiritual. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+		"Spirited Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 	]
 	quest.2000000000094084.quest_desc: [
-		"Ender Gate Nitro. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+		"Nitro Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 	]
 	quest.2000000000094085.quest_desc: [
-		"Funil de Energia Inicial. Carrega itens colocados nele. Níveis mais altos rendem mais."
+		"Starter Energy Hopper. Charges items placed in it. Higher tiers yield more."
 	]
 	quest.2000000000094086.quest_desc: [
-		"Funil de Energia Básico. Carrega itens colocados nele. Níveis mais altos rendem mais."
+		"Basic Energy Hopper. Charges items placed in it. Higher tiers yield more."
 	]
 	quest.2000000000094087.quest_desc: [
-		"Funil de Energia Reforçado. Carrega itens colocados nele. Níveis mais altos rendem mais."
+		"Hardened Energy Hopper. Charges items placed in it. Higher tiers yield more."
 	]
 	quest.2000000000094088.quest_desc: [
-		"Funil de Energia Flamejante. Carrega itens colocados nele. Níveis mais altos rendem mais."
+		"Blazing Energy Hopper. Charges items placed in it. Higher tiers yield more."
 	]
 	quest.2000000000094089.quest_desc: [
-		"Funil de Energia Niótico. Carrega itens colocados nele. Níveis mais altos rendem mais."
+		"Niotic Energy Hopper. Charges items placed in it. Higher tiers yield more."
 	]
 	quest.2000000000094090.quest_desc: [
-		"Funil de Energia Espiritual. Carrega itens colocados nele. Níveis mais altos rendem mais."
+		"Spirited Energy Hopper. Charges items placed in it. Higher tiers yield more."
 	]
 	quest.2000000000094091.quest_desc: [
-		"Funil de Energia Nitro. Carrega itens colocados nele. Níveis mais altos rendem mais."
+		"Nitro Energy Hopper. Charges items placed in it. Higher tiers yield more."
 	]
 	quest.2000000000094092.quest_desc: [
-		"Descarregador de Energia Inicial. Descarrega energia de itens. Níveis mais altos rendem mais."
+		"Starter Energy Discharger. Drains energy from items. Higher tiers yield more."
 	]
 	quest.2000000000094093.quest_desc: [
-		"Descarregador de Energia Básico. Descarrega energia de itens. Níveis mais altos rendem mais."
+		"Basic Energy Discharger. Drains energy from items. Higher tiers yield more."
 	]
 	quest.2000000000094094.quest_desc: [
-		"Descarregador de Energia Reforçado. Descarrega energia de itens. Níveis mais altos rendem mais."
+		"Hardened Energy Discharger. Drains energy from items. Higher tiers yield more."
 	]
 	quest.2000000000094095.quest_desc: [
-		"Descarregador de Energia Flamejante. Descarrega energia de itens. Níveis mais altos rendem mais."
+		"Blazing Energy Discharger. Drains energy from items. Higher tiers yield more."
 	]
 	quest.2000000000094096.quest_desc: [
-		"Descarregador de Energia Niótico. Descarrega energia de itens. Níveis mais altos rendem mais."
+		"Niotic Energy Discharger. Drains energy from items. Higher tiers yield more."
 	]
 	quest.2000000000094097.quest_desc: [
-		"Descarregador de Energia Espiritual. Descarrega energia de itens. Níveis mais altos rendem mais."
+		"Spirited Energy Discharger. Drains energy from items. Higher tiers yield more."
 	]
 	quest.2000000000094098.quest_desc: [
-		"Descarregador de Energia Nitro. Descarrega energia de itens. Níveis mais altos rendem mais."
+		"Nitro Energy Discharger. Drains energy from items. Higher tiers yield more."
 	]
 	quest.2000000000094099.quest_desc: [
-		"Transmissor de Jogador Inicial. Carrega a energia do jogador. Níveis mais altos rendem mais."
+		"Starter Player Transmitter. Charges the player's energy. Higher tiers yield more."
 	]
 	quest.2000000000094100.quest_desc: [
-		"Transmissor de Jogador Básico. Carrega a energia do jogador. Níveis mais altos rendem mais."
+		"Basic Player Transmitter. Charges the player's energy. Higher tiers yield more."
 	]
 	quest.2000000000094101.quest_desc: [
-		"Transmissor de Jogador Reforçado. Carrega a energia do jogador. Níveis mais altos rendem mais."
+		"Hardened Player Transmitter. Charges the player's energy. Higher tiers yield more."
 	]
 	quest.2000000000094102.quest_desc: [
-		"Transmissor de Jogador Flamejante. Carrega a energia do jogador. Níveis mais altos rendem mais."
+		"Blazing Player Transmitter. Charges the player's energy. Higher tiers yield more."
 	]
 	quest.2000000000094103.quest_desc: [
-		"Transmissor de Jogador Niótico. Carrega a energia do jogador. Níveis mais altos rendem mais."
+		"Niotic Player Transmitter. Charges the player's energy. Higher tiers yield more."
 	]
 	quest.2000000000094104.quest_desc: [
-		"Transmissor de Jogador Espiritual. Carrega a energia do jogador. Níveis mais altos rendem mais."
+		"Spirited Player Transmitter. Charges the player's energy. Higher tiers yield more."
 	]
 	quest.2000000000094105.quest_desc: [
-		"Transmissor de Jogador Nitro. Carrega a energia do jogador. Níveis mais altos rendem mais."
+		"Nitro Player Transmitter. Charges the player's energy. Higher tiers yield more."
 	]
 }

@@ -1,292 +1,292 @@
 {
 	quest.1000000000007901.quest_desc: [
-		"§eÁtomos e Perigo§r"
+		"§eAtoms and Danger§r"
 		""
-		"O §aNuclear Science§r é um complemento do Electrodynamics: traz radiação, reatores de fissão e fusão, aceleradores de partículas e muito mais, usando a eletricidade e as máquinas do Electrodynamics."
+		"§aNuclear Science§r is an Electrodynamics add-on: it brings radiation, fission and fusion reactors, particle accelerators and much more, using Electrodynamics' electricity and machines."
 		""
-		"Leia o guia do mod antes de ligar um reator."
+		"Read the mod's guide before turning on a reactor."
 	]
-	quest.1000000000007901.title: "Bem-vindo ao Nuclear Science"
+	quest.1000000000007901.title: "Welcome to Nuclear Science"
 	quest.1000000000007902.quest_desc: [
-		"O urânio (uraninita) e o tório (torianita) vêm do Electrodynamics e são a matéria-prima deste mod. Cuidado: itens e blocos radioativos emitem radiação."
+		"Uranium (uraninite) and thorium (thorianite) come from Electrodynamics and are this mod's raw material. Careful: radioactive items and blocks give off radiation."
 	]
-	quest.1000000000007902.title: "Minérios Radioativos"
+	quest.1000000000007902.title: "Radioactive Ores"
 	quest.1000000000007903.quest_desc: [
-		"§eMedindo a Radiação§r"
+		"§eMeasuring Radiation§r"
 		""
-		"O Contador Geiger mede a radiação ao redor. Você também vê o quanto um item é radioativo segurando Ctrl sobre ele no inventário."
+		"The Geiger Counter measures the radiation around you. You can also see how radioactive an item is by holding Ctrl over it in your inventory."
 	]
-	quest.1000000000007903.title: "Contador Geiger"
+	quest.1000000000007903.title: "Geiger Counter"
 	quest.1000000000007904.quest_desc: [
-		"A pílula de iodo dá resistência limitada à radiação por alguns minutos. É uma proteção temporária."
+		"The iodine pill gives limited radiation resistance for a few minutes. It is temporary protection."
 	]
-	quest.1000000000007904.title: "Pílula de Iodo"
+	quest.1000000000007904.title: "Iodine Pill"
 	quest.1000000000007905.quest_desc: [
-		"O Traje Hazmat protege da radiação, mas gasta durabilidade enquanto você o usa."
+		"The Hazmat Suit protects against radiation, but loses durability while you wear it."
 	]
-	quest.1000000000007905.title: "Traje Hazmat"
+	quest.1000000000007905.title: "Hazmat Suit"
 	quest.1000000000007906.quest_desc: [
-		"Blocos revestidos de chumbo reduzem a radiação que passa por eles. Como o jogador tem 2 blocos de altura, use 2 blocos para se proteger por completo."
+		"Lead-lined blocks reduce the radiation passing through them. Since the player is 2 blocks tall, use 2 blocks to be fully shielded."
 	]
-	quest.1000000000007906.title: "Blocos Revestidos de Chumbo"
+	quest.1000000000007906.title: "Lead-Lined Blocks"
 	quest.1000000000007907.quest_desc: [
-		"A versão reforçada do traje tem mais durabilidade, mas, no fim, ela também acaba gastando."
+		"The reinforced version of the suit has more durability, but in the end it wears out as well."
 	]
-	quest.1000000000007907.title: "Hazmat Reforçado"
+	quest.1000000000007907.title: "Reinforced Hazmat"
 	quest.1000000000007908.quest_desc: [
-		"A Câmara de Nuvem, ligada e abastecida com metanol líquido, mostra todas as fontes de radiação ao redor, dentro de um certo raio."
+		"The Cloud Chamber, powered and supplied with liquid methanol, shows every radiation source around, within a certain radius."
 	]
-	quest.1000000000007908.title: "Câmara de Nuvem"
+	quest.1000000000007908.title: "Cloud Chamber"
 	quest.1000000000007909.quest_desc: [
-		"O Antídoto remove por completo o efeito de radiação."
+		"The Antidote completely removes the radiation effect."
 	]
-	quest.1000000000007909.title: "Antídoto"
+	quest.1000000000007909.title: "Antidote"
 	quest.1000000000007910.quest_desc: [
-		"O Purificador de Fallout ajuda a limpar a radiação do ambiente. A radiação pode ser permanente, temporária ou se dissipar com o tempo."
+		"The Fallout Scrubber helps clean radiation from the environment. Radiation can be permanent, temporary or fade away over time."
 	]
-	quest.1000000000007910.title: "Purificador de Fallout"
+	quest.1000000000007910.title: "Fallout Scrubber"
 	quest.1000000000007911.quest_desc: [
-		"§eProcessando Urânio§r"
+		"§eProcessing Uranium§r"
 		""
-		"O Bolo Amarelo é um concentrado de urânio, o primeiro passo do processamento."
+		"Yellowcake is a uranium concentrate, the first step of processing."
 	]
-	quest.1000000000007911.title: "Bolo Amarelo"
+	quest.1000000000007911.title: "Yellowcake"
 	quest.1000000000007912.quest_desc: [
-		"O Extrator Químico faz parte da cadeia de processamento de materiais radioativos. Veja a receita e os usos no JEI."
+		"The Chemical Extractor is part of the radioactive material processing chain. See the recipe and uses in JEI."
 	]
-	quest.1000000000007912.title: "Extrator Químico"
+	quest.1000000000007912.title: "Chemical Extractor"
 	quest.1000000000007913.quest_desc: [
-		"O Processador Radioativo faz parte da cadeia de processamento de materiais radioativos. Veja a receita e os usos no JEI."
+		"The Radioactive Processor is part of the radioactive material processing chain. See the recipe and uses in JEI."
 	]
-	quest.1000000000007913.title: "Processador Radioativo"
+	quest.1000000000007913.title: "Radioactive Processor"
 	quest.1000000000007914.quest_desc: [
-		"A Caldeira Nuclear faz parte da cadeia que prepara o urânio para a centrifugação. Veja os detalhes no JEI."
+		"The Nuclear Boiler is part of the chain that prepares uranium for centrifuging. See the details in JEI."
 	]
-	quest.1000000000007914.title: "Caldeira Nuclear"
+	quest.1000000000007914.title: "Nuclear Boiler"
 	quest.1000000000007915.quest_desc: [
-		"A Centrífuga a Gás separa o hexafluoreto de urânio em seus isótopos U-235 e U-238, na proporção de 17,5% para 82,5%. Ela funciona sem parar enquanto tiver gás, e produz um item a cada 2500 mB acumulados."
+		"The Gas Centrifuge separates uranium hexafluoride into its isotopes U-235 and U-238, at a ratio of 17.5% to 82.5%. It runs nonstop as long as it has gas, and produces one item for every 2500 mB accumulated."
 	]
-	quest.1000000000007915.title: "Centrífuga a Gás"
+	quest.1000000000007915.title: "Gas Centrifuge"
 	quest.1000000000007916.quest_desc: [
-		"O Urânio-235 é o isótopo físsil usado no combustível enriquecido."
+		"Uranium-235 is the fissile isotope used in enriched fuel."
 	]
-	quest.1000000000007916.title: "Urânio-235"
+	quest.1000000000007916.title: "Uranium-235"
 	quest.1000000000007917.quest_desc: [
-		"O Urânio-238 é o isótopo mais abundante do urânio."
+		"Uranium-238 is uranium's most abundant isotope."
 	]
-	quest.1000000000007917.title: "Urânio-238"
+	quest.1000000000007917.title: "Uranium-238"
 	quest.1000000000007918.quest_desc: [
-		"A barra de combustível enriquecido aquece o reator de fissão. Quanto mais quente o núcleo, mais vapor e mais eletricidade."
+		"The enriched fuel rod heats the fission reactor. The hotter the core, the more steam and the more electricity."
 	]
-	quest.1000000000007918.title: "Combustível Enriquecido"
+	quest.1000000000007918.title: "Enriched Fuel"
 	quest.1000000000007919.quest_desc: [
-		"Esta barra esquenta ainda mais o núcleo. Um conjunto completo de algumas barras pode causar o derretimento: misture combustíveis ou use uma barra de controle."
+		"This rod heats the core even more. A full set of a few rods can cause a meltdown: mix fuels or use a control rod."
 	]
-	quest.1000000000007919.title: "Combustível Altamente Enriquecido"
+	quest.1000000000007919.title: "Highly Enriched Fuel"
 	quest.1000000000007920.quest_desc: [
-		"O Reprocessador de Combustível trata barras de combustível usadas. Veja os detalhes no JEI."
+		"The Fuel Reprocessor treats spent fuel rods. See the details in JEI."
 	]
-	quest.1000000000007920.title: "Reprocessador de Combustível"
+	quest.1000000000007920.title: "Fuel Reprocessor"
 	quest.1000000000007921.quest_desc: [
-		"O Plutônio-239 é um material avançado, ligado ao combustível de plutônio."
+		"Plutonium-239 is an advanced material, tied to plutonium fuel."
 	]
-	quest.1000000000007921.title: "Plutônio-239"
+	quest.1000000000007921.title: "Plutonium-239"
 	quest.1000000000007922.quest_desc: [
-		"A barra de combustível de plutônio é uma das opções para aquecer o núcleo do reator."
+		"The plutonium fuel rod is one of the options for heating the reactor core."
 	]
-	quest.1000000000007922.title: "Combustível de Plutônio"
+	quest.1000000000007922.title: "Plutonium Fuel"
 	quest.1000000000007923.quest_desc: [
-		"§eEnergia Atômica§r"
+		"§eAtomic Power§r"
 		""
-		"O Reator de Fissão é a primeira fonte de energia atômica do mod: rudimentar, mas barata. Monte o núcleo com um volume de água de no mínimo 5x5x2 (o recomendado é 7x7x2) e cubra o topo da água com turbinas."
+		"The Fission Reactor is the mod's first atomic power source: rudimentary, but cheap. Build the core with a body of water at least 5x5x2 (7x7x2 is recommended) and cover the top of the water with turbines."
 	]
-	quest.1000000000007923.title: "Núcleo do Reator de Fissão"
+	quest.1000000000007923.title: "Fission Reactor Core"
 	quest.1000000000007924.quest_desc: [
-		"Coloque a barra embaixo do núcleo. Clique direito para estender e Shift+clique direito para recolher: quanto mais estendida, menor a taxa de fissão."
+		"Place the rod under the core. Right-click to extend and Shift+right-click to retract: the more extended, the lower the fission rate."
 	]
-	quest.1000000000007924.title: "Barra de Controle de Fissão"
+	quest.1000000000007924.title: "Fission Control Rod"
 	quest.1000000000007925.quest_desc: [
-		"As turbinas geram a energia: quanto mais quente o vapor, maior a voltagem. Ligue um fio no topo. Um grupo 3x3 vira uma turbina grande se você acertar a do centro com uma chave inglesa."
+		"Turbines generate the power: the hotter the steam, the higher the voltage. Attach a wire to the top. A 3x3 group becomes a large turbine if you hit the center one with a wrench."
 	]
-	quest.1000000000007925.title: "Turbina a Vapor"
+	quest.1000000000007925.title: "Steam Turbine"
 	quest.1000000000007926.quest_desc: [
-		"O Funil de Vapor transporta o vapor dos reatores por canos de gás. Coloque-o onde uma turbina iria."
+		"The Steam Funnel carries steam from the reactors through gas pipes. Place it where a turbine would go."
 	]
-	quest.1000000000007926.title: "Funil de Vapor"
+	quest.1000000000007926.title: "Steam Funnel"
 	quest.1000000000007927.quest_desc: [
-		"Colocar uma Célula de Deutério no núcleo ativo dá uma chance de transformá-la em Célula de Trítio."
+		"Placing a Deuterium Cell in the active core gives a chance of turning it into a Tritium Cell."
 	]
-	quest.1000000000007927.title: "Célula de Deutério"
+	quest.1000000000007927.title: "Deuterium Cell"
 	quest.1000000000007928.quest_desc: [
-		"A Célula de Trítio é um dos combustíveis do reator de fusão."
+		"The Tritium Cell is one of the fusion reactor's fuels."
 	]
-	quest.1000000000007928.title: "Célula de Trítio"
+	quest.1000000000007928.title: "Tritium Cell"
 	quest.1000000000007929.quest_desc: [
-		"O Gerador de Radioisótopos usa o calor natural do decaimento radioativo para gerar eletricidade. Basta colocar um item radioativo nele."
+		"The Radioisotope Generator uses the natural heat of radioactive decay to generate electricity. Just put a radioactive item in it."
 	]
-	quest.1000000000007929.title: "Gerador de Radioisótopos"
+	quest.1000000000007929.title: "Radioisotope Generator"
 	quest.1000000000007930.quest_desc: [
-		"O Polônio-210 é um material radioativo avançado. Veja os usos no JEI."
+		"Polonium-210 is an advanced radioactive material. See its uses in JEI."
 	]
-	quest.1000000000007930.title: "Polônio-210"
+	quest.1000000000007930.title: "Polonium-210"
 	quest.1000000000007931.quest_desc: [
-		"O Actínio-225 é um material radioativo avançado. Veja os usos no JEI."
+		"Actinium-225 is an advanced radioactive material. See its uses in JEI."
 	]
-	quest.1000000000007931.title: "Actínio-225"
+	quest.1000000000007931.title: "Actinium-225"
 	quest.1000000000007932.quest_desc: [
-		"§eReator de Sal Fundido§r"
+		"§eMolten Salt Reactor§r"
 		""
-		"O Reator de Sal Fundido é uma versão bem mais refinada, e mais cara, do reator de fissão. Comece colocando o Tampão de Congelamento e, em cima dele, o núcleo."
+		"The Molten Salt Reactor is a far more refined, and more expensive, version of the fission reactor. Start by placing the Freeze Plug and, on top of it, the core."
 	]
-	quest.1000000000007932.title: "Tampão de Congelamento do RSM"
+	quest.1000000000007932.title: "MSR Freeze Plug"
 	quest.1000000000007933.quest_desc: [
-		"Esse reator não pode derreter, mas queima o combustível mais rápido quanto mais quente fica."
+		"This reactor cannot melt down, but burns fuel faster the hotter it gets."
 	]
-	quest.1000000000007933.title: "Núcleo do Reator de Sal Fundido"
+	quest.1000000000007933.title: "Molten Salt Reactor Core"
 	quest.1000000000007934.quest_desc: [
-		"Posicione o Fornecedor de frente para a porta verde do núcleo. O Tampão e o Fornecedor precisam de um pouco de energia."
+		"Position the Supplier facing the core's green door. The Plug and the Supplier need a little energy."
 	]
-	quest.1000000000007934.title: "Fornecedor de Sal Fundido"
+	quest.1000000000007934.title: "Molten Salt Supplier"
 	quest.1000000000007935.quest_desc: [
-		"O FLiNaK é o sal condutor do reator. Ele é fornecido pelo Tampão de Congelamento e não é consumido."
+		"FLiNaK is the reactor's conductive salt. It is supplied by the Freeze Plug and is not consumed."
 	]
-	quest.1000000000007935.title: "Sal FLiNaK"
+	quest.1000000000007935.title: "FLiNaK Salt"
 	quest.1000000000007936.quest_desc: [
-		"A Poeira de Torianita é um ingrediente do combustível de sal do reator."
+		"Thorianite Dust is an ingredient of the reactor's salt fuel."
 	]
-	quest.1000000000007936.title: "Poeira de Torianita"
+	quest.1000000000007936.title: "Thorianite Dust"
 	quest.1000000000007937.quest_desc: [
-		"O combustível do reator de sal fundido. Ele precisa estar derretido para funcionar: coloque a pelota no Fornecedor de Sal Fundido."
+		"The molten salt reactor's fuel. It must be melted to work: put the pellet in the Molten Salt Supplier."
 	]
-	quest.1000000000007937.title: "Sal Físsil (LiF-ThF4-UF4)"
+	quest.1000000000007937.title: "Fissile Salt (LiF-ThF4-UF4)"
 	quest.1000000000007938.quest_desc: [
-		"O Pré-Processador prepara o combustível do reator de sal fundido. Veja os detalhes no JEI."
+		"The Preprocessor prepares the molten salt reactor's fuel. See the details in JEI."
 	]
-	quest.1000000000007938.title: "Pré-Processador de Combustível do RSM"
+	quest.1000000000007938.title: "MSR Fuel Preprocessor"
 	quest.1000000000007939.quest_desc: [
-		"O Cano VS-Cerâmica leva o sal fundido a partir do topo do núcleo até o trocador de calor."
+		"The VS-Ceramic Pipe carries molten salt from the top of the core to the heat exchanger."
 	]
-	quest.1000000000007939.title: "Cano VS-Cerâmica"
+	quest.1000000000007939.title: "VS-Ceramic Pipe"
 	quest.1000000000007940.quest_desc: [
-		"O Trocador de Calor passa o calor do sal fundido para o fluido que vai gerar vapor."
+		"The Heat Exchanger passes the heat of the molten salt to the fluid that will generate steam."
 	]
-	quest.1000000000007940.title: "Trocador de Calor"
+	quest.1000000000007940.title: "Heat Exchanger"
 	quest.1000000000007941.quest_desc: [
-		"A Barra de Controle do RSM diminui o consumo de combustível do reator."
+		"The MSR Control Rod lowers the reactor's fuel consumption."
 	]
-	quest.1000000000007941.title: "Barra de Controle do RSM"
+	quest.1000000000007941.title: "MSR Control Rod"
 	quest.1000000000007942.quest_desc: [
-		"§eFusão e Partículas§r"
+		"§eFusion and Particles§r"
 		""
-		"Os Eletroímãs formam as estruturas do reator de fusão e do acelerador de partículas. Podem ser opacos ou de vidro."
+		"Electromagnets form the structures of the fusion reactor and the particle accelerator. They can be opaque or glass."
 	]
-	quest.1000000000007942.title: "Eletroímã"
+	quest.1000000000007942.title: "Electromagnet"
 	quest.1000000000007943.quest_desc: [
-		"O Vidro Eletromagnético faz o mesmo papel do eletroímã, mas deixa você ver o que acontece lá dentro."
+		"Electromagnetic Glass does the same job as the electromagnet, but lets you see what happens inside."
 	]
-	quest.1000000000007943.title: "Vidro Eletromagnético"
+	quest.1000000000007943.title: "Electromagnetic Glass"
 	quest.1000000000007944.quest_desc: [
-		"O Reator de Fusão é a maior fonte de energia do mod: mais de 6 MW. Monte um losango 13x13 de eletroímãs com o núcleo no centro, um anel nas laterais e outro losango como teto. Água por cima gera o vapor das turbinas, que operam a 480 V."
+		"The Fusion Reactor is the mod's biggest power source: over 6 MW. Build a 13x13 diamond shape of electromagnets with the core in the center, a ring on the sides and another diamond as the roof. Water on top generates the steam for the turbines, which run at 480 V."
 		""
-		"O núcleo precisa de 50 kJ/t a 480 V para funcionar e usa Células de Deutério e de Trítio como combustível."
+		"The core needs 50 kJ/t at 480 V to work and uses Deuterium and Tritium Cells as fuel."
 	]
-	quest.1000000000007944.title: "Núcleo do Reator de Fusão"
+	quest.1000000000007944.title: "Fusion Reactor Core"
 	quest.1000000000007945.quest_desc: [
-		"A Célula de Água Pesada faz parte da cadeia do deutério. Veja os detalhes no JEI."
+		"The Heavy Water Cell is part of the deuterium chain. See the details in JEI."
 	]
-	quest.1000000000007945.title: "Célula de Água Pesada"
+	quest.1000000000007945.title: "Heavy Water Cell"
 	quest.1000000000007946.quest_desc: [
-		"O Injetor cria partículas a partir de qualquer bloco ou item usado como matéria. Elas nascem lentas e precisam de aceleradores para colidir."
+		"The Injector creates particles from any block or item used as matter. They are born slow and need accelerators to collide."
 	]
-	quest.1000000000007946.title: "Injetor de Partículas"
+	quest.1000000000007946.title: "Particle Injector"
 	quest.1000000000007947.quest_desc: [
-		"O Acelerador Eletromagnético aumenta a velocidade das partículas que passam por ele."
+		"The Electromagnetic Accelerator increases the speed of the particles passing through it."
 	]
-	quest.1000000000007947.title: "Acelerador Eletromagnético"
+	quest.1000000000007947.title: "Electromagnetic Accelerator"
 	quest.1000000000007948.quest_desc: [
-		"O Portal só deixa passar partículas com velocidade igual ou maior que a programada, em porcentagem da velocidade da luz."
+		"The Gateway only lets through particles at or above the programmed speed, as a percentage of the speed of light."
 	]
-	quest.1000000000007948.title: "Portal Eletromagnético"
+	quest.1000000000007948.title: "Electromagnetic Gateway"
 	quest.1000000000007949.quest_desc: [
-		"O Diodo deixa as partículas passarem em uma só direção. A seta deve apontar para o sentido do movimento."
+		"The Diode lets particles through in one direction only. The arrow must point in the direction of movement."
 	]
-	quest.1000000000007949.title: "Diodo Eletromagnético"
+	quest.1000000000007949.title: "Electromagnetic Diode"
 	quest.1000000000007950.quest_desc: [
-		"O Interruptor inverte a direção de uma partícula a cada duas que passam, o que faz duas partículas colidirem de frente."
+		"The Switch reverses the direction of one particle in every two that pass, which makes two particles collide head-on."
 	]
-	quest.1000000000007950.title: "Interruptor Eletromagnético"
+	quest.1000000000007950.title: "Electromagnetic Switch"
 	quest.1000000000007951.quest_desc: [
-		"A Célula Eletromagnética é um componente do acelerador de partículas. Veja os detalhes no JEI."
+		"The Electromagnetic Cell is a particle accelerator component. See the details in JEI."
 	]
-	quest.1000000000007951.title: "Célula Eletromagnética"
+	quest.1000000000007951.title: "Electromagnetic Cell"
 	quest.1000000000007952.quest_desc: [
-		"§eMatéria Exótica§r"
+		"§eExotic Matter§r"
 		""
-		"O Acelerador de Partículas faz antimatéria quando duas partículas colidem em velocidades quase luminais. As células guardam 500 mg, 4 g ou 12 g."
+		"The Particle Accelerator makes antimatter when two particles collide at near-light speeds. The cells hold 500 mg, 4 g or 12 g."
 	]
-	quest.1000000000007952.title: "Células de Antimatéria"
+	quest.1000000000007952.title: "Antimatter Cells"
 	quest.1000000000007953.quest_desc: [
-		"A matéria escura só é criada quando as duas partículas viajam a pelo menos 99,99% da velocidade da luz."
+		"Dark matter is only created when both particles travel at at least 99.99% of the speed of light."
 	]
-	quest.1000000000007953.title: "Célula de Matéria Escura"
+	quest.1000000000007953.title: "Dark Matter Cell"
 	quest.1000000000007954.quest_desc: [
-		"O Montador Atômico duplica itens usando Células de Matéria Escura. Gasta 72 kW a 480 V; cada duplicação leva 5 minutos e consome um dos 12 usos da célula."
+		"The Atomic Assembler duplicates items using Dark Matter Cells. It uses 72 kW at 480 V; each duplication takes 5 minutes and consumes one of the cell's 12 uses."
 	]
-	quest.1000000000007954.title: "Montador Atômico"
+	quest.1000000000007954.title: "Atomic Assembler"
 	quest.1000000000007955.quest_desc: [
-		"§eControle Remoto§r"
+		"§eRemote Control§r"
 		""
-		"O Cabo de Logística é uma fibra óptica resistente à radiação, que viaja longas distâncias sem gastar energia."
+		"The Logistics Cable is a radiation-resistant optical fiber that travels long distances without using energy."
 	]
-	quest.1000000000007955.title: "Cabo de Logística de Reatores"
+	quest.1000000000007955.title: "Reactor Logistics Cable"
 	quest.1000000000007956.quest_desc: [
-		"O Controlador RL é o cérebro da rede de logística: só pode haver um por rede."
+		"The RL Controller is the brain of the logistics network: there can be only one per network."
 	]
-	quest.1000000000007956.title: "Controlador RL"
+	quest.1000000000007956.title: "RL Controller"
 	quest.1000000000007957.quest_desc: [
-		"A Interface de Fissão ocupa o lugar da barra de controle embaixo do reator e liga o núcleo à rede."
+		"The Fission Interface takes the place of the control rod under the reactor and links the core to the network."
 	]
-	quest.1000000000007957.title: "Interface de Fissão"
+	quest.1000000000007957.title: "Fission Interface"
 	quest.1000000000007958.quest_desc: [
-		"A Interface de Fusão fica embaixo do núcleo do reator de fusão e liga o núcleo à rede."
+		"The Fusion Interface sits under the fusion reactor core and links the core to the network."
 	]
-	quest.1000000000007958.title: "Interface de Fusão"
+	quest.1000000000007958.title: "Fusion Interface"
 	quest.1000000000007959.quest_desc: [
-		"A Interface do RSM ocupa o lugar da barra de controle do reator de sal fundido."
+		"The MSR Interface takes the place of the molten salt reactor's control rod."
 	]
-	quest.1000000000007959.title: "Interface do RSM"
+	quest.1000000000007959.title: "MSR Interface"
 	quest.1000000000007960.quest_desc: [
-		"O Módulo Monitor mostra a distância informações do reator ligado a ele."
+		"The Monitor Module shows remote information about the reactor linked to it."
 	]
-	quest.1000000000007960.title: "Módulo Monitor"
+	quest.1000000000007960.title: "Monitor Module"
 	quest.1000000000007961.quest_desc: [
-		"O Módulo de Barra de Controle funciona como uma barra de controle remota. Com redstone, a força do sinal define a inserção."
+		"The Control Rod Module works as a remote control rod. With redstone, the signal strength sets the insertion."
 	]
-	quest.1000000000007961.title: "Módulo de Barra de Controle"
+	quest.1000000000007961.title: "Control Rod Module"
 	quest.1000000000007962.quest_desc: [
-		"O Módulo de Suprimentos reabastece o reator e retira o resíduo: o que está nos 9 slots de cima entra no reator, e a rede tenta guardar o resíduo nos 9 de baixo."
+		"The Supply Module refuels the reactor and removes waste: what is in the top 9 slots goes into the reactor, and the network tries to store the waste in the bottom 9."
 	]
-	quest.1000000000007962.title: "Módulo de Suprimentos"
+	quest.1000000000007962.title: "Supply Module"
 	quest.1000000000007963.quest_desc: [
-		"O Módulo Termômetro monitora a temperatura do reator. Com um comparador de redstone, ele gera um sinal em relação à temperatura programada."
+		"The Thermometer Module monitors the reactor's temperature. With a redstone comparator, it produces a signal relative to the programmed temperature."
 	]
-	quest.1000000000007963.title: "Módulo Termômetro"
+	quest.1000000000007963.title: "Thermometer Module"
 	quest.1000000000007964.quest_desc: [
-		"§eUtilidades§r"
+		"§eUtilities§r"
 		""
-		"O Carregador de Chunks mantém carregada uma área de 3x3 chunks centrada no chunk onde ele está, sem exigir nada para funcionar."
+		"The Chunk Loader keeps a 3x3 chunk area loaded, centered on the chunk it is in, and needs nothing to work."
 	]
-	quest.1000000000007964.title: "Carregador de Chunks"
+	quest.1000000000007964.title: "Chunk Loader"
 	quest.1000000000007965.quest_desc: [
-		"O Túnel Quântico transporta itens, fluidos, gases e energia entre pontos instantaneamente, ligado por frequências. Ele precisa estar carregado para funcionar."
+		"The Quantum Tunnel carries items, fluids, gases and energy between points instantly, linked by frequencies. It must be charged to work."
 	]
-	quest.1000000000007965.title: "Túnel Quântico"
+	quest.1000000000007965.title: "Quantum Tunnel"
 	quest.1000000000007966.quest_desc: [
-		"O Teletransportador leva uma entidade para as coordenadas programadas e a viagem é de ida só: você precisa de dois, um para ir e outro para voltar. Há uma recarga de 4 segundos entre os usos."
+		"The Teleporter takes an entity to the programmed coordinates, and the trip is one-way: you need two, one to go and one to return. There is a 4-second cooldown between uses."
 	]
-	quest.1000000000007966.title: "Teletransportador"
+	quest.1000000000007966.title: "Teleporter"
 	quest.1000000000007967.quest_desc: [
-		"O Cartão de Frequência guarda coordenadas: clique com o botão direito em um bloco para gravar, e depois importe no Teletransportador."
+		"The Frequency Card stores coordinates: right-click a block to record, then import into the Teleporter."
 	]
-	quest.1000000000007967.title: "Cartão de Frequência"
+	quest.1000000000007967.title: "Frequency Card"
 }
