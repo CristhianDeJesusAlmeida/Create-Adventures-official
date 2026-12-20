@@ -170,7 +170,7 @@ hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "91142202072be730817ab72a9efcecba7f609b816b4bbf4981769db20725b4e0"
+hash = "8cb6a29a574e89457a965a3e2dcc6634b1b429209befc7ede9a297a606582dc8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
@@ -182,7 +182,7 @@ hash = "7a3b0531040f9cf77939ef95bbc897cf579a60ccbde7e100d09ef22238498f9b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ae2.snbt"
-hash = "4076ad64da606d4ff3a6d2790f1cc481abafcb3b549ecbbf80fa05bad2447439"
+hash = "472a0221f437ffa2ed46f30c911eb91c7fe55d70ba055298c9a14747d0cd31c6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ae2_addons.snbt"
@@ -190,7 +190,7 @@ hash = "3b61c0162d60e125b09234ae7cc0a0c2c31d048b06c7cee8d7db24bd8a756ef2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aeronautics.snbt"
-hash = "f9fa96bf29d12e01a5853aa3f92ae812fe77ffe4dd5a7cd58376092a82a410a0"
+hash = "1f2dd0e3c7ec0631f11fa216cf1aab825caf4e69c0589766645aa139a7dd6c15"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis.snbt"
@@ -234,7 +234,7 @@ hash = "c7afb671d72f168896fa43301d6db46d2f47c80d4fa6c5b233c467e86c92070f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create.snbt"
-hash = "30302063c5e62ed9d11ca092a7d7a389d072ea24ffb643b9d34c0422982b40ba"
+hash = "f9403ee373d77cc2f71da6eda9d2949b00d607bf4101df1f6a51786efb5fb323"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_addons.snbt"

@@ -1,476 +1,476 @@
 {
 	quest.2000000000003001.quest_desc: [
-		"§aO Composto Estrutural§r"
+		"§aThe Structural Compound§r"
 		""
-		"Combinando andesito e minérios, você produz a §aLiga de Andesito§r, essencial para eixos, engrenagens e carcaças cinemáticas."
+		"By combining andesite and ores, you make §aAndesite Alloy§r, essential for shafts, cogwheels and kinetic casings."
 	]
-	quest.2000000000003001.title: "A Base de Tudo: Liga de Andesito"
+	quest.2000000000003001.title: "The Basis of Everything: Andesite Alloy"
 	quest.2000000000003002.quest_desc: [
-		"§eO Fluxo Cinemático§r"
+		"§eThe Kinetic Flow§r"
 		""
-		"Os §aEixos (Shafts)§r transferem a força rotacional de uma máquina para outra sem perdas na rede."
+		"§aShafts§r transfer rotational force from one machine to another with no loss on the network."
 	]
-	quest.2000000000003002.title: "Transmitindo Movimento: Eixos"
+	quest.2000000000003002.title: "Transmitting Motion: Shafts"
 	quest.2000000000003003.quest_desc: [
-		"§eO Poder do Vento§r"
+		"§eThe Power of the Wind§r"
 		""
-		"O §aVentilador Encapsulado§r empurra itens e, com fogo, lava ou água no caminho do ar, processa o que passa por ele."
+		"The §aEncased Fan§r pushes items and, with fire, lava or water in the airflow, processes whatever passes through it."
 	]
-	quest.2000000000003003.title: "Ventilador Encapsulado"
+	quest.2000000000003003.title: "Encased Fan"
 	quest.2000000000003004.quest_desc: [
-		"§eDividindo o Movimento§r"
+		"§eSplitting the Motion§r"
 		""
-		"A §aCaixa de Câmbio§r redireciona a rotação em ângulos retos e leva o movimento para vários lados ao mesmo tempo."
+		"The §aGearbox§r redirects rotation at right angles and carries motion to several sides at once."
 	]
-	quest.2000000000003004.title: "Caixa de Câmbio"
+	quest.2000000000003004.title: "Gearbox"
 	quest.2000000000003005.quest_desc: [
-		"§eControle por Redstone§r"
+		"§eRedstone Control§r"
 		""
-		"A §aEmbreagem§r corta ou liga a passagem do movimento quando recebe um sinal de redstone."
+		"The §aClutch§r cuts or restores the flow of motion when it receives a redstone signal."
 	]
-	quest.2000000000003005.title: "Embreagem"
+	quest.2000000000003005.title: "Clutch"
 	quest.2000000000003006.quest_desc: [
-		"§eInvertendo o Sentido§r"
+		"§eReversing the Direction§r"
 		""
-		"O §aSeletor de Marcha§r inverte o sentido da rotação quando recebe um sinal de redstone."
+		"The §aGearshift§r reverses the direction of rotation when it receives a redstone signal."
 	]
-	quest.2000000000003006.title: "Seletor de Marcha"
+	quest.2000000000003006.title: "Gearshift"
 	quest.2000000000003007.quest_desc: [
-		"O §aAcionamento por Corrente§r transmite a rotação em linha entre blocos vizinhos, todos girando no mesmo sentido."
+		"The §aChain Drive§r transmits rotation in a line between neighboring blocks, all turning in the same direction."
 	]
-	quest.2000000000003007.title: "Acionamento por Corrente"
+	quest.2000000000003007.title: "Chain Drive"
 	quest.2000000000003008.quest_desc: [
-		"O §aCâmbio de Corrente Ajustável§r muda a velocidade das correntes conectadas, de acordo com um sinal de redstone."
+		"The §aAdjustable Chain Gearshift§r changes the speed of connected chains according to a redstone signal."
 	]
-	quest.2000000000003008.title: "Câmbio de Corrente Ajustável"
+	quest.2000000000003008.title: "Adjustable Chain Gearshift"
 	quest.2000000000003009.quest_desc: [
-		"§cCompactando o Futuro§r"
+		"§cCompacting the Future§r"
 		""
-		"A §aPrensa Mecânica§r esmaga lingotes de metal transformando-os em chapas finas, essenciais para o restante da tecnologia."
+		"The §aMechanical Press§r crushes metal ingots into thin sheets, essential for the rest of the technology."
 	]
-	quest.2000000000003009.title: "A Prensa Mecânica"
+	quest.2000000000003009.title: "The Mechanical Press"
 	quest.2000000000003010.quest_desc: [
-		"§5Reações e Ligas§r"
+		"§5Reactions and Alloys§r"
 		""
-		"O §aMisturador Mecânico§r trabalha em conjunto com uma Bacia para processar compostos e criar ligas avançadas."
+		"The §aMechanical Mixer§r works together with a Basin to process compounds and create advanced alloys."
 	]
-	quest.2000000000003010.title: "O Misturador Mecânico"
+	quest.2000000000003010.title: "The Mechanical Mixer"
 	quest.2000000000003011.quest_desc: [
-		"§eRecebendo Ingredientes§r"
+		"§eReceiving Ingredients§r"
 		""
-		"A §aBacia§r recebe itens e fluidos. Com um misturador ou uma prensa por cima, ela faz receitas de mistura e compactação."
+		"The §aBasin§r receives items and fluids. With a mixer or a press on top, it runs mixing and compacting recipes."
 	]
-	quest.2000000000003011.title: "Bacia"
+	quest.2000000000003011.title: "Basin"
 	quest.2000000000003012.quest_desc: [
-		"§4Calor Controlado§r"
+		"§4Controlled Heat§r"
 		""
-		"Aprisione um Blaze para fornecer o calor intenso necessário nas bacias de mistura e fundição."
+		"Trap a Blaze to provide the intense heat needed in mixing and smelting basins."
 	]
-	quest.2000000000003012.title: "O Queimador de Blaze"
+	quest.2000000000003012.title: "The Blaze Burner"
 	quest.2000000000003013.quest_desc: [
-		"§eEstruturas que Deslizam§r"
+		"§eStructures That Slide§r"
 		""
-		"O §aPistão Mecânico§r move estruturas em linha reta, com hastes de extensão para aumentar o alcance."
+		"The §aMechanical Piston§r moves structures in a straight line, with extension poles to increase its reach."
 	]
-	quest.2000000000003013.title: "Pistão Mecânico"
+	quest.2000000000003013.title: "Mechanical Piston"
 	quest.2000000000003014.quest_desc: [
-		"O §aVelocímetro§r mostra a velocidade de rotação do eixo ao qual ele está ligado."
+		"The §aSpeedometer§r shows the rotation speed of the shaft it is attached to."
 	]
-	quest.2000000000003014.title: "Velocímetro"
+	quest.2000000000003014.title: "Speedometer"
 	quest.2000000000003015.quest_desc: [
-		"§eMedindo o Esforço§r"
+		"§eMeasuring the Strain§r"
 		""
-		"O §aEstressômetro§r mostra quanta capacidade de estresse a sua rede tem e quanto já está em uso. Se a rede passar do limite, as máquinas param."
+		"The §aStressometer§r shows how much stress capacity your network has and how much is already in use. If the network goes over the limit, the machines stop."
 	]
-	quest.2000000000003015.title: "Estressômetro"
+	quest.2000000000003015.title: "Stressometer"
 	quest.2000000000003016.quest_desc: [
-		"O §aMontador de Vagonetes§r prende uma estrutura a um vagonete e a faz andar sobre trilhos comuns."
+		"The §aCart Assembler§r attaches a structure to a minecart and makes it ride on ordinary rails."
 	]
-	quest.2000000000003016.title: "Montador de Vagonetes"
+	quest.2000000000003016.title: "Cart Assembler"
 	quest.2000000000003017.quest_desc: [
-		"O §aChassi Linear§r une blocos em linha em estruturas móveis."
+		"The §aLinear Chassis§r joins blocks in a line into moving structures."
 	]
-	quest.2000000000003017.title: "Chassi Linear"
+	quest.2000000000003017.title: "Linear Chassis"
 	quest.2000000000003018.quest_desc: [
-		"O §aChassi Radial§r une os blocos ao redor dele em estruturas móveis."
+		"The §aRadial Chassis§r joins the blocks around it into moving structures."
 	]
-	quest.2000000000003018.title: "Chassi Radial"
+	quest.2000000000003018.title: "Radial Chassis"
 	quest.2000000000003019.quest_desc: [
-		"§eDomando o Vento§r"
+		"§eTaming the Wind§r"
 		""
-		"O §aRolamento de Moinho§r gira velas montadas nele e gera energia sem combustível. Quanto mais velas, mais força."
+		"The §aWindmill Bearing§r turns sails mounted on it and generates energy with no fuel. The more sails, the more power."
 	]
-	quest.2000000000003019.title: "Moinho de Vento"
+	quest.2000000000003019.title: "Windmill"
 	quest.2000000000003020.quest_desc: [
-		"§eEscavando Sozinha§r"
+		"§eDigging by Itself§r"
 		""
-		"A §aBroca Mecânica§r quebra blocos quando recebe rotação. Montada em estruturas móveis, ela minera por você."
+		"The §aMechanical Drill§r breaks blocks when it receives rotation. Mounted on moving structures, it mines for you."
 	]
-	quest.2000000000003020.title: "Broca Mecânica"
+	quest.2000000000003020.title: "Mechanical Drill"
 	quest.2000000000003021.quest_desc: [
-		"§eCortando Madeira§r"
+		"§eCutting Wood§r"
 		""
-		"A §aSerra Mecânica§r corta troncos e blocos, e acelera a produção de tábuas em linhas automáticas."
+		"The §aMechanical Saw§r cuts logs and blocks, and speeds up plank production in automated lines."
 	]
-	quest.2000000000003021.title: "Serra Mecânica"
+	quest.2000000000003021.title: "Mechanical Saw"
 	quest.2000000000003022.quest_desc: [
-		"§eA Mão Mecânica§r"
+		"§eThe Mechanical Hand§r"
 		""
-		"O §aImplantador§r usa itens, coloca blocos e interage com o mundo como se fosse um jogador. Também aplica itens em outros itens nas linhas de montagem."
+		"The §aDeployer§r uses items, places blocks and interacts with the world as if it were a player. It also applies items to other items on assembly lines."
 	]
-	quest.2000000000003022.title: "Implantador"
+	quest.2000000000003022.title: "Deployer"
 	quest.2000000000003023.quest_desc: [
-		"§eColheita Automática§r"
+		"§eAutomatic Harvest§r"
 		""
-		"A §aColheitadeira Mecânica§r colhe plantações maduras. Monte-a em uma estrutura móvel e percorra o campo."
+		"The §aMechanical Harvester§r harvests mature crops. Mount it on a moving structure and sweep across the field."
 	]
-	quest.2000000000003023.title: "Colheitadeira Mecânica"
+	quest.2000000000003023.title: "Mechanical Harvester"
 	quest.2000000000003024.quest_desc: [
-		"§eMáquinas em Movimento§r"
+		"§eMachines in Motion§r"
 		""
-		"O §aArado Mecânico§r é usado em estruturas móveis para preparar a terra e limpar plantas pelo caminho."
+		"The §aMechanical Plough§r is used on moving structures to prepare the soil and clear plants in its path."
 	]
-	quest.2000000000003024.title: "Arado Mecânico"
+	quest.2000000000003024.title: "Mechanical Plough"
 	quest.2000000000003025.quest_desc: [
-		"§eMáquinas de Fluidos§r"
+		"§eFluid Machines§r"
 		""
-		"A §aCarcaça de Cobre§r é usada em várias máquinas de fluidos, como o Bico Dosador e o Ralo de Itens."
+		"The §aCopper Casing§r is used in several fluid machines, such as the Spout and the Item Drain."
 	]
-	quest.2000000000003025.title: "Carcaça de Cobre"
+	quest.2000000000003025.title: "Copper Casing"
 	quest.2000000000003026.quest_desc: [
-		"§eLogística Robótica§r"
+		"§eRobotic Logistics§r"
 		""
-		"O §aBraço Mecânico§r move itens entre inventários, depósitos e máquinas, seguindo os pontos de entrada e saída que você define."
+		"The §aMechanical Arm§r moves items between inventories, depots and machines, following the input and output points you set."
 	]
-	quest.2000000000003026.title: "Braço Mecânico"
+	quest.2000000000003026.title: "Mechanical Arm"
 	quest.2000000000003027.quest_desc: [
-		"§eFunil Simples§r"
+		"§eSimple Funnel§r"
 		""
-		"O §aFunil de Andesito§r move itens entre inventários e correias. É a forma mais simples de automatizar o transporte."
+		"The §aAndesite Funnel§r moves items between inventories and belts. It is the simplest way to automate transport."
 	]
-	quest.2000000000003027.title: "Funil de Andesito"
+	quest.2000000000003027.title: "Andesite Funnel"
 	quest.2000000000003028.quest_desc: [
-		"§eEntregando Itens§r"
+		"§eDelivering Items§r"
 		""
-		"O §aFunil de Latão§r insere ou extrai itens de inventários e aceita filtro para escolher o que passa."
+		"The §aBrass Funnel§r inserts or extracts items from inventories and accepts a filter to choose what passes."
 	]
-	quest.2000000000003028.title: "Funil de Latão"
+	quest.2000000000003028.title: "Brass Funnel"
 	quest.2000000000003029.quest_desc: [
-		"§eItens em Movimento§r"
+		"§eItems on the Move§r"
 		""
-		"O §aTúnel de Andesito§r cobre a correia e protege os itens, com portinholas por onde eles passam."
+		"The §aAndesite Tunnel§r covers the belt and protects the items, with flaps they pass through."
 	]
-	quest.2000000000003029.title: "Túnel de Andesito"
+	quest.2000000000003029.title: "Andesite Tunnel"
 	quest.2000000000003030.quest_desc: [
-		"§eDistribuindo Itens§r"
+		"§eDistributing Items§r"
 		""
-		"O §aTúnel de Latão§r divide itens entre várias saídas de uma correia, com filtros e modos de distribuição."
+		"The §aBrass Tunnel§r splits items between several belt outputs, with filters and distribution modes."
 	]
-	quest.2000000000003030.title: "Túnel de Latão"
+	quest.2000000000003030.title: "Brass Tunnel"
 	quest.2000000000003031.quest_desc: [
-		"§eDescendo e Subindo§r"
+		"§eGoing Down and Up§r"
 		""
-		"A §aCalha§r transporta itens na vertical e liga máquinas em andares diferentes."
+		"The §aChute§r carries items vertically and links machines on different floors."
 	]
-	quest.2000000000003031.title: "Calha"
+	quest.2000000000003031.title: "Chute"
 	quest.2000000000003032.quest_desc: [
-		"O §aBolo de Blaze§r é um combustível especial do Queimador de Blaze, que o faz queimar mais forte."
+		"The §aBlaze Cake§r is a special fuel for the Blaze Burner, making it burn hotter."
 	]
-	quest.2000000000003032.title: "Bolo de Blaze"
+	quest.2000000000003032.title: "Blaze Cake"
 	quest.2000000000003033.quest_desc: [
-		"§eFabricação Automatizada§r"
+		"§eAutomated Crafting§r"
 		""
-		"O §aFabricador Mecânico§r monta receitas de fabricação com vários itens em grupo. Com ele dá para automatizar até receitas complexas."
+		"The §aMechanical Crafter§r assembles crafting recipes with several items as a group. With it you can automate even complex recipes."
 	]
-	quest.2000000000003033.title: "Fabricador Mecânico"
+	quest.2000000000003033.title: "Mechanical Crafter"
 	quest.2000000000003034.quest_desc: [
-		"O §aCarro de Pórtico§r desliza ao longo do eixo e leva estruturas inteiras consigo."
+		"The §aGantry Carriage§r slides along the shaft and carries entire structures with it."
 	]
-	quest.2000000000003034.title: "Carro de Pórtico"
+	quest.2000000000003034.title: "Gantry Carriage"
 	quest.2000000000003035.quest_desc: [
-		"A §aCalha Inteligente§r tem um filtro e aceita redstone para controlar o fluxo de itens."
+		"The §aSmart Chute§r has a filter and accepts redstone to control the flow of items."
 	]
-	quest.2000000000003035.title: "Calha Inteligente"
+	quest.2000000000003035.title: "Smart Chute"
 	quest.2000000000003036.quest_desc: [
-		"§eSubindo e Descendo§r"
+		"§eGoing Up and Down§r"
 		""
-		"A §aPolia de Corda§r move estruturas na vertical, como elevadores e guindastes."
+		"The §aRope Pulley§r moves structures vertically, like elevators and cranes."
 	]
-	quest.2000000000003036.title: "Polia de Corda"
+	quest.2000000000003036.title: "Rope Pulley"
 	quest.2000000000003037.quest_desc: [
-		"§eDosando Líquidos§r"
+		"§eDosing Liquids§r"
 		""
-		"O §aBico Dosador§r despeja fluido em itens que passam sob ele, como encher garrafas e baldes."
+		"The §aSpout§r pours fluid onto items passing under it, such as filling bottles and buckets."
 	]
-	quest.2000000000003037.title: "Bico Dosador"
+	quest.2000000000003037.title: "Spout"
 	quest.2000000000003038.quest_desc: [
-		"§eBombeando em Grande Escala§r"
+		"§ePumping on a Large Scale§r"
 		""
-		"A §aPolia de Mangueira§r suga ou despeja grandes volumes de fluido em uma área, como lagos de água ou lava."
+		"The §aHose Pulley§r sucks up or pours large volumes of fluid in an area, like lakes of water or lava."
 	]
-	quest.2000000000003038.title: "Polia de Mangueira"
+	quest.2000000000003038.title: "Hose Pulley"
 	quest.2000000000003039.quest_desc: [
-		"A §aHaste de Extensão§r aumenta o alcance do Pistão Mecânico."
+		"The §aExtension Pole§r increases the Mechanical Piston's reach."
 	]
-	quest.2000000000003039.title: "Haste de Extensão"
+	quest.2000000000003039.title: "Extension Pole"
 	quest.2000000000003040.quest_desc: [
-		"A §aInterface de Fluidos Portátil§r troca fluidos entre uma estrutura móvel e o mundo."
+		"The §aPortable Fluid Interface§r exchanges fluids between a moving structure and the world."
 	]
-	quest.2000000000003040.title: "Interface de Fluidos Portátil"
+	quest.2000000000003040.title: "Portable Fluid Interface"
 	quest.2000000000003041.quest_desc: [
-		"§bTransporte Flexível§r"
+		"§bFlexible Transport§r"
 		""
-		"As §aCorreias§r conectam eixos distantes e transportam itens suavemente por cima delas."
+		"§aBelts§r connect distant shafts and carry items smoothly on top of them."
 	]
-	quest.2000000000003041.title: "Conectando Linhas: Correias"
+	quest.2000000000003041.title: "Linking Lines: Belts"
 	quest.2000000000003042.quest_desc: [
-		"§eGirando em Sincronia§r"
+		"§eTurning in Sync§r"
 		""
-		"As §aEngrenagens§r mudam a direção do movimento e ligam eixos lado a lado. Engrenagens de tamanhos diferentes também alteram a velocidade."
+		"§aCogwheels§r change the direction of motion and link shafts side by side. Cogwheels of different sizes also change speed."
 	]
-	quest.2000000000003042.title: "Engrenagens"
+	quest.2000000000003042.title: "Cogwheels"
 	quest.2000000000003043.quest_desc: [
-		"§eMais Força, Menos Giro§r"
+		"§eMore Force, Less Spin§r"
 		""
-		"A §aEngrenagem Grande§r, ligada a uma pequena, troca velocidade por força (ou o contrário). Use essa relação para ajustar suas máquinas."
+		"The §aLarge Cogwheel§r, linked to a small one, trades speed for force (or the other way around). Use that ratio to tune your machines."
 	]
-	quest.2000000000003043.title: "Engrenagem Grande"
+	quest.2000000000003043.title: "Large Cogwheel"
 	quest.2000000000003044.quest_desc: [
-		"§6Proteção e Funcionalidade§r"
+		"§6Protection and Function§r"
 		""
-		"Aplicando a Liga de Andesito em cima de troncos de madeira descascados, você cria a §aCarcaça de Andesito§r."
+		"By applying Andesite Alloy on top of stripped logs, you create the §aAndesite Casing§r."
 		""
-		"Ela serve de base indispensável para montar componentes avançados como a Prensa e o Misturador."
+		"It is the indispensable base for building advanced components such as the Press and the Mixer."
 	]
-	quest.2000000000003044.title: "Encapsulando Mecanismos: Carcaça de Andesito"
+	quest.2000000000003044.title: "Encasing Mechanisms: Andesite Casing"
 	quest.2000000000003045.quest_desc: [
-		"§eEnergia das Águas§r"
+		"§ePower from the Waters§r"
 		""
-		"A roda d'água pequena e a grande giram com a correnteza e são a fonte de energia mais simples do começo. A grande gera mais, mas ocupa mais espaço."
+		"The small and large water wheels turn with the current and are the simplest early power source. The large one generates more, but takes up more space."
 	]
-	quest.2000000000003045.title: "Rodas d'Água"
+	quest.2000000000003045.title: "Water Wheels"
 	quest.2000000000003046.quest_desc: [
-		"§eVapor em Movimento§r"
+		"§eSteam in Motion§r"
 		""
-		"O §aMotor a Vapor§r transforma o vapor de uma caldeira em rotação. Monte a caldeira com tanques de fluido, água e um queimador de blaze embaixo."
+		"The §aSteam Engine§r turns a boiler's steam into rotation. Build the boiler with fluid tanks, water and a blaze burner underneath."
 	]
-	quest.2000000000003046.title: "Motor a Vapor"
+	quest.2000000000003046.title: "Steam Engine"
 	quest.2000000000003047.quest_desc: [
-		"§eEnergia Manual§r"
+		"§eManual Power§r"
 		""
-		"A §aManivela§r gira o eixo na hora quando você segura o botão direito. É uma fonte de rotação manual, útil para testar e para dar partida."
+		"The §aHand Crank§r turns the shaft right away while you hold right-click. It is a manual source of rotation, useful for testing and for starting things up."
 	]
-	quest.2000000000003047.title: "Manivela"
+	quest.2000000000003047.title: "Hand Crank"
 	quest.2000000000003048.quest_desc: [
-		"§eEstação de Trabalho§r"
+		"§eWorkstation§r"
 		""
-		"O §aDepósito§r segura um item sobre ele, e máquinas como a prensa e o implantador trabalham em cima dele."
+		"The §aDepot§r holds an item on top of it, and machines such as the press and the deployer work on it."
 	]
-	quest.2000000000003048.title: "Depósito"
+	quest.2000000000003048.title: "Depot"
 	quest.2000000000003049.quest_desc: [
-		"O §aEjetor Ponderado§r lança itens a distância, na quantidade configurada."
+		"The §aWeighted Ejector§r throws items at a distance, in the configured amount."
 	]
-	quest.2000000000003049.title: "Ejetor Ponderado"
+	quest.2000000000003049.title: "Weighted Ejector"
 	quest.2000000000003050.quest_desc: [
-		"§bCanalizando Líquidos§r"
+		"§bChanneling Liquids§r"
 		""
-		"Tubulações de cobre essenciais para transportar água, lava e fluidos industriais pela sua fábrica."
+		"Copper piping essential for carrying water, lava and industrial fluids through your factory."
 	]
-	quest.2000000000003050.title: "Fluidos: Tubos de Cobre"
+	quest.2000000000003050.title: "Fluids: Copper Pipes"
 	quest.2000000000003051.quest_desc: [
-		"§eMetal de Base§r"
+		"§eBase Metal§r"
 		""
-		"O cobre é a base de canos, chapas e vários itens do Create. Derreta o minério na fornalha."
+		"Copper is the base of pipes, sheets and several Create items. Smelt the ore in the furnace."
 	]
-	quest.2000000000003051.title: "Lingote de Cobre"
+	quest.2000000000003051.title: "Copper Ingot"
 	quest.2000000000003052.quest_desc: [
-		"§eEsmagamento Pesado§r"
+		"§eHeavy Crushing§r"
 		""
-		"As §aRodas de Esmagamento§r trituram minérios com mais eficiência que o moinho. Posicione duas rodas girando uma contra a outra e jogue itens entre elas."
+		"§aCrushing Wheels§r grind ores more efficiently than the millstone. Place two wheels turning against each other and drop items between them."
 	]
-	quest.2000000000003052.title: "Rodas de Esmagamento"
+	quest.2000000000003052.title: "Crushing Wheels"
 	quest.2000000000003053.quest_desc: [
-		"§eMoendo Matérias-Primas§r"
+		"§eGrinding Raw Materials§r"
 		""
-		"O §aMoinho de Pedra§r tritura itens usando rotação: trigo vira farinha e minérios viram minério triturado."
+		"The §aMillstone§r grinds items using rotation: wheat becomes flour and ores become crushed ore."
 	]
-	quest.2000000000003053.title: "Moinho de Pedra"
+	quest.2000000000003053.title: "Millstone"
 	quest.2000000000003054.quest_desc: [
-		"§bPressão nos Canos§r"
+		"§bPressure in the Pipes§r"
 		""
-		"A §aBomba Mecânica§r acelera e direciona o fluxo de líquidos através das tubulações usando energia rotacional."
+		"The §aMechanical Pump§r speeds up and directs the flow of liquids through the pipes using rotational energy."
 	]
-	quest.2000000000003054.title: "Movimentação Forçada: Bomba Mecânica"
+	quest.2000000000003054.title: "Forced Movement: Mechanical Pump"
 	quest.2000000000003055.quest_desc: [
-		"§eA Ferramenta Universal§r"
+		"§eThe Universal Tool§r"
 		""
-		"A §aChave Inglesa§r gira, ajusta e desmonta blocos do Create. Ao desmontar com ela, você recupera o bloco inteiro."
+		"The §aWrench§r rotates, adjusts and dismantles Create blocks. Dismantling with it gets you the whole block back."
 	]
-	quest.2000000000003055.title: "Chave Inglesa"
+	quest.2000000000003055.title: "Wrench"
 	quest.2000000000003056.quest_desc: [
-		"§eGrudando Estruturas§r"
+		"§eGluing Structures§r"
 		""
-		"A §aSuper Cola§r une blocos em uma só peça para que se movam juntos em estruturas móveis."
+		"§aSuper Glue§r joins blocks into a single piece so they move together in moving structures."
 	]
-	quest.2000000000003056.title: "Super Cola"
+	quest.2000000000003056.title: "Super Glue"
 	quest.2000000000003057.quest_desc: [
-		"§eOs Olhos do Engenheiro§r"
+		"§eThe Engineer's Eyes§r"
 		""
-		"Os §aÓculos de Engenheiro§r mostram a velocidade e o estresse das máquinas quando você olha para elas. Use-os sempre que algo não estiver girando como deveria."
+		"§aEngineer's Goggles§r show the speed and stress of machines when you look at them. Use them whenever something is not turning as it should."
 	]
-	quest.2000000000003057.title: "Óculos de Engenheiro"
+	quest.2000000000003057.title: "Engineer's Goggles"
 	quest.2000000000003058.quest_desc: [
-		"§eMáquinas em Movimento§r"
+		"§eMachines in Motion§r"
 		""
-		"Com §aSuper Cola§r e §aCarcaça de Andesito§r você monta estruturas que se movem: rolamentos, pistões, polias, pórticos e chassis. Esta quest abre toda essa área da árvore."
+		"With §aSuper Glue§r and §aAndesite Casing§r you build structures that move: bearings, pistons, pulleys, gantries and chassis. This quest opens up that whole area of the tree."
 	]
-	quest.2000000000003058.title: "Estruturas Móveis"
+	quest.2000000000003058.title: "Moving Structures"
 	quest.2000000000003059.quest_desc: [
-		"§eDetalhes Finais§r"
+		"§eFinishing Touches§r"
 		""
-		"O §aCano de Fluido Inteligente§r tem um filtro para escolher qual fluido pode passar."
+		"The §aSmart Fluid Pipe§r has a filter to choose which fluid can pass."
 	]
-	quest.2000000000003059.title: "Cano de Fluido Inteligente"
+	quest.2000000000003059.title: "Smart Fluid Pipe"
 	quest.2000000000003060.quest_desc: [
-		"§eControlando o Fluxo§r"
+		"§eControlling the Flow§r"
 		""
-		"A §aVálvula de Fluido§r libera ou bloqueia a passagem do líquido, de acordo com a rotação que recebe."
+		"The §aFluid Valve§r lets liquid through or blocks it, depending on the rotation it receives."
 	]
-	quest.2000000000003060.title: "Válvula de Fluido"
+	quest.2000000000003060.title: "Fluid Valve"
 	quest.2000000000003061.quest_desc: [
-		"§eA Carcaça Avançada§r"
+		"§eThe Advanced Casing§r"
 		""
-		"A §aCarcaça de Latão§r é a base das máquinas mais avançadas, como funis de latão e braços mecânicos."
+		"The §aBrass Casing§r is the base of the most advanced machines, such as brass funnels and mechanical arms."
 	]
-	quest.2000000000003061.title: "Carcaça de Latão"
+	quest.2000000000003061.title: "Brass Casing"
 	quest.2000000000003062.quest_desc: [
-		"§eO Coração das Máquinas§r"
+		"§eThe Heart of Machines§r"
 		""
-		"O §aMecanismo de Precisão§r é feito por montagem sequencial: uma chapa de ouro passa por implantadores e prensas, etapa por etapa."
+		"The §aPrecision Mechanism§r is made by sequenced assembly: a gold sheet goes through deployers and presses, step by step."
 	]
-	quest.2000000000003062.title: "Mecanismo de Precisão"
+	quest.2000000000003062.title: "Precision Mechanism"
 	quest.2000000000003063.quest_desc: [
-		"O §aCâmbio Sequencial§r executa uma sequência de rotações programada: ângulo, velocidade e pausas."
+		"The §aSequenced Gearshift§r runs a programmed sequence of rotations: angle, speed and pauses."
 	]
-	quest.2000000000003063.title: "Câmbio Sequencial"
+	quest.2000000000003063.title: "Sequenced Gearshift"
 	quest.2000000000003064.quest_desc: [
-		"A §aCarcaça Ferroviária§r é usada nos componentes de trens, como estações e sinais."
+		"The §aRailway Casing§r is used in train components, such as stations and signals."
 	]
-	quest.2000000000003064.title: "Carcaça Ferroviária"
+	quest.2000000000003064.title: "Railway Casing"
 	quest.2000000000003065.quest_desc: [
-		"A §aCaixa de Câmbio Vertical§r é a versão da caixa de câmbio para quando o movimento precisa mudar de direção na vertical."
+		"The §aVertical Gearbox§r is the version of the gearbox for when the motion needs to change direction vertically."
 	]
-	quest.2000000000003065.title: "Caixa de Câmbio Vertical"
+	quest.2000000000003065.title: "Vertical Gearbox"
 	quest.2000000000003066.quest_desc: [
-		"§9Reservatórios Industriais§r"
+		"§9Industrial Reservoirs§r"
 		""
-		"Construa tanques de fluidos modulares para armazenar grandes volumes de líquidos e alimentar caldeiras."
+		"Build modular fluid tanks to store large volumes of liquid and feed boilers."
 	]
-	quest.2000000000003066.title: "Armazenamento de Líquidos: Tanques"
+	quest.2000000000003066.title: "Liquid Storage: Tanks"
 	quest.2000000000003067.quest_desc: [
-		"§eEsvaziando Recipientes§r"
+		"§eEmptying Containers§r"
 		""
-		"O §aRalo de Itens§r extrai o fluido de itens que passam por ele, como baldes e garrafas."
+		"The §aItem Drain§r extracts the fluid from items passing through it, such as buckets and bottles."
 	]
-	quest.2000000000003067.title: "Ralo de Itens"
+	quest.2000000000003067.title: "Item Drain"
 	quest.2000000000003068.quest_desc: [
-		"§eEstruturas Giratórias§r"
+		"§eRotating Structures§r"
 		""
-		"O §aRolamento Mecânico§r faz uma estrutura inteira girar, útil para moinhos de vento e máquinas móveis."
+		"The §aMechanical Bearing§r makes an entire structure rotate, useful for windmills and mobile machines."
 	]
-	quest.2000000000003068.title: "Rolamento Mecânico"
+	quest.2000000000003068.title: "Mechanical Bearing"
 	quest.2000000000003069.quest_desc: [
-		"§eMarcando as Horas§r"
+		"§eTelling the Time§r"
 		""
-		"O §aRolamento de Relógio§r gira estruturas como ponteiros de hora e minuto, o que permite movimentos bem mais complexos."
+		"The §aClockwork Bearing§r turns structures like hour and minute hands, which allows far more complex movements."
 	]
-	quest.2000000000003069.title: "Rolamento de Relógio"
+	quest.2000000000003069.title: "Clockwork Bearing"
 	quest.2000000000003070.quest_desc: [
-		"§6Caminhos de Ferro§r"
+		"§6Iron Roads§r"
 		""
-		"Os §aTrilhos§r do Create permitem traçar caminhos complexos para conectar bases distantes e movimentar trens automáticos."
+		"Create's §aTracks§r let you lay out complex routes to connect distant bases and move automatic trains."
 	]
-	quest.2000000000003070.title: "Logística Ferroviária: Trilhos"
+	quest.2000000000003070.title: "Railway Logistics: Tracks"
 	quest.2000000000003071.quest_desc: [
-		"§eControlando Partidas§r"
+		"§eControlling Departures§r"
 		""
-		"A §aEstação de Trem§r gerencia rotas, monta locomotivas e permite programar paradas automáticas para o transporte de cargas."
+		"The §aTrain Station§r manages routes, assembles locomotives and lets you schedule automatic stops for hauling cargo."
 	]
-	quest.2000000000003071.title: "Estação de Trem"
+	quest.2000000000003071.title: "Train Station"
 	quest.2000000000003072.quest_desc: [
-		"§aDomando os Trilhos§r"
+		"§aTaming the Rails§r"
 		""
-		"Monte sua primeira locomotiva usando controles, carcaças ferroviárias e cola super para cruzar o mundo com toneladas de recursos!"
+		"Build your first locomotive using controls, railway casings and super glue to cross the world with tons of resources!"
 	]
-	quest.2000000000003072.title: "O Primeiro Trem"
+	quest.2000000000003072.title: "The First Train"
 	quest.2000000000003073.quest_desc: [
-		"§eEvitando Colisões§r"
+		"§eAvoiding Collisions§r"
 		""
-		"O §aSinal de Trilho§r divide a ferrovia em blocos e impede que dois trens ocupem o mesmo trecho."
+		"The §aTrain Signal§r splits the railway into blocks and stops two trains from occupying the same stretch."
 	]
-	quest.2000000000003073.title: "Sinal de Trilho"
+	quest.2000000000003073.title: "Train Signal"
 	quest.2000000000003074.quest_desc: [
-		"§eDe Olho nos Trilhos§r"
+		"§eKeeping an Eye on the Tracks§r"
 		""
-		"O §aObservador de Trilho§r emite um sinal de redstone quando um trem passa por ele."
+		"The §aTrain Observer§r emits a redstone signal when a train passes it."
 	]
-	quest.2000000000003074.title: "Observador de Trilho"
+	quest.2000000000003074.title: "Train Observer"
 	quest.2000000000003075.quest_desc: [
-		"O §aHorário de Trem§r diz a um trem para onde ir e o que fazer em cada parada."
+		"The §aTrain Schedule§r tells a train where to go and what to do at each stop."
 	]
-	quest.2000000000003075.title: "Horário de Trem"
+	quest.2000000000003075.title: "Train Schedule"
 	quest.2000000000003076.quest_desc: [
-		"Os §aControles do Trem§r ficam no banco do condutor e comandam o trem."
+		"The §aTrain Controls§r sit in the conductor's seat and command the train."
 	]
-	quest.2000000000003076.title: "Controles do Trem"
+	quest.2000000000003076.title: "Train Controls"
 	quest.2000000000003077.quest_desc: [
-		"Use §aSuper Cola§r para prender as partes do vagão em uma só estrutura."
+		"Use §aSuper Glue§r to fix the parts of the car into a single structure."
 	]
-	quest.2000000000003077.title: "Cola para Vagões"
+	quest.2000000000003077.title: "Glue for Cars"
 	quest.2000000000003078.quest_desc: [
-		"O §aPapelão§r é o material do sistema de logística do Create: ele aparece nas receitas de pacotes e de máquinas de entrega."
+		"§aCardboard§r is the material of Create's logistics system: it appears in the recipes for packages and delivery machines."
 	]
-	quest.2000000000003078.title: "Papelão"
+	quest.2000000000003078.title: "Cardboard"
 	quest.2000000000003079.quest_desc: [
-		"O §aTransportador de Corrente§r leva itens e pacotes por longas distâncias, pendurados em correntes."
+		"The §aChain Conveyor§r carries items and packages over long distances, hanging from chains."
 	]
-	quest.2000000000003079.title: "Transportador de Corrente"
+	quest.2000000000003079.title: "Chain Conveyor"
 	quest.2000000000003080.quest_desc: [
-		"O §aPorto de Sapo§r envia e recebe pacotes à distância, dentro da rede de logística."
+		"The §aFrogport§r sends and receives packages at a distance, within the logistics network."
 	]
-	quest.2000000000003080.title: "Porto de Sapo"
+	quest.2000000000003080.title: "Frogport"
 	quest.2000000000003081.quest_desc: [
-		"A §aCaixa Postal§r faz parte do sistema de logística do Create: ela recebe e envia pacotes. Veja os detalhes no JEI."
+		"The §aPostbox§r is part of Create's logistics system: it receives and sends packages. See the details in JEI."
 	]
-	quest.2000000000003081.title: "Caixa Postal"
+	quest.2000000000003081.title: "Postbox"
 	quest.2000000000003082.quest_desc: [
-		"O §aElo de Estoque§r liga inventários e empacotadores à rede de estoque."
+		"The §aStock Link§r connects inventories and packagers to the stock network."
 	]
-	quest.2000000000003082.title: "Elo de Estoque"
+	quest.2000000000003082.title: "Stock Link"
 	quest.2000000000003083.quest_desc: [
-		"O §aEstoquista§r (Stock Ticker) é o terminal de pedidos: você escolhe itens da rede e eles são entregues."
+		"The §aStock Ticker§r is the order terminal: you choose items from the network and they get delivered."
 	]
-	quest.2000000000003083.title: "Estoquista"
+	quest.2000000000003083.title: "Stock Ticker"
 	quest.2000000000003084.quest_desc: [
-		"§eEntregas e Estoque§r"
+		"§eDeliveries and Stock§r"
 		""
-		"O §aEmpacotador§r junta itens em pacotes, a base do sistema de logística do Create."
+		"The §aPackager§r gathers items into packages, the base of Create's logistics system."
 	]
-	quest.2000000000003084.title: "Empacotador"
+	quest.2000000000003084.title: "Packager"
 	quest.2000000000003085.quest_desc: [
-		"Os §aPacotes§r são o que o Empacotador produz. Eles viajam pela rede de logística até o destino."
+		"§aPackages§r are what the Packager produces. They travel through the logistics network to their destination."
 	]
-	quest.2000000000003085.title: "Pacotes"
+	quest.2000000000003085.title: "Packages"
 	quest.2000000000003086.quest_desc: [
-		"O §aCofre de Itens§r é um armazenamento grande de itens, montado como multibloco."
+		"The §aItem Vault§r is a large item storage, built as a multiblock."
 	]
-	quest.2000000000003086.title: "Cofre de Itens"
+	quest.2000000000003086.title: "Item Vault"
 	quest.2000000000003087.quest_desc: [
-		"As §aToalhas de Mesa§r são usadas para montar lojas no sistema de estoque. Veja os detalhes no JEI."
+		"§aTable Cloths§r are used to set up shops in the stock system. See the details in JEI."
 	]
-	quest.2000000000003087.title: "Toalhas de Mesa"
+	quest.2000000000003087.title: "Table Cloths"
 	quest.2000000000003088.quest_desc: [
-		"O §aControlador de Velocidade de Rotação§r permite escolher a velocidade exata do eixo em que ele está."
+		"The §aRotation Speed Controller§r lets you choose the exact speed of the shaft it sits on."
 	]
-	quest.2000000000003088.title: "Controlador de Velocidade"
+	quest.2000000000003088.title: "Speed Controller"
 }

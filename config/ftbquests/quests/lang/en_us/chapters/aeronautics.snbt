@@ -1,180 +1,180 @@
 {
 	quest.1000000000001031.quest_desc: [
-		"O §aMontador de Física (Physics Assembler)§r é o coração de toda a engenharia aeronáutica. É ele que permite transformar estruturas estáticas do Create em máquinas voadoras dinâmicas."
+		"The §aPhysics Assembler§r is the heart of all aeronautical engineering. It is what lets you turn static Create structures into dynamic flying machines."
 	]
-	quest.1000000000001031.title: "O Despertar dos Céus"
+	quest.1000000000001031.title: "The Awakening of the Skies"
 	quest.1000000000001032.quest_desc: [
-		"Valide sua montagem e prepare o terreno para dar vida aos primeiros protótipos aéreos."
+		"Validate your assembly and set the stage to bring the first aerial prototypes to life."
 	]
-	quest.1000000000001032.title: "O Coração da Aeronáutica"
+	quest.1000000000001032.title: "The Heart of Aeronautics"
 	quest.1000000000001033.quest_desc: [
-		"As hélices e superfícies de contato com o ar são fundamentais para gerar sustentação e empuxo."
+		"Propellers and surfaces in contact with the air are fundamental for generating lift and thrust."
 	]
-	quest.1000000000001033.title: "Aerodinâmica Inicial"
+	quest.1000000000001033.title: "Early Aerodynamics"
 	quest.1000000000001034.quest_desc: [
-		"O §aRolamento de Hélice§r transfere a rotação mecânica para o empuxo necessário, empurrando a sua aeronave adiante nos céus."
+		"The §aPropeller Bearing§r turns mechanical rotation into the thrust needed to push your aircraft forward through the skies."
 	]
-	quest.1000000000001034.title: "Força Rotacional no Ar"
+	quest.1000000000001034.title: "Rotational Force in the Air"
 	quest.1000000000001035.quest_desc: [
-		"Perfeito para veículos que exigem manobras precisas e controle total de inclinação durante o voo."
+		"Perfect for vehicles that need precise maneuvers and full tilt control in flight."
 	]
-	quest.1000000000001035.title: "Estabilidade Giroscópica"
+	quest.1000000000001035.title: "Gyroscopic Stability"
 	quest.1000000000001036.quest_desc: [
-		"As velas e membranas auxiliam na captação de vento e sustentação para aeroplanos e estruturas planadoras."
+		"Sails and membranes help capture wind and provide lift for airplanes and gliders."
 	]
-	quest.1000000000001036.title: "Superfícies de Sustentação"
+	quest.1000000000001036.title: "Lifting Surfaces"
 	quest.1000000000001037.quest_desc: [
-		"Hélices inteligentes capazes de ajustar automaticamente o passo para maximizar a velocidade e o consumo."
+		"Smart propellers that can adjust their pitch automatically to maximize speed and consumption."
 	]
-	quest.1000000000001037.title: "Eficiência Otimizada"
+	quest.1000000000001037.title: "Optimized Efficiency"
 	quest.1000000000001038.quest_desc: [
-		"Combina as tecnologias de rolamentos avançados para garantir que sua aeronave mantenha o empuxo mesmo sob condições severas."
+		"Combines advanced bearing technologies to make sure your aircraft keeps its thrust under severe conditions."
 	]
-	quest.1000000000001038.title: "Sistema Integrado de Propulsão"
+	quest.1000000000001038.title: "Integrated Propulsion System"
 	quest.1000000000001039.quest_desc: [
-		"Valide o sistema completo de rotores para habilitar construções aéreas de alta performance."
+		"Validate the complete rotor system to unlock high-performance aerial builds."
 	]
-	quest.1000000000001039.title: "Montagem Concluída: Propulsão Avançada"
+	quest.1000000000001039.title: "Assembly Complete: Advanced Propulsion"
 	quest.1000000000001040.quest_desc: [
-		"Utilize bicos e ventiladores encasados para direcionar fluxos de ar comprimido para os sistemas da aeronave."
+		"Use nozzles and encased fans to direct compressed airflow to the aircraft's systems."
 	]
-	quest.1000000000001040.title: "Ventilação e Fluxo de Ar"
+	quest.1000000000001040.title: "Ventilation and Airflow"
 	quest.1000000000001041.quest_desc: [
-		"Valide a montagem dos ventiladores e bicos para certificar a estabilidade aerodinâmica pneumática."
+		"Validate the assembly of fans and nozzles to confirm pneumatic aerodynamic stability."
 	]
-	quest.1000000000001041.title: "Montagem Concluída: Sistemas Pneumáticos"
+	quest.1000000000001041.title: "Assembly Complete: Pneumatic Systems"
 	quest.1000000000001042.quest_desc: [
-		"Os envelopes são essenciais para conter gases leves e prover sustentação estática para balões e dirigíveis."
+		"Envelopes are essential for containing lighter-than-air gases and providing static lift for balloons and airships."
 	]
-	quest.1000000000001042.title: "Estruturas Envelopadas"
+	quest.1000000000001042.title: "Enveloped Structures"
 	quest.1000000000001043.quest_desc: [
-		"Controla a liberação e pressão de vapor acumulada nas caldeiras das suas embarcações voadoras."
+		"Controls the release and pressure of steam built up in the boilers of your flying vessels."
 	]
-	quest.1000000000001043.title: "Ventilação de Vapor"
+	quest.1000000000001043.title: "Steam Venting"
 	quest.1000000000001044.quest_desc: [
-		"Ajusta precisamente a intensidade térmica fornecida para modular a força gerada pelos motores a vapor."
+		"Precisely adjusts the heat supplied to modulate the force generated by steam engines."
 	]
-	quest.1000000000001044.title: "Calor Regulável"
+	quest.1000000000001044.title: "Adjustable Heat"
 	quest.1000000000001045.quest_desc: [
-		"Valide o conjunto térmico e os envelopes para dar início às operações com dirigíveis a vapor."
+		"Validate the thermal assembly and envelopes to begin steam airship operations."
 	]
-	quest.1000000000001045.title: "Montagem Concluída: Sistemas a Vapor"
+	quest.1000000000001045.title: "Assembly Complete: Steam Systems"
 	quest.1000000000001046.quest_desc: [
-		"Utilize rolamentos mecânicos combinados com velas simétricas para construir estruturas capazes de aproveitar o vento diretamente."
+		"Use mechanical bearings combined with symmetrical sails to build structures that can harness the wind directly."
 	]
-	quest.1000000000001046.title: "Capturando as Correntes de Ar"
+	quest.1000000000001046.title: "Catching the Air Currents"
 	quest.1000000000001047.quest_desc: [
-		"Valide o sistema de velas e rolamentos para garantir o funcionamento estrutural de embarcações movidas a vento."
+		"Validate the sail and bearing system to make sure wind-powered vessels work structurally."
 	]
-	quest.1000000000001047.title: "Montagem Concluída: Navegação a Vela"
+	quest.1000000000001047.title: "Assembly Complete: Sail Navigation"
 	quest.1000000000001048.quest_desc: [
-		"Os suportes de rodas permitem fixar e articular eixos de tração terrestre para veículos adaptados a qualquer terreno."
+		"Wheel mounts let you fix and articulate ground-traction axles for vehicles adapted to any terrain."
 	]
-	quest.1000000000001048.title: "Suportes de Rodagem"
+	quest.1000000000001048.title: "Wheel Mounts"
 	quest.1000000000001049.quest_desc: [
-		"Selecione e fabrique pneus robustos para garantir tração em terrenos acidentados, lama ou asfalto."
+		"Choose and craft sturdy tires to ensure traction on rough terrain, mud or asphalt."
 	]
-	quest.1000000000001049.title: "Aderência Máxima"
+	quest.1000000000001049.title: "Maximum Grip"
 	quest.1000000000001050.quest_desc: [
-		"Valide o sistema de rodas e suportes para colocar seus primeiros veículos e rovers em movimento."
+		"Validate the wheel and mount system to get your first vehicles and rovers moving."
 	]
-	quest.1000000000001050.title: "Montagem Concluída: Veículos Terrestres"
+	quest.1000000000001050.title: "Assembly Complete: Ground Vehicles"
 	quest.1000000000001051.quest_desc: [
-		"O motor portátil fornece a energia autônoma necessária para impulsionar máquinas e veículos móveis de pequeno porte."
+		"The portable engine provides the self-contained power needed to drive machines and small mobile vehicles."
 	]
-	quest.1000000000001051.title: "Propulsão Compacta"
+	quest.1000000000001051.title: "Compact Propulsion"
 	quest.1000000000001052.quest_desc: [
-		"Volante de manobra para direcionar com precisão o trajeto de automóveis e embarcações terrestres."
+		"A steering wheel to precisely direct the path of cars and ground vessels."
 	]
-	quest.1000000000001052.title: "Direção e Controle"
+	quest.1000000000001052.title: "Steering and Control"
 	quest.1000000000001053.quest_desc: [
-		"Molas de torção armazenam e liberam energia elástica para suspensões e mecanismos articulados."
+		"Torsion springs store and release elastic energy for suspensions and articulated mechanisms."
 	]
-	quest.1000000000001053.title: "Elasticidade Mecânica"
+	quest.1000000000001053.title: "Mechanical Elasticity"
 	quest.1000000000001054.quest_desc: [
-		"Sistema de transmissão analógica para controlar marchas e velocidades de rotação progressivas."
+		"An analog transmission system for controlling gears and progressive rotation speeds."
 	]
-	quest.1000000000001054.title: "Transmissão de Força Proporcional"
+	quest.1000000000001054.title: "Proportional Power Transmission"
 	quest.1000000000001055.quest_desc: [
-		"Rolamento giratório de rótula que permite eixos girarem livremente em múltiplos ângulos simultâneos."
+		"A ball-joint swivel bearing that lets shafts rotate freely at several angles at once."
 	]
-	quest.1000000000001055.title: "Articulação Universal"
+	quest.1000000000001055.title: "Universal Joint"
 	quest.1000000000001056.quest_desc: [
-		"Molas helicoidais comuns para absorção de impactos em estruturas mecânicas e trens de pouso."
+		"Ordinary coil springs for absorbing impacts in mechanical structures and landing gear."
 	]
-	quest.1000000000001056.title: "Amortecimento Elástico"
+	quest.1000000000001056.title: "Elastic Damping"
 	quest.1000000000001057.quest_desc: [
-		"Controladores e links de redstone avançados para gerenciar sinais à distância entre componentes da sua aeronave."
+		"Advanced redstone controllers and links to manage signals at a distance between your aircraft's components."
 	]
-	quest.1000000000001057.title: "Comando Sem Fios"
+	quest.1000000000001057.title: "Wireless Command"
 	quest.1000000000001058.quest_desc: [
-		"Apontadores e sensores a laser para automação avançada e rastreamento de alvos ou posições."
+		"Laser pointers and sensors for advanced automation and tracking targets or positions."
 	]
-	quest.1000000000001058.title: "Precisão a Laser"
+	quest.1000000000001058.title: "Laser Precision"
 	quest.1000000000001059.quest_desc: [
-		"Controla a potência de aceleração de forma linear e dedicada para motores e turbinas."
+		"Controls acceleration power in a linear, dedicated way for engines and turbines."
 	]
-	quest.1000000000001059.title: "Alavanca de Aceleração"
+	quest.1000000000001059.title: "Throttle Lever"
 	quest.1000000000001060.quest_desc: [
-		"Sensor de velocidade para medir o deslocamento relativo e automatizar respostas em voo."
+		"A speed sensor to measure relative movement and automate responses in flight."
 	]
-	quest.1000000000001060.title: "Monitoramento de Velocidade"
+	quest.1000000000001060.title: "Speed Monitoring"
 	quest.1000000000001061.quest_desc: [
-		"Sensor de altitude essencial para manter níveis de voo estáveis e evitar colisões com o solo."
+		"An altitude sensor essential for keeping flight levels stable and avoiding ground collisions."
 	]
-	quest.1000000000001061.title: "Altímetro Automático"
+	quest.1000000000001061.title: "Automatic Altimeter"
 	quest.1000000000001062.quest_desc: [
-		"Dispositivo de digitação e transmissão avançada de sinais lógicos integrados."
+		"A typing device for advanced transmission of integrated logic signals."
 	]
-	quest.1000000000001062.title: "Comunicação Escrita por Redstone"
+	quest.1000000000001062.title: "Written Redstone Communication"
 	quest.1000000000004001.quest_desc: [
-		"O §aLevitite§r é o bloco que dá sustentação às suas construções: quanto mais Levitite uma estrutura tiver, mais ela resiste à gravidade."
+		"§aLevitite§r is the block that gives your builds lift: the more Levitite a structure has, the better it resists gravity."
 		""
-		"Consulte a receita no JEI antes de juntar os materiais."
+		"Check the recipe in JEI before gathering the materials."
 	]
-	quest.1000000000004001.title: "O Bloco que Desafia a Gravidade"
+	quest.1000000000004001.title: "The Block That Defies Gravity"
 	quest.1000000000004002.quest_desc: [
-		"A §aHélice de Andesito§r é a pá básica das aeronaves: ela se fixa em um Rolamento de Hélice e transforma rotação em empuxo."
+		"The §aAndesite Propeller§r is the basic aircraft blade: it attaches to a Propeller Bearing and turns rotation into thrust."
 	]
-	quest.1000000000004002.title: "Hélice de Andesito"
+	quest.1000000000004002.title: "Andesite Propeller"
 	quest.1000000000004003.quest_desc: [
-		"O §aEnvelope com Eixo§r é uma versão do envelope que carrega um eixo dentro dele, permitindo passar rotação pelo balão."
+		"The §aShafted Envelope§r is a version of the envelope that carries a shaft inside, letting rotation pass through the balloon."
 	]
-	quest.1000000000004003.title: "Envelope com Eixo"
+	quest.1000000000004003.title: "Shafted Envelope"
 	quest.1000000000004004.quest_desc: [
-		"O §aMecanismo Giroscópico§r é um componente avançado usado nas receitas de navegação e de sensores, como a Mesa de Navegação e o Sensor de Gimbal."
+		"The §aGyroscopic Mechanism§r is an advanced component used in navigation and sensor recipes, such as the Navigation Table and the Gimbal Sensor."
 		""
-		"Ele não é um bloco de uso direto: é um ingrediente."
+		"It is not a block for direct use: it is an ingredient."
 	]
-	quest.1000000000004004.title: "Mecanismo Giroscópico"
+	quest.1000000000004004.title: "Gyroscopic Mechanism"
 	quest.1000000000004005.quest_desc: [
-		"A §aMesa de Navegação§r aponta para um alvo definido por um mapa ou uma bússola e emite sinais de redstone de acordo com a direção."
+		"The §aNavigation Table§r points to a target defined by a map or a compass and emits redstone signals according to the direction."
 	]
-	quest.1000000000004005.title: "Mesa de Navegação"
+	quest.1000000000004005.title: "Navigation Table"
 	quest.1000000000004006.quest_desc: [
-		"O §aSensor de Gimbal§r mede a inclinação da aeronave e emite sinais de redstone. É a base dos sistemas de estabilização."
+		"The §aGimbal Sensor§r measures the aircraft's tilt and emits redstone signals. It is the base of stabilization systems."
 		""
-		"Receita: bússola, mecanismo giroscópico e carcaça de latão."
+		"Recipe: compass, gyroscopic mechanism and brass casing."
 	]
-	quest.1000000000004006.title: "Sensor de Gimbal"
+	quest.1000000000004006.title: "Gimbal Sensor"
 	quest.1000000000004007.quest_desc: [
-		"O §aSensor Óptico§r detecta o que está à frente dentro de um alcance limitado e emite um sinal de redstone."
+		"The §aOptical Sensor§r detects what is ahead within a limited range and emits a redstone signal."
 		""
-		"Combine vários sensores para desviar de obstáculos ou seguir alvos."
+		"Combine several sensors to dodge obstacles or follow targets."
 	]
-	quest.1000000000004007.title: "Sensor Óptico"
+	quest.1000000000004007.title: "Optical Sensor"
 	quest.1000000000004008.quest_desc: [
-		"O §aConector de Acoplamento§r prende uma aeronave a uma base e permite transferir itens e energia entre as duas."
+		"The §aDocking Connector§r attaches an aircraft to a base and lets items and energy transfer between the two."
 		""
-		"Ideal para montar portos e plataformas de carga."
+		"Ideal for building ports and cargo platforms."
 	]
-	quest.1000000000004008.title: "Conector de Acoplamento"
+	quest.1000000000004008.title: "Docking Connector"
 	quest.1000000000004009.quest_desc: [
-		"O §aGuincho de Corda§r enrola e solta uma corda presa à estrutura, útil para ancorar, rebocar e baixar cargas."
+		"The §aRope Winch§r winds and releases a rope attached to the structure, useful for anchoring, towing and lowering cargo."
 	]
-	quest.1000000000004009.title: "Guincho de Corda"
+	quest.1000000000004009.title: "Rope Winch"
 	quest.1000000000004010.quest_desc: [
-		"Valide uma aeronave com sensores de navegação para voos automáticos e estáveis."
+		"Validate an aircraft with navigation sensors for automatic, stable flights."
 	]
-	quest.1000000000004010.title: "Montagem Concluída: Piloto Automático"
+	quest.1000000000004010.title: "Assembly Complete: Autopilot"
 }
