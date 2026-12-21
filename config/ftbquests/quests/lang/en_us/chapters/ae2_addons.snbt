@@ -1,290 +1,434 @@
 {
 	quest.2000000000830001.quest_desc: [
-		"Base material of Advanced AE. It opens up quantum computing."
+		"Base material of Advanced AE. Every quantum part is made from it."
+		""
+		"§eUse:§r Make it early: the quantum processor and the quantum computer both need it."
 	]
 	quest.2000000000830001.title: "Quantum Alloy"
 	quest.2000000000830002.quest_desc: [
-		"Dust made in the inscriber, used in quantum processors."
+		"A dust made in the inscriber that goes into the quantum processor."
+		""
+		"§eUse:§r It is a middle step: you need it before you can print the quantum circuit."
 	]
 	quest.2000000000830002.title: "Quantum Infused Dust"
 	quest.2000000000830003.quest_desc: [
-		"Inscriber mold for the quantum processor."
+		"The inscriber mold used to print quantum circuits."
+		""
+		"§eUse:§r Put it in the inscriber's top slot, as with the AE2 presses. The inscriber does not consume it."
 	]
 	quest.2000000000830003.title: "Quantum Processor Press"
 	quest.2000000000830004.quest_desc: [
-		"Printed in the inscriber with the quantum press."
+		"The printed circuit that becomes the quantum processor."
+		""
+		"§eUse:§r Print it in the inscriber with the quantum press and quantum alloy."
 	]
 	quest.2000000000830004.title: "Printed Quantum Circuit"
 	quest.2000000000830005.quest_desc: [
-		"The most advanced processor, the base of the quantum network parts."
+		"The most advanced processor of the line. It goes into the quantum computer parts and the advanced machines."
+		""
+		"§eUse:§r Make a batch: the core, the units and the accelerators all use it."
 	]
 	quest.2000000000830005.title: "Quantum Processor"
 	quest.2000000000830006.quest_desc: [
-		"Advanced AE machine for reactions that use energy and fluids."
+		"An Advanced AE machine that makes reactions using energy and fluids."
+		""
+		"§eUse:§r Used to craft the quantum parts that the inscriber and the assembler cannot make."
 	]
 	quest.2000000000830006.title: "Reaction Chamber"
 	quest.2000000000830007.quest_desc: [
-		"Part used in the quantum computer's storage."
+		"A storage part of the quantum computer."
+		""
+		"§eUse:§r It adds crafting storage when built into the multiblock. See the 128M and 256M versions below."
 	]
 	quest.2000000000830007.title: "Quantum Storage Component"
 	quest.2000000000830008.quest_desc: [
-		"The core of the quantum crafting computer."
+		"The core of the quantum crafting computer, a multiblock that replaces the AE2 crafting CPU with a much bigger one."
+		""
+		"§eUse:§r Place the core first, then build the walls, units and storage around it."
 	]
 	quest.2000000000830008.title: "Quantum Computer Core"
 	quest.2000000000830009.quest_desc: [
-		"Wall of the quantum crafting computer."
+		"The wall block of the quantum crafting computer."
+		""
+		"§eUse:§r Use it to close the outside of the multiblock around the core."
 	]
 	quest.2000000000830009.title: "Quantum Structural Glass"
 	quest.2000000000830010.quest_desc: [
-		"Increases the quantum computer's capacity."
+		"Adds capacity to the quantum crafting computer."
+		""
+		"§eUse:§r Add more units to raise how big a craft the computer can handle."
 	]
 	quest.2000000000830010.title: "Quantum Crafting Unit"
 	quest.2000000000830011.quest_desc: [
 		"Speeds up crafting in the quantum computer."
+		""
+		"§eUse:§r Add accelerators when large crafts take too long."
 	]
 	quest.2000000000830011.title: "Quantum Computer Accelerator"
 	quest.2000000000830012.quest_desc: [
-		"Allows several crafts at the same time."
+		"Lets the quantum computer run several crafts at the same time."
+		""
+		"§eUse:§r Add it if you start many crafts at once, like an automated base."
 	]
 	quest.2000000000830012.title: "Quantum Multi-Threader"
 	quest.2000000000830013.quest_desc: [
-		"Enormous crafting storage."
+		"A very large crafting storage for the quantum computer."
+		""
+		"§eUse:§r Use it for big crafts that need to hold many intermediate items."
 	]
 	quest.2000000000830013.title: "128M Quantum Storage"
 	quest.2000000000830014.quest_desc: [
-		"The largest crafting storage."
+		"The largest crafting storage of the quantum computer."
+		""
+		"§eUse:§r Only needed for very large crafts. Start with the smaller one."
 	]
 	quest.2000000000830014.title: "256M Quantum Storage"
 	quest.2000000000830015.quest_desc: [
-		"Links quantum computers into a network."
+		"Connects quantum computers into a network."
+		""
+		"§eUse:§r Use it when you have more than one quantum computer and want them to work together."
 	]
 	quest.2000000000830015.title: "Quantum Data Entangler"
 	quest.2000000000830016.quest_desc: [
-		"Crafts directly on the network."
+		"A crafting block of the quantum line that works directly on the ME network."
+		""
+		"§eUse:§r Pair it with the quantum crafter terminal to control it."
 	]
 	quest.2000000000830016.title: "Quantum Crafter"
 	quest.2000000000830017.quest_desc: [
-		"Terminal for controlling the quantum crafter."
+		"The terminal that controls the quantum crafter."
+		""
+		"§eUse:§r Place it next to the network and manage the crafter from it."
 	]
 	quest.2000000000830017.title: "Quantum Crafter Terminal"
 	quest.2000000000830018.quest_desc: [
-		"Portable version of the terminal."
+		"A portable version of the quantum crafter terminal."
+		""
+		"§eUse:§r Use it to manage crafts away from the base, within range of the network."
 	]
 	quest.2000000000830018.title: "Wireless Quantum Crafter Terminal"
 	quest.2000000000830019.quest_desc: [
-		"Provider with many more pattern slots."
+		"A pattern provider with many more pattern slots than the AE2 one."
+		""
+		"§eUse:§r Use it when one provider is no longer enough for all your automatic recipes."
 	]
 	quest.2000000000830019.title: "Extended Advanced Pattern Provider"
 	quest.2000000000830020.quest_desc: [
-		"Compact version of the advanced provider."
+		"A compact version of the advanced pattern provider."
+		""
+		"§eUse:§r Good in tight spaces where you still want extra pattern slots."
 	]
 	quest.2000000000830020.title: "Advanced Pattern Provider"
 	quest.2000000000830021.quest_desc: [
-		"Upgrades a regular pattern provider."
+		"Upgrades a regular pattern provider to the advanced one."
+		""
+		"§eUse:§r Use it to keep your patterns and avoid building a new provider."
 	]
 	quest.2000000000830021.title: "Advanced Provider Upgrade"
 	quest.2000000000830022.quest_desc: [
-		"Increases the advanced provider's slots."
+		"Increases the number of slots of an advanced provider."
+		""
+		"§eUse:§r Use it when the advanced provider fills up."
 	]
 	quest.2000000000830022.title: "Provider Capacity Upgrade"
 	quest.2000000000830023.quest_desc: [
-		"Encodes patterns with more options."
+		"A pattern encoder with more options than the AE2 one."
+		""
+		"§eUse:§r Use it to write patterns for the advanced providers."
 	]
 	quest.2000000000830023.title: "Advanced Pattern Encoder"
 	quest.2000000000830024.quest_desc: [
-		"A bus with more speed and filters."
+		"A bus with more speed and filters than the AE2 bus."
+		""
+		"§eUse:§r Use it to move many items per tick between inventories and the network."
 	]
 	quest.2000000000830024.title: "ME Advanced I/O Bus"
 	quest.2000000000830025.quest_desc: [
-		"A dual bus that imports and exports."
+		"A dual bus that imports and exports in the same part."
+		""
+		"§eUse:§r Saves a slot on the cable face when the same machine needs both directions."
 	]
 	quest.2000000000830025.title: "ME Import and Export Bus"
 	quest.2000000000830026.quest_desc: [
 		"Exports only until a set amount is reached."
+		""
+		"§eUse:§r Use it to keep exactly 64 of something in a machine without overfilling it."
 	]
 	quest.2000000000830026.title: "ME Stock Export Bus"
 	quest.2000000000830027.quest_desc: [
-		"Shows how many items pass per second."
+		"Shows how many items pass through the network per second."
+		""
+		"§eUse:§r Place it on a cable to find the bottleneck in your system."
 	]
 	quest.2000000000830027.title: "ME Throughput Monitor"
 	quest.2000000000830028.quest_desc: [
-		"Adjusts the throughput monitor."
+		"A tool that adjusts the throughput monitor."
+		""
+		"§eUse:§r Use it to set the display or the monitored item."
 	]
 	quest.2000000000830028.title: "Throughput Monitor Configurator"
 	quest.2000000000830029.quest_desc: [
-		"Base of the plates that give powers to quantum weapons and armor."
+		"The base of the plates that give powers to quantum weapons and armor."
+		""
+		"§eUse:§r Craft it before any plate."
 	]
 	quest.2000000000830029.title: "Quantum Upgrade Base"
 	quest.2000000000830030.quest_desc: [
-		"Recharges items from the network."
+		"A plate that recharges items from the network."
+		""
+		"§eUse:§r Put it in the quantum armor to keep it charged while you are in range of the network."
 	]
 	quest.2000000000830030.title: "ME Recharge Plate"
 	quest.2000000000830031.quest_desc: [
-		"Armor that accepts upgrade plates."
+		"Quantum armor helmet. It takes upgrade plates."
+		""
+		"§eUse:§r Wear it with the rest of the set to unlock the plates' effects."
 	]
 	quest.2000000000830031.title: "Quantum Helmet"
 	quest.2000000000830032.quest_desc: [
-		"Armor that accepts upgrade plates."
+		"Quantum armor chestplate. It takes upgrade plates."
+		""
+		"§eUse:§r Wear it with the rest of the set to unlock the plates' effects."
 	]
 	quest.2000000000830032.title: "Quantum Chestplate"
 	quest.2000000000830033.quest_desc: [
-		"Armor that accepts upgrade plates."
+		"Quantum armor leggings. It takes upgrade plates."
+		""
+		"§eUse:§r Wear it with the rest of the set to unlock the plates' effects."
 	]
 	quest.2000000000830033.title: "Quantum Leggings"
 	quest.2000000000830034.quest_desc: [
-		"Armor that accepts upgrade plates."
+		"Quantum armor boots. They take upgrade plates."
+		""
+		"§eUse:§r Wear them with the rest of the set to unlock the plates' effects."
 	]
 	quest.2000000000830034.title: "Quantum Boots"
 	quest.2000000000830035.quest_desc: [
-		"Lets you fly in quantum armor."
+		"A plate that lets you fly while wearing the quantum armor."
+		""
+		"§eUse:§r Install it in the armor's upgrade slots, like the other plates."
 	]
 	quest.2000000000830035.title: "Flight Plate"
 	quest.2000000000830036.quest_desc: [
-		"Attracts nearby items."
+		"A plate that attracts nearby items to you."
+		""
+		"§eUse:§r Good when mining or farming, so you do not have to pick up each drop."
 	]
 	quest.2000000000830036.title: "Magnet Plate"
 	quest.2000000000830037.quest_desc: [
-		"See in the dark."
+		"A plate that lets you see in the dark."
+		""
+		"§eUse:§r Use it in caves and mines instead of carrying torches."
 	]
 	quest.2000000000830037.title: "Night Vision Plate"
 	quest.2000000000830038.quest_desc: [
-		"A crafting table in your armor."
+		"A plate that puts a crafting table in your armor."
+		""
+		"§eUse:§r Craft anywhere without a bench."
 	]
 	quest.2000000000830038.title: "Portable Workbench Plate"
 	quest.2000000000830039.quest_desc: [
-		"Frame used in ExtendedAE machines."
+		"The frame used to build ExtendedAE machines."
+		""
+		"§eUse:§r Craft a few before making the machines."
 	]
 	quest.2000000000830039.title: "Extended Machine Frame"
 	quest.2000000000830040.quest_desc: [
-		"A silicon block for storage and crafting."
+		"A block of silicon, for storage and crafting."
+		""
+		"§eUse:§r Handy for storing the silicon you make in bulk."
 	]
 	quest.2000000000830040.title: "Silicon Block"
 	quest.2000000000830041.quest_desc: [
-		"Printed in the inscriber."
+		"The printed circuit that becomes the concurrent processor."
+		""
+		"§eUse:§r Print it in the inscriber with the matching press."
 	]
 	quest.2000000000830041.title: "Printed Concurrent Circuit"
 	quest.2000000000830042.quest_desc: [
-		"Processor used in the extended machines."
+		"The processor used in ExtendedAE machines."
+		""
+		"§eUse:§r Make a batch before building the extended machines."
 	]
 	quest.2000000000830042.title: "Concurrent Processor"
 	quest.2000000000830043.quest_desc: [
 		"Assembles crystals and larger parts on the network."
+		""
+		"§eUse:§r Use it for the crystal parts that the normal assembler does not make."
 	]
 	quest.2000000000830043.title: "Crystal Assembler"
 	quest.2000000000830044.quest_desc: [
-		"Provider with more pattern slots."
+		"A pattern provider with more pattern slots than the AE2 one."
+		""
+		"§eUse:§r The first step up when your automatic recipes no longer fit in one provider."
 	]
 	quest.2000000000830044.title: "Extended Pattern Provider"
 	quest.2000000000830045.quest_desc: [
-		"Interface with more slots."
+		"An interface with more slots than the AE2 one."
+		""
+		"§eUse:§r Use it to keep more items or recipes in a single interface."
 	]
 	quest.2000000000830045.title: "Extended Interface"
 	quest.2000000000830046.quest_desc: [
-		"Interface with even more slots."
+		"An interface with even more slots than the extended one."
+		""
+		"§eUse:§r Use it for the heaviest hubs, like a main interface that feeds many machines."
 	]
 	quest.2000000000830046.title: "Giant Interface"
 	quest.2000000000830047.quest_desc: [
 		"Stores ingredients for crafting."
+		""
+		"§eUse:§r Use it as a buffer next to a machine so the recipe never runs short of items."
 	]
 	quest.2000000000830047.title: "Ingredient Buffer"
 	quest.2000000000830048.quest_desc: [
 		"Upgrades import and export buses."
+		""
+		"§eUse:§r Apply it to a bus to speed it up."
 	]
 	quest.2000000000830048.title: "I/O Bus Upgrade"
 	quest.2000000000830049.quest_desc: [
 		"Increases the drive's slots."
+		""
+		"§eUse:§r Use it on an ME Drive to hold more cells."
 	]
 	quest.2000000000830049.title: "Drive Upgrade"
 	quest.2000000000830050.quest_desc: [
 		"Upgrades the pattern access terminal."
+		""
+		"§eUse:§r Use it when you have more patterns than the terminal can show."
 	]
 	quest.2000000000830050.title: "Pattern Terminal Upgrade"
 	quest.2000000000830051.quest_desc: [
-		"Access patterns remotely."
+		"A wireless terminal for patterns."
+		""
+		"§eUse:§r Edit and check patterns away from the base."
 	]
 	quest.2000000000830051.title: "Extended Wireless Pattern Terminal"
 	quest.2000000000830052.quest_desc: [
 		"Links wireless networks."
+		""
+		"§eUse:§r Use it to extend the network to other buildings without cables."
 	]
 	quest.2000000000830052.title: "Wireless Connector Upgrade"
 	quest.2000000000830053.quest_desc: [
-		"Structure of the assembler matrix."
+		"The structure of the assembler matrix."
+		""
+		"§eUse:§r Build the outer shell of the matrix with it."
 	]
 	quest.2000000000830053.title: "Assembler Matrix Frame"
 	quest.2000000000830054.quest_desc: [
-		"Glass of the matrix."
+		"The glass of the assembler matrix."
+		""
+		"§eUse:§r Use it where you want to see inside the matrix."
 	]
 	quest.2000000000830054.title: "Assembler Matrix Glass"
 	quest.2000000000830055.quest_desc: [
-		"Wall of the matrix."
+		"The wall of the assembler matrix."
+		""
+		"§eUse:§r Use it to fill the faces of the matrix that do not need glass."
 	]
 	quest.2000000000830055.title: "Assembler Matrix Wall"
 	quest.2000000000830056.quest_desc: [
-		"Dust that feeds the Entro crystal line."
+		"A dust that feeds the Entro crystal line."
+		""
+		"§eUse:§r Collect it first: the seed and the crystal both depend on it."
 	]
 	quest.2000000000830056.title: "Entro Dust"
 	quest.2000000000830057.quest_desc: [
-		"A seed that grows into crystal."
+		"A seed that grows into Entro crystal."
+		""
+		"§eUse:§r Plant it where it can grow, as in AE2's certus crystals."
 	]
 	quest.2000000000830057.title: "Entro Seed"
 	quest.2000000000830058.quest_desc: [
-		"Crystal used in the advanced parts."
+		"The crystal used in the advanced ExtendedAE parts."
+		""
+		"§eUse:§r The base of the ingot and of the most advanced buses."
 	]
 	quest.2000000000830058.title: "Entro Crystal"
 	quest.2000000000830059.quest_desc: [
 		"An ingot made from Entro crystal."
+		""
+		"§eUse:§r Use it in the parts that ask for the Entro material."
 	]
 	quest.2000000000830059.title: "Entro Infused Ingot"
 	quest.2000000000830060.quest_desc: [
 		"A block of Entro crystal."
+		""
+		"§eUse:§r Good for storing it compactly or for building."
 	]
 	quest.2000000000830060.title: "Entro Block"
 	quest.2000000000830061.quest_desc: [
-		"Exports exact amounts."
+		"Exports exact amounts of an item."
+		""
+		"§eUse:§r Use it to hand a machine exactly the amount it needs."
 	]
 	quest.2000000000830061.title: "ME Precise Export Bus"
 	quest.2000000000830062.quest_desc: [
-		"Storage with exact filtering."
+		"A storage bus with exact filtering."
+		""
+		"§eUse:§r Use it when a chest should accept only the items you choose."
 	]
 	quest.2000000000830062.title: "ME Precise Storage Bus"
 	quest.2000000000830063.quest_desc: [
 		"Exports items by tag."
+		""
+		"§eUse:§r Use it to export a whole category, like all logs or all ores, with a single filter."
 	]
 	quest.2000000000830063.title: "ME Tag Export Bus"
 	quest.2000000000830064.quest_desc: [
 		"Filters storage by tag."
+		""
+		"§eUse:§r Use it to make a chest accept only a category of items."
 	]
 	quest.2000000000830064.title: "ME Tag Storage Bus"
 	quest.2000000000830065.quest_desc: [
 		"Exports once a threshold is reached."
+		""
+		"§eUse:§r Use it so a machine only starts being fed once the network has enough of the item."
 	]
 	quest.2000000000830065.title: "ME Threshold Export Bus"
 	quest.2000000000830066.quest_desc: [
-		"Emits a signal across a range of amounts."
+		"Emits a redstone signal across a range of amounts."
+		""
+		"§eUse:§r Use it to turn a machine on and off with a lower and an upper limit."
 	]
 	quest.2000000000830066.title: "ME Threshold Level Emitter"
 	quest.2000000000830067.quest_desc: [
-		"Filters by source mod."
+		"A storage bus that filters by source mod."
+		""
+		"§eUse:§r Use it to send everything from one mod to the same chest."
 	]
 	quest.2000000000830067.title: "ME Mod Storage Bus"
 	quest.2000000000830068.quest_desc: [
 		"Exports everything from one mod."
+		""
+		"§eUse:§r Use it to empty a mod's items from the network in one go."
 	]
 	quest.2000000000830068.title: "ME Mod Export Bus"
 	quest.2000000000830069.quest_desc: [
-		"Destroys whatever goes into it."
+		"A cell that destroys whatever goes into it."
+		""
+		"§eUse:§r Use it as a trash for the network. Careful: what goes in is lost."
 	]
 	quest.2000000000830069.title: "ME Void Cell"
 	quest.2000000000830070.quest_desc: [
 		"Edits patterns in bulk."
+		""
+		"§eUse:§r Use it to change many patterns at once instead of re-encoding one by one."
 	]
 	quest.2000000000830070.title: "Pattern Modifier"
 	quest.2000000000830071.quest_desc: [
-		"Copies settings between parts."
+		"Copies the settings of one AE2 part and pastes them into another."
+		""
+		"§eUse:§r Use it to configure a row of identical buses once."
 	]
 	quest.2000000000830071.title: "Configuration Modifier"
 	quest.2000000000830072.quest_desc: [
 		"Moves network parts without losing their contents."
+		""
+		"§eUse:§r Use it to relocate a drive or an interface and keep what is inside."
 	]
 	quest.2000000000830072.title: "ME Packing Tape"
 }

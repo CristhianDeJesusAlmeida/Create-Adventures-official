@@ -1,146 +1,218 @@
 {
 	quest.0020000000980001.quest_desc: [
-		"Cristal feito de redstone, base do AppFlux."
+		"O cristal que inicia o AppFlux, feito de redstone. Ele traz energia FE para a rede ME."
+		""
+		"§eUso:§r Faça primeiro: o processador de energia e as células FE dependem dele."
 	]
 	quest.0020000000980001.title: "Cristal de Redstone"
 	quest.0020000000980002.quest_desc: [
-		"Cristal de redstone com carga."
+		"Um cristal de redstone com carga."
+		""
+		"§eUso:§r Uma etapa intermediária para as peças de energia."
 	]
 	quest.0020000000980002.title: "Cristal de Redstone Carregado"
 	quest.0020000000980003.quest_desc: [
-		"Bloco do cristal carregado."
+		"Um bloco do cristal carregado."
+		""
+		"§eUso:§r Bom para guardar o cristal de forma compacta."
 	]
 	quest.0020000000980003.title: "Bloco de Cristal de Redstone Carregado"
 	quest.0020000000980004.quest_desc: [
-		"Resina que isola os circuitos de energia."
+		"Uma resina que isola os circuitos de energia."
+		""
+		"§eUso:§r Necessária para fazer a resina endurecida."
 	]
 	quest.0020000000980004.title: "Resina Isolante"
 	quest.0020000000980005.quest_desc: [
-		"Resina endurecida."
+		"A resina isolante depois de endurecida."
+		""
+		"§eUso:§r Usada nas peças de energia das células."
 	]
 	quest.0020000000980005.title: "Resina Isolante Endurecida"
 	quest.0020000000980006.quest_desc: [
-		"Pó de diamante, feito na prensa."
+		"Pó de diamante, um ingrediente das peças de energia do AppFlux."
+		""
+		"§eUso:§r Moa diamantes para obtê-lo antes de craftar os circuitos de energia."
 	]
 	quest.0020000000980006.title: "Pó de Diamante"
 	quest.0020000000980007.quest_desc: [
-		"Pó de esmeralda."
+		"Pó de esmeralda, um ingrediente das peças de energia do AppFlux."
+		""
+		"§eUso:§r Moa esmeraldas para obtê-lo antes de craftar as peças de energia."
 	]
 	quest.0020000000980007.title: "Pó de Esmeralda"
 	quest.0020000000980008.quest_desc: [
-		"Circuito impresso, usado no processador de energia."
+		"O circuito impresso que vira o processador de energia."
+		""
+		"§eUso:§r Imprima no inscritor com a prensa de energia."
 	]
 	quest.0020000000980008.title: "Circuito de Energia Impresso"
 	quest.0020000000980009.quest_desc: [
-		"Prensa que imprime o circuito."
+		"A prensa que imprime o circuito de energia."
+		""
+		"§eUso:§r Coloque no slot de cima do inscritor. O inscritor não a consome."
 	]
 	quest.0020000000980009.title: "Prensa de Processador de Energia"
 	quest.0020000000980010.quest_desc: [
-		"Processador que gerencia FE na rede ME."
+		"Um processador que gerencia FE na rede ME."
+		""
+		"§eUso:§r O ingrediente-chave de todo componente de célula FE."
 	]
 	quest.0020000000980010.title: "Processador de Energia"
 	quest.0020000000980011.quest_desc: [
-		"Caixa para células de FE."
+		"A carcaça das células FE."
+		""
+		"§eUso:§r Combine com um componente de armazenamento para fazer uma célula, como nas células do AE2."
 	]
 	quest.0020000000980011.title: "Caixa de Célula FE"
 	quest.0020000000980012.quest_desc: [
-		"Menor componente de energia."
+		"O componente de 1k para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 1k."
 	]
 	quest.0020000000980012.title: "Componente de Armazenamento 1k"
 	quest.0020000000980013.quest_desc: [
-		"Componente de energia 4k."
+		"O componente de 4k para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 4k."
 	]
 	quest.0020000000980013.title: "Componente de Armazenamento 4k"
 	quest.0020000000980014.quest_desc: [
-		"Componente de energia 16k."
+		"O componente de 16k para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 16k."
 	]
 	quest.0020000000980014.title: "Componente de Armazenamento 16k"
 	quest.0020000000980015.quest_desc: [
-		"Componente de energia 64k."
+		"O componente de 64k para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 64k."
 	]
 	quest.0020000000980015.title: "Componente de Armazenamento 64k"
 	quest.0020000000980016.quest_desc: [
-		"Componente de energia 256k."
+		"O componente de 256k para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 256k."
 	]
 	quest.0020000000980016.title: "Componente de Armazenamento 256k"
 	quest.0020000000980017.quest_desc: [
-		"Componente de energia 1M."
+		"O componente de 1M para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 1M."
 	]
 	quest.0020000000980017.title: "Componente de Armazenamento 1M"
 	quest.0020000000980018.quest_desc: [
-		"Componente de energia 4M."
+		"O componente de 4M para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 4M."
 	]
 	quest.0020000000980018.title: "Componente de Armazenamento 4M"
 	quest.0020000000980019.quest_desc: [
-		"Componente de energia 16M."
+		"O componente de 16M para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 16M."
 	]
 	quest.0020000000980019.title: "Componente de Armazenamento 16M"
 	quest.0020000000980020.quest_desc: [
-		"Componente de energia 64M."
+		"O componente de 64M para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 64M."
 	]
 	quest.0020000000980020.title: "Componente de Armazenamento 64M"
 	quest.0020000000980021.quest_desc: [
-		"O maior componente de energia."
+		"O maior componente para células FE."
+		""
+		"§eUso:§r Combine com uma carcaça de célula FE para fazer a célula FE de 256M."
 	]
 	quest.0020000000980021.title: "Componente de Armazenamento 256M"
 	quest.0020000000980022.quest_desc: [
-		"Guarda FE na rede ME."
+		"Uma célula FE com capacidade de 1k. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980022.title: "Célula FE 1k"
 	quest.0020000000980023.quest_desc: [
-		"Célula de FE 4k."
+		"Uma célula FE com capacidade de 4k. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980023.title: "Célula FE 4k"
 	quest.0020000000980024.quest_desc: [
-		"Célula de FE 16k."
+		"Uma célula FE com capacidade de 16k. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980024.title: "Célula FE 16k"
 	quest.0020000000980025.quest_desc: [
-		"Célula de FE 64k."
+		"Uma célula FE com capacidade de 64k. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980025.title: "Célula FE 64k"
 	quest.0020000000980026.quest_desc: [
-		"Célula de FE 256k."
+		"Uma célula FE com capacidade de 256k. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980026.title: "Célula FE 256k"
 	quest.0020000000980027.quest_desc: [
-		"Célula de FE 1M."
+		"Uma célula FE com capacidade de 1M. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980027.title: "Célula FE 1M"
 	quest.0020000000980028.quest_desc: [
-		"Célula de FE 4M."
+		"Uma célula FE com capacidade de 4M. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980028.title: "Célula FE 4M"
 	quest.0020000000980029.quest_desc: [
-		"Célula de FE 16M."
+		"Uma célula FE com capacidade de 16M. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980029.title: "Célula FE 16M"
 	quest.0020000000980030.quest_desc: [
-		"Célula de FE 64M."
+		"Uma célula FE com capacidade de 64M. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980030.title: "Célula FE 64M"
 	quest.0020000000980031.quest_desc: [
-		"A maior célula de FE."
+		"A maior célula FE. Guarda energia na rede ME."
+		""
+		"§eUso:§r Coloque em um ME Drive: a rede guarda energia ali, como uma bateria da base."
 	]
 	quest.0020000000980031.title: "Célula FE 256M"
 	quest.0020000000980032.quest_desc: [
-		"Célula FE portátil."
+		"Uma célula FE portátil que você carrega no inventário."
+		""
+		"§eUso:§r Leve FE com você em vez de colocar a célula em um drive."
 	]
 	quest.0020000000980032.title: "Célula Portátil FE 1k"
 	quest.0020000000980033.quest_desc: [
-		"Célula FE portátil 64k."
+		"Uma célula FE portátil com mais capacidade."
+		""
+		"§eUso:§r Escolha quando a versão de 1k acabar rápido demais."
 	]
 	quest.0020000000980033.title: "Célula Portátil FE 64k"
 	quest.0020000000980034.quest_desc: [
-		"Célula FE portátil 1M."
+		"A célula FE portátil com a maior capacidade."
+		""
+		"§eUso:§r Para viagens longas longe da base."
 	]
 	quest.0020000000980034.title: "Célula Portátil FE 1M"
 	quest.0020000000980035.quest_desc: [
-		"Liga a rede ME à energia de máquinas ao lado."
+		"Liga a rede ME à energia das máquinas vizinhas."
+		""
+		"§eUso:§r Coloque ao lado de uma máquina para a rede enviar e receber FE dela."
 	]
 	quest.0020000000980035.title: "Acessor de Fluxo"
 	quest.0020000000980036.quest_desc: [
-		"Cartão que carrega energia nas máquinas."
+		"Um cartão que carrega máquinas com energia."
+		""
+		"§eUso:§r Coloque em uma peça da rede para alimentar com energia as máquinas ligadas a ela."
 	]
 	quest.0020000000980036.title: "Cartão de Indução"
 }

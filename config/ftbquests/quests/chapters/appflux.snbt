@@ -105,7 +105,9 @@
 			x: 0.0d
 			y: 3.4d
 			description: [
-				"A crystal made from redstone, the base of AppFlux."
+				"The crystal that starts AppFlux, made from redstone. It brings FE power into the ME network."
+				""
+				"§eUse:§r Make it first: the energy processor and the FE cells depend on it."
 			]
 			tasks: [
 				{
@@ -150,6 +152,8 @@
 			y: 0.0d
 			description: [
 				"A redstone crystal holding a charge."
+				""
+				"§eUse:§r An intermediate step for the energy parts."
 			]
 			tasks: [
 				{
@@ -194,6 +198,8 @@
 			y: 2.3d
 			description: [
 				"A block of the charged crystal."
+				""
+				"§eUse:§r Good for storing the crystal compactly."
 			]
 			tasks: [
 				{
@@ -237,7 +243,9 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Resin that insulates the power circuits."
+				"A resin that insulates the energy circuits."
+				""
+				"§eUse:§r Needed to make the hardened resin."
 			]
 			tasks: [
 				{
@@ -281,7 +289,9 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Hardened resin."
+				"Insulating resin after hardening."
+				""
+				"§eUse:§r Used in the energy parts of the cells."
 			]
 			tasks: [
 				{
@@ -325,7 +335,9 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Diamond dust, made in the press."
+				"Diamond dust, an ingredient of the AppFlux energy parts."
+				""
+				"§eUse:§r Grind diamonds to get it before crafting the energy circuits."
 			]
 			tasks: [
 				{
@@ -369,7 +381,9 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Emerald dust."
+				"Emerald dust, an ingredient of the AppFlux energy parts."
+				""
+				"§eUse:§r Grind emeralds to get it before crafting the energy parts."
 			]
 			tasks: [
 				{
@@ -414,7 +428,9 @@
 			x: 9.8d
 			y: 1.1d
 			description: [
-				"A printed circuit, used in the energy processor."
+				"The printed circuit that becomes the energy processor."
+				""
+				"§eUse:§r Print it in the inscriber with the energy press."
 			]
 			tasks: [
 				{
@@ -458,7 +474,9 @@
 			x: 12.4d
 			y: 0.0d
 			description: [
-				"The press that prints the circuit."
+				"The press that prints the energy circuit."
+				""
+				"§eUse:§r Put it in the inscriber's top slot. The inscriber does not consume it."
 			]
 			tasks: [
 				{
@@ -505,6 +523,8 @@
 			y: 2.3d
 			description: [
 				"A processor that manages FE on the ME network."
+				""
+				"§eUse:§r The key ingredient of every FE cell component."
 			]
 			tasks: [
 				{
@@ -548,7 +568,9 @@
 			x: 0.0d
 			y: 11.7d
 			description: [
-				"A housing for FE cells."
+				"The housing for FE cells."
+				""
+				"§eUse:§r Combine it with a storage component to make a cell, the same way as AE2 cells."
 			]
 			tasks: [
 				{
@@ -594,7 +616,9 @@
 			x: 0.0d
 			y: 14.0d
 			description: [
-				"The smallest energy component."
+				"The 1k component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 1k FE Cell."
 			]
 			tasks: [
 				{
@@ -639,7 +663,9 @@
 			x: 2.6d
 			y: 12.8d
 			description: [
-				"A 4k energy component."
+				"The 4k component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 4k FE Cell."
 			]
 			tasks: [
 				{
@@ -684,7 +710,9 @@
 			x: 5.2d
 			y: 12.8d
 			description: [
-				"A 16k energy component."
+				"The 16k component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 16k FE Cell."
 			]
 			tasks: [
 				{
@@ -729,7 +757,9 @@
 			x: 7.8d
 			y: 12.8d
 			description: [
-				"A 64k energy component."
+				"The 64k component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 64k FE Cell."
 			]
 			tasks: [
 				{
@@ -774,7 +804,9 @@
 			x: 10.4d
 			y: 12.8d
 			description: [
-				"A 256k energy component."
+				"The 256k component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 256k FE Cell."
 			]
 			tasks: [
 				{
@@ -819,7 +851,9 @@
 			x: 13.0d
 			y: 12.8d
 			description: [
-				"A 1M energy component."
+				"The 1M component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 1M FE Cell."
 			]
 			tasks: [
 				{
@@ -864,7 +898,9 @@
 			x: 15.6d
 			y: 12.8d
 			description: [
-				"A 4M energy component."
+				"The 4M component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 4M FE Cell."
 			]
 			tasks: [
 				{
@@ -909,7 +945,9 @@
 			x: 18.2d
 			y: 12.8d
 			description: [
-				"A 16M energy component."
+				"The 16M component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 16M FE Cell."
 			]
 			tasks: [
 				{
@@ -954,7 +992,9 @@
 			x: 20.8d
 			y: 12.8d
 			description: [
-				"A 64M energy component."
+				"The 64M component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 64M FE Cell."
 			]
 			tasks: [
 				{
@@ -999,7 +1039,9 @@
 			x: 23.4d
 			y: 12.8d
 			description: [
-				"The largest energy component."
+				"The largest component for FE cells."
+				""
+				"§eUse:§r Combine it with an FE Cell Housing to make the 256M FE Cell."
 			]
 			tasks: [
 				{
@@ -1044,7 +1086,9 @@
 			x: 28.0d
 			y: 11.7d
 			description: [
-				"Stores FE on the ME network."
+				"An FE cell with 1k capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1089,7 +1133,9 @@
 			x: 30.6d
 			y: 11.7d
 			description: [
-				"A 4k FE cell."
+				"An FE cell with 4k capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1134,7 +1180,9 @@
 			x: 33.2d
 			y: 11.7d
 			description: [
-				"A 16k FE cell."
+				"An FE cell with 16k capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1179,7 +1227,9 @@
 			x: 35.8d
 			y: 11.7d
 			description: [
-				"A 64k FE cell."
+				"An FE cell with 64k capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1224,7 +1274,9 @@
 			x: 38.4d
 			y: 11.7d
 			description: [
-				"A 256k FE cell."
+				"An FE cell with 256k capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1269,7 +1321,9 @@
 			x: 41.0d
 			y: 11.7d
 			description: [
-				"A 1M FE cell."
+				"An FE cell with 1M capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1314,7 +1368,9 @@
 			x: 43.6d
 			y: 11.7d
 			description: [
-				"A 4M FE cell."
+				"An FE cell with 4M capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1359,7 +1415,9 @@
 			x: 46.2d
 			y: 11.7d
 			description: [
-				"A 16M FE cell."
+				"An FE cell with 16M capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1404,7 +1462,9 @@
 			x: 48.8d
 			y: 11.7d
 			description: [
-				"A 64M FE cell."
+				"An FE cell with 64M capacity. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1449,7 +1509,9 @@
 			x: 51.4d
 			y: 11.7d
 			description: [
-				"The largest FE cell."
+				"The largest FE cell. It stores power on the ME network."
+				""
+				"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 			]
 			tasks: [
 				{
@@ -1497,7 +1559,9 @@
 			x: 5.2d
 			y: 18.8d
 			description: [
-				"A portable FE cell."
+				"A portable FE cell that you carry in your inventory."
+				""
+				"§eUse:§r Carry FE with you instead of placing the cell in a drive."
 			]
 			tasks: [
 				{
@@ -1545,7 +1609,9 @@
 			x: 7.8d
 			y: 18.8d
 			description: [
-				"A portable 64k FE cell."
+				"A portable FE cell with more capacity."
+				""
+				"§eUse:§r Pick it when the 1k version runs out too fast."
 			]
 			tasks: [
 				{
@@ -1593,7 +1659,9 @@
 			x: 10.4d
 			y: 18.8d
 			description: [
-				"A portable 1M FE cell."
+				"The portable FE cell with the largest capacity."
+				""
+				"§eUse:§r For long trips away from the base."
 			]
 			tasks: [
 				{
@@ -1639,6 +1707,8 @@
 			y: 18.8d
 			description: [
 				"Links the ME network to the power of adjacent machines."
+				""
+				"§eUse:§r Place it next to a machine so the network can send and receive FE to and from it."
 			]
 			tasks: [
 				{
@@ -1684,6 +1754,8 @@
 			y: 18.8d
 			description: [
 				"A card that charges machines with energy."
+				""
+				"§eUse:§r Put it in a network part to feed power to the machines connected to it."
 			]
 			tasks: [
 				{

@@ -351,7 +351,9 @@
 			x: 0.0d
 			y: 1.1d
 			description: [
-				"Base material of Advanced AE. It opens up quantum computing."
+				"Base material of Advanced AE. Every quantum part is made from it."
+				""
+				"§eUse:§r Make it early: the quantum processor and the quantum computer both need it."
 			]
 			tasks: [
 				{
@@ -395,7 +397,9 @@
 			x: 0.0d
 			y: 3.4d
 			description: [
-				"Dust made in the inscriber, used in quantum processors."
+				"A dust made in the inscriber that goes into the quantum processor."
+				""
+				"§eUse:§r It is a middle step: you need it before you can print the quantum circuit."
 			]
 			tasks: [
 				{
@@ -439,7 +443,9 @@
 			x: 0.0d
 			y: 5.8d
 			description: [
-				"Inscriber mold for the quantum processor."
+				"The inscriber mold used to print quantum circuits."
+				""
+				"§eUse:§r Put it in the inscriber's top slot, as with the AE2 presses. The inscriber does not consume it."
 			]
 			tasks: [
 				{
@@ -484,7 +490,9 @@
 			x: 7.8d
 			y: 3.4d
 			description: [
-				"Printed in the inscriber with the quantum press."
+				"The printed circuit that becomes the quantum processor."
+				""
+				"§eUse:§r Print it in the inscriber with the quantum press and quantum alloy."
 			]
 			tasks: [
 				{
@@ -530,7 +538,9 @@
 			x: 10.4d
 			y: 2.3d
 			description: [
-				"The most advanced processor, the base of the quantum network parts."
+				"The most advanced processor of the line. It goes into the quantum computer parts and the advanced machines."
+				""
+				"§eUse:§r Make a batch: the core, the units and the accelerators all use it."
 			]
 			tasks: [
 				{
@@ -577,7 +587,9 @@
 			x: 0.0d
 			y: 8.0d
 			description: [
-				"Advanced AE machine for reactions that use energy and fluids."
+				"An Advanced AE machine that makes reactions using energy and fluids."
+				""
+				"§eUse:§r Used to craft the quantum parts that the inscriber and the assembler cannot make."
 			]
 			tasks: [
 				{
@@ -623,7 +635,9 @@
 			x: 13.0d
 			y: 1.1d
 			description: [
-				"Part used in the quantum computer's storage."
+				"A storage part of the quantum computer."
+				""
+				"§eUse:§r It adds crafting storage when built into the multiblock. See the 128M and 256M versions below."
 			]
 			tasks: [
 				{
@@ -670,7 +684,9 @@
 			x: 23.4d
 			y: 3.4d
 			description: [
-				"The core of the quantum crafting computer."
+				"The core of the quantum crafting computer, a multiblock that replaces the AE2 crafting CPU with a much bigger one."
+				""
+				"§eUse:§r Place the core first, then build the walls, units and storage around it."
 			]
 			tasks: [
 				{
@@ -714,7 +730,9 @@
 			x: 2.6d
 			y: 1.1d
 			description: [
-				"Wall of the quantum crafting computer."
+				"The wall block of the quantum crafting computer."
+				""
+				"§eUse:§r Use it to close the outside of the multiblock around the core."
 			]
 			tasks: [
 				{
@@ -760,7 +778,9 @@
 			x: 10.4d
 			y: 4.6d
 			description: [
-				"Increases the quantum computer's capacity."
+				"Adds capacity to the quantum crafting computer."
+				""
+				"§eUse:§r Add more units to raise how big a craft the computer can handle."
 			]
 			tasks: [
 				{
@@ -806,6 +826,8 @@
 			y: 8.0d
 			description: [
 				"Speeds up crafting in the quantum computer."
+				""
+				"§eUse:§r Add accelerators when large crafts take too long."
 			]
 			tasks: [
 				{
@@ -851,7 +873,9 @@
 			x: 26.0d
 			y: 5.8d
 			description: [
-				"Allows several crafts at the same time."
+				"Lets the quantum computer run several crafts at the same time."
+				""
+				"§eUse:§r Add it if you start many crafts at once, like an automated base."
 			]
 			tasks: [
 				{
@@ -896,7 +920,9 @@
 			x: 18.2d
 			y: 0.0d
 			description: [
-				"Enormous crafting storage."
+				"A very large crafting storage for the quantum computer."
+				""
+				"§eUse:§r Use it for big crafts that need to hold many intermediate items."
 			]
 			tasks: [
 				{
@@ -941,7 +967,9 @@
 			x: 20.8d
 			y: 2.3d
 			description: [
-				"The largest crafting storage."
+				"The largest crafting storage of the quantum computer."
+				""
+				"§eUse:§r Only needed for very large crafts. Start with the smaller one."
 			]
 			tasks: [
 				{
@@ -987,7 +1015,9 @@
 			x: 26.0d
 			y: 3.4d
 			description: [
-				"Links quantum computers into a network."
+				"Connects quantum computers into a network."
+				""
+				"§eUse:§r Use it when you have more than one quantum computer and want them to work together."
 			]
 			tasks: [
 				{
@@ -1033,7 +1063,9 @@
 			x: 18.2d
 			y: 9.2d
 			description: [
-				"Crafts directly on the network."
+				"A crafting block of the quantum line that works directly on the ME network."
+				""
+				"§eUse:§r Pair it with the quantum crafter terminal to control it."
 			]
 			tasks: [
 				{
@@ -1079,7 +1111,9 @@
 			x: 20.8d
 			y: 6.9d
 			description: [
-				"Terminal for controlling the quantum crafter."
+				"The terminal that controls the quantum crafter."
+				""
+				"§eUse:§r Place it next to the network and manage the crafter from it."
 			]
 			tasks: [
 				{
@@ -1124,7 +1158,9 @@
 			x: 23.4d
 			y: 5.8d
 			description: [
-				"Portable version of the terminal."
+				"A portable version of the quantum crafter terminal."
+				""
+				"§eUse:§r Use it to manage crafts away from the base, within range of the network."
 			]
 			tasks: [
 				{
@@ -1168,7 +1204,9 @@
 			x: 7.8d
 			y: 5.8d
 			description: [
-				"Provider with many more pattern slots."
+				"A pattern provider with many more pattern slots than the AE2 one."
+				""
+				"§eUse:§r Use it when one provider is no longer enough for all your automatic recipes."
 			]
 			tasks: [
 				{
@@ -1213,7 +1251,9 @@
 			x: 2.6d
 			y: 3.4d
 			description: [
-				"Compact version of the advanced provider."
+				"A compact version of the advanced pattern provider."
+				""
+				"§eUse:§r Good in tight spaces where you still want extra pattern slots."
 			]
 			tasks: [
 				{
@@ -1257,7 +1297,9 @@
 			x: 2.6d
 			y: 5.8d
 			description: [
-				"Upgrades a regular pattern provider."
+				"Upgrades a regular pattern provider to the advanced one."
+				""
+				"§eUse:§r Use it to keep your patterns and avoid building a new provider."
 			]
 			tasks: [
 				{
@@ -1303,7 +1345,9 @@
 			x: 10.4d
 			y: 6.9d
 			description: [
-				"Increases the advanced provider's slots."
+				"Increases the number of slots of an advanced provider."
+				""
+				"§eUse:§r Use it when the advanced provider fills up."
 			]
 			tasks: [
 				{
@@ -1348,7 +1392,9 @@
 			x: 2.6d
 			y: 8.0d
 			description: [
-				"Encodes patterns with more options."
+				"A pattern encoder with more options than the AE2 one."
+				""
+				"§eUse:§r Use it to write patterns for the advanced providers."
 			]
 			tasks: [
 				{
@@ -1395,7 +1441,9 @@
 			x: 13.0d
 			y: 5.8d
 			description: [
-				"A bus with more speed and filters."
+				"A bus with more speed and filters than the AE2 bus."
+				""
+				"§eUse:§r Use it to move many items per tick between inventories and the network."
 			]
 			tasks: [
 				{
@@ -1441,7 +1489,9 @@
 			x: 5.2d
 			y: 1.1d
 			description: [
-				"A dual bus that imports and exports."
+				"A dual bus that imports and exports in the same part."
+				""
+				"§eUse:§r Saves a slot on the cable face when the same machine needs both directions."
 			]
 			tasks: [
 				{
@@ -1488,6 +1538,8 @@
 			y: 3.4d
 			description: [
 				"Exports only until a set amount is reached."
+				""
+				"§eUse:§r Use it to keep exactly 64 of something in a machine without overfilling it."
 			]
 			tasks: [
 				{
@@ -1531,7 +1583,9 @@
 			x: 5.2d
 			y: 5.8d
 			description: [
-				"Shows how many items pass per second."
+				"Shows how many items pass through the network per second."
+				""
+				"§eUse:§r Place it on a cable to find the bottleneck in your system."
 			]
 			tasks: [
 				{
@@ -1576,7 +1630,9 @@
 			x: 5.2d
 			y: 8.0d
 			description: [
-				"Adjusts the throughput monitor."
+				"A tool that adjusts the throughput monitor."
+				""
+				"§eUse:§r Use it to set the display or the monitored item."
 			]
 			tasks: [
 				{
@@ -1620,7 +1676,9 @@
 			x: 13.0d
 			y: 3.4d
 			description: [
-				"Base of the plates that give powers to quantum weapons and armor."
+				"The base of the plates that give powers to quantum weapons and armor."
+				""
+				"§eUse:§r Craft it before any plate."
 			]
 			tasks: [
 				{
@@ -1669,7 +1727,9 @@
 			x: 18.2d
 			y: 2.3d
 			description: [
-				"Recharges items from the network."
+				"A plate that recharges items from the network."
+				""
+				"§eUse:§r Put it in the quantum armor to keep it charged while you are in range of the network."
 			]
 			tasks: [
 				{
@@ -1716,7 +1776,9 @@
 			x: 15.6d
 			y: 0.0d
 			description: [
-				"Armor that accepts upgrade plates."
+				"Quantum armor helmet. It takes upgrade plates."
+				""
+				"§eUse:§r Wear it with the rest of the set to unlock the plates' effects."
 			]
 			tasks: [
 				{
@@ -1763,7 +1825,9 @@
 			x: 15.6d
 			y: 2.3d
 			description: [
-				"Armor that accepts upgrade plates."
+				"Quantum armor chestplate. It takes upgrade plates."
+				""
+				"§eUse:§r Wear it with the rest of the set to unlock the plates' effects."
 			]
 			tasks: [
 				{
@@ -1810,7 +1874,9 @@
 			x: 15.6d
 			y: 4.6d
 			description: [
-				"Armor that accepts upgrade plates."
+				"Quantum armor leggings. It takes upgrade plates."
+				""
+				"§eUse:§r Wear it with the rest of the set to unlock the plates' effects."
 			]
 			tasks: [
 				{
@@ -1857,7 +1923,9 @@
 			x: 15.6d
 			y: 6.9d
 			description: [
-				"Armor that accepts upgrade plates."
+				"Quantum armor boots. They take upgrade plates."
+				""
+				"§eUse:§r Wear them with the rest of the set to unlock the plates' effects."
 			]
 			tasks: [
 				{
@@ -1902,7 +1970,9 @@
 			x: 20.8d
 			y: 4.6d
 			description: [
-				"Lets you fly in quantum armor."
+				"A plate that lets you fly while wearing the quantum armor."
+				""
+				"§eUse:§r Install it in the armor's upgrade slots, like the other plates."
 			]
 			tasks: [
 				{
@@ -1948,7 +2018,9 @@
 			x: 18.2d
 			y: 4.6d
 			description: [
-				"Attracts nearby items."
+				"A plate that attracts nearby items to you."
+				""
+				"§eUse:§r Good when mining or farming, so you do not have to pick up each drop."
 			]
 			tasks: [
 				{
@@ -1992,7 +2064,9 @@
 			x: 18.2d
 			y: 6.9d
 			description: [
-				"See in the dark."
+				"A plate that lets you see in the dark."
+				""
+				"§eUse:§r Use it in caves and mines instead of carrying torches."
 			]
 			tasks: [
 				{
@@ -2040,7 +2114,9 @@
 			x: 15.6d
 			y: 9.2d
 			description: [
-				"A crafting table in your armor."
+				"A plate that puts a crafting table in your armor."
+				""
+				"§eUse:§r Craft anywhere without a bench."
 			]
 			tasks: [
 				{
@@ -2084,7 +2160,9 @@
 			x: 30.6d
 			y: 0.0d
 			description: [
-				"Frame used in ExtendedAE machines."
+				"The frame used to build ExtendedAE machines."
+				""
+				"§eUse:§r Craft a few before making the machines."
 			]
 			tasks: [
 				{
@@ -2128,7 +2206,9 @@
 			x: 30.6d
 			y: 2.3d
 			description: [
-				"A silicon block for storage and crafting."
+				"A block of silicon, for storage and crafting."
+				""
+				"§eUse:§r Handy for storing the silicon you make in bulk."
 			]
 			tasks: [
 				{
@@ -2172,7 +2252,9 @@
 			x: 30.6d
 			y: 4.6d
 			description: [
-				"Printed in the inscriber."
+				"The printed circuit that becomes the concurrent processor."
+				""
+				"§eUse:§r Print it in the inscriber with the matching press."
 			]
 			tasks: [
 				{
@@ -2218,7 +2300,9 @@
 			x: 48.8d
 			y: 4.6d
 			description: [
-				"Processor used in the extended machines."
+				"The processor used in ExtendedAE machines."
+				""
+				"§eUse:§r Make a batch before building the extended machines."
 			]
 			tasks: [
 				{
@@ -2265,6 +2349,8 @@
 			y: 2.3d
 			description: [
 				"Assembles crystals and larger parts on the network."
+				""
+				"§eUse:§r Use it for the crystal parts that the normal assembler does not make."
 			]
 			tasks: [
 				{
@@ -2308,7 +2394,9 @@
 			x: 30.6d
 			y: 6.9d
 			description: [
-				"Provider with more pattern slots."
+				"A pattern provider with more pattern slots than the AE2 one."
+				""
+				"§eUse:§r The first step up when your automatic recipes no longer fit in one provider."
 			]
 			tasks: [
 				{
@@ -2352,7 +2440,9 @@
 			x: 30.6d
 			y: 9.2d
 			description: [
-				"Interface with more slots."
+				"An interface with more slots than the AE2 one."
+				""
+				"§eUse:§r Use it to keep more items or recipes in a single interface."
 			]
 			tasks: [
 				{
@@ -2396,7 +2486,9 @@
 			x: 48.8d
 			y: 6.9d
 			description: [
-				"Interface with even more slots."
+				"An interface with even more slots than the extended one."
+				""
+				"§eUse:§r Use it for the heaviest hubs, like a main interface that feeds many machines."
 			]
 			tasks: [
 				{
@@ -2441,6 +2533,8 @@
 			y: 0.0d
 			description: [
 				"Stores ingredients for crafting."
+				""
+				"§eUse:§r Use it as a buffer next to a machine so the recipe never runs short of items."
 			]
 			tasks: [
 				{
@@ -2485,6 +2579,8 @@
 			y: 2.3d
 			description: [
 				"Upgrades import and export buses."
+				""
+				"§eUse:§r Apply it to a bus to speed it up."
 			]
 			tasks: [
 				{
@@ -2529,6 +2625,8 @@
 			y: 4.6d
 			description: [
 				"Increases the drive's slots."
+				""
+				"§eUse:§r Use it on an ME Drive to hold more cells."
 			]
 			tasks: [
 				{
@@ -2573,6 +2671,8 @@
 			y: 6.9d
 			description: [
 				"Upgrades the pattern access terminal."
+				""
+				"§eUse:§r Use it when you have more patterns than the terminal can show."
 			]
 			tasks: [
 				{
@@ -2616,7 +2716,9 @@
 			x: 33.2d
 			y: 9.2d
 			description: [
-				"Access patterns remotely."
+				"A wireless terminal for patterns."
+				""
+				"§eUse:§r Edit and check patterns away from the base."
 			]
 			tasks: [
 				{
@@ -2661,6 +2763,8 @@
 			y: 0.0d
 			description: [
 				"Links wireless networks."
+				""
+				"§eUse:§r Use it to extend the network to other buildings without cables."
 			]
 			tasks: [
 				{
@@ -2704,7 +2808,9 @@
 			x: 46.2d
 			y: 4.6d
 			description: [
-				"Structure of the assembler matrix."
+				"The structure of the assembler matrix."
+				""
+				"§eUse:§r Build the outer shell of the matrix with it."
 			]
 			tasks: [
 				{
@@ -2748,7 +2854,9 @@
 			x: 35.8d
 			y: 2.3d
 			description: [
-				"Glass of the matrix."
+				"The glass of the assembler matrix."
+				""
+				"§eUse:§r Use it where you want to see inside the matrix."
 			]
 			tasks: [
 				{
@@ -2792,7 +2900,9 @@
 			x: 35.8d
 			y: 4.6d
 			description: [
-				"Wall of the matrix."
+				"The wall of the assembler matrix."
+				""
+				"§eUse:§r Use it to fill the faces of the matrix that do not need glass."
 			]
 			tasks: [
 				{
@@ -2836,7 +2946,9 @@
 			x: 35.8d
 			y: 6.9d
 			description: [
-				"Dust that feeds the Entro crystal line."
+				"A dust that feeds the Entro crystal line."
+				""
+				"§eUse:§r Collect it first: the seed and the crystal both depend on it."
 			]
 			tasks: [
 				{
@@ -2880,7 +2992,9 @@
 			x: 35.8d
 			y: 9.2d
 			description: [
-				"A seed that grows into crystal."
+				"A seed that grows into Entro crystal."
+				""
+				"§eUse:§r Plant it where it can grow, as in AE2's certus crystals."
 			]
 			tasks: [
 				{
@@ -2924,7 +3038,9 @@
 			x: 38.4d
 			y: 0.0d
 			description: [
-				"Crystal used in the advanced parts."
+				"The crystal used in the advanced ExtendedAE parts."
+				""
+				"§eUse:§r The base of the ingot and of the most advanced buses."
 			]
 			tasks: [
 				{
@@ -2969,6 +3085,8 @@
 			y: 6.9d
 			description: [
 				"An ingot made from Entro crystal."
+				""
+				"§eUse:§r Use it in the parts that ask for the Entro material."
 			]
 			tasks: [
 				{
@@ -3013,6 +3131,8 @@
 			y: 2.3d
 			description: [
 				"A block of Entro crystal."
+				""
+				"§eUse:§r Good for storing it compactly or for building."
 			]
 			tasks: [
 				{
@@ -3056,7 +3176,9 @@
 			x: 38.4d
 			y: 2.3d
 			description: [
-				"Exports exact amounts."
+				"Exports exact amounts of an item."
+				""
+				"§eUse:§r Use it to hand a machine exactly the amount it needs."
 			]
 			tasks: [
 				{
@@ -3101,7 +3223,9 @@
 			x: 38.4d
 			y: 4.6d
 			description: [
-				"Storage with exact filtering."
+				"A storage bus with exact filtering."
+				""
+				"§eUse:§r Use it when a chest should accept only the items you choose."
 			]
 			tasks: [
 				{
@@ -3147,6 +3271,8 @@
 			y: 6.9d
 			description: [
 				"Exports items by tag."
+				""
+				"§eUse:§r Use it to export a whole category, like all logs or all ores, with a single filter."
 			]
 			tasks: [
 				{
@@ -3192,6 +3318,8 @@
 			y: 9.2d
 			description: [
 				"Filters storage by tag."
+				""
+				"§eUse:§r Use it to make a chest accept only a category of items."
 			]
 			tasks: [
 				{
@@ -3238,6 +3366,8 @@
 			y: 0.0d
 			description: [
 				"Exports once a threshold is reached."
+				""
+				"§eUse:§r Use it so a machine only starts being fed once the network has enough of the item."
 			]
 			tasks: [
 				{
@@ -3282,7 +3412,9 @@
 			x: 41.0d
 			y: 2.3d
 			description: [
-				"Emits a signal across a range of amounts."
+				"Emits a redstone signal across a range of amounts."
+				""
+				"§eUse:§r Use it to turn a machine on and off with a lower and an upper limit."
 			]
 			tasks: [
 				{
@@ -3327,7 +3459,9 @@
 			x: 41.0d
 			y: 4.6d
 			description: [
-				"Filters by source mod."
+				"A storage bus that filters by source mod."
+				""
+				"§eUse:§r Use it to send everything from one mod to the same chest."
 			]
 			tasks: [
 				{
@@ -3373,6 +3507,8 @@
 			y: 6.9d
 			description: [
 				"Exports everything from one mod."
+				""
+				"§eUse:§r Use it to empty a mod's items from the network in one go."
 			]
 			tasks: [
 				{
@@ -3418,7 +3554,9 @@
 			x: 41.0d
 			y: 9.2d
 			description: [
-				"Destroys whatever goes into it."
+				"A cell that destroys whatever goes into it."
+				""
+				"§eUse:§r Use it as a trash for the network. Careful: what goes in is lost."
 			]
 			tasks: [
 				{
@@ -3464,6 +3602,8 @@
 			y: 2.3d
 			description: [
 				"Edits patterns in bulk."
+				""
+				"§eUse:§r Use it to change many patterns at once instead of re-encoding one by one."
 			]
 			tasks: [
 				{
@@ -3508,7 +3648,9 @@
 			x: 43.6d
 			y: 4.6d
 			description: [
-				"Copies settings between parts."
+				"Copies the settings of one AE2 part and pastes them into another."
+				""
+				"§eUse:§r Use it to configure a row of identical buses once."
 			]
 			tasks: [
 				{
@@ -3553,6 +3695,8 @@
 			y: 6.9d
 			description: [
 				"Moves network parts without losing their contents."
+				""
+				"§eUse:§r Use it to relocate a drive or an interface and keep what is inside."
 			]
 			tasks: [
 				{

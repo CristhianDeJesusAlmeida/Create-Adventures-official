@@ -1,146 +1,218 @@
 {
 	quest.0020000000980001.quest_desc: [
-		"A crystal made from redstone, the base of AppFlux."
+		"The crystal that starts AppFlux, made from redstone. It brings FE power into the ME network."
+		""
+		"§eUse:§r Make it first: the energy processor and the FE cells depend on it."
 	]
 	quest.0020000000980001.title: "Redstone Crystal"
 	quest.0020000000980002.quest_desc: [
 		"A redstone crystal holding a charge."
+		""
+		"§eUse:§r An intermediate step for the energy parts."
 	]
 	quest.0020000000980002.title: "Charged Redstone Crystal"
 	quest.0020000000980003.quest_desc: [
 		"A block of the charged crystal."
+		""
+		"§eUse:§r Good for storing the crystal compactly."
 	]
 	quest.0020000000980003.title: "Charged Redstone Crystal Block"
 	quest.0020000000980004.quest_desc: [
-		"Resin that insulates the power circuits."
+		"A resin that insulates the energy circuits."
+		""
+		"§eUse:§r Needed to make the hardened resin."
 	]
 	quest.0020000000980004.title: "Insulating Resin"
 	quest.0020000000980005.quest_desc: [
-		"Hardened resin."
+		"Insulating resin after hardening."
+		""
+		"§eUse:§r Used in the energy parts of the cells."
 	]
 	quest.0020000000980005.title: "Hardened Insulating Resin"
 	quest.0020000000980006.quest_desc: [
-		"Diamond dust, made in the press."
+		"Diamond dust, an ingredient of the AppFlux energy parts."
+		""
+		"§eUse:§r Grind diamonds to get it before crafting the energy circuits."
 	]
 	quest.0020000000980006.title: "Diamond Dust"
 	quest.0020000000980007.quest_desc: [
-		"Emerald dust."
+		"Emerald dust, an ingredient of the AppFlux energy parts."
+		""
+		"§eUse:§r Grind emeralds to get it before crafting the energy parts."
 	]
 	quest.0020000000980007.title: "Emerald Dust"
 	quest.0020000000980008.quest_desc: [
-		"A printed circuit, used in the energy processor."
+		"The printed circuit that becomes the energy processor."
+		""
+		"§eUse:§r Print it in the inscriber with the energy press."
 	]
 	quest.0020000000980008.title: "Printed Energy Circuit"
 	quest.0020000000980009.quest_desc: [
-		"The press that prints the circuit."
+		"The press that prints the energy circuit."
+		""
+		"§eUse:§r Put it in the inscriber's top slot. The inscriber does not consume it."
 	]
 	quest.0020000000980009.title: "Energy Processor Press"
 	quest.0020000000980010.quest_desc: [
 		"A processor that manages FE on the ME network."
+		""
+		"§eUse:§r The key ingredient of every FE cell component."
 	]
 	quest.0020000000980010.title: "Energy Processor"
 	quest.0020000000980011.quest_desc: [
-		"A housing for FE cells."
+		"The housing for FE cells."
+		""
+		"§eUse:§r Combine it with a storage component to make a cell, the same way as AE2 cells."
 	]
 	quest.0020000000980011.title: "FE Cell Housing"
 	quest.0020000000980012.quest_desc: [
-		"The smallest energy component."
+		"The 1k component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 1k FE Cell."
 	]
 	quest.0020000000980012.title: "1k Storage Component"
 	quest.0020000000980013.quest_desc: [
-		"A 4k energy component."
+		"The 4k component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 4k FE Cell."
 	]
 	quest.0020000000980013.title: "4k Storage Component"
 	quest.0020000000980014.quest_desc: [
-		"A 16k energy component."
+		"The 16k component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 16k FE Cell."
 	]
 	quest.0020000000980014.title: "16k Storage Component"
 	quest.0020000000980015.quest_desc: [
-		"A 64k energy component."
+		"The 64k component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 64k FE Cell."
 	]
 	quest.0020000000980015.title: "64k Storage Component"
 	quest.0020000000980016.quest_desc: [
-		"A 256k energy component."
+		"The 256k component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 256k FE Cell."
 	]
 	quest.0020000000980016.title: "256k Storage Component"
 	quest.0020000000980017.quest_desc: [
-		"A 1M energy component."
+		"The 1M component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 1M FE Cell."
 	]
 	quest.0020000000980017.title: "1M Storage Component"
 	quest.0020000000980018.quest_desc: [
-		"A 4M energy component."
+		"The 4M component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 4M FE Cell."
 	]
 	quest.0020000000980018.title: "4M Storage Component"
 	quest.0020000000980019.quest_desc: [
-		"A 16M energy component."
+		"The 16M component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 16M FE Cell."
 	]
 	quest.0020000000980019.title: "16M Storage Component"
 	quest.0020000000980020.quest_desc: [
-		"A 64M energy component."
+		"The 64M component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 64M FE Cell."
 	]
 	quest.0020000000980020.title: "64M Storage Component"
 	quest.0020000000980021.quest_desc: [
-		"The largest energy component."
+		"The largest component for FE cells."
+		""
+		"§eUse:§r Combine it with an FE Cell Housing to make the 256M FE Cell."
 	]
 	quest.0020000000980021.title: "256M Storage Component"
 	quest.0020000000980022.quest_desc: [
-		"Stores FE on the ME network."
+		"An FE cell with 1k capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980022.title: "1k FE Cell"
 	quest.0020000000980023.quest_desc: [
-		"A 4k FE cell."
+		"An FE cell with 4k capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980023.title: "4k FE Cell"
 	quest.0020000000980024.quest_desc: [
-		"A 16k FE cell."
+		"An FE cell with 16k capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980024.title: "16k FE Cell"
 	quest.0020000000980025.quest_desc: [
-		"A 64k FE cell."
+		"An FE cell with 64k capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980025.title: "64k FE Cell"
 	quest.0020000000980026.quest_desc: [
-		"A 256k FE cell."
+		"An FE cell with 256k capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980026.title: "256k FE Cell"
 	quest.0020000000980027.quest_desc: [
-		"A 1M FE cell."
+		"An FE cell with 1M capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980027.title: "1M FE Cell"
 	quest.0020000000980028.quest_desc: [
-		"A 4M FE cell."
+		"An FE cell with 4M capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980028.title: "4M FE Cell"
 	quest.0020000000980029.quest_desc: [
-		"A 16M FE cell."
+		"An FE cell with 16M capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980029.title: "16M FE Cell"
 	quest.0020000000980030.quest_desc: [
-		"A 64M FE cell."
+		"An FE cell with 64M capacity. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980030.title: "64M FE Cell"
 	quest.0020000000980031.quest_desc: [
-		"The largest FE cell."
+		"The largest FE cell. It stores power on the ME network."
+		""
+		"§eUse:§r Put it in an ME Drive: the network stores energy there, like a battery for the base."
 	]
 	quest.0020000000980031.title: "256M FE Cell"
 	quest.0020000000980032.quest_desc: [
-		"A portable FE cell."
+		"A portable FE cell that you carry in your inventory."
+		""
+		"§eUse:§r Carry FE with you instead of placing the cell in a drive."
 	]
 	quest.0020000000980032.title: "1k Portable FE Cell"
 	quest.0020000000980033.quest_desc: [
-		"A portable 64k FE cell."
+		"A portable FE cell with more capacity."
+		""
+		"§eUse:§r Pick it when the 1k version runs out too fast."
 	]
 	quest.0020000000980033.title: "64k Portable FE Cell"
 	quest.0020000000980034.quest_desc: [
-		"A portable 1M FE cell."
+		"The portable FE cell with the largest capacity."
+		""
+		"§eUse:§r For long trips away from the base."
 	]
 	quest.0020000000980034.title: "1M Portable FE Cell"
 	quest.0020000000980035.quest_desc: [
 		"Links the ME network to the power of adjacent machines."
+		""
+		"§eUse:§r Place it next to a machine so the network can send and receive FE to and from it."
 	]
 	quest.0020000000980035.title: "Flux Accessor"
 	quest.0020000000980036.quest_desc: [
 		"A card that charges machines with energy."
+		""
+		"§eUse:§r Put it in a network part to feed power to the machines connected to it."
 	]
 	quest.0020000000980036.title: "Induction Card"
 }

@@ -18,7 +18,7 @@ hash = "9208ff8a536aa6a511e2bb580cb2cb6ad3d012e900743f7953052edbc14df9ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2_addons.snbt"
-hash = "afd4bbe3942e84854def02170821dad20bfff2a448e4a23fe3685c1af6dea66a"
+hash = "fb518ca682331914169b8982f0e705240a3f56e7a49c46a74b9a7df009b3d37d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
@@ -38,7 +38,7 @@ hash = "a1f478c675c286d4b30fae2988e61b6e0f6e15655b0a601710d0acdf4d306f65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/appflux.snbt"
-hash = "b31bc7c1b5fa28c11405cef712eee8856658245596c38111d5fe471207db0e17"
+hash = "a0929f74fa5b7a13f79aa6d7f0fc602631f4da447027985047f38547435967b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armas.snbt"
@@ -186,7 +186,7 @@ hash = "472a0221f437ffa2ed46f30c911eb91c7fe55d70ba055298c9a14747d0cd31c6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ae2_addons.snbt"
-hash = "3b61c0162d60e125b09234ae7cc0a0c2c31d048b06c7cee8d7db24bd8a756ef2"
+hash = "ffb17b4691e21a6fe4104132ee44e41cd98ca62dbc53bb3797d8b4459e52f4be"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aeronautics.snbt"
@@ -206,7 +206,7 @@ hash = "50feb07a44f1a87672b7f741b8911a19fe6df08df021f076cc929de1bc0f4b2a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/appflux.snbt"
-hash = "58a5bbbfb0ee68fbf1ab86d63631418b86355f407061175f2e127c80f4068c08"
+hash = "7fffa85f62164601ed8844c165a3ea856b1e7245e526dca8e0b0daca69a114da"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armas.snbt"
@@ -350,7 +350,7 @@ hash = "4076ad64da606d4ff3a6d2790f1cc481abafcb3b549ecbbf80fa05bad2447439"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ae2_addons.snbt"
-hash = "e6051175a72ed40e3a05f9fb56d47632960845dbc8b02d2ac9f5f72174338414"
+hash = "755034cf2d9b3d6aa76f807dc627ce122a1ceaf0c0f46147912864cbe0ce23cc"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aeronautics.snbt"
@@ -370,7 +370,7 @@ hash = "04bf6f8f9b16d20e2fb49076f0dae9fa7cc2beb572c632d3eac04bfa27233dcb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/appflux.snbt"
-hash = "5d3ad40e34c927e13e289aac276be2a116504fdba84d231dbb4227b15b936e61"
+hash = "1a94ae68ac0130158bb84ee1b504ae9883218194e2ff7e093b285a550e5daf29"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armas.snbt"
