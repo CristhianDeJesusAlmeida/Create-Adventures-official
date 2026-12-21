@@ -13,10 +13,10 @@
 	progression_mode: "flexible"
 	quest_links: [
 		{
-			id: "4000000000000102"
+			id: "4000000000000175"
 			linked_quest: "1000000000000007"
-			x: 0.0d
-			y: -2.0d
+			x: -0.9d
+			y: -1.5d
 		}
 	]
 	quests: [
