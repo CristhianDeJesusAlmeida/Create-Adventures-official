@@ -9,7 +9,50 @@
 	id: "1000000000007900"
 	order_index: 3
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40000000000000F7"
+			linked_quest: "1000000000007624"
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			id: "40000000000000F8"
+			linked_quest: "1000000000007631"
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			id: "40000000000000F9"
+			linked_quest: "1000000000007643"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			id: "40000000000000FA"
+			linked_quest: "1000000000007644"
+			x: 14.0d
+			y: 1.0d
+		}
+		{
+			id: "40000000000000FB"
+			linked_quest: "1000000000007645"
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			id: "40000000000000FC"
+			linked_quest: "1000000000007657"
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			id: "40000000000000FD"
+			linked_quest: "1000000000007686"
+			x: 7.0d
+			y: 2.0d
+		}
+	]
 	quests: [
 		{
 			title: "Bem-vindo ao Nuclear Science"

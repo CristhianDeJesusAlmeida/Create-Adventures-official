@@ -9,7 +9,26 @@
 	}
 	id: "267B3604CFC8AB4D"
 	order_index: 9
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "400000000000002E"
+			linked_quest: "2000000000003001"
+			x: -1.5d
+			y: -5.0d
+		}
+		{
+			id: "400000000000002F"
+			linked_quest: "2000000000003002"
+			x: -0.5d
+			y: -5.0d
+		}
+		{
+			id: "4000000000000030"
+			linked_quest: "2000000000003044"
+			x: -0.5d
+			y: -4.0d
+		}
+	]
 	quests: [
 		{
 			title: "O Despertar dos Céus"

@@ -11,7 +11,44 @@
 	images: [ ]
 	order_index: 1
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40000000000000F0"
+			linked_quest: "1000000000000005"
+			x: -1.0d
+			y: 4.6d
+		}
+		{
+			id: "40000000000000F1"
+			linked_quest: "1000000000000006"
+			x: -2.0d
+			y: 2.3d
+		}
+		{
+			id: "40000000000000F2"
+			linked_quest: "1000000000000007"
+			x: 0.0d
+			y: 5.9d
+		}
+		{
+			id: "40000000000000F3"
+			linked_quest: "1000000000007705"
+			x: -1.0d
+			y: 9.2d
+		}
+		{
+			id: "40000000000000F4"
+			linked_quest: "2000000000093001"
+			x: 10.4d
+			y: 3.3d
+		}
+		{
+			id: "40000000000000F5"
+			linked_quest: "2000000000093002"
+			x: 6.8d
+			y: 3.4d
+		}
+	]
 	quests: [
 		{
 			title: "Tábua de Cortar"

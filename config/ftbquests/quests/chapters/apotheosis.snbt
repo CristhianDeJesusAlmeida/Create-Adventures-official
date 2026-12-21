@@ -10,7 +10,14 @@
 	id: "1000000000007001"
 	order_index: 5
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4000000000000031"
+			linked_quest: "2000000000003043"
+			x: 3.2d
+			y: -2.5d
+		}
+	]
 	quests: [
 		{
 			title: "O Berço das Almas"

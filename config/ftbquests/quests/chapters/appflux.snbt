@@ -11,7 +11,62 @@
 	images: [ ]
 	order_index: 3
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4000000000000032"
+			linked_quest: "1000000000007403"
+			x: -2.0d
+			y: 3.4d
+		}
+		{
+			id: "4000000000000033"
+			linked_quest: "1000000000007410"
+			x: 10.4d
+			y: 2.3d
+		}
+		{
+			id: "4000000000000034"
+			linked_quest: "1000000000007411"
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			id: "4000000000000035"
+			linked_quest: "1000000000007413"
+			x: 17.2d
+			y: 12.8d
+		}
+		{
+			id: "4000000000000036"
+			linked_quest: "1000000000007416"
+			x: -1.0d
+			y: 18.8d
+		}
+		{
+			id: "4000000000000037"
+			linked_quest: "1000000000007417"
+			x: 6.2d
+			y: 18.8d
+		}
+		{
+			id: "4000000000000038"
+			linked_quest: "1000000000007418"
+			x: 9.4d
+			y: 18.8d
+		}
+		{
+			id: "4000000000000039"
+			linked_quest: "1000000000007427"
+			x: 7.8d
+			y: 17.8d
+		}
+		{
+			id: "400000000000003A"
+			linked_quest: "1000000000940003"
+			x: 12.4d
+			y: 4.3d
+		}
+	]
 	quests: [
 		{
 			title: "Cristal de Redstone"

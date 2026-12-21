@@ -11,7 +11,44 @@
 	images: [ ]
 	order_index: 2
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4000000000000112"
+			linked_quest: "1000000000000004"
+			x: 7.2d
+			y: 22.4d
+		}
+		{
+			id: "4000000000000113"
+			linked_quest: "1000000000000006"
+			x: 0.0d
+			y: 36.1d
+		}
+		{
+			id: "4000000000000114"
+			linked_quest: "1000000000000007"
+			x: 9.8d
+			y: 5.6d
+		}
+		{
+			id: "4000000000000115"
+			linked_quest: "1000000000940001"
+			x: 0.0d
+			y: 20.1d
+		}
+		{
+			id: "4000000000000116"
+			linked_quest: "1000000000940003"
+			x: 2.6d
+			y: 12.7d
+		}
+		{
+			id: "4000000000000117"
+			linked_quest: "1000000000940005"
+			x: 8.2d
+			y: 21.1d
+		}
+	]
 	quests: [
 		{
 			title: "Corda"

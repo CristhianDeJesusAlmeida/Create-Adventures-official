@@ -11,7 +11,20 @@
 	images: [ ]
 	order_index: 4
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4000000000000100"
+			linked_quest: "1000000000000007"
+			x: 0.0d
+			y: 2.6d
+		}
+		{
+			id: "4000000000000101"
+			linked_quest: "2000000000093002"
+			x: 29.6d
+			y: 17.4d
+		}
+	]
 	quests: [
 		{
 			title: "Dicionário dos Espíritos"

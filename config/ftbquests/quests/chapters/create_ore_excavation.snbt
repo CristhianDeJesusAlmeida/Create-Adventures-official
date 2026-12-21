@@ -11,7 +11,80 @@
 	images: [ ]
 	order_index: 7
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40000000000000DC"
+			linked_quest: "2000000000003001"
+			x: 6.2d
+			y: 1.1d
+		}
+		{
+			id: "40000000000000DD"
+			linked_quest: "2000000000003020"
+			x: 1.6d
+			y: 2.3d
+		}
+		{
+			id: "40000000000000DE"
+			linked_quest: "2000000000003025"
+			x: 7.8d
+			y: 0.0d
+		}
+		{
+			id: "40000000000000DF"
+			linked_quest: "2000000000003030"
+			x: 9.8d
+			y: -2.0d
+		}
+		{
+			id: "40000000000000E0"
+			linked_quest: "2000000000003037"
+			x: 11.8d
+			y: 0.0d
+		}
+		{
+			id: "40000000000000E1"
+			linked_quest: "2000000000003038"
+			x: -2.0d
+			y: 7.1d
+		}
+		{
+			id: "40000000000000E2"
+			linked_quest: "2000000000003054"
+			x: 0.0d
+			y: 5.1d
+		}
+		{
+			id: "40000000000000E3"
+			linked_quest: "2000000000003061"
+			x: 2.6d
+			y: 1.3d
+		}
+		{
+			id: "40000000000000E4"
+			linked_quest: "2000000000003062"
+			x: 2.6d
+			y: 3.3d
+		}
+		{
+			id: "40000000000000E5"
+			linked_quest: "2000000000091011"
+			x: 11.4d
+			y: 1.1d
+		}
+		{
+			id: "40000000000000E6"
+			linked_quest: "2000000000092003"
+			x: -2.0d
+			y: 1.1d
+		}
+		{
+			id: "40000000000000E7"
+			linked_quest: "2000000000093002"
+			x: 8.8d
+			y: 2.3d
+		}
+	]
 	quests: [
 		{
 			title: "Localizador de Veios"

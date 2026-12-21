@@ -11,7 +11,44 @@
 	images: [ ]
 	order_index: 1
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "400000000000003B"
+			linked_quest: "1000000000000004"
+			x: 14.0d
+			y: 30.3d
+		}
+		{
+			id: "400000000000003C"
+			linked_quest: "1000000000000007"
+			x: 2.6d
+			y: 5.6d
+		}
+		{
+			id: "400000000000003D"
+			linked_quest: "1000000000950004"
+			x: 9.8d
+			y: 10.2d
+		}
+		{
+			id: "400000000000003E"
+			linked_quest: "2000000000091001"
+			x: 2.6d
+			y: 32.3d
+		}
+		{
+			id: "400000000000003F"
+			linked_quest: "2000000000091011"
+			x: 7.2d
+			y: 26.2d
+		}
+		{
+			id: "4000000000000040"
+			linked_quest: "2000000000093002"
+			x: 5.2d
+			y: 29.0d
+		}
+	]
 	quests: [
 		{
 			title: "Chakram de Ferro"

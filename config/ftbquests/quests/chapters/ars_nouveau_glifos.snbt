@@ -9,7 +9,20 @@
 	id: "1000000000013100"
 	order_index: 1
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4000000000000062"
+			linked_quest: "2000000000013004"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "4000000000000063"
+			linked_quest: "2000000000013005"
+			x: 9.0d
+			y: 0.0d
+		}
+	]
 	quests: [
 		{
 			title: "Forma: Toque"

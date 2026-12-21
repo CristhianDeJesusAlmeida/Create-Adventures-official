@@ -11,7 +11,56 @@
 	images: [ ]
 	order_index: 1
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "400000000000009D"
+			linked_quest: "2000000000003001"
+			x: 2.6d
+			y: 7.9d
+		}
+		{
+			id: "400000000000009E"
+			linked_quest: "2000000000003002"
+			x: 3.2d
+			y: 3.4d
+		}
+		{
+			id: "400000000000009F"
+			linked_quest: "2000000000003031"
+			x: 16.6d
+			y: 14.0d
+		}
+		{
+			id: "40000000000000A0"
+			linked_quest: "2000000000003044"
+			x: 2.2d
+			y: 3.4d
+		}
+		{
+			id: "40000000000000A1"
+			linked_quest: "2000000000003054"
+			x: 19.2d
+			y: 15.1d
+		}
+		{
+			id: "40000000000000A2"
+			linked_quest: "2000000000003061"
+			x: 17.6d
+			y: 13.0d
+		}
+		{
+			id: "40000000000000A3"
+			linked_quest: "2000000000003068"
+			x: 6.8d
+			y: 12.8d
+		}
+		{
+			id: "40000000000000A4"
+			linked_quest: "2000000000093002"
+			x: -1.0d
+			y: 23.4d
+		}
+	]
 	quests: [
 		{
 			title: "Fio de Cobre"

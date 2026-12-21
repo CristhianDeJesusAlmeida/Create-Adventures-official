@@ -11,7 +11,14 @@
 	images: [ ]
 	order_index: 3
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40000000000000FE"
+			linked_quest: "2000000000091006"
+			x: 0.0d
+			y: 1.0d
+		}
+	]
 	quests: [
 		{
 			title: "Pérolas de Ender"

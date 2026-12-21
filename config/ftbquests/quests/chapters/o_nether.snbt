@@ -11,7 +11,14 @@
 	images: [ ]
 	order_index: 2
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40000000000000FF"
+			linked_quest: "2000000000093003"
+			x: -1.0d
+			y: 0.0d
+		}
+	]
 	quests: [
 		{
 			title: "Obsidiana"

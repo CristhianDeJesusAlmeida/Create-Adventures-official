@@ -11,7 +11,32 @@
 	images: [ ]
 	order_index: 0
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40000000000000E8"
+			linked_quest: "1000000000000004"
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "40000000000000E9"
+			linked_quest: "1000000000000006"
+			x: 0.0d
+			y: 3.6d
+		}
+		{
+			id: "40000000000000EA"
+			linked_quest: "1000000000000007"
+			x: 1.6d
+			y: 1.1d
+		}
+		{
+			id: "40000000000000EB"
+			linked_quest: "2000000000093002"
+			x: 4.2d
+			y: 2.3d
+		}
+	]
 	quests: [
 		{
 			title: "Faca de Pederneira"

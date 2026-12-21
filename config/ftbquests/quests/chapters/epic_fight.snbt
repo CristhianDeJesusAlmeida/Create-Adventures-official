@@ -11,7 +11,26 @@
 	images: [ ]
 	order_index: 2
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "40000000000000EC"
+			linked_quest: "1000000000000007"
+			x: 0.0d
+			y: 10.9d
+		}
+		{
+			id: "40000000000000ED"
+			linked_quest: "2000000000091011"
+			x: 14.0d
+			y: 7.1d
+		}
+		{
+			id: "40000000000000EE"
+			linked_quest: "2000000000093002"
+			x: 11.4d
+			y: 7.1d
+		}
+	]
 	quests: [
 		{
 			title: "Luva de Combate"

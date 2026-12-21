@@ -11,7 +11,38 @@
 	images: [ ]
 	order_index: 0
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4000000000000041"
+			linked_quest: "1000000000000004"
+			x: 29.6d
+			y: 4.6d
+		}
+		{
+			id: "4000000000000042"
+			linked_quest: "1000000000000006"
+			x: 29.6d
+			y: 6.9d
+		}
+		{
+			id: "4000000000000043"
+			linked_quest: "1000000000007705"
+			x: 0.0d
+			y: 5.6d
+		}
+		{
+			id: "4000000000000044"
+			linked_quest: "2000000000093001"
+			x: 32.2d
+			y: 0.0d
+		}
+		{
+			id: "4000000000000045"
+			linked_quest: "2000000000093002"
+			x: 32.2d
+			y: 19.8d
+		}
+	]
 	quests: [
 		{
 			title: "Baú Sofisticado"

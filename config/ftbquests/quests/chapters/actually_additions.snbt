@@ -11,7 +11,44 @@
 	images: [ ]
 	order_index: 6
 	progression_mode: "flexible"
-	quest_links: [ ]
+	quest_links: [
+		{
+			id: "4000000000000001"
+			linked_quest: "1000000000000005"
+			x: 21.8d
+			y: 14.0d
+		}
+		{
+			id: "4000000000000002"
+			linked_quest: "1000000000000006"
+			x: -1.0d
+			y: 14.0d
+		}
+		{
+			id: "4000000000000003"
+			linked_quest: "2000000000093001"
+			x: 7.8d
+			y: 16.1d
+		}
+		{
+			id: "4000000000000004"
+			linked_quest: "2000000000093002"
+			x: -2.0d
+			y: 3.4d
+		}
+		{
+			id: "4000000000000005"
+			linked_quest: "2000000000093003"
+			x: 29.6d
+			y: 11.7d
+		}
+		{
+			id: "4000000000000006"
+			linked_quest: "2000000000093004"
+			x: 19.8d
+			y: 3.4d
+		}
+	]
 	quests: [
 		{
 			title: "Reconstrutor Atômico"
