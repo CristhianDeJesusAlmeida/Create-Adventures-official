@@ -1,318 +1,476 @@
 {
 	quest.2000000000820001.quest_desc: [
-		"O baú de madeira que aceita melhorias. Ele é o começo de tudo no Sophisticated Storage."
+		"Baú de madeira com slots de melhoria. É a base do Sophisticated Storage: todos os outros níveis e melhorias partem dele."
+		""
+		"§eUso:§r Coloque no chão, abra a aba de melhorias na lateral e encaixe as melhorias de pilha, void ou hopper."
 	]
 	quest.2000000000820001.title: "Baú Sofisticado"
 	quest.2000000000820002.quest_desc: [
-		"Versão em barril, que guarda itens e aceita as mesmas melhorias."
+		"Versão barril do baú. Mesmas melhorias e mesmos níveis, com visual mais compacto."
+		""
+		"§eUso:§r Bom para espaços apertados e bases que já usam barris."
 	]
 	quest.2000000000820002.title: "Barril Sofisticado"
 	quest.2000000000820003.quest_desc: [
-		"Peça usada para fabricar todas as melhorias dos baús e barris."
+		"Peça base de toda melhoria do Sophisticated Storage. Ela é combinada com outros itens para fazer cada melhoria."
+		""
+		"§eUso:§r Faça algumas antes de começar a melhorar os baús."
 	]
 	quest.2000000000820003.title: "Base de Melhoria"
 	quest.2000000000820004.quest_desc: [
-		"Multiplica o tamanho das pilhas guardadas."
+		"Aumenta quantos itens cabem em cada slot do baú, então o mesmo número de slots guarda bem mais."
+		""
+		"§eUso:§r Rende mais em baús com um só item em volume, como pedregulho ou plantações."
 	]
 	quest.2000000000820004.title: "Melhoria de Pilha I"
 	quest.2000000000820005.quest_desc: [
-		"Descarta o excesso de itens em vez de travar o baú."
+		"Destrói os itens que não cabem mais no baú. Tem filtro, então você escolhe o que é descartado."
+		""
+		"§eUso:§r Use em um baú que recebe a saída de farms. Com o filtro no lixo, o baú nunca trava."
 	]
 	quest.2000000000820005.title: "Melhoria de Vazio"
 	quest.2000000000820006.quest_desc: [
-		"Move itens de e para o baú sozinho."
+		"Move itens entre o baú e o inventário ao lado, sem precisar de canos."
+		""
+		"§eUso:§r Use para alimentar uma máquina ou esvaziá-la para o estoque. Configure o filtro para mover só o que quiser."
 	]
 	quest.2000000000820006.title: "Melhoria de Funil"
 	quest.2000000000820007.quest_desc: [
-		"Comprime itens em blocos para guardar mais."
+		"Comprime itens em blocos dentro do baú, como lingotes em blocos, ocupando menos espaço."
+		""
+		"§eUso:§r Combina com a melhoria de pilha em baús de minérios e lingotes."
 	]
 	quest.2000000000820007.title: "Melhoria de Compressão"
 	quest.2000000000820008.quest_desc: [
-		"Aumenta a capacidade do baú para o nível de cobre."
+		"Evolui um baú de madeira para cobre no próprio lugar, sem perder itens nem configurações."
+		""
+		"§eUso:§r Clique com o botão direito no baú em vez de craftar um novo e mover tudo."
 	]
 	quest.2000000000820008.title: "Tier: de Básico para Cobre"
 	quest.2000000000820009.quest_desc: [
-		"Primeiro tier metálico, com mais espaço que o de madeira."
+		"Primeiro nível de metal do baú, com mais slots que o de madeira."
+		""
+		"§eUso:§r Troque quando seus baús de madeira começarem a encher."
 	]
 	quest.2000000000820009.title: "Baú de Cobre"
 	quest.2000000000820010.quest_desc: [
-		"Mais espaço que o de cobre."
+		"Nível acima do cobre, com mais slots e mais espaço para melhorias."
+		""
+		"§eUso:§r Use nos baús que você abre sempre, como o estoque principal da base."
 	]
 	quest.2000000000820010.title: "Baú de Ferro"
 	quest.2000000000820011.quest_desc: [
-		"Mais espaço que o de ferro."
+		"Nível acima do ferro, com ainda mais armazenamento e slots de melhoria."
+		""
+		"§eUso:§r Vale para baús que recebem várias melhorias ao mesmo tempo."
 	]
 	quest.2000000000820011.title: "Baú de Ouro"
 	quest.2000000000820012.quest_desc: [
-		"Tier avançado, com muito espaço."
+		"Nível avançado do baú, com muito espaço e slots de melhoria."
+		""
+		"§eUso:§r Bom como baú central ligado a um controlador."
 	]
 	quest.2000000000820012.title: "Baú de Diamante"
 	quest.2000000000820013.quest_desc: [
-		"O maior tier de baú."
+		"Maior nível do baú, com mais espaço e mais slots de melhoria."
+		""
+		"§eUso:§r É o último passo de melhoria. Termine o nível diamante antes."
 	]
 	quest.2000000000820013.title: "Baú de Netherite"
 	quest.2000000000820014.quest_desc: [
-		"Caixa de shulker que aceita melhorias e guarda o conteúdo ao ser quebrada."
+		"Uma caixa shulker que aceita as melhorias do Sophisticated Storage e mantém o conteúdo ao ser quebrada."
+		""
+		"§eUso:§r Leve junto para mudar um estoque inteiro, como em uma mudança de base."
 	]
 	quest.2000000000820014.title: "Caixa de Shulker Sofisticada"
 	quest.2000000000820015.quest_desc: [
-		"Guarda fluidos em grande quantidade."
+		"Um tanque que guarda fluidos e aceita melhorias."
+		""
+		"§eUso:§r Use para guardar água, lava ou outros fluidos sem balde espalhado."
 	]
 	quest.2000000000820015.title: "Tanque Sofisticado"
 	quest.2000000000820016.quest_desc: [
-		"Barril que limita quantos itens cada espaço aceita."
+		"Um barril que mostra a hoppers e canos só uma parte dos slots, em vez de todos."
+		""
+		"§eUso:§r Use como buffer na frente de uma máquina para ela nunca puxar mais do que você permitir."
 	]
 	quest.2000000000820016.title: "Barril Limitado"
 	quest.2000000000820017.quest_desc: [
-		"Pinta e personaliza baús e barris."
+		"Permite pintar baús e barris e trocar os materiais deles."
+		""
+		"§eUso:§r Use para separar o estoque por cor, como minérios em uma cor e comida em outra."
 	]
 	quest.2000000000820017.title: "Mesa de Decoração"
 	quest.2000000000820018.quest_desc: [
-		"Liga baús e barris próximos numa rede única."
+		"O coração de uma rede de armazenamento. Conecta os baús e barris ao redor."
+		""
+		"§eUso:§r Coloque no meio da sala de estoque e deixe os baús ao alcance."
 	]
 	quest.2000000000820018.title: "Controlador de Armazenamento"
 	quest.2000000000820019.quest_desc: [
-		"Liga um baú ao controlador, mesmo longe."
+		"Conecta um baú ao controlador mesmo fora do alcance dele."
+		""
+		"§eUso:§r Use em baús de outras salas que ainda devem fazer parte da mesma rede."
 	]
 	quest.2000000000820019.title: "Ligação de Armazenamento"
 	quest.2000000000820020.quest_desc: [
-		"Porta de entrada e saída da rede do controlador."
+		"Uma porta única para inserir e retirar itens de toda a rede."
+		""
+		"§eUso:§r Ligue um hopper ou cano para alimentar uma linha automática ou puxar itens da rede."
 	]
 	quest.2000000000820020.title: "Entrada/Saída de Armazenamento"
 	quest.2000000000820021.quest_desc: [
-		"A mochila básica, com espaço e espaço para melhorias."
+		"Mochila que mantém o conteúdo e aceita melhorias. Pode ser usada nas costas e também colocada no chão como um baú."
+		""
+		"§eUso:§r Faça esta primeiro. Todos os outros níveis e melhorias partem dela."
 	]
 	quest.2000000000820021.title: "Mochila Sofisticada"
 	quest.2000000000820022.quest_desc: [
-		"Peça usada para fabricar as melhorias da mochila."
+		"Peça base de todas as melhorias de mochila."
+		""
+		"§eUso:§r Faça algumas antes de fazer as melhorias abaixo."
 	]
 	quest.2000000000820022.title: "Base de Melhoria da Mochila"
 	quest.2000000000820023.quest_desc: [
-		"Mais espaço que a mochila básica."
+		"Primeiro nível de metal da mochila, com mais slots que a básica."
+		""
+		"§eUso:§r Troque quando a mochila básica encher."
 	]
 	quest.2000000000820023.title: "Mochila de Cobre"
 	quest.2000000000820024.quest_desc: [
-		"Mais espaço e mais slots de melhoria."
+		"Nível acima do cobre, com mais espaço e mais slots de melhoria."
+		""
+		"§eUso:§r Bom para uma mochila de uso diário com várias melhorias."
 	]
 	quest.2000000000820024.title: "Mochila de Ferro"
 	quest.2000000000820025.quest_desc: [
-		"Mais espaço que a de ferro."
+		"Nível acima do ferro, com mais espaço e slots de melhoria."
+		""
+		"§eUso:§r Escolha quando quiser levar ímã, alimentação e crafting juntos."
 	]
 	quest.2000000000820025.title: "Mochila de Ouro"
 	quest.2000000000820026.quest_desc: [
-		"Tier avançado."
+		"Nível avançado da mochila, com muito espaço e slots de melhoria."
+		""
+		"§eUso:§r Bom para expedições longas."
 	]
 	quest.2000000000820026.title: "Mochila de Diamante"
 	quest.2000000000820027.quest_desc: [
-		"O maior tier de mochila."
+		"Maior nível da mochila, com mais espaço e mais slots de melhoria."
+		""
+		"§eUso:§r É o último passo de melhoria da mochila."
 	]
 	quest.2000000000820027.title: "Mochila de Netherite"
 	quest.2000000000820028.quest_desc: [
-		"Aumenta o tamanho das pilhas na mochila."
+		"Aumenta quantos itens cabem em cada slot da mochila."
+		""
+		"§eUso:§r A forma mais barata de carregar mais sem trocar de nível."
 	]
 	quest.2000000000820028.title: "Melhoria de Pilha I"
 	quest.2000000000820029.quest_desc: [
-		"Aumenta ainda mais as pilhas."
+		"Um multiplicador de pilha maior que o nível I, para a mesma mochila."
+		""
+		"§eUso:§r Use quando o nível I não bastar. Veja na aba de melhorias da mochila o tamanho de pilha resultante."
 	]
 	quest.2000000000820029.title: "Melhoria de Pilha II"
 	quest.2000000000820030.quest_desc: [
-		"Pilhas ainda maiores."
+		"Um multiplicador de pilha maior que o nível II."
+		""
+		"§eUso:§r Vale para mochilas que levam blocos em volume, como pedregulho."
 	]
 	quest.2000000000820030.title: "Melhoria de Pilha III"
 	quest.2000000000820031.quest_desc: [
-		"O maior multiplicador de pilha."
+		"O maior multiplicador de pilha da linha."
+		""
+		"§eUso:§r Use em mochilas que levam materiais em volume, como pedregulho e terra."
 	]
 	quest.2000000000820031.title: "Melhoria de Pilha IV"
 	quest.2000000000820032.quest_desc: [
-		"Pega itens do chão automaticamente."
+		"Recolhe itens do chão para a mochila quando você passa por cima, com filtro opcional."
+		""
+		"§eUso:§r Configure um filtro para pegar só minérios e ignorar o lixo."
 	]
 	quest.2000000000820032.title: "Melhoria de Coleta"
 	quest.2000000000820033.quest_desc: [
-		"Atrai itens próximos para a mochila."
+		"Puxa itens próximos para a mochila sem você precisar encostar."
+		""
+		"§eUso:§r Ótimo para minerar e para recolher drops de farms."
 	]
 	quest.2000000000820033.title: "Melhoria de Ímã"
 	quest.2000000000820034.quest_desc: [
-		"Ímã com filtro e alcance maior."
+		"Um ímã com filtro e alcance maior que o básico."
+		""
+		"§eUso:§r Use quando o ímã básico pegar lixo demais."
 	]
 	quest.2000000000820034.title: "Melhoria de Ímã Avançada"
 	quest.2000000000820035.quest_desc: [
-		"Define o que a mochila aceita ou recusa."
+		"Define quais itens a mochila aceita ou recusa."
+		""
+		"§eUso:§r Use para dedicar uma mochila a uma tarefa, como só ferramentas e minérios."
 	]
 	quest.2000000000820035.title: "Melhoria de Filtro"
 	quest.2000000000820036.quest_desc: [
-		"Come sozinho quando você está com fome."
+		"Come sozinho a comida da mochila quando você está com fome."
+		""
+		"§eUso:§r Encha a mochila de comida e esqueça a barra de fome."
 	]
 	quest.2000000000820036.title: "Melhoria de Alimentação"
 	quest.2000000000820037.quest_desc: [
-		"Repõe pilhas da mão a partir da mochila."
+		"Repõe o stack da sua mão com o da mochila quando ele acaba."
+		""
+		"§eUso:§r Ótimo para construir: os blocos não acabam no meio da parede."
 	]
 	quest.2000000000820037.title: "Melhoria de Reabastecimento"
 	quest.2000000000820038.quest_desc: [
-		"Deposita itens em baús próximos."
+		"Deposita os itens da mochila em baús próximos."
+		""
+		"§eUso:§r Use no fim de uma expedição para esvaziar a mochila no estoque da base."
 	]
 	quest.2000000000820038.title: "Melhoria de Depósito"
 	quest.2000000000820039.quest_desc: [
-		"Descarta o que você não quer."
+		"Destrói os itens que você não quer carregar, com filtro."
+		""
+		"§eUso:§r Coloque seu lixo (terra, sílex, carne podre) no filtro para ele sumir enquanto você coleta."
 	]
 	quest.2000000000820039.title: "Melhoria de Vazio da Mochila"
 	quest.2000000000820040.quest_desc: [
-		"Uma bancada de fabricação dentro da mochila."
+		"Uma bancada de crafting dentro da mochila."
+		""
+		"§eUso:§r Crafte em expedição sem precisar de uma bancada por perto."
 	]
 	quest.2000000000820040.title: "Melhoria de Fabricação"
 	quest.2000000000820041.quest_desc: [
 		"Uma fornalha dentro da mochila."
+		""
+		"§eUso:§r Derreta minérios em campo, desde que a mochila tenha combustível."
 	]
 	quest.2000000000820041.title: "Melhoria de Fundição"
 	quest.2000000000820042.quest_desc: [
 		"Guarda fluidos na mochila."
+		""
+		"§eUso:§r Leve água ou lava junto sem encher o inventário de baldes."
 	]
 	quest.2000000000820042.title: "Melhoria de Tanque"
 	quest.2000000000820043.quest_desc: [
-		"Enche e esvazia fluidos do mundo."
+		"Enche e esvazia fluidos no mundo, trabalhando junto com a melhoria de tanque."
+		""
+		"§eUso:§r Use para coletar lava ou colocar água sem baldes."
 	]
 	quest.2000000000820043.title: "Melhoria de Bomba"
 	quest.2000000000820044.quest_desc: [
 		"Guarda energia na mochila."
+		""
+		"§eUso:§r Use como fonte de energia para melhorias que precisam dela."
 	]
 	quest.2000000000820044.title: "Melhoria de Bateria"
 	quest.2000000000820045.quest_desc: [
-		"A mochila não some ao cair no vazio ou no fogo."
+		"A mochila não some se cair no vazio ou no fogo e nunca despawna."
+		""
+		"§eUso:§r Use em uma mochila com itens valiosos."
 	]
 	quest.2000000000820045.title: "Melhoria Eterna"
 	quest.2000000000820046.quest_desc: [
-		"Permite guardar outras mochilas dentro dela."
+		"Permite guardar outras mochilas dentro desta."
+		""
+		"§eUso:§r Use para organizar mochilas por função dentro de uma mochila principal."
 	]
 	quest.2000000000820046.title: "Melhoria Inception"
 	quest.2000000000820047.quest_desc: [
-		"Uma gaveta que guarda uma pilha enorme de um item."
+		"Uma gaveta que guarda uma quantidade enorme de um único item. É a base da linha Storage Drawers."
+		""
+		"§eUso:§r Coloque várias juntas em uma parede e use cada uma para um item."
 	]
 	quest.2000000000820047.title: "Gaveta 1x1"
 	quest.2000000000820048.quest_desc: [
-		"Duas gavetas lado a lado."
+		"Duas gavetas lado a lado, cada uma para um item diferente."
+		""
+		"§eUso:§r Meio-termo bom: dois itens em um bloco."
 	]
 	quest.2000000000820048.title: "Gaveta 1x2"
 	quest.2000000000820049.quest_desc: [
-		"Quatro gavetas na mesma caixa."
+		"Quatro gavetas no mesmo bloco, cada uma para um item diferente."
+		""
+		"§eUso:§r Economiza espaço com itens que você não tem em quantidade enorme."
 	]
 	quest.2000000000820049.title: "Gaveta 2x2"
 	quest.2000000000820050.quest_desc: [
-		"A primeira melhoria de capacidade das gavetas."
+		"Primeira melhoria de capacidade das gavetas, que aumenta quanto cada uma guarda."
+		""
+		"§eUso:§r Clique com o botão direito em uma gaveta com ela, ou coloque no slot de melhoria da gaveta."
 	]
 	quest.2000000000820050.title: "Melhoria de Armazenamento I"
 	quest.2000000000820051.quest_desc: [
-		"Mais capacidade."
+		"Melhoria de capacidade com um bônus maior que a de obsidiana."
+		""
+		"§eUso:§r As gavetas aceitam várias melhorias, então combine níveis até chegar à capacidade que quiser."
 	]
 	quest.2000000000820051.title: "Melhoria de Armazenamento II"
 	quest.2000000000820052.quest_desc: [
-		"Mais capacidade."
+		"Melhoria de capacidade com um bônus maior que a de cobre."
+		""
+		"§eUso:§r As gavetas aceitam várias melhorias, então combine níveis até chegar à capacidade que quiser."
 	]
 	quest.2000000000820052.title: "Melhoria de Armazenamento III"
 	quest.2000000000820053.quest_desc: [
-		"Mais capacidade."
+		"Melhoria de capacidade com um bônus maior que a de ferro."
+		""
+		"§eUso:§r As gavetas aceitam várias melhorias, então combine níveis até chegar à capacidade que quiser."
 	]
 	quest.2000000000820053.title: "Melhoria de Armazenamento IV"
 	quest.2000000000820054.quest_desc: [
-		"Mais capacidade."
+		"Melhoria de capacidade com um bônus maior que a de ouro."
+		""
+		"§eUso:§r As gavetas aceitam várias melhorias, então combine níveis até chegar à capacidade que quiser."
 	]
 	quest.2000000000820054.title: "Melhoria de Armazenamento V"
 	quest.2000000000820055.quest_desc: [
-		"Mais capacidade."
+		"Melhoria de capacidade com um bônus maior que a de esmeralda."
+		""
+		"§eUso:§r As gavetas aceitam várias melhorias, então combine níveis até chegar à capacidade que quiser."
 	]
 	quest.2000000000820055.title: "Melhoria de Armazenamento VI"
 	quest.2000000000820056.quest_desc: [
-		"A maior melhoria de capacidade."
+		"A maior melhoria de capacidade das gavetas."
+		""
+		"§eUso:§r É o último passo para gavetas que recebem a saída de farms."
 	]
 	quest.2000000000820056.title: "Melhoria de Armazenamento VII"
 	quest.2000000000820057.quest_desc: [
-		"Descarta o excesso em vez de travar a gaveta."
+		"Destrói os itens que não cabem mais na gaveta."
+		""
+		"§eUso:§r Coloque em uma gaveta que recebe a saída de farm para ela nunca travar a linha."
 	]
 	quest.2000000000820057.title: "Melhoria de Vazio"
 	quest.2000000000820058.quest_desc: [
-		"Emite sinal conforme a gaveta enche."
+		"Faz a gaveta emitir sinal de redstone que cresce conforme ela enche."
+		""
+		"§eUso:§r Use para desligar uma farm quando a gaveta estiver quase cheia."
 	]
 	quest.2000000000820058.title: "Melhoria de Redstone"
 	quest.2000000000820059.quest_desc: [
-		"Move itens para a gaveta e dela."
+		"Move itens entre a gaveta e o inventário ao lado."
+		""
+		"§eUso:§r Use para alimentar uma máquina por uma gaveta ou guardar o que ela produz."
 	]
 	quest.2000000000820059.title: "Melhoria de Funil"
 	quest.2000000000820060.quest_desc: [
-		"Guarda um item e seus blocos compactados na mesma gaveta."
+		"Uma gaveta que guarda um item e suas formas comprimidas (lingote, bloco) em um lugar só e converte entre elas."
+		""
+		"§eUso:§r Ótima para minérios e lingotes: você acessa lingote e bloco pela mesma gaveta."
 	]
 	quest.2000000000820060.title: "Gaveta Compactadora"
 	quest.2000000000820061.quest_desc: [
-		"Liga todas as gavetas próximas numa rede só."
+		"Conecta todas as gavetas ao redor em uma rede, para acessá-las de um ponto só."
+		""
+		"§eUso:§r Coloque ao lado de uma parede de gavetas e use como interface de toda a sala."
 	]
 	quest.2000000000820061.title: "Controlador de Gavetas"
 	quest.2000000000820062.quest_desc: [
-		"Porta de entrada e saída da rede."
+		"A porta da rede para canos e hoppers."
+		""
+		"§eUso:§r Ligue um cano para colocar ou retirar itens de todas as gavetas."
 	]
 	quest.2000000000820062.title: "Controlador de E/S"
 	quest.2000000000820063.quest_desc: [
-		"Trava e destrava o conteúdo das gavetas."
+		"Trava ou destrava o que cada gaveta guarda."
+		""
+		"§eUso:§r Trave uma gaveta para ela manter o item mesmo quando vazia."
 	]
 	quest.2000000000820063.title: "Chave de Gaveta"
 	quest.2000000000820064.quest_desc: [
-		"A gaveta do Functional Storage, com espaço para melhorias."
+		"A gaveta do Functional Storage, com slots para melhorias."
+		""
+		"§eUso:§r Use quando quiser melhorias de puxar, empurrar ou coletar."
 	]
 	quest.2000000000820064.title: "Gaveta Funcional 1x1"
 	quest.2000000000820065.quest_desc: [
-		"Liga as gavetas funcionais numa rede."
+		"O controlador da rede do Functional Storage. Conecta as gavetas ao redor."
+		""
+		"§eUso:§r Coloque junto das gavetas e ligue-as com a ferramenta de ligação."
 	]
 	quest.2000000000820065.title: "Controlador Funcional"
 	quest.2000000000820066.quest_desc: [
 		"Estende o alcance da rede do controlador."
+		""
+		"§eUso:§r Use para incluir gavetas fora do alcance do controlador."
 	]
 	quest.2000000000820066.title: "Extensão do Controlador"
 	quest.2000000000820067.quest_desc: [
-		"Compacta itens em blocos automaticamente."
+		"Compacta um item em seus blocos (lingotes em blocos) e converte entre eles automaticamente."
+		""
+		"§eUso:§r Use para minérios e lingotes, como a gaveta compactadora do Storage Drawers."
 	]
 	quest.2000000000820067.title: "Gaveta Compactadora Funcional"
 	quest.2000000000820068.quest_desc: [
-		"Versão mais simples da compactadora."
+		"Uma versão mais simples da gaveta compactadora, sem os slots extras."
+		""
+		"§eUso:§r Escolha se quiser comprimir só um item."
 	]
 	quest.2000000000820068.title: "Gaveta Compactadora Simples"
 	quest.2000000000820069.quest_desc: [
-		"Compartilha o conteúdo entre gavetas de mesmo código."
+		"Gavetas com o mesmo código compartilham o conteúdo em todo o mundo."
+		""
+		"§eUso:§r Use para deixar itens na base e pegá-los em campo."
 	]
 	quest.2000000000820069.title: "Gaveta do Ender"
 	quest.2000000000820070.quest_desc: [
 		"Guarda fluidos como uma gaveta."
+		""
+		"§eUso:§r Use para guardar água ou lava na mesma parede das gavetas de itens."
 	]
 	quest.2000000000820070.title: "Gaveta de Fluido"
 	quest.2000000000820071.quest_desc: [
-		"Guarda armas e ferramentas."
+		"Guarda armas, armaduras e ferramentas em um bloco compacto."
+		""
+		"§eUso:§r Bom como armário da base, com todo o equipamento à vista."
 	]
 	quest.2000000000820071.title: "Armário de Armas"
 	quest.2000000000820072.quest_desc: [
-		"Liga gavetas a um controlador."
+		"Liga gavetas ao controlador."
+		""
+		"§eUso:§r Clique com o botão direito no controlador e depois nas gavetas que quer ligar."
 	]
 	quest.2000000000820072.title: "Ferramenta de Ligação"
 	quest.2000000000820073.quest_desc: [
-		"Copia e cola ajustes entre gavetas."
+		"Copia as configurações de uma gaveta e cola em outra."
+		""
+		"§eUso:§r Use para configurar uma fileira de gavetas iguais de uma vez."
 	]
 	quest.2000000000820073.title: "Ferramenta de Configuração"
 	quest.2000000000820074.quest_desc: [
-		"Puxa itens de blocos vizinhos."
+		"Puxa itens dos blocos vizinhos para dentro da gaveta."
+		""
+		"§eUso:§r Use para esvaziar a saída de uma máquina em uma gaveta sem canos."
 	]
 	quest.2000000000820074.title: "Melhoria de Puxar"
 	quest.2000000000820075.quest_desc: [
-		"Empurra itens para blocos vizinhos."
+		"Empurra itens da gaveta para os blocos vizinhos."
+		""
+		"§eUso:§r Use para alimentar uma máquina direto de uma gaveta."
 	]
 	quest.2000000000820075.title: "Melhoria de Empurrar"
 	quest.2000000000820076.quest_desc: [
-		"Pega itens do chão."
+		"Recolhe itens que caem no chão perto da gaveta."
+		""
+		"§eUso:§r Coloque uma gaveta sob uma farm e ela recolhe os drops."
 	]
 	quest.2000000000820076.title: "Melhoria de Coleta"
 	quest.2000000000820077.quest_desc: [
-		"Dois baús com a mesma cor compartilham o conteúdo, em qualquer lugar."
+		"Dois baús com a mesma combinação de cores compartilham o mesmo conteúdo em qualquer lugar do mundo."
+		""
+		"§eUso:§r Deixe um na base e leve o outro para acessar seu estoque em campo."
 	]
 	quest.2000000000820077.title: "Baú do Ender (Ender Storage)"
 	quest.2000000000820078.quest_desc: [
-		"Tanques de mesma cor compartilham fluidos."
+		"Tanques com a mesma combinação de cores compartilham fluidos em qualquer lugar do mundo."
+		""
+		"§eUso:§r Use para mandar fluidos da base a uma máquina distante."
 	]
 	quest.2000000000820078.title: "Tanque do Ender"
 	quest.2000000000820079.quest_desc: [
-		"Leva um baú do Ender no bolso."
+		"Leva um baú do Ender no bolso e o abre em qualquer lugar."
+		""
+		"§eUso:§r Combine com um baú da mesma cor na base."
 	]
 	quest.2000000000820079.title: "Bolsa do Ender"
 }

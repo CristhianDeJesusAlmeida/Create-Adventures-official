@@ -214,7 +214,7 @@ hash = "10691ea025be3f83a027bd2fd2d5ed4d8cc3ba579b4fce9679337e79c40888b7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armazenamento.snbt"
-hash = "93e3c77fb322c0b8427e5366dfee770af829564d8ec09132f94492abd13f404b"
+hash = "a92c61dda922a57e5102deb97bafb5c8b7137e0caaffb9df2985fe2a173d8907"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_addons.snbt"
@@ -378,7 +378,7 @@ hash = "925c09d193c6cbb941204d555948d372f330705935a6e5c0ddbf0ca23d2cc27e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armazenamento.snbt"
-hash = "452e0c9fe10700bee7d7625f79b97235afe2272b1b6ccd26b7e20dad0580d948"
+hash = "1a856c1f49a3e1e563500c87087a5b9b0c47d6d9e500faa2f336d7d7b794dba2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_addons.snbt"

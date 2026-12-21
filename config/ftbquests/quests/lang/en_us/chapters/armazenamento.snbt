@@ -1,318 +1,476 @@
 {
 	quest.2000000000820001.quest_desc: [
-		"The wooden chest that accepts upgrades. It is the start of everything in Sophisticated Storage."
+		"Wooden chest with upgrade slots. It is the base of Sophisticated Storage: every other chest tier and upgrade builds on it."
+		""
+		"§eUse:§r Place it, open the upgrade tab on the side and slot in stack, void or hopper upgrades."
 	]
 	quest.2000000000820001.title: "Sophisticated Chest"
 	quest.2000000000820002.quest_desc: [
-		"The barrel version, which stores items and accepts the same upgrades."
+		"Barrel version of the chest. Same upgrades, same tiers, but with a more compact look."
+		""
+		"§eUse:§r Good for tight spaces and for builds that already use barrels."
 	]
 	quest.2000000000820002.title: "Sophisticated Barrel"
 	quest.2000000000820003.quest_desc: [
-		"The part used to craft every chest and barrel upgrade."
+		"Base part of every Sophisticated Storage upgrade. Crafted once, it is combined with other items to make each upgrade."
+		""
+		"§eUse:§r Craft a few before you start upgrading chests."
 	]
 	quest.2000000000820003.title: "Upgrade Base"
 	quest.2000000000820004.quest_desc: [
-		"Multiplies the size of stored stacks."
+		"Raises how many items fit in each slot of the chest, so the same number of slots holds many more items."
+		""
+		"§eUse:§r Best on chests that hold a single bulk item, like cobblestone or crops."
 	]
 	quest.2000000000820004.title: "Stack Upgrade I"
 	quest.2000000000820005.quest_desc: [
-		"Discards excess items instead of clogging the chest."
+		"Destroys items that no longer fit in the chest. It has a filter, so you choose what gets discarded."
+		""
+		"§eUse:§r Put it on a chest that receives farm or mob-farm output, set the filter to junk and the chest never clogs."
 	]
 	quest.2000000000820005.title: "Void Upgrade"
 	quest.2000000000820006.quest_desc: [
-		"Moves items into and out of the chest on its own."
+		"Moves items between the chest and the inventory next to it, with no pipes."
+		""
+		"§eUse:§r Use it to feed a machine or empty one into storage. Set a filter to move only what you want."
 	]
 	quest.2000000000820006.title: "Hopper Upgrade"
 	quest.2000000000820007.quest_desc: [
-		"Compresses items into blocks to store more."
+		"Compresses items into blocks inside the chest, like ingots into blocks, so they take less room."
+		""
+		"§eUse:§r Pairs well with a stack upgrade on chests that store ores and ingots."
 	]
 	quest.2000000000820007.title: "Compression Upgrade"
 	quest.2000000000820008.quest_desc: [
-		"Raises the chest's capacity to the copper level."
+		"Upgrades a wooden chest to copper in place. Items and settings stay where they are."
+		""
+		"§eUse:§r Right-click the chest with it instead of crafting and moving everything to a new one."
 	]
 	quest.2000000000820008.title: "Tier: Basic to Copper"
 	quest.2000000000820009.quest_desc: [
-		"The first metal tier, with more room than the wooden one."
+		"First metal tier of the chest, with more slots than the wooden one."
+		""
+		"§eUse:§r Swap it in when your wooden chests start filling up."
 	]
 	quest.2000000000820009.title: "Copper Chest"
 	quest.2000000000820010.quest_desc: [
-		"More room than copper."
+		"Tier above copper, with more slots and more upgrade slots."
+		""
+		"§eUse:§r Use it for the chests you open all the time, like the main base storage."
 	]
 	quest.2000000000820010.title: "Iron Chest"
 	quest.2000000000820011.quest_desc: [
-		"More room than iron."
+		"Tier above iron, with even more storage and upgrade slots."
+		""
+		"§eUse:§r Worth it for chests that take several upgrades at once."
 	]
 	quest.2000000000820011.title: "Gold Chest"
 	quest.2000000000820012.quest_desc: [
-		"An advanced tier with lots of room."
+		"Advanced chest tier, with lots of room and upgrade slots."
+		""
+		"§eUse:§r Good as a central chest tied to a controller."
 	]
 	quest.2000000000820012.title: "Diamond Chest"
 	quest.2000000000820013.quest_desc: [
-		"The top chest tier."
+		"Top chest tier, with the most room and upgrade slots."
+		""
+		"§eUse:§r The last upgrade step. Finish the diamond tier first."
 	]
 	quest.2000000000820013.title: "Netherite Chest"
 	quest.2000000000820014.quest_desc: [
-		"A shulker box that accepts upgrades and keeps its contents when broken."
+		"A shulker box that accepts Sophisticated Storage upgrades and keeps its contents when broken."
+		""
+		"§eUse:§r Carry it to move a whole stash, like when relocating the base."
 	]
 	quest.2000000000820014.title: "Sophisticated Shulker Box"
 	quest.2000000000820015.quest_desc: [
-		"Stores fluids in large quantities."
+		"A tank that stores fluids and accepts upgrades."
+		""
+		"§eUse:§r Use it to store water, lava or other fluids without buckets everywhere."
 	]
 	quest.2000000000820015.title: "Sophisticated Tank"
 	quest.2000000000820016.quest_desc: [
-		"A barrel that limits how many items each slot accepts."
+		"A barrel that exposes a limited number of slots to hoppers and pipes, instead of all of them."
+		""
+		"§eUse:§r Use it as a buffer in front of a machine so it never takes more than you allow."
 	]
 	quest.2000000000820016.title: "Limited Barrel"
 	quest.2000000000820017.quest_desc: [
-		"Paints and customizes chests and barrels."
+		"Lets you paint chests and barrels and change their materials."
+		""
+		"§eUse:§r Use it to color-code storage by type, like ores in one color and food in another."
 	]
 	quest.2000000000820017.title: "Decoration Table"
 	quest.2000000000820018.quest_desc: [
-		"Links nearby chests and barrels into a single network."
+		"The heart of a storage network. It connects the chests and barrels around it."
+		""
+		"§eUse:§r Place it in the middle of the storage room and put the chests within reach."
 	]
 	quest.2000000000820018.title: "Storage Controller"
 	quest.2000000000820019.quest_desc: [
-		"Links a chest to the controller, even from far away."
+		"Connects a chest to the controller even when it is outside the controller's range."
+		""
+		"§eUse:§r Use it for chests in other rooms that should still be part of the same network."
 	]
 	quest.2000000000820019.title: "Storage Link"
 	quest.2000000000820020.quest_desc: [
-		"The input and output port of the controller's network."
+		"A single port to insert and extract items from the whole network."
+		""
+		"§eUse:§r Hook a hopper or pipe to it to feed in an automatic line, or pull items out of the network."
 	]
 	quest.2000000000820020.title: "Storage Input/Output"
 	quest.2000000000820021.quest_desc: [
-		"The basic backpack, with room for items and upgrades."
+		"Backpack that keeps its contents and takes upgrades. It can be worn and also placed on the ground like a chest."
+		""
+		"§eUse:§r Craft this one first. Every other backpack tier and upgrade builds on it."
 	]
 	quest.2000000000820021.title: "Sophisticated Backpack"
 	quest.2000000000820022.quest_desc: [
-		"The part used to craft backpack upgrades."
+		"Base part of every backpack upgrade."
+		""
+		"§eUse:§r Craft a few before making the upgrades below."
 	]
 	quest.2000000000820022.title: "Backpack Upgrade Base"
 	quest.2000000000820023.quest_desc: [
-		"More room than the basic backpack."
+		"First metal tier of the backpack, with more slots than the basic one."
+		""
+		"§eUse:§r Swap it in when the basic backpack fills up."
 	]
 	quest.2000000000820023.title: "Copper Backpack"
 	quest.2000000000820024.quest_desc: [
-		"More room and more upgrade slots."
+		"Tier above copper, with more room and more upgrade slots."
+		""
+		"§eUse:§r Good for a day-to-day backpack with several upgrades."
 	]
 	quest.2000000000820024.title: "Iron Backpack"
 	quest.2000000000820025.quest_desc: [
-		"More room than iron."
+		"Tier above iron, with more room and upgrade slots."
+		""
+		"§eUse:§r Pick it when you want to carry a magnet, a feeding upgrade and a crafting upgrade together."
 	]
 	quest.2000000000820025.title: "Gold Backpack"
 	quest.2000000000820026.quest_desc: [
-		"An advanced tier."
+		"Advanced backpack tier, with lots of room and upgrade slots."
+		""
+		"§eUse:§r Good for long expeditions."
 	]
 	quest.2000000000820026.title: "Diamond Backpack"
 	quest.2000000000820027.quest_desc: [
-		"The top backpack tier."
+		"Top backpack tier, with the most room and upgrade slots."
+		""
+		"§eUse:§r The last upgrade step for the backpack."
 	]
 	quest.2000000000820027.title: "Netherite Backpack"
 	quest.2000000000820028.quest_desc: [
-		"Increases stack size in the backpack."
+		"Raises how many items fit in each slot of the backpack."
+		""
+		"§eUse:§r The cheapest way to carry more without changing tier."
 	]
 	quest.2000000000820028.title: "Stack Upgrade I"
 	quest.2000000000820029.quest_desc: [
-		"Increases stacks even more."
+		"A stronger stack multiplier than tier I, for the same backpack."
+		""
+		"§eUse:§r Use it when tier I is no longer enough. Check the backpack's upgrade tab to see the resulting stack size."
 	]
 	quest.2000000000820029.title: "Stack Upgrade II"
 	quest.2000000000820030.quest_desc: [
-		"Even larger stacks."
+		"A stronger stack multiplier than tier II."
+		""
+		"§eUse:§r Worth it for backpacks that carry bulk blocks like cobblestone."
 	]
 	quest.2000000000820030.title: "Stack Upgrade III"
 	quest.2000000000820031.quest_desc: [
-		"The largest stack multiplier."
+		"The strongest stack multiplier of the line."
+		""
+		"§eUse:§r Use it on backpacks that carry bulk materials like cobblestone and dirt."
 	]
 	quest.2000000000820031.title: "Stack Upgrade IV"
 	quest.2000000000820032.quest_desc: [
-		"Picks up items from the ground automatically."
+		"Picks up items from the ground into the backpack when you walk over them, with an optional filter."
+		""
+		"§eUse:§r Set a filter so you pick up only ores and skip the junk."
 	]
 	quest.2000000000820032.title: "Pickup Upgrade"
 	quest.2000000000820033.quest_desc: [
-		"Attracts nearby items into the backpack."
+		"Pulls nearby items into the backpack without you having to touch them."
+		""
+		"§eUse:§r Great for mining and for collecting farm drops."
 	]
 	quest.2000000000820033.title: "Magnet Upgrade"
 	quest.2000000000820034.quest_desc: [
-		"A magnet with a filter and greater range."
+		"A magnet with a filter and a larger range than the basic one."
+		""
+		"§eUse:§r Use it when the basic magnet grabs too much junk."
 	]
 	quest.2000000000820034.title: "Advanced Magnet Upgrade"
 	quest.2000000000820035.quest_desc: [
-		"Sets what the backpack accepts or refuses."
+		"Sets which items the backpack accepts or refuses."
+		""
+		"§eUse:§r Use it to keep a backpack for a single job, like only tools and ores."
 	]
 	quest.2000000000820035.title: "Filter Upgrade"
 	quest.2000000000820036.quest_desc: [
-		"Eats by itself when you are hungry."
+		"Eats food from the backpack by itself when you are hungry."
+		""
+		"§eUse:§r Fill the backpack with food and stop worrying about the hunger bar."
 	]
 	quest.2000000000820036.title: "Feeding Upgrade"
 	quest.2000000000820037.quest_desc: [
-		"Refills stacks in your hand from the backpack."
+		"Refills the stack in your hand from the backpack as it runs out."
+		""
+		"§eUse:§r Great for building: blocks never run out in the middle of the wall."
 	]
 	quest.2000000000820037.title: "Restock Upgrade"
 	quest.2000000000820038.quest_desc: [
-		"Deposits items into nearby chests."
+		"Deposits the backpack's items into nearby chests."
+		""
+		"§eUse:§r Use it at the end of an expedition to empty the backpack into the base's storage."
 	]
 	quest.2000000000820038.title: "Deposit Upgrade"
 	quest.2000000000820039.quest_desc: [
-		"Discards what you do not want."
+		"Destroys items you do not want to carry, with a filter."
+		""
+		"§eUse:§r Put your junk (dirt, flint, rotten flesh) in the filter so it disappears as you collect."
 	]
 	quest.2000000000820039.title: "Backpack Void Upgrade"
 	quest.2000000000820040.quest_desc: [
 		"A crafting table inside the backpack."
+		""
+		"§eUse:§r Craft on the go without a table nearby."
 	]
 	quest.2000000000820040.title: "Crafting Upgrade"
 	quest.2000000000820041.quest_desc: [
 		"A furnace inside the backpack."
+		""
+		"§eUse:§r Smelt ores in the field, as long as the backpack has fuel."
 	]
 	quest.2000000000820041.title: "Smelting Upgrade"
 	quest.2000000000820042.quest_desc: [
 		"Stores fluids in the backpack."
+		""
+		"§eUse:§r Carry water or lava with you without filling the inventory with buckets."
 	]
 	quest.2000000000820042.title: "Tank Upgrade"
 	quest.2000000000820043.quest_desc: [
-		"Fills and empties fluids from the world."
+		"Fills and empties fluids from the world, working together with a tank upgrade."
+		""
+		"§eUse:§r Use it to collect lava or place water without buckets."
 	]
 	quest.2000000000820043.title: "Pump Upgrade"
 	quest.2000000000820044.quest_desc: [
 		"Stores power in the backpack."
+		""
+		"§eUse:§r Use it as the energy source for upgrades that need power."
 	]
 	quest.2000000000820044.title: "Battery Upgrade"
 	quest.2000000000820045.quest_desc: [
-		"The backpack does not vanish when it falls into the void or fire."
+		"The backpack does not disappear when it falls into the void or fire, and it never despawns."
+		""
+		"§eUse:§r Use it on a backpack with valuable items."
 	]
 	quest.2000000000820045.title: "Everlasting Upgrade"
 	quest.2000000000820046.quest_desc: [
-		"Lets you store other backpacks inside it."
+		"Lets you store other backpacks inside this one."
+		""
+		"§eUse:§r Use it to organize backpacks by purpose inside one main backpack."
 	]
 	quest.2000000000820046.title: "Inception Upgrade"
 	quest.2000000000820047.quest_desc: [
-		"A drawer that holds a huge stack of one item."
+		"A drawer that holds a huge amount of a single item. It is the base of the Storage Drawers line."
+		""
+		"§eUse:§r Place a few together in a wall and use each for one item."
 	]
 	quest.2000000000820047.title: "1x1 Drawer"
 	quest.2000000000820048.quest_desc: [
-		"Two drawers side by side."
+		"Two drawers side by side, each for a different item."
+		""
+		"§eUse:§r A good middle ground: two items in one block."
 	]
 	quest.2000000000820048.title: "1x2 Drawer"
 	quest.2000000000820049.quest_desc: [
-		"Four drawers in the same box."
+		"Four drawers in the same block, each for a different item."
+		""
+		"§eUse:§r Saves space for items you do not have in huge amounts."
 	]
 	quest.2000000000820049.title: "2x2 Drawer"
 	quest.2000000000820050.quest_desc: [
-		"The first drawer capacity upgrade."
+		"First capacity upgrade for drawers, which raises how much each one holds."
+		""
+		"§eUse:§r Right-click a drawer with it, or put it in the drawer's upgrade slot."
 	]
 	quest.2000000000820050.title: "Storage Upgrade I"
 	quest.2000000000820051.quest_desc: [
-		"More capacity."
+		"Capacity upgrade with a bigger boost than the obsidian one."
+		""
+		"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 	]
 	quest.2000000000820051.title: "Storage Upgrade II"
 	quest.2000000000820052.quest_desc: [
-		"More capacity."
+		"Capacity upgrade with a bigger boost than the copper one."
+		""
+		"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 	]
 	quest.2000000000820052.title: "Storage Upgrade III"
 	quest.2000000000820053.quest_desc: [
-		"More capacity."
+		"Capacity upgrade with a bigger boost than the iron one."
+		""
+		"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 	]
 	quest.2000000000820053.title: "Storage Upgrade IV"
 	quest.2000000000820054.quest_desc: [
-		"More capacity."
+		"Capacity upgrade with a bigger boost than the gold one."
+		""
+		"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 	]
 	quest.2000000000820054.title: "Storage Upgrade V"
 	quest.2000000000820055.quest_desc: [
-		"More capacity."
+		"Capacity upgrade with a bigger boost than the emerald one."
+		""
+		"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 	]
 	quest.2000000000820055.title: "Storage Upgrade VI"
 	quest.2000000000820056.quest_desc: [
-		"The largest capacity upgrade."
+		"The largest drawer capacity upgrade."
+		""
+		"§eUse:§r The last step for drawers that hold farm output."
 	]
 	quest.2000000000820056.title: "Storage Upgrade VII"
 	quest.2000000000820057.quest_desc: [
-		"Discards excess instead of clogging the drawer."
+		"Destroys items that no longer fit in the drawer."
+		""
+		"§eUse:§r Put it on a drawer that receives farm output so it never backs up the line."
 	]
 	quest.2000000000820057.title: "Void Upgrade"
 	quest.2000000000820058.quest_desc: [
-		"Emits a signal as the drawer fills."
+		"Makes the drawer emit a redstone signal that grows as it fills."
+		""
+		"§eUse:§r Use it to turn a farm off when the drawer is almost full."
 	]
 	quest.2000000000820058.title: "Redstone Upgrade"
 	quest.2000000000820059.quest_desc: [
-		"Moves items into and out of the drawer."
+		"Moves items between the drawer and the inventory next to it."
+		""
+		"§eUse:§r Use it to fill a machine from a drawer, or store the machine's output."
 	]
 	quest.2000000000820059.title: "Hopper Upgrade"
 	quest.2000000000820060.quest_desc: [
-		"Stores an item and its compacted blocks in the same drawer."
+		"A drawer that stores an item and its compressed forms (ingot, block) in one place and converts between them."
+		""
+		"§eUse:§r Great for ores and ingots: you get both ingot and block access in one drawer."
 	]
 	quest.2000000000820060.title: "Compacting Drawer"
 	quest.2000000000820061.quest_desc: [
-		"Links all nearby drawers into one network."
+		"Connects all the drawers around it into one network, so you access them from a single point."
+		""
+		"§eUse:§r Place it next to a wall of drawers and use it as the interface of the whole room."
 	]
 	quest.2000000000820061.title: "Drawer Controller"
 	quest.2000000000820062.quest_desc: [
-		"The network's input and output port."
+		"The network port for pipes and hoppers."
+		""
+		"§eUse:§r Connect a pipe to it to feed in or pull out items from all the drawers."
 	]
 	quest.2000000000820062.title: "I/O Controller"
 	quest.2000000000820063.quest_desc: [
-		"Locks and unlocks the contents of drawers."
+		"Locks or unlocks what each drawer holds."
+		""
+		"§eUse:§r Lock a drawer so it keeps its item even when empty."
 	]
 	quest.2000000000820063.title: "Drawer Key"
 	quest.2000000000820064.quest_desc: [
-		"The Functional Storage drawer, with room for upgrades."
+		"The Functional Storage drawer, with slots for upgrades."
+		""
+		"§eUse:§r Use it when you want pull, push or collector upgrades."
 	]
 	quest.2000000000820064.title: "1x1 Functional Drawer"
 	quest.2000000000820065.quest_desc: [
-		"Links the functional drawers into a network."
+		"The controller of the Functional Storage network. It connects the drawers around it."
+		""
+		"§eUse:§r Place it by the drawers and link them with the linking tool."
 	]
 	quest.2000000000820065.title: "Functional Controller"
 	quest.2000000000820066.quest_desc: [
 		"Extends the reach of the controller's network."
+		""
+		"§eUse:§r Use it to add drawers that are out of the controller's range."
 	]
 	quest.2000000000820066.title: "Controller Extension"
 	quest.2000000000820067.quest_desc: [
-		"Compacts items into blocks automatically."
+		"Compacts an item into its blocks (ingots into blocks) and converts between them automatically."
+		""
+		"§eUse:§r Use it for ores and ingots, like the Storage Drawers compacting drawer."
 	]
 	quest.2000000000820067.title: "Functional Compacting Drawer"
 	quest.2000000000820068.quest_desc: [
-		"A simpler version of the compacting drawer."
+		"A simpler version of the compacting drawer, without the extra slots."
+		""
+		"§eUse:§r Pick it if you only want to compress one item."
 	]
 	quest.2000000000820068.title: "Simple Compacting Drawer"
 	quest.2000000000820069.quest_desc: [
-		"Shares contents between drawers with the same code."
+		"Drawers with the same code share contents across the world."
+		""
+		"§eUse:§r Use it to leave items in the base and pick them up in the field."
 	]
 	quest.2000000000820069.title: "Ender Drawer"
 	quest.2000000000820070.quest_desc: [
 		"Stores fluids like a drawer."
+		""
+		"§eUse:§r Use it to store water or lava in the same wall as the item drawers."
 	]
 	quest.2000000000820070.title: "Fluid Drawer"
 	quest.2000000000820071.quest_desc: [
-		"Stores weapons and tools."
+		"Stores weapons, armor and tools in a compact block."
+		""
+		"§eUse:§r Good as the base's armory, with all gear in view."
 	]
 	quest.2000000000820071.title: "Armory Cabinet"
 	quest.2000000000820072.quest_desc: [
-		"Links drawers to a controller."
+		"Links drawers to the controller."
+		""
+		"§eUse:§r Right-click the controller, then the drawers you want to link."
 	]
 	quest.2000000000820072.title: "Linking Tool"
 	quest.2000000000820073.quest_desc: [
-		"Copies and pastes settings between drawers."
+		"Copies the settings of one drawer and pastes them into another."
+		""
+		"§eUse:§r Use it to configure a row of identical drawers once."
 	]
 	quest.2000000000820073.title: "Configuration Tool"
 	quest.2000000000820074.quest_desc: [
-		"Pulls items from neighboring blocks."
+		"Pulls items from neighboring blocks into the drawer."
+		""
+		"§eUse:§r Use it to empty a machine's output into a drawer with no pipes."
 	]
 	quest.2000000000820074.title: "Pull Upgrade"
 	quest.2000000000820075.quest_desc: [
-		"Pushes items into neighboring blocks."
+		"Pushes items from the drawer into neighboring blocks."
+		""
+		"§eUse:§r Use it to feed a machine directly from a drawer."
 	]
 	quest.2000000000820075.title: "Push Upgrade"
 	quest.2000000000820076.quest_desc: [
-		"Picks up items from the ground."
+		"Picks up items that drop on the ground near the drawer."
+		""
+		"§eUse:§r Place a drawer under a farm and it collects the drops."
 	]
 	quest.2000000000820076.title: "Collector Upgrade"
 	quest.2000000000820077.quest_desc: [
-		"Two chests with the same color share their contents, anywhere."
+		"Two chests with the same color combination share the same contents, anywhere in the world."
+		""
+		"§eUse:§r Leave one at the base and carry the other, to reach your stash from the field."
 	]
 	quest.2000000000820077.title: "Ender Chest (Ender Storage)"
 	quest.2000000000820078.quest_desc: [
-		"Tanks of the same color share fluids."
+		"Tanks of the same color combination share fluids across the world."
+		""
+		"§eUse:§r Use it to send fluids from the base to a distant machine."
 	]
 	quest.2000000000820078.title: "Ender Tank"
 	quest.2000000000820079.quest_desc: [
-		"Carries an Ender chest in your pocket."
+		"Carries an Ender chest in your pocket and opens it anywhere."
+		""
+		"§eUse:§r Pair it with a chest of the same color at the base."
 	]
 	quest.2000000000820079.title: "Ender Pouch"
 }
