@@ -206,11 +206,11 @@ hash = "50feb07a44f1a87672b7f741b8911a19fe6df08df021f076cc929de1bc0f4b2a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/appflux.snbt"
-hash = "6561b4425c0c9c7f4dbe8058ac53a7cb18fb90508e32afc147e299ce85db708e"
+hash = "58a5bbbfb0ee68fbf1ab86d63631418b86355f407061175f2e127c80f4068c08"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armas.snbt"
-hash = "d894f7b75d24209e8b8032d2f3143a343c29def1989dc0d14419ab2be2941681"
+hash = "10691ea025be3f83a027bd2fd2d5ed4d8cc3ba579b4fce9679337e79c40888b7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armazenamento.snbt"
@@ -218,7 +218,7 @@ hash = "93e3c77fb322c0b8427e5366dfee770af829564d8ec09132f94492abd13f404b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_addons.snbt"
-hash = "4e74fac4fd2af96f08fc1a35b70316fc1c7efbc7423ca4b53b3a33e049dc3eb0"
+hash = "66b235a151df1b923b83a1be8375bd718b86b6899e741ed2adf41fe3a0a71f7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_nouveau.snbt"
@@ -230,7 +230,7 @@ hash = "6e23395664f5c745f62b31e5498ac9c71ec0a13de92f49caeae259606732ac55"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aventura.snbt"
-hash = "c7afb671d72f168896fa43301d6db46d2f47c80d4fa6c5b233c467e86c92070f"
+hash = "c9c70e743a6d903c311b306b798bf72f6719c41a70477d0834094d155c357d3d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create.snbt"
@@ -238,11 +238,11 @@ hash = "f9403ee373d77cc2f71da6eda9d2949b00d607bf4101df1f6a51786efb5fb323"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_addons.snbt"
-hash = "9b23398aaf40900bf3c4e8f75b44f5f390080bf1df2fba682ae868a1fe37519c"
+hash = "f0df5c402eb86c194830ea5e7f7e0caef8fc4e4bed71d09e2f061c8e53c7f82d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_crafts_additions.snbt"
-hash = "cb8b22b2b0f7d853051a37826bf744dd1ca265c909470a849b690ca53787ef7e"
+hash = "3992ac65904f5e561fae21199cfba7b629305b06c094386acd7d5d2404765d12"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_diesel_generators.snbt"
@@ -254,7 +254,7 @@ hash = "85e0ca774637f29a447288f38979020cc5c61dc85c1e236aa7ce9a8d468a87f0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_extras.snbt"
-hash = "51116d89b165e2ba0838741ace804f9341b175aaaa523cbdc648001080a2bbc5"
+hash = "b45525360bd28e83516b1e7db4d59014f7203ac1da576c8d59b4888829ca3b82"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_new_age.snbt"
@@ -262,7 +262,7 @@ hash = "1fa490ea1f539f02da0bba89b6fb94b8bd77da3c6e84d35ae12805d03deaa587"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_ore_excavation.snbt"
-hash = "9a1bf4c19179e12fef444a2b20e32324a090fd00de73975b1030da4457d6d1f0"
+hash = "af53581bbeb97d8b8a375683aaf6c403ff9ad06779f39ac52338491deecfe3be"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/culinaria.snbt"
@@ -274,7 +274,7 @@ hash = "ff1a410ed4693c53c8f0fd42e471b89db07e2915965955ac80ba5cb5ba3ecf95"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/epic_fight.snbt"
-hash = "f24ae50f9fc2b1cc14898568041a526f2511db759827498d56b7c635a52fd44b"
+hash = "bbd9bd1de226fcd4acdb13ebd808365170b88dda84fb980a0dbd3448ee7a33ed"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/immersive_engineering.snbt"
@@ -330,7 +330,7 @@ hash = "2d5203c68f0e848127398a4a685ea96cacb3d5714016942e73346d8c9ffd2241"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/supplementaries.snbt"
-hash = "c9585cdc950a391acdcdaf9eda72a59aa45e623f1bdacf3a12de86eb6cfaa8c2"
+hash = "f922672adbbf4526fe94d4a612b9ace208b5124cc327d6ad539d314349668909"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt"
@@ -370,11 +370,11 @@ hash = "04bf6f8f9b16d20e2fb49076f0dae9fa7cc2beb572c632d3eac04bfa27233dcb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/appflux.snbt"
-hash = "13aabf9bcc87cb8185adda7eff2418b08e632bdb3508a7c50b404ca74e3a5183"
+hash = "5d3ad40e34c927e13e289aac276be2a116504fdba84d231dbb4227b15b936e61"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armas.snbt"
-hash = "7f2fe6dcfd2231b87cfe05c1e86bde015102187f903e1f0bff1d7f64bc38f3a5"
+hash = "925c09d193c6cbb941204d555948d372f330705935a6e5c0ddbf0ca23d2cc27e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armazenamento.snbt"
@@ -382,7 +382,7 @@ hash = "452e0c9fe10700bee7d7625f79b97235afe2272b1b6ccd26b7e20dad0580d948"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_addons.snbt"
-hash = "b728c8cef882716c487ef5b320c08e1f769aaf07577efde3162ee71c9dbccbe5"
+hash = "9d4bd0ec03a84a80a742b9a73e0cd17d218c73a150541cbab3a0e0ba9f985fc6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_nouveau.snbt"
@@ -394,7 +394,7 @@ hash = "2748f9f34245743a1096d0129d4a942366d7c34cae613854eaf9837bf63ff111"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aventura.snbt"
-hash = "8db68f54ab7bba05b2011474e2b2f7688423916d976d2b71a607ae905afb09de"
+hash = "63867b00e35ce48eb058b878e6f5b47694341d2e8f64ada6e187e4e5d9a703ec"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create.snbt"
@@ -402,11 +402,11 @@ hash = "30302063c5e62ed9d11ca092a7d7a389d072ea24ffb643b9d34c0422982b40ba"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_addons.snbt"
-hash = "ba1220f13fdca61062a078de87c3924e84e170a73b478126a4b1162e736f86b7"
+hash = "fb1aa31fb5c381cc8993aa32773db26face0e7d52dac46ace63522c0a5ef9932"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_crafts_additions.snbt"
-hash = "097e87d0a74aa70c22965b4474470e9e0b45bab140e4b48af60978f257387fe5"
+hash = "aa5b6110d72a0ff491ecb98f3cbccf9a2e916e04b413f38d8ba29ffc884dd4c9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_diesel_generators.snbt"
@@ -418,7 +418,7 @@ hash = "2b5876e0ca38c8305a2c61be21324e809ca780cb9602ce35473b0c1a0b6b1454"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_extras.snbt"
-hash = "a7b2c62f432005f51bf8f563fb916f0bbbb38fdde91dededc34cfcd281984015"
+hash = "fc3cb48992c6decc166281a416003f1d6c50a28ad70ba5da0d1de26121997f26"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_new_age.snbt"
@@ -426,7 +426,7 @@ hash = "217db7f0db8d8c96a52b8bfc1a62f9aec55ff8871820d9b8e775597ac8906c87"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_ore_excavation.snbt"
-hash = "97aae8ae3948ca66547f21b9d291fcdebd6d24d088dbf4dd64dbce9c3af02326"
+hash = "078ed9b0c35f6e2233d74f151c4d2f3d19d79a6fb75e0271d7674f6ba1dc0d8a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/culinaria.snbt"
@@ -438,7 +438,7 @@ hash = "8e4e05e0a5a3985e0625f882b1c973a63498f90f31ced1226a830f25b71a9bae"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/epic_fight.snbt"
-hash = "618c704f566b383e3bac3101c5c091521426584d356384e30c5b977002b371a5"
+hash = "8ff106ed2b161b201091d53bab26ea381d2ddf46a40a438b713ba74375af7e0d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/immersive_engineering.snbt"
@@ -494,7 +494,7 @@ hash = "d47416c1d733654d69b0524286d2b6a9e1586590bf696cfe21cfbd227c274080"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/supplementaries.snbt"
-hash = "9afea740fe553a5955bbceae6b12f6c2318fe16eb5d47d3c51079e85f0d78f6d"
+hash = "a7a585c5cef3995c0658c47d7d63906fa4adfce917ad361ac469e34d21c69ec9"
 
 [[files]]
 file = "config/iris.properties"

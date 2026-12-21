@@ -1,206 +1,206 @@
 {
-	quest.20000000930001.quest_desc: [
+	quest.0020000000930001.quest_desc: [
 		"Rope is the base of several contraptions. It can be hung so you can climb up and down."
 	]
-	quest.20000000930001.title: "Rope"
-	quest.20000000930002.quest_desc: [
+	quest.0020000000930001.title: "Rope"
+	quest.0020000000930002.quest_desc: [
 		"An arrow that drops a rope where it lands."
 	]
-	quest.20000000930002.title: "Rope Arrow"
-	quest.20000000930003.quest_desc: [
+	quest.0020000000930002.title: "Rope Arrow"
+	quest.0020000000930003.quest_desc: [
 		"Raises and lowers blocks attached to a rope."
 	]
-	quest.20000000930003.title: "Pulley Block"
-	quest.20000000930004.quest_desc: [
+	quest.0020000000930003.title: "Pulley Block"
+	quest.0020000000930004.quest_desc: [
 		"A sack that stores items and can be carried in hand."
 	]
-	quest.20000000930004.title: "Sack"
-	quest.20000000930005.quest_desc: [
+	quest.0020000000930004.title: "Sack"
+	quest.0020000000930005.quest_desc: [
 		"A basket that stores food."
 	]
-	quest.20000000930005.title: "Lunch Basket"
-	quest.20000000930006.quest_desc: [
+	quest.0020000000930005.title: "Lunch Basket"
+	quest.0020000000930006.quest_desc: [
 		"A glass jar that holds liquids, small creatures and items."
 	]
-	quest.20000000930006.title: "Jar"
-	quest.20000000930007.quest_desc: [
+	quest.0020000000930006.title: "Jar"
+	quest.0020000000930007.quest_desc: [
 		"Captures creatures and lets you carry them."
 	]
-	quest.20000000930007.title: "Cage"
-	quest.20000000930008.quest_desc: [
+	quest.0020000000930007.title: "Cage"
+	quest.0020000000930008.quest_desc: [
 		"A key to open locked doors and chests."
 	]
-	quest.20000000930008.title: "Key"
-	quest.20000000930009.quest_desc: [
+	quest.0020000000930008.title: "Key"
+	quest.0020000000930009.quest_desc: [
 		"Locks doors and chests for anyone without the key."
 	]
-	quest.20000000930009.title: "Lock Block"
-	quest.20000000930010.quest_desc: [
+	quest.0020000000930009.title: "Lock Block"
+	quest.0020000000930010.quest_desc: [
 		"Rotates blocks and configures parts."
 	]
-	quest.20000000930010.title: "Wrench"
-	quest.20000000930011.quest_desc: [
+	quest.0020000000930010.title: "Wrench"
+	quest.0020000000930011.quest_desc: [
 		"A decorative metal gear."
 	]
-	quest.20000000930011.title: "Gear Block"
-	quest.20000000930012.quest_desc: [
+	quest.0020000000930011.title: "Gear Block"
+	quest.0020000000930012.quest_desc: [
 		"Generates a redstone signal when turned."
 	]
-	quest.20000000930012.title: "Crank"
-	quest.20000000930013.quest_desc: [
+	quest.0020000000930012.title: "Crank"
+	quest.0020000000930013.quest_desc: [
 		"Rotates blocks sideways."
 	]
-	quest.20000000930013.title: "Turn Table"
-	quest.20000000930014.quest_desc: [
+	quest.0020000000930013.title: "Turn Table"
+	quest.0020000000930014.quest_desc: [
 		"Relays redstone signals."
 	]
-	quest.20000000930014.title: "Relayer"
-	quest.20000000930015.quest_desc: [
+	quest.0020000000930014.title: "Relayer"
+	quest.0020000000930015.quest_desc: [
 		"Lights up according to redstone."
 	]
-	quest.20000000930015.title: "Redstone Illuminator"
-	quest.20000000930016.quest_desc: [
+	quest.0020000000930015.title: "Redstone Illuminator"
+	quest.0020000000930016.quest_desc: [
 		"Plays messages and sounds."
 	]
-	quest.20000000930016.title: "Speaker Block"
-	quest.20000000930017.quest_desc: [
+	quest.0020000000930016.title: "Speaker Block"
+	quest.0020000000930017.quest_desc: [
 		"Launches anyone who steps on it into the air."
 	]
-	quest.20000000930017.title: "Spring Launcher"
-	quest.20000000930018.quest_desc: [
+	quest.0020000000930017.title: "Spring Launcher"
+	quest.0020000000930018.quest_desc: [
 		"A block that slides along surfaces."
 	]
-	quest.20000000930018.title: "Sliding Block"
-	quest.20000000930019.quest_desc: [
+	quest.0020000000930018.title: "Sliding Block"
+	quest.0020000000930019.quest_desc: [
 		"Fires cannonballs and other items."
 	]
-	quest.20000000930019.title: "Cannon"
-	quest.20000000930020.quest_desc: [
+	quest.0020000000930019.title: "Cannon"
+	quest.0020000000930020.quest_desc: [
 		"Cannon ammunition."
 	]
-	quest.20000000930020.title: "Cannonball"
-	quest.20000000930021.quest_desc: [
+	quest.0020000000930020.title: "Cannonball"
+	quest.0020000000930021.quest_desc: [
 		"A throwable explosive."
 	]
-	quest.20000000930021.title: "Bomb"
-	quest.20000000930022.quest_desc: [
+	quest.0020000000930021.title: "Bomb"
+	quest.0020000000930022.quest_desc: [
 		"Fires blocks and items."
 	]
-	quest.20000000930022.title: "Slingshot"
-	quest.20000000930023.quest_desc: [
+	quest.0020000000930022.title: "Slingshot"
+	quest.0020000000930023.quest_desc: [
 		"Makes soap bubbles and empowers whoever uses it."
 	]
-	quest.20000000930023.title: "Bubble Blower"
-	quest.20000000930024.quest_desc: [
+	quest.0020000000930023.title: "Bubble Blower"
+	quest.0020000000930024.quest_desc: [
 		"Soap, for cleaning and for bubbles."
 	]
-	quest.20000000930024.title: "Soap"
-	quest.20000000930025.quest_desc: [
+	quest.0020000000930024.title: "Soap"
+	quest.0020000000930025.quest_desc: [
 		"A sconce that gives light."
 	]
-	quest.20000000930025.title: "Sconce"
-	quest.20000000930026.quest_desc: [
+	quest.0020000000930025.title: "Sconce"
+	quest.0020000000930026.quest_desc: [
 		"A candle holder."
 	]
-	quest.20000000930026.title: "Candle Holder"
-	quest.20000000930027.quest_desc: [
+	quest.0020000000930026.title: "Candle Holder"
+	quest.0020000000930027.quest_desc: [
 		"A sconce with a soul torch, giving blue light."
 	]
-	quest.20000000930027.title: "Soul Sconce"
-	quest.20000000930028.quest_desc: [
+	quest.0020000000930027.title: "Soul Sconce"
+	quest.0020000000930028.quest_desc: [
 		"A lever that turns the sconce on and off with redstone."
 	]
-	quest.20000000930028.title: "Sconce Lever"
-	quest.20000000930029.quest_desc: [
+	quest.0020000000930028.title: "Sconce Lever"
+	quest.0020000000930029.quest_desc: [
 		"A stone lamp."
 	]
-	quest.20000000930029.title: "Stone Lamp"
-	quest.20000000930030.quest_desc: [
+	quest.0020000000930029.title: "Stone Lamp"
+	quest.0020000000930030.quest_desc: [
 		"A blackstone lamp."
 	]
-	quest.20000000930030.title: "Blackstone Lamp"
-	quest.20000000930031.quest_desc: [
+	quest.0020000000930030.title: "Blackstone Lamp"
+	quest.0020000000930031.quest_desc: [
 		"An End stone lamp."
 	]
-	quest.20000000930031.title: "End Stone Lamp"
-	quest.20000000930032.quest_desc: [
+	quest.0020000000930031.title: "End Stone Lamp"
+	quest.0020000000930032.quest_desc: [
 		"A lantern linked to redstone."
 	]
-	quest.20000000930032.title: "Redstone Lantern"
-	quest.20000000930033.quest_desc: [
+	quest.0020000000930032.title: "Redstone Lantern"
+	quest.0020000000930033.quest_desc: [
 		"Measures time."
 	]
-	quest.20000000930033.title: "Hourglass"
-	quest.20000000930034.quest_desc: [
+	quest.0020000000930033.title: "Hourglass"
+	quest.0020000000930034.quest_desc: [
 		"Shows your altitude."
 	]
-	quest.20000000930034.title: "Altimeter"
-	quest.20000000930035.quest_desc: [
+	quest.0020000000930034.title: "Altimeter"
+	quest.0020000000930035.quest_desc: [
 		"Shows a map of the world."
 	]
-	quest.20000000930035.title: "Globe"
-	quest.20000000930036.quest_desc: [
+	quest.0020000000930035.title: "Globe"
+	quest.0020000000930036.quest_desc: [
 		"A wall clock."
 	]
-	quest.20000000930036.title: "Clock"
-	quest.20000000930037.quest_desc: [
+	quest.0020000000930036.title: "Clock"
+	quest.0020000000930037.quest_desc: [
 		"Shows the wind direction."
 	]
-	quest.20000000930037.title: "Wind Vane"
-	quest.20000000930038.quest_desc: [
+	quest.0020000000930037.title: "Wind Vane"
+	quest.0020000000930038.quest_desc: [
 		"A shelf for items."
 	]
-	quest.20000000930038.title: "Shelf"
-	quest.20000000930039.quest_desc: [
+	quest.0020000000930038.title: "Shelf"
+	quest.0020000000930039.quest_desc: [
 		"A pot for plants and crops."
 	]
-	quest.20000000930039.title: "Planter"
-	quest.20000000930040.quest_desc: [
+	quest.0020000000930039.title: "Planter"
+	quest.0020000000930040.quest_desc: [
 		"A box for flowers."
 	]
-	quest.20000000930040.title: "Flower Box"
-	quest.20000000930041.quest_desc: [
+	quest.0020000000930040.title: "Flower Box"
+	quest.0020000000930041.quest_desc: [
 		"A board to draw on with chalk."
 	]
-	quest.20000000930041.title: "Blackboard"
-	quest.20000000930042.quest_desc: [
+	quest.0020000000930041.title: "Blackboard"
+	quest.0020000000930042.quest_desc: [
 		"A notice board."
 	]
-	quest.20000000930042.title: "Notice Board"
-	quest.20000000930043.quest_desc: [
+	quest.0020000000930042.title: "Notice Board"
+	quest.0020000000930043.quest_desc: [
 		"Displays items."
 	]
-	quest.20000000930043.title: "Pedestal"
-	quest.20000000930044.quest_desc: [
+	quest.0020000000930043.title: "Pedestal"
+	quest.0020000000930044.quest_desc: [
 		"A decorative statue."
 	]
-	quest.20000000930044.title: "Statue"
-	quest.20000000930045.quest_desc: [
+	quest.0020000000930044.title: "Statue"
+	quest.0020000000930045.quest_desc: [
 		"An instrument that calls animals."
 	]
-	quest.20000000930045.title: "Flute"
-	quest.20000000930046.quest_desc: [
+	quest.0020000000930045.title: "Flute"
+	quest.0020000000930046.quest_desc: [
 		"Food made in the skillet."
 	]
-	quest.20000000930046.title: "Pancake"
-	quest.20000000930047.quest_desc: [
+	quest.0020000000930046.title: "Pancake"
+	quest.0020000000930047.quest_desc: [
 		"A simple sweet."
 	]
-	quest.20000000930047.title: "Candy"
-	quest.20000000930048.quest_desc: [
+	quest.0020000000930047.title: "Candy"
+	quest.0020000000930048.quest_desc: [
 		"A wrapped gift."
 	]
-	quest.20000000930048.title: "Gift"
-	quest.20000000930049.quest_desc: [
+	quest.0020000000930048.title: "Gift"
+	quest.0020000000930049.quest_desc: [
 		"A gift that explodes."
 	]
-	quest.20000000930049.title: "Trapped Gift"
-	quest.20000000930050.quest_desc: [
+	quest.0020000000930049.title: "Trapped Gift"
+	quest.0020000000930050.quest_desc: [
 		"Releases confetti."
 	]
-	quest.20000000930050.title: "Confetti Popper"
-	quest.20000000930051.quest_desc: [
+	quest.0020000000930050.title: "Confetti Popper"
+	quest.0020000000930051.quest_desc: [
 		"Pours liquids into jars and cauldrons."
 	]
-	quest.20000000930051.title: "Faucet"
+	quest.0020000000930051.title: "Faucet"
 }

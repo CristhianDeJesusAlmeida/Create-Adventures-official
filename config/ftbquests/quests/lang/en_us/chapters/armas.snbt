@@ -1,258 +1,258 @@
 {
-	quest.20000000920001.quest_desc: [
+	quest.0020000000920001.quest_desc: [
 		"A throwing weapon that returns to your hand. Craft it from iron and a rod."
 	]
-	quest.20000000920001.title: "Iron Chakram"
-	quest.20000000920002.quest_desc: [
+	quest.0020000000920001.title: "Iron Chakram"
+	quest.0020000000920002.quest_desc: [
 		"A heavy two-handed sword. Craft it from iron and a rod."
 	]
-	quest.20000000920002.title: "Iron Claymore"
-	quest.20000000920003.quest_desc: [
+	quest.0020000000920002.title: "Iron Claymore"
+	quest.0020000000920003.quest_desc: [
 		"A curved, fast sabre. Craft it from iron and a rod."
 	]
-	quest.20000000920003.title: "Iron Sabre"
-	quest.20000000920004.quest_desc: [
+	quest.0020000000920003.title: "Iron Sabre"
+	quest.0020000000920004.quest_desc: [
 		"A long polearm blade. Craft it from iron and a rod."
 	]
-	quest.20000000920004.title: "Iron Glaive"
-	quest.20000000920005.quest_desc: [
+	quest.0020000000920004.title: "Iron Glaive"
+	quest.0020000000920005.quest_desc: [
 		"A huge axe, slow and very strong. Craft it from iron and a rod."
 	]
-	quest.20000000920005.title: "Iron Greataxe"
-	quest.20000000920006.quest_desc: [
+	quest.0020000000920005.title: "Iron Greataxe"
+	quest.0020000000920006.quest_desc: [
 		"A heavy hammer that stuns. Craft it from iron and a rod."
 	]
-	quest.20000000920006.title: "Iron Greathammer"
-	quest.20000000920007.quest_desc: [
+	quest.0020000000920006.title: "Iron Greathammer"
+	quest.0020000000920007.quest_desc: [
 		"A halberd with reach and damage. Craft it from iron and a rod."
 	]
-	quest.20000000920007.title: "Iron Halberd"
-	quest.20000000920008.quest_desc: [
+	quest.0020000000920007.title: "Iron Halberd"
+	quest.0020000000920008.quest_desc: [
 		"A thin, fast blade. Craft it from iron and a rod."
 	]
-	quest.20000000920008.title: "Iron Katana"
-	quest.20000000920009.quest_desc: [
+	quest.0020000000920008.title: "Iron Katana"
+	quest.0020000000920009.quest_desc: [
 		"A balanced longsword. Craft it from iron and a rod."
 	]
-	quest.20000000920009.title: "Iron Longsword"
-	quest.20000000920010.quest_desc: [
+	quest.0020000000920009.title: "Iron Longsword"
+	quest.0020000000920010.quest_desc: [
 		"A rapier, agile and precise. Craft it from iron and a rod."
 	]
-	quest.20000000920010.title: "Iron Rapier"
-	quest.20000000920011.quest_desc: [
+	quest.0020000000920010.title: "Iron Rapier"
+	quest.0020000000920011.quest_desc: [
 		"A pair of short daggers. Craft it from iron and a rod."
 	]
-	quest.20000000920011.title: "Iron Sai"
-	quest.20000000920012.quest_desc: [
+	quest.0020000000920011.title: "Iron Sai"
+	quest.0020000000920012.quest_desc: [
 		"A reaping scythe with reach. Craft it from iron and a rod."
 	]
-	quest.20000000920012.title: "Iron Scythe"
-	quest.20000000920013.quest_desc: [
+	quest.0020000000920012.title: "Iron Scythe"
+	quest.0020000000920013.quest_desc: [
 		"A spear with good reach. Craft it from iron and a rod."
 	]
-	quest.20000000920013.title: "Iron Spear"
-	quest.20000000920014.quest_desc: [
+	quest.0020000000920013.title: "Iron Spear"
+	quest.0020000000920014.quest_desc: [
 		"A double blade for fast attacks. Craft it from iron and a rod."
 	]
-	quest.20000000920014.title: "Iron Twinblade"
-	quest.20000000920015.quest_desc: [
+	quest.0020000000920014.title: "Iron Twinblade"
+	quest.0020000000920015.quest_desc: [
 		"A war glaive, quick and light. Craft it from iron and a rod."
 	]
-	quest.20000000920015.title: "Iron Warglaive"
-	quest.20000000920016.quest_desc: [
+	quest.0020000000920015.title: "Iron Warglaive"
+	quest.0020000000920016.quest_desc: [
 		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920016.title: "Golden Longsword"
-	quest.20000000920017.quest_desc: [
+	quest.0020000000920016.title: "Golden Longsword"
+	quest.0020000000920017.quest_desc: [
 		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920017.title: "Golden Claymore"
-	quest.20000000920018.quest_desc: [
+	quest.0020000000920017.title: "Golden Claymore"
+	quest.0020000000920018.quest_desc: [
 		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920018.title: "Golden Katana"
-	quest.20000000920019.quest_desc: [
+	quest.0020000000920018.title: "Golden Katana"
+	quest.0020000000920019.quest_desc: [
 		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920019.title: "Golden Greataxe"
-	quest.20000000920020.quest_desc: [
+	quest.0020000000920019.title: "Golden Greataxe"
+	quest.0020000000920020.quest_desc: [
 		"The gold version of this weapon, stronger."
 	]
-	quest.20000000920020.title: "Golden Rapier"
-	quest.20000000920021.quest_desc: [
+	quest.0020000000920020.title: "Golden Rapier"
+	quest.0020000000920021.quest_desc: [
 		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920021.title: "Diamond Longsword"
-	quest.20000000920022.quest_desc: [
+	quest.0020000000920021.title: "Diamond Longsword"
+	quest.0020000000920022.quest_desc: [
 		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920022.title: "Diamond Claymore"
-	quest.20000000920023.quest_desc: [
+	quest.0020000000920022.title: "Diamond Claymore"
+	quest.0020000000920023.quest_desc: [
 		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920023.title: "Diamond Katana"
-	quest.20000000920024.quest_desc: [
+	quest.0020000000920023.title: "Diamond Katana"
+	quest.0020000000920024.quest_desc: [
 		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920024.title: "Diamond Greataxe"
-	quest.20000000920025.quest_desc: [
+	quest.0020000000920024.title: "Diamond Greataxe"
+	quest.0020000000920025.quest_desc: [
 		"The diamond version of this weapon, stronger."
 	]
-	quest.20000000920025.title: "Diamond Rapier"
-	quest.20000000920026.quest_desc: [
+	quest.0020000000920025.title: "Diamond Rapier"
+	quest.0020000000920026.quest_desc: [
 		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920026.title: "Netherite Longsword"
-	quest.20000000920027.quest_desc: [
+	quest.0020000000920026.title: "Netherite Longsword"
+	quest.0020000000920027.quest_desc: [
 		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920027.title: "Netherite Claymore"
-	quest.20000000920028.quest_desc: [
+	quest.0020000000920027.title: "Netherite Claymore"
+	quest.0020000000920028.quest_desc: [
 		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920028.title: "Netherite Katana"
-	quest.20000000920029.quest_desc: [
+	quest.0020000000920028.title: "Netherite Katana"
+	quest.0020000000920029.quest_desc: [
 		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920029.title: "Netherite Greataxe"
-	quest.20000000920030.quest_desc: [
+	quest.0020000000920029.title: "Netherite Greataxe"
+	quest.0020000000920030.quest_desc: [
 		"The netherite version of this weapon, stronger."
 	]
-	quest.20000000920030.title: "Netherite Rapier"
-	quest.20000000920031.quest_desc: [
+	quest.0020000000920030.title: "Netherite Rapier"
+	quest.0020000000920031.quest_desc: [
 		"A gem used to upgrade weapons to netherite."
 	]
-	quest.20000000920031.title: "Nether-Fused Gem"
-	quest.20000000920032.quest_desc: [
+	quest.0020000000920031.title: "Nether-Fused Gem"
+	quest.0020000000920032.quest_desc: [
 		"A gem that grants runic powers to weapons."
 	]
-	quest.20000000920032.title: "Rune-Fused Gem"
-	quest.20000000920033.quest_desc: [
+	quest.0020000000920032.title: "Rune-Fused Gem"
+	quest.0020000000920033.quest_desc: [
 		"A bench for forging runic weapons."
 	]
-	quest.20000000920033.title: "Runic Forge"
-	quest.20000000920034.quest_desc: [
+	quest.0020000000920033.title: "Runic Forge"
+	quest.0020000000920034.quest_desc: [
 		"A runic weapon with a special ability."
 	]
-	quest.20000000920034.title: "Runic Longsword"
-	quest.20000000920035.quest_desc: [
+	quest.0020000000920034.title: "Runic Longsword"
+	quest.0020000000920035.quest_desc: [
 		"A runic weapon with a special ability."
 	]
-	quest.20000000920035.title: "Runic Claymore"
-	quest.20000000920036.quest_desc: [
+	quest.0020000000920035.title: "Runic Claymore"
+	quest.0020000000920036.quest_desc: [
 		"A runic weapon with a special ability."
 	]
-	quest.20000000920036.title: "Runic Katana"
-	quest.20000000920037.quest_desc: [
+	quest.0020000000920036.title: "Runic Katana"
+	quest.0020000000920037.quest_desc: [
 		"A runic weapon with a special ability."
 	]
-	quest.20000000920037.title: "Runic Greataxe"
-	quest.20000000920038.quest_desc: [
+	quest.0020000000920037.title: "Runic Greataxe"
+	quest.0020000000920038.quest_desc: [
 		"A runic weapon with a special ability."
 	]
-	quest.20000000920038.title: "Runic Rapier"
-	quest.20000000920039.quest_desc: [
+	quest.0020000000920038.title: "Runic Rapier"
+	quest.0020000000920039.quest_desc: [
 		"A runic weapon with a special ability."
 	]
-	quest.20000000920039.title: "Runic Scythe"
-	quest.20000000920040.quest_desc: [
+	quest.0020000000920039.title: "Runic Scythe"
+	quest.0020000000920040.quest_desc: [
 		"A remnant of an ancient world, the base of unique weapons."
 	]
-	quest.20000000920040.title: "Contained Remnant"
-	quest.20000000920041.quest_desc: [
+	quest.0020000000920040.title: "Contained Remnant"
+	quest.0020000000920041.quest_desc: [
 		"An upgraded remnant."
 	]
-	quest.20000000920041.title: "Strengthened Remnant"
-	quest.20000000920042.quest_desc: [
+	quest.0020000000920041.title: "Strengthened Remnant"
+	quest.0020000000920042.quest_desc: [
 		"A unique weapon that summons the tide."
 	]
-	quest.20000000920042.title: "Dreadtide"
-	quest.20000000920043.quest_desc: [
+	quest.0020000000920042.title: "Dreadtide"
+	quest.0020000000920043.quest_desc: [
 		"A sword on a stick. Yes."
 	]
-	quest.20000000920043.title: "Sword on a Stick"
-	quest.20000000920044.quest_desc: [
+	quest.0020000000920043.title: "Sword on a Stick"
+	quest.0020000000920044.quest_desc: [
 		"A simple staff from Weapons of Miracles."
 	]
-	quest.20000000920044.title: "Wooden Staff"
-	quest.20000000920045.quest_desc: [
+	quest.0020000000920044.title: "Wooden Staff"
+	quest.0020000000920045.quest_desc: [
 		"A stone staff."
 	]
-	quest.20000000920045.title: "Stone Staff"
-	quest.20000000920046.quest_desc: [
+	quest.0020000000920045.title: "Stone Staff"
+	quest.0020000000920046.quest_desc: [
 		"An iron staff."
 	]
-	quest.20000000920046.title: "Iron Staff"
-	quest.20000000920047.quest_desc: [
+	quest.0020000000920046.title: "Iron Staff"
+	quest.0020000000920047.quest_desc: [
 		"A gold staff."
 	]
-	quest.20000000920047.title: "Golden Staff"
-	quest.20000000920048.quest_desc: [
+	quest.0020000000920047.title: "Golden Staff"
+	quest.0020000000920048.quest_desc: [
 		"A diamond staff."
 	]
-	quest.20000000920048.title: "Diamond Staff"
-	quest.20000000920049.quest_desc: [
+	quest.0020000000920048.title: "Diamond Staff"
+	quest.0020000000920049.quest_desc: [
 		"A netherite staff."
 	]
-	quest.20000000920049.title: "Netherite Staff"
-	quest.20000000920050.quest_desc: [
+	quest.0020000000920049.title: "Netherite Staff"
+	quest.0020000000920050.quest_desc: [
 		"A heavy axe."
 	]
-	quest.20000000920050.title: "Iron Greataxe (Miracles)"
-	quest.20000000920051.quest_desc: [
+	quest.0020000000920050.title: "Iron Greataxe (Miracles)"
+	quest.0020000000920051.quest_desc: [
 		"A gold axe."
 	]
-	quest.20000000920051.title: "Golden Greataxe (Miracles)"
-	quest.20000000920052.quest_desc: [
+	quest.0020000000920051.title: "Golden Greataxe (Miracles)"
+	quest.0020000000920052.quest_desc: [
 		"A diamond axe."
 	]
-	quest.20000000920052.title: "Diamond Greataxe (Miracles)"
-	quest.20000000920053.quest_desc: [
+	quest.0020000000920052.title: "Diamond Greataxe (Miracles)"
+	quest.0020000000920053.quest_desc: [
 		"A netherite axe."
 	]
-	quest.20000000920053.title: "Netherite Greataxe (Miracles)"
-	quest.20000000920054.quest_desc: [
+	quest.0020000000920053.title: "Netherite Greataxe (Miracles)"
+	quest.0020000000920054.quest_desc: [
 		"A gold accessory."
 	]
-	quest.20000000920054.title: "Golden Monocle"
-	quest.20000000920055.quest_desc: [
+	quest.0020000000920054.title: "Golden Monocle"
+	quest.0020000000920055.quest_desc: [
 		"A gold accessory."
 	]
-	quest.20000000920055.title: "Golden Pocket Watch"
-	quest.20000000920056.quest_desc: [
+	quest.0020000000920055.title: "Golden Pocket Watch"
+	quest.0020000000920056.quest_desc: [
 		"An emerald accessory."
 	]
-	quest.20000000920056.title: "Emerald Earrings"
-	quest.20000000920057.quest_desc: [
+	quest.0020000000920056.title: "Emerald Earrings"
+	quest.0020000000920057.quest_desc: [
 		"A crown, a diamond accessory."
 	]
-	quest.20000000920057.title: "Diamond Crown"
-	quest.20000000920058.quest_desc: [
+	quest.0020000000920057.title: "Diamond Crown"
+	quest.0020000000920058.quest_desc: [
 		"A netherite accessory."
 	]
-	quest.20000000920058.title: "Netherite Mask"
-	quest.20000000920059.quest_desc: [
+	quest.0020000000920058.title: "Netherite Mask"
+	quest.0020000000920059.quest_desc: [
 		"A netherite accessory."
 	]
-	quest.20000000920059.title: "Netherite Belt"
-	quest.20000000920060.quest_desc: [
+	quest.0020000000920059.title: "Netherite Belt"
+	quest.0020000000920060.quest_desc: [
 		"A unique weapon from Weapons of Miracles."
 	]
-	quest.20000000920060.title: "Antitheus"
-	quest.20000000920061.quest_desc: [
+	quest.0020000000920060.title: "Antitheus"
+	quest.0020000000920061.quest_desc: [
 		"Clawed gauntlets."
 	]
-	quest.20000000920061.title: "Jabberwocky"
-	quest.20000000920062.quest_desc: [
+	quest.0020000000920061.title: "Jabberwocky"
+	quest.0020000000920062.quest_desc: [
 		"A unique weapon."
 	]
-	quest.20000000920062.title: "Napoleon"
-	quest.20000000920063.quest_desc: [
+	quest.0020000000920062.title: "Napoleon"
+	quest.0020000000920063.quest_desc: [
 		"A unique weapon."
 	]
-	quest.20000000920063.title: "Satsujin"
-	quest.20000000920064.quest_desc: [
+	quest.0020000000920063.title: "Satsujin"
+	quest.0020000000920064.quest_desc: [
 		"A unique weapon, made of light."
 	]
-	quest.20000000920064.title: "Solar"
+	quest.0020000000920064.title: "Solar"
 }

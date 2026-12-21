@@ -1,178 +1,178 @@
 {
-	quest.20000000900001.quest_desc: [
+	quest.0020000000900001.quest_desc: [
 		"Copper wire is the base of Crafts & Additions electricity. Make it in the rolling mill or the cutter."
 	]
-	quest.20000000900001.title: "Copper Wire"
-	quest.20000000900002.quest_desc: [
+	quest.0020000000900001.title: "Copper Wire"
+	quest.0020000000900002.quest_desc: [
 		"A thin copper rod for making parts."
 	]
-	quest.20000000900002.title: "Copper Rod"
-	quest.20000000900003.quest_desc: [
+	quest.0020000000900002.title: "Copper Rod"
+	quest.0020000000900003.quest_desc: [
 		"An iron rod, used in electrical parts."
 	]
-	quest.20000000900003.title: "Iron Rod"
-	quest.20000000900004.quest_desc: [
+	quest.0020000000900003.title: "Iron Rod"
+	quest.0020000000900004.quest_desc: [
 		"A brass rod, for sturdier parts."
 	]
-	quest.20000000900004.title: "Brass Rod"
-	quest.20000000900005.quest_desc: [
+	quest.0020000000900004.title: "Brass Rod"
+	quest.0020000000900005.quest_desc: [
 		"A gold rod, for coils and parts."
 	]
-	quest.20000000900005.title: "Gold Rod"
-	quest.20000000900006.quest_desc: [
+	quest.0020000000900005.title: "Gold Rod"
+	quest.0020000000900006.quest_desc: [
 		"Iron wire."
 	]
-	quest.20000000900006.title: "Iron Wire"
-	quest.20000000900007.quest_desc: [
+	quest.0020000000900006.title: "Iron Wire"
+	quest.0020000000900007.quest_desc: [
 		"Gold wire, which conducts better."
 	]
-	quest.20000000900007.title: "Gold Wire"
-	quest.20000000900008.quest_desc: [
+	quest.0020000000900007.title: "Gold Wire"
+	quest.0020000000900008.quest_desc: [
 		"A gold and silver alloy (electrum) that withstands more current."
 	]
-	quest.20000000900008.title: "Electrum"
-	quest.20000000900009.quest_desc: [
+	quest.0020000000900008.title: "Electrum"
+	quest.0020000000900009.quest_desc: [
 		"An electrum nugget."
 	]
-	quest.20000000900009.title: "Electrum Nugget"
-	quest.20000000900010.quest_desc: [
+	quest.0020000000900009.title: "Electrum Nugget"
+	quest.0020000000900010.quest_desc: [
 		"An electrum sheet."
 	]
-	quest.20000000900010.title: "Electrum Sheet"
-	quest.20000000900011.quest_desc: [
+	quest.0020000000900010.title: "Electrum Sheet"
+	quest.0020000000900011.quest_desc: [
 		"An electrum rod."
 	]
-	quest.20000000900011.title: "Electrum Rod"
-	quest.20000000900012.quest_desc: [
+	quest.0020000000900011.title: "Electrum Rod"
+	quest.0020000000900012.quest_desc: [
 		"Electrum wire, the most efficient."
 	]
-	quest.20000000900012.title: "Electrum Wire"
-	quest.20000000900013.quest_desc: [
+	quest.0020000000900012.title: "Electrum Wire"
+	quest.0020000000900013.quest_desc: [
 		"A zinc sheet."
 	]
-	quest.20000000900013.title: "Zinc Sheet"
-	quest.20000000900014.quest_desc: [
+	quest.0020000000900013.title: "Zinc Sheet"
+	quest.0020000000900014.quest_desc: [
 		"A machine that turns ingots into wires and rods."
 	]
-	quest.20000000900014.title: "Rolling Mill"
-	quest.20000000900015.quest_desc: [
+	quest.0020000000900014.title: "Rolling Mill"
+	quest.0020000000900015.quest_desc: [
 		"A holder for winding wire."
 	]
-	quest.20000000900015.title: "Empty Spool"
-	quest.20000000900016.quest_desc: [
+	quest.0020000000900015.title: "Empty Spool"
+	quest.0020000000900016.quest_desc: [
 		"A spool of copper wire, used in motors."
 	]
-	quest.20000000900016.title: "Copper Spool"
-	quest.20000000900017.quest_desc: [
+	quest.0020000000900016.title: "Copper Spool"
+	quest.0020000000900017.quest_desc: [
 		"A spool of gold wire."
 	]
-	quest.20000000900017.title: "Gold Spool"
-	quest.20000000900018.quest_desc: [
+	quest.0020000000900017.title: "Gold Spool"
+	quest.0020000000900018.quest_desc: [
 		"A spool of electrum wire."
 	]
-	quest.20000000900018.title: "Electrum Spool"
-	quest.20000000900019.quest_desc: [
+	quest.0020000000900018.title: "Electrum Spool"
+	quest.0020000000900019.quest_desc: [
 		"Spins using electricity. Replaces the hand crank in many machines."
 	]
-	quest.20000000900019.title: "Electric Motor"
-	quest.20000000900020.quest_desc: [
+	quest.0020000000900019.title: "Electric Motor"
+	quest.0020000000900020.quest_desc: [
 		"Generates electricity from Create's rotation."
 	]
-	quest.20000000900020.title: "Alternator"
-	quest.20000000900021.quest_desc: [
+	quest.0020000000900020.title: "Alternator"
+	quest.0020000000900021.quest_desc: [
 		"A precision motor that controls speed and direction."
 	]
-	quest.20000000900021.title: "Servo Motor"
-	quest.20000000900022.quest_desc: [
+	quest.0020000000900021.title: "Servo Motor"
+	quest.0020000000900022.quest_desc: [
 		"Stores a little energy."
 	]
-	quest.20000000900022.title: "Capacitor"
-	quest.20000000900023.quest_desc: [
+	quest.0020000000900022.title: "Capacitor"
+	quest.0020000000900023.quest_desc: [
 		"A multi-layer energy bank."
 	]
-	quest.20000000900023.title: "Accumulator"
-	quest.20000000900024.quest_desc: [
+	quest.0020000000900023.title: "Accumulator"
+	quest.0020000000900024.quest_desc: [
 		"Links electrical blocks with cables."
 	]
-	quest.20000000900024.title: "Small Connector"
-	quest.20000000900025.quest_desc: [
+	quest.0020000000900024.title: "Small Connector"
+	quest.0020000000900025.quest_desc: [
 		"A connector for higher currents."
 	]
-	quest.20000000900025.title: "Large Connector"
-	quest.20000000900026.quest_desc: [
+	quest.0020000000900025.title: "Large Connector"
+	quest.0020000000900026.quest_desc: [
 		"A connector with a light."
 	]
-	quest.20000000900026.title: "Small Light Connector"
-	quest.20000000900027.quest_desc: [
+	quest.0020000000900026.title: "Small Light Connector"
+	quest.0020000000900027.quest_desc: [
 		"Switches power on or off with a signal."
 	]
-	quest.20000000900027.title: "Redstone Relay"
-	quest.20000000900029.quest_desc: [
+	quest.0020000000900027.title: "Redstone Relay"
+	quest.0020000000900029.quest_desc: [
 		"Charges items on carts and contraptions."
 	]
-	quest.20000000900029.title: "Portable Energy Interface"
-	quest.20000000900030.quest_desc: [
+	quest.0020000000900029.title: "Portable Energy Interface"
+	quest.0020000000900030.quest_desc: [
 		"Shocks creatures and charges items."
 	]
-	quest.20000000900030.title: "Tesla Coil"
-	quest.20000000900031.quest_desc: [
+	quest.0020000000900030.title: "Tesla Coil"
+	quest.0020000000900031.quest_desc: [
 		"A pump that runs on electricity."
 	]
-	quest.20000000900031.title: "Electric Pump"
-	quest.20000000900032.quest_desc: [
+	quest.0020000000900031.title: "Electric Pump"
+	quest.0020000000900032.quest_desc: [
 		"Dust for sanding and polishing."
 	]
-	quest.20000000900032.title: "Diamond Dust"
-	quest.20000000900033.quest_desc: [
+	quest.0020000000900032.title: "Diamond Dust"
+	quest.0020000000900033.quest_desc: [
 		"Sandpaper that speeds up polishing."
 	]
-	quest.20000000900033.title: "Diamond Grit Sandpaper"
-	quest.20000000900034.quest_desc: [
+	quest.0020000000900033.title: "Diamond Grit Sandpaper"
+	quest.0020000000900034.quest_desc: [
 		"Hurts anyone who touches it."
 	]
-	quest.20000000900034.title: "Barbed Wire"
-	quest.20000000900035.quest_desc: [
+	quest.0020000000900034.title: "Barbed Wire"
+	quest.0020000000900035.quest_desc: [
 		"Plant leftovers, pressed by the machine. Works as fuel."
 	]
-	quest.20000000900035.title: "Biomass"
-	quest.20000000900036.quest_desc: [
+	quest.0020000000900035.title: "Biomass"
+	quest.0020000000900036.quest_desc: [
 		"Pressed biomass."
 	]
-	quest.20000000900036.title: "Biomass Pellet"
-	quest.20000000900037.quest_desc: [
+	quest.0020000000900036.title: "Biomass Pellet"
+	quest.0020000000900037.quest_desc: [
 		"Compact fuel."
 	]
-	quest.20000000900037.title: "Biomass Block"
-	quest.20000000900038.quest_desc: [
+	quest.0020000000900037.title: "Biomass Block"
+	quest.0020000000900038.quest_desc: [
 		"Liquid fuel made from plants."
 	]
-	quest.20000000900038.title: "Bioethanol"
-	quest.20000000900039.quest_desc: [
+	quest.0020000000900038.title: "Bioethanol"
+	quest.0020000000900039.quest_desc: [
 		"Oil extracted from seeds."
 	]
-	quest.20000000900039.title: "Seed Oil"
-	quest.20000000900040.quest_desc: [
+	quest.0020000000900039.title: "Seed Oil"
+	quest.0020000000900040.quest_desc: [
 		"A drinking straw."
 	]
-	quest.20000000900040.title: "Straw"
-	quest.20000000900041.quest_desc: [
+	quest.0020000000900040.title: "Straw"
+	quest.0020000000900041.quest_desc: [
 		"Cake batter, for the machine recipe."
 	]
-	quest.20000000900041.title: "Cake Base"
-	quest.20000000900042.quest_desc: [
+	quest.0020000000900041.title: "Cake Base"
+	quest.0020000000900042.quest_desc: [
 		"A finished cake base."
 	]
-	quest.20000000900042.title: "Baked Cake Base"
-	quest.20000000900043.quest_desc: [
+	quest.0020000000900042.title: "Baked Cake Base"
+	quest.0020000000900043.quest_desc: [
 		"A chocolate cake, made in the cake setup."
 	]
-	quest.20000000900043.title: "Chocolate Cake"
-	quest.20000000900044.quest_desc: [
+	quest.0020000000900043.title: "Chocolate Cake"
+	quest.0020000000900044.quest_desc: [
 		"A honey cake."
 	]
-	quest.20000000900044.title: "Honey Cake"
-	quest.20000000900045.quest_desc: [
+	quest.0020000000900044.title: "Honey Cake"
+	quest.0020000000900045.quest_desc: [
 		"An electrum amulet."
 	]
-	quest.20000000900045.title: "Pale Gold Amulet"
+	quest.0020000000900045.title: "Pale Gold Amulet"
 }

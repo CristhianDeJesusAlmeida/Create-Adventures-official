@@ -1,274 +1,274 @@
 {
-	quest.20000000910001.quest_desc: [
+	quest.0020000000910001.quest_desc: [
 		"Locks a shaft when it receives a redstone signal."
 	]
-	quest.20000000910001.title: "Brake"
-	quest.20000000910002.quest_desc: [
+	quest.0020000000910001.title: "Brake"
+	quest.0020000000910002.quest_desc: [
 		"Switches on or off depending on rotation."
 	]
-	quest.20000000910002.title: "Centrifugal Clutch"
-	quest.20000000910003.quest_desc: [
+	quest.0020000000910002.title: "Centrifugal Clutch"
+	quest.0020000000910003.quest_desc: [
 		"Transmits power in one direction only."
 	]
-	quest.20000000910003.title: "Freewheel Clutch"
-	quest.20000000910004.quest_desc: [
+	quest.0020000000910003.title: "Freewheel Clutch"
+	quest.0020000000910004.quest_desc: [
 		"A clutch that engages when there is no signal."
 	]
-	quest.20000000910004.title: "Inverted Clutch"
-	quest.20000000910005.quest_desc: [
+	quest.0020000000910004.title: "Inverted Clutch"
+	quest.0020000000910005.quest_desc: [
 		"Reverses the direction of the gearshift."
 	]
-	quest.20000000910005.title: "Inverted Gearshift"
-	quest.20000000910006.quest_desc: [
+	quest.0020000000910005.title: "Inverted Gearshift"
+	quest.0020000000910006.quest_desc: [
 		"Disengages by itself to protect the machine."
 	]
-	quest.20000000910006.title: "Overload Clutch"
-	quest.20000000910007.quest_desc: [
+	quest.0020000000910006.title: "Overload Clutch"
+	quest.0020000000910007.quest_desc: [
 		"Breaks when the load goes over the limit."
 	]
-	quest.20000000910007.title: "Shear Pin"
-	quest.20000000910008.quest_desc: [
+	quest.0020000000910007.title: "Shear Pin"
+	quest.0020000000910008.quest_desc: [
 		"A brass gearbox."
 	]
-	quest.20000000910008.title: "Brass Gearbox"
-	quest.20000000910009.quest_desc: [
+	quest.0020000000910008.title: "Brass Gearbox"
+	quest.0020000000910009.quest_desc: [
 		"Vertical version."
 	]
-	quest.20000000910009.title: "Vertical Brass Gearbox"
-	quest.20000000910010.quest_desc: [
+	quest.0020000000910009.title: "Vertical Brass Gearbox"
+	quest.0020000000910010.quest_desc: [
 		"Two parallel outputs."
 	]
-	quest.20000000910010.title: "Parallel Gearbox"
-	quest.20000000910011.quest_desc: [
+	quest.0020000000910010.title: "Parallel Gearbox"
+	quest.0020000000910011.quest_desc: [
 		"Vertical version."
 	]
-	quest.20000000910011.title: "Vertical Parallel Gearbox"
-	quest.20000000910012.quest_desc: [
+	quest.0020000000910011.title: "Vertical Parallel Gearbox"
+	quest.0020000000910012.quest_desc: [
 		"Distributes power to six sides."
 	]
-	quest.20000000910012.title: "6-Way Gearbox"
-	quest.20000000910013.quest_desc: [
+	quest.0020000000910012.title: "6-Way Gearbox"
+	quest.0020000000910013.quest_desc: [
 		"Vertical version."
 	]
-	quest.20000000910013.title: "Vertical 6-Way Gearbox"
-	quest.20000000910014.quest_desc: [
+	quest.0020000000910013.title: "Vertical 6-Way Gearbox"
+	quest.0020000000910014.quest_desc: [
 		"Crosses two shafts."
 	]
-	quest.20000000910014.title: "Cross Connector"
-	quest.20000000910015.quest_desc: [
+	quest.0020000000910014.title: "Cross Connector"
+	quest.0020000000910015.quest_desc: [
 		"Turns by hand."
 	]
-	quest.20000000910015.title: "Crank Wheel"
-	quest.20000000910016.quest_desc: [
+	quest.0020000000910015.title: "Crank Wheel"
+	quest.0020000000910016.quest_desc: [
 		"Large version of the wheel."
 	]
-	quest.20000000910016.title: "Large Crank Wheel"
-	quest.20000000910017.quest_desc: [
+	quest.0020000000910016.title: "Large Crank Wheel"
+	quest.0020000000910017.quest_desc: [
 		"Encased gear for chain drives."
 	]
-	quest.20000000910017.title: "Encased Chain Gear"
-	quest.20000000910018.quest_desc: [
+	quest.0020000000910017.title: "Encased Chain Gear"
+	quest.0020000000910018.quest_desc: [
 		"Stores rotational force to use later."
 	]
-	quest.20000000910018.title: "Kinetic Battery"
-	quest.20000000910019.quest_desc: [
+	quest.0020000000910018.title: "Kinetic Battery"
+	quest.0020000000910019.quest_desc: [
 		"Passes power between two points."
 	]
-	quest.20000000910019.title: "Kinetic Bridge"
-	quest.20000000910020.quest_desc: [
+	quest.0020000000910019.title: "Kinetic Bridge"
+	quest.0020000000910020.quest_desc: [
 		"A part for control circuits."
 	]
-	quest.20000000910020.title: "Control Chip"
-	quest.20000000910021.quest_desc: [
+	quest.0020000000910020.title: "Control Chip"
+	quest.0020000000910021.quest_desc: [
 		"Generates redstone pulses in sequence."
 	]
-	quest.20000000910021.title: "Sequenced Pulse Generator"
-	quest.20000000910022.quest_desc: [
+	quest.0020000000910021.title: "Sequenced Pulse Generator"
+	quest.0020000000910022.quest_desc: [
 		"Transmits a signal wirelessly."
 	]
-	quest.20000000910022.title: "Linked Transmitter"
-	quest.20000000910023.quest_desc: [
+	quest.0020000000910022.title: "Linked Transmitter"
+	quest.0020000000910023.quest_desc: [
 		"A link that accepts any frequency."
 	]
-	quest.20000000910023.title: "Wildcard Redstone Link"
-	quest.20000000910024.quest_desc: [
+	quest.0020000000910023.title: "Wildcard Redstone Link"
+	quest.0020000000910024.quest_desc: [
 		"A panel with buttons for controlling machines."
 	]
-	quest.20000000910024.title: "Control Panel"
-	quest.20000000910025.quest_desc: [
+	quest.0020000000910024.title: "Control Panel"
+	quest.0020000000910025.quest_desc: [
 		"Gives access to a block's inventory."
 	]
-	quest.20000000910025.title: "Inventory Access Port"
-	quest.20000000910026.quest_desc: [
+	quest.0020000000910025.title: "Inventory Access Port"
+	quest.0020000000910026.quest_desc: [
 		"Links two inventories."
 	]
-	quest.20000000910026.title: "Inventory Bridge"
-	quest.20000000910027.quest_desc: [
+	quest.0020000000910026.title: "Inventory Bridge"
+	quest.0020000000910027.quest_desc: [
 		"A silo for lots of items."
 	]
-	quest.20000000910027.title: "Item Silo"
-	quest.20000000910028.quest_desc: [
+	quest.0020000000910027.title: "Item Silo"
+	quest.0020000000910028.quest_desc: [
 		"A multi-layer fluid tank."
 	]
-	quest.20000000910028.title: "Fluid Vessel"
-	quest.20000000910029.quest_desc: [
+	quest.0020000000910028.title: "Fluid Vessel"
+	quest.0020000000910029.quest_desc: [
 		"A brass chute."
 	]
-	quest.20000000910029.title: "Brass Chute"
-	quest.20000000910030.quest_desc: [
+	quest.0020000000910029.title: "Brass Chute"
+	quest.0020000000910030.quest_desc: [
 		"Base of all fan catalysts."
 	]
-	quest.20000000910030.title: "Empty Catalyst"
-	quest.20000000910031.quest_desc: [
+	quest.0020000000910030.title: "Empty Catalyst"
+	quest.0020000000910031.quest_desc: [
 		"Smelts items passing through the fan."
 	]
-	quest.20000000910031.title: "Smelting Catalyst"
-	quest.20000000910032.quest_desc: [
+	quest.0020000000910031.title: "Smelting Catalyst"
+	quest.0020000000910032.quest_desc: [
 		"Smokes items."
 	]
-	quest.20000000910032.title: "Smoking Catalyst"
-	quest.20000000910033.quest_desc: [
+	quest.0020000000910032.title: "Smoking Catalyst"
+	quest.0020000000910033.quest_desc: [
 		"Washes items."
 	]
-	quest.20000000910033.title: "Washing Catalyst"
-	quest.20000000910034.quest_desc: [
+	quest.0020000000910033.title: "Washing Catalyst"
+	quest.0020000000910034.quest_desc: [
 		"Haunts items."
 	]
-	quest.20000000910034.title: "Haunting Catalyst"
-	quest.20000000910035.quest_desc: [
+	quest.0020000000910034.title: "Haunting Catalyst"
+	quest.0020000000910035.quest_desc: [
 		"Freezes items."
 	]
-	quest.20000000910035.title: "Freezing Catalyst"
-	quest.20000000910036.quest_desc: [
+	quest.0020000000910035.title: "Freezing Catalyst"
+	quest.0020000000910036.quest_desc: [
 		"Sands items."
 	]
-	quest.20000000910036.title: "Sanding Catalyst"
-	quest.20000000910038.quest_desc: [
+	quest.0020000000910036.title: "Sanding Catalyst"
+	quest.0020000000910038.quest_desc: [
 		"Withers items."
 	]
-	quest.20000000910038.title: "Withering Catalyst"
-	quest.20000000910039.quest_desc: [
+	quest.0020000000910038.title: "Withering Catalyst"
+	quest.0020000000910039.quest_desc: [
 		"Copies the look of another block."
 	]
-	quest.20000000910039.title: "Copycat Block"
-	quest.20000000910040.quest_desc: [
+	quest.0020000000910039.title: "Copycat Block"
+	quest.0020000000910040.quest_desc: [
 		"A ramp that copies another block."
 	]
-	quest.20000000910040.title: "Copycat Ramp"
-	quest.20000000910041.quest_desc: [
+	quest.0020000000910040.title: "Copycat Ramp"
+	quest.0020000000910041.quest_desc: [
 		"A thin layer."
 	]
-	quest.20000000910041.title: "Copycat Layer"
-	quest.20000000910042.quest_desc: [
+	quest.0020000000910041.title: "Copycat Layer"
+	quest.0020000000910042.quest_desc: [
 		"A thin slice."
 	]
-	quest.20000000910042.title: "Copycat Slice"
-	quest.20000000910043.quest_desc: [
+	quest.0020000000910042.title: "Copycat Slice"
+	quest.0020000000910043.quest_desc: [
 		"A cogwheel that copies another block."
 	]
-	quest.20000000910043.title: "Copycat Cogwheel"
-	quest.20000000910044.quest_desc: [
+	quest.0020000000910043.title: "Copycat Cogwheel"
+	quest.0020000000910044.quest_desc: [
 		"A shaft that copies another block."
 	]
-	quest.20000000910044.title: "Copycat Shaft"
-	quest.20000000910045.quest_desc: [
+	quest.0020000000910044.title: "Copycat Shaft"
+	quest.0020000000910045.quest_desc: [
 		"A fluid pipe that copies another block."
 	]
-	quest.20000000910045.title: "Copycat Pipe"
-	quest.20000000910046.quest_desc: [
+	quest.0020000000910045.title: "Copycat Pipe"
+	quest.0020000000910046.quest_desc: [
 		"A ladder."
 	]
-	quest.20000000910046.title: "Copycat Ladder"
-	quest.20000000910047.quest_desc: [
+	quest.0020000000910046.title: "Copycat Ladder"
+	quest.0020000000910047.quest_desc: [
 		"A brass tool from Stuff Additions."
 	]
-	quest.20000000910047.title: "Brass Pickaxe"
-	quest.20000000910048.quest_desc: [
+	quest.0020000000910047.title: "Brass Pickaxe"
+	quest.0020000000910048.quest_desc: [
 		"A brass sword."
 	]
-	quest.20000000910048.title: "Brass Sword"
-	quest.20000000910049.quest_desc: [
+	quest.0020000000910048.title: "Brass Sword"
+	quest.0020000000910049.quest_desc: [
 		"Brass armor."
 	]
-	quest.20000000910049.title: "Brass Chestplate"
-	quest.20000000910050.quest_desc: [
+	quest.0020000000910049.title: "Brass Chestplate"
+	quest.0020000000910050.quest_desc: [
 		"A zinc tool."
 	]
-	quest.20000000910050.title: "Zinc Pickaxe"
-	quest.20000000910051.quest_desc: [
+	quest.0020000000910050.title: "Zinc Pickaxe"
+	quest.0020000000910051.quest_desc: [
 		"Zinc armor."
 	]
-	quest.20000000910051.title: "Zinc Chestplate"
-	quest.20000000910052.quest_desc: [
+	quest.0020000000910051.title: "Zinc Chestplate"
+	quest.0020000000910052.quest_desc: [
 		"A copper tool."
 	]
-	quest.20000000910052.title: "Copper Pickaxe"
-	quest.20000000910053.quest_desc: [
+	quest.0020000000910052.title: "Copper Pickaxe"
+	quest.0020000000910053.quest_desc: [
 		"A basic jetpack."
 	]
-	quest.20000000910053.title: "Andesite Jetpack"
-	quest.20000000910054.quest_desc: [
+	quest.0020000000910053.title: "Andesite Jetpack"
+	quest.0020000000910054.quest_desc: [
 		"A copper jetpack."
 	]
-	quest.20000000910054.title: "Copper Jetpack"
-	quest.20000000910055.quest_desc: [
+	quest.0020000000910054.title: "Copper Jetpack"
+	quest.0020000000910055.quest_desc: [
 		"A brass jetpack."
 	]
-	quest.20000000910055.title: "Brass Jetpack"
-	quest.20000000910056.quest_desc: [
+	quest.0020000000910055.title: "Brass Jetpack"
+	quest.0020000000910056.quest_desc: [
 		"A stronger jetpack."
 	]
-	quest.20000000910056.title: "Netherite Jetpack"
-	quest.20000000910057.quest_desc: [
+	quest.0020000000910056.title: "Netherite Jetpack"
+	quest.0020000000910057.quest_desc: [
 		"Gives the wearer extra strength."
 	]
-	quest.20000000910057.title: "Brass Exoskeleton"
-	quest.20000000910058.quest_desc: [
+	quest.0020000000910057.title: "Brass Exoskeleton"
+	quest.0020000000910058.quest_desc: [
 		"A stronger exoskeleton."
 	]
-	quest.20000000910058.title: "Netherite Exoskeleton"
-	quest.20000000910059.quest_desc: [
+	quest.0020000000910058.title: "Netherite Exoskeleton"
+	quest.0020000000910059.quest_desc: [
 		"A drill that mines fast."
 	]
-	quest.20000000910059.title: "Portable Drill"
-	quest.20000000910060.quest_desc: [
+	quest.0020000000910059.title: "Portable Drill"
+	quest.0020000000910060.quest_desc: [
 		"A tank for jetpacks."
 	]
-	quest.20000000910060.title: "Small Fuel Tank"
-	quest.20000000910061.quest_desc: [
+	quest.0020000000910060.title: "Small Fuel Tank"
+	quest.0020000000910061.quest_desc: [
 		"A drone that works for you."
 	]
-	quest.20000000910061.title: "Brass Drone"
-	quest.20000000910062.quest_desc: [
+	quest.0020000000910061.title: "Brass Drone"
+	quest.0020000000910062.quest_desc: [
 		"The drone's controller."
 	]
-	quest.20000000910062.title: "Drone Controller"
-	quest.20000000910063.quest_desc: [
+	quest.0020000000910062.title: "Drone Controller"
+	quest.0020000000910063.quest_desc: [
 		"A machine bee that collects honey and carries items."
 	]
-	quest.20000000910063.title: "Mechanical Bee"
-	quest.20000000910064.quest_desc: [
+	quest.0020000000910063.title: "Mechanical Bee"
+	quest.0020000000910064.quest_desc: [
 		"A hive for mechanical bees."
 	]
-	quest.20000000910064.title: "Mechanical Beehive"
-	quest.20000000910065.quest_desc: [
+	quest.0020000000910064.title: "Mechanical Beehive"
+	quest.0020000000910065.quest_desc: [
 		"An automatic apiary."
 	]
-	quest.20000000910065.title: "Mechanical Apiary"
-	quest.20000000910066.quest_desc: [
+	quest.0020000000910065.title: "Mechanical Apiary"
+	quest.0020000000910066.quest_desc: [
 		"Stores honey."
 	]
-	quest.20000000910066.title: "Honey Tank"
-	quest.20000000910067.quest_desc: [
+	quest.0020000000910066.title: "Honey Tank"
+	quest.0020000000910067.quest_desc: [
 		"A hive you can carry."
 	]
-	quest.20000000910067.title: "Portable Beehive"
-	quest.20000000910068.quest_desc: [
+	quest.0020000000910067.title: "Portable Beehive"
+	quest.0020000000910068.quest_desc: [
 		"The bees' cargo port."
 	]
-	quest.20000000910068.title: "Cargo Port"
-	quest.20000000910069.quest_desc: [
+	quest.0020000000910068.title: "Cargo Port"
+	quest.0020000000910069.quest_desc: [
 		"Builds schematics with bees."
 	]
-	quest.20000000910069.title: "Schematic Zapper"
+	quest.0020000000910069.title: "Schematic Zapper"
 }

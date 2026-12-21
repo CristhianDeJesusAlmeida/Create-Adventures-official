@@ -1,330 +1,330 @@
 {
-	quest.20000000780001.quest_desc: [
+	quest.0020000000780001.quest_desc: [
 		"Liga o sistema de estoque do Create à rede ME do AE2."
 	]
-	quest.20000000780001.title: "Ponte de Estoque AE"
-	quest.20000000780002.quest_desc: [
+	quest.0020000000780001.title: "Ponte de Estoque AE"
+	quest.0020000000780002.quest_desc: [
 		"Padrão que faz a rede ME pedir itens pelo sistema de estoque."
 	]
-	quest.20000000780002.title: "Padrão de Pedido"
-	quest.20000000780003.quest_desc: [
+	quest.0020000000780002.title: "Padrão de Pedido"
+	quest.0020000000780003.quest_desc: [
 		"Depósito que negocia com aldeões usando o Create."
 	]
-	quest.20000000780003.title: "Depósito de Troca"
-	quest.20000000780004.quest_desc: [
+	quest.0020000000780003.title: "Depósito de Troca"
+	quest.0020000000780004.quest_desc: [
 		"Esquema em branco para guardar padrões de construção."
 	]
-	quest.20000000780004.title: "Esquema de Padrão Vazio"
-	quest.20000000780005.quest_desc: [
+	quest.0020000000780004.title: "Esquema de Padrão Vazio"
+	quest.0020000000780005.quest_desc: [
 		"Esquema que repete um padrão de blocos."
 	]
-	quest.20000000780005.title: "Esquema de Padrão"
-	quest.20000000780006.quest_desc: [
+	quest.0020000000780005.title: "Esquema de Padrão"
+	quest.0020000000780006.quest_desc: [
 		"Gera pedra e minérios sem lava e água. Clique com o bloco para escolher o que gera."
 	]
-	quest.20000000780006.title: "Gerador Mecânico"
-	quest.20000000780007.quest_desc: [
+	quest.0020000000780006.title: "Gerador Mecânico"
+	quest.0020000000780007.quest_desc: [
 		"Corta alimentos e cultivos com uma lâmina, ligado ao Create."
 	]
-	quest.20000000780007.title: "Fatiador"
-	quest.20000000780008.quest_desc: [
+	quest.0020000000780007.title: "Fatiador"
+	quest.0020000000780008.quest_desc: [
 		"Espalha fertilizante líquido nas plantações."
 	]
-	quest.20000000780008.title: "Irrigador"
-	quest.20000000780009.quest_desc: [
+	quest.0020000000780008.title: "Irrigador"
+	quest.0020000000780009.quest_desc: [
 		"Fertilizante para o irrigador."
 	]
-	quest.20000000780009.title: "Balde de Fertilizante Líquido"
-	quest.20000000780010.quest_desc: [
+	quest.0020000000780009.title: "Balde de Fertilizante Líquido"
+	quest.0020000000780010.quest_desc: [
 		"Mochila a jato do Create, que usa ar comprimido."
 	]
-	quest.20000000780010.title: "Jetpack"
-	quest.20000000780011.quest_desc: [
+	quest.0020000000780010.title: "Jetpack"
+	quest.0020000000780011.quest_desc: [
 		"Jetpack mais forte, resistente ao fogo."
 	]
-	quest.20000000780011.title: "Jetpack de Netherita"
-	quest.20000000780012.quest_desc: [
+	quest.0020000000780011.title: "Jetpack de Netherita"
+	quest.0020000000780012.quest_desc: [
 		"Pneu pequeno para veículos."
 	]
-	quest.20000000780012.title: "Pneu Pequeno"
-	quest.20000000780013.quest_desc: [
+	quest.0020000000780012.title: "Pneu Pequeno"
+	quest.0020000000780013.quest_desc: [
 		"Suporte que prende rodas em veículos pequenos."
 	]
-	quest.20000000780013.title: "Suporte de Roda Compacto"
-	quest.20000000780014.quest_desc: [
+	quest.0020000000780013.title: "Suporte de Roda Compacto"
+	quest.0020000000780014.quest_desc: [
 		"Carcaça de ferro usada nas máquinas do Dreams and Desires."
 	]
-	quest.20000000780014.title: "Carcaça Industrial"
-	quest.20000000780015.quest_desc: [
+	quest.0020000000780014.title: "Carcaça Industrial"
+	quest.0020000000780015.quest_desc: [
 		"Prensa mais forte e rápida que a mecânica."
 	]
-	quest.20000000780015.title: "Prensa Hidráulica"
-	quest.20000000780016.quest_desc: [
+	quest.0020000000780015.title: "Prensa Hidráulica"
+	quest.0020000000780016.quest_desc: [
 		"Ventilador forte, para cozinhar e lavar muitos itens."
 	]
-	quest.20000000780016.title: "Ventilador Industrial"
-	quest.20000000780017.quest_desc: [
+	quest.0020000000780016.title: "Ventilador Industrial"
+	quest.0020000000780017.quest_desc: [
 		"Misturador de ouro, melhor que o de latão."
 	]
-	quest.20000000780017.title: "Misturador Dourado"
-	quest.20000000780018.quest_desc: [
+	quest.0020000000780017.title: "Misturador Dourado"
+	quest.0020000000780018.quest_desc: [
 		"Peça do misturador dourado."
 	]
-	quest.20000000780018.title: "Batedor Dourado"
-	quest.20000000780019.quest_desc: [
+	quest.0020000000780018.title: "Batedor Dourado"
+	quest.0020000000780019.quest_desc: [
 		"Funil que filtra o que passa."
 	]
-	quest.20000000780019.title: "Funil Inteligente"
-	quest.20000000780020.quest_desc: [
+	quest.0020000000780019.title: "Funil Inteligente"
+	quest.0020000000780020.quest_desc: [
 		"Gera força a partir de calor."
 	]
-	quest.20000000780020.title: "Motor Stirling"
-	quest.20000000780021.quest_desc: [
+	quest.0020000000780020.title: "Motor Stirling"
+	quest.0020000000780021.quest_desc: [
 		"Entrada e saída de fluidos para máquinas."
 	]
-	quest.20000000780021.title: "Escotilha de Fluidos"
-	quest.20000000780022.quest_desc: [
+	quest.0020000000780021.title: "Escotilha de Fluidos"
+	quest.0020000000780022.quest_desc: [
 		"Mede o fluido em tanques e canos."
 	]
-	quest.20000000780022.title: "Medidor de Fluidos"
-	quest.20000000780023.quest_desc: [
+	quest.0020000000780022.title: "Medidor de Fluidos"
+	quest.0020000000780023.quest_desc: [
 		"Manivela pequena, para girar à mão."
 	]
-	quest.20000000780023.title: "Manivela de Engrenagem"
-	quest.20000000780024.quest_desc: [
+	quest.0020000000780023.title: "Manivela de Engrenagem"
+	quest.0020000000780024.quest_desc: [
 		"Versão grande da manivela."
 	]
-	quest.20000000780024.title: "Manivela de Engrenagem Grande"
-	quest.20000000780025.quest_desc: [
+	quest.0020000000780024.title: "Manivela de Engrenagem Grande"
+	quest.0020000000780025.quest_desc: [
 		"Inverte o sentido da rotação com sinal de redstone."
 	]
-	quest.20000000780025.title: "Seletor de Marcha Inverso"
-	quest.20000000780026.quest_desc: [
+	quest.0020000000780025.title: "Seletor de Marcha Inverso"
+	quest.0020000000780026.quest_desc: [
 		"Caixa de câmbio que liga todos os lados."
 	]
-	quest.20000000780026.title: "Caixa de Câmbio Omni"
-	quest.20000000780027.quest_desc: [
+	quest.0020000000780026.title: "Caixa de Câmbio Omni"
+	quest.0020000000780027.quest_desc: [
 		"Controlador de velocidade de vários lados."
 	]
-	quest.20000000780027.title: "Controlador de Velocidade Omni"
-	quest.20000000780028.quest_desc: [
+	quest.0020000000780027.title: "Controlador de Velocidade Omni"
+	quest.0020000000780028.quest_desc: [
 		"Mostra a rotação e o estresse de um bloco."
 	]
-	quest.20000000780028.title: "Multímetro"
-	quest.20000000780029.quest_desc: [
+	quest.0020000000780028.title: "Multímetro"
+	quest.0020000000780029.quest_desc: [
 		"Furadeira que usa força do Create."
 	]
-	quest.20000000780029.title: "Furadeira de Mão"
-	quest.20000000780030.quest_desc: [
+	quest.0020000000780029.title: "Furadeira de Mão"
+	quest.0020000000780030.quest_desc: [
 		"Serra portátil."
 	]
-	quest.20000000780030.title: "Serra de Mão"
-	quest.20000000780031.quest_desc: [
+	quest.0020000000780030.title: "Serra de Mão"
+	quest.0020000000780031.quest_desc: [
 		"Quebra blocos muito rápido."
 	]
-	quest.20000000780031.title: "Quebrador Gatling"
-	quest.20000000780032.quest_desc: [
+	quest.0020000000780031.title: "Quebrador Gatling"
+	quest.0020000000780032.quest_desc: [
 		"Torre que dispara batatas nos inimigos."
 	]
-	quest.20000000780032.title: "Sentinela de Batata"
-	quest.20000000780033.quest_desc: [
+	quest.0020000000780032.title: "Sentinela de Batata"
+	quest.0020000000780033.quest_desc: [
 		"Mesa de rolos para processar itens em linha."
 	]
-	quest.20000000780033.title: "Mesa de Rolos"
-	quest.20000000780034.quest_desc: [
+	quest.0020000000780033.title: "Mesa de Rolos"
+	quest.0020000000780034.quest_desc: [
 		"Vela de catalisador que defuma."
 	]
-	quest.20000000780034.title: "Vela de Defumação"
-	quest.20000000780035.quest_desc: [
+	quest.0020000000780034.title: "Vela de Defumação"
+	quest.0020000000780035.quest_desc: [
 		"Vela de catalisador que congela."
 	]
-	quest.20000000780035.title: "Vela de Congelamento"
-	quest.20000000780036.quest_desc: [
+	quest.0020000000780035.title: "Vela de Congelamento"
+	quest.0020000000780036.quest_desc: [
 		"Vela de catalisador que assombra."
 	]
-	quest.20000000780036.title: "Vela de Assombração"
-	quest.20000000780037.quest_desc: [
+	quest.0020000000780036.title: "Vela de Assombração"
+	quest.0020000000780037.quest_desc: [
 		"Milkshake líquido de chocolate."
 	]
-	quest.20000000780037.title: "Balde de Milkshake de Chocolate"
-	quest.20000000780038.quest_desc: [
+	quest.0020000000780037.title: "Balde de Milkshake de Chocolate"
+	quest.0020000000780038.quest_desc: [
 		"Sopro do dragão em estado líquido."
 	]
-	quest.20000000780038.title: "Balde de Sopro do Dragão"
-	quest.20000000780039.quest_desc: [
+	quest.0020000000780038.title: "Balde de Sopro do Dragão"
+	quest.0020000000780039.quest_desc: [
 		"Tanque que guarda fluido, mas quebra fácil."
 	]
-	quest.20000000780039.title: "Tanque de Fluidos Frágil"
-	quest.20000000780040.quest_desc: [
+	quest.0020000000780039.title: "Tanque de Fluidos Frágil"
+	quest.0020000000780040.quest_desc: [
 		"Tanque frágil que flutua."
 	]
-	quest.20000000780040.title: "Tanque Frágil de Levitita"
-	quest.20000000780041.quest_desc: [
+	quest.0020000000780040.title: "Tanque Frágil de Levitita"
+	quest.0020000000780041.quest_desc: [
 		"Peça base dos computadores de voo."
 	]
-	quest.20000000780041.title: "Unidade de Controle"
-	quest.20000000780042.quest_desc: [
+	quest.0020000000780041.title: "Unidade de Controle"
+	quest.0020000000780042.quest_desc: [
 		"Computador que pilota a aeronave."
 	]
-	quest.20000000780042.title: "Computador de Controle de Voo"
-	quest.20000000780043.quest_desc: [
+	quest.0020000000780042.title: "Computador de Controle de Voo"
+	quest.0020000000780043.quest_desc: [
 		"Liga assentos, indicadores e controles."
 	]
-	quest.20000000780043.title: "Pistola de Ferramentas de Voo"
-	quest.20000000780044.quest_desc: [
+	quest.0020000000780043.title: "Pistola de Ferramentas de Voo"
+	quest.0020000000780044.quest_desc: [
 		"Mede a posição de uma aeronave montada."
 	]
-	quest.20000000780044.title: "Calculadora"
-	quest.20000000780045.quest_desc: [
+	quest.0020000000780044.title: "Calculadora"
+	quest.0020000000780045.quest_desc: [
 		"Marca qual lado é a frente da aeronave."
 	]
-	quest.20000000780045.title: "Indicador de Frente"
-	quest.20000000780046.quest_desc: [
+	quest.0020000000780045.title: "Indicador de Frente"
+	quest.0020000000780046.quest_desc: [
 		"Mostra a inclinação da aeronave."
 	]
-	quest.20000000780046.title: "Mostrador de Atitude"
-	quest.20000000780047.quest_desc: [
+	quest.0020000000780046.title: "Mostrador de Atitude"
+	quest.0020000000780047.quest_desc: [
 		"Projeta dados de voo na sua visão."
 	]
-	quest.20000000780047.title: "Projetor de HUD"
-	quest.20000000780048.quest_desc: [
+	quest.0020000000780047.title: "Projetor de HUD"
+	quest.0020000000780048.quest_desc: [
 		"Mantém a inclinação da aeronave."
 	]
-	quest.20000000780048.title: "Estabilizador de Atitude"
-	quest.20000000780049.quest_desc: [
+	quest.0020000000780048.title: "Estabilizador de Atitude"
+	quest.0020000000780049.quest_desc: [
 		"Mantém a altura de voo."
 	]
-	quest.20000000780049.title: "Estabilizador de Altitude"
-	quest.20000000780050.quest_desc: [
+	quest.0020000000780049.title: "Estabilizador de Altitude"
+	quest.0020000000780050.quest_desc: [
 		"Terminal onde você controla o voo da aeronave."
 	]
-	quest.20000000780050.title: "Terminal de Controle de Voo"
-	quest.20000000780051.quest_desc: [
+	quest.0020000000780050.title: "Terminal de Controle de Voo"
+	quest.0020000000780051.quest_desc: [
 		"Propulsor que muda de direção sozinho."
 	]
-	quest.20000000780051.title: "Propulsor Vetorial Inteligente"
-	quest.20000000780052.quest_desc: [
+	quest.0020000000780051.title: "Propulsor Vetorial Inteligente"
+	quest.0020000000780052.quest_desc: [
 		"Versão pequena do propulsor vetorial."
 	]
-	quest.20000000780052.title: "Propulsor Vetorial Pequeno"
-	quest.20000000780053.quest_desc: [
+	quest.0020000000780052.title: "Propulsor Vetorial Pequeno"
+	quest.0020000000780053.quest_desc: [
 		"Propulsor iônico, mais eficiente."
 	]
-	quest.20000000780053.title: "Propulsor Vetorial Iônico"
-	quest.20000000780054.quest_desc: [
+	quest.0020000000780053.title: "Propulsor Vetorial Iônico"
+	quest.0020000000780054.quest_desc: [
 		"Terminal que guarda rotas de voo."
 	]
-	quest.20000000780054.title: "Terminal de Navegação"
-	quest.20000000780055.quest_desc: [
+	quest.0020000000780054.title: "Terminal de Navegação"
+	quest.0020000000780055.quest_desc: [
 		"Gancho para pousar em fios de parada."
 	]
-	quest.20000000780055.title: "Gancho de Pouso"
-	quest.20000000780056.quest_desc: [
+	quest.0020000000780055.title: "Gancho de Pouso"
+	quest.0020000000780056.quest_desc: [
 		"Fio que segura o gancho no pouso."
 	]
-	quest.20000000780056.title: "Fio de Parada"
-	quest.20000000780057.quest_desc: [
+	quest.0020000000780056.title: "Fio de Parada"
+	quest.0020000000780057.quest_desc: [
 		"Gordura do cacau, base dos chocolates."
 	]
-	quest.20000000780057.title: "Manteiga de Cacau"
-	quest.20000000780058.quest_desc: [
+	quest.0020000000780057.title: "Manteiga de Cacau"
+	quest.0020000000780058.quest_desc: [
 		"Cacau moído."
 	]
-	quest.20000000780058.title: "Cacau em Pó"
-	quest.20000000780059.quest_desc: [
+	quest.0020000000780058.title: "Cacau em Pó"
+	quest.0020000000780059.quest_desc: [
 		"Bombom simples."
 	]
-	quest.20000000780059.title: "Bombom de Chocolate"
-	quest.20000000780060.quest_desc: [
+	quest.0020000000780059.title: "Bombom de Chocolate"
+	quest.0020000000780060.quest_desc: [
 		"Barra inteira de chocolate."
 	]
-	quest.20000000780060.title: "Barra de Chocolate"
-	quest.20000000780061.quest_desc: [
+	quest.0020000000780060.title: "Barra de Chocolate"
+	quest.0020000000780061.quest_desc: [
 		"Barra de chocolate branco."
 	]
-	quest.20000000780061.title: "Barra de Chocolate Branco"
-	quest.20000000780062.quest_desc: [
+	quest.0020000000780061.title: "Barra de Chocolate Branco"
+	quest.0020000000780062.quest_desc: [
 		"Barra de chocolate amargo."
 	]
-	quest.20000000780062.title: "Barra de Chocolate Amargo"
-	quest.20000000780063.quest_desc: [
+	quest.0020000000780062.title: "Barra de Chocolate Amargo"
+	quest.0020000000780063.quest_desc: [
 		"Barra de chocolate rosado."
 	]
-	quest.20000000780063.title: "Barra de Chocolate Ruby"
-	quest.20000000780064.quest_desc: [
+	quest.0020000000780063.title: "Barra de Chocolate Ruby"
+	quest.0020000000780064.quest_desc: [
 		"Caramelo líquido."
 	]
-	quest.20000000780064.title: "Balde de Caramelo"
-	quest.20000000780065.quest_desc: [
+	quest.0020000000780064.title: "Balde de Caramelo"
+	quest.0020000000780065.quest_desc: [
 		"Chocolate amargo líquido."
 	]
-	quest.20000000780065.title: "Balde de Chocolate Amargo"
-	quest.20000000780066.quest_desc: [
+	quest.0020000000780065.title: "Balde de Chocolate Amargo"
+	quest.0020000000780066.quest_desc: [
 		"Chocolate branco líquido."
 	]
-	quest.20000000780066.title: "Balde de Chocolate Branco"
-	quest.20000000780067.quest_desc: [
+	quest.0020000000780066.title: "Balde de Chocolate Branco"
+	quest.0020000000780067.quest_desc: [
 		"Chocolate ruby líquido."
 	]
-	quest.20000000780067.title: "Balde de Chocolate Ruby"
-	quest.20000000780068.quest_desc: [
+	quest.0020000000780067.title: "Balde de Chocolate Ruby"
+	quest.0020000000780068.quest_desc: [
 		"Doce de Natal."
 	]
-	quest.20000000780068.title: "Bengala Doce"
-	quest.20000000780069.quest_desc: [
+	quest.0020000000780068.title: "Bengala Doce"
+	quest.0020000000780069.quest_desc: [
 		"Biscoito de gengibre."
 	]
-	quest.20000000780069.title: "Homem de Gengibre"
-	quest.20000000780070.quest_desc: [
+	quest.0020000000780069.title: "Homem de Gengibre"
+	quest.0020000000780070.quest_desc: [
 		"Massa para biscoitos de gengibre."
 	]
-	quest.20000000780070.title: "Massa de Gengibre"
-	quest.20000000780071.quest_desc: [
+	quest.0020000000780070.title: "Massa de Gengibre"
+	quest.0020000000780071.quest_desc: [
 		"Passarela decorativa."
 	]
-	quest.20000000780071.title: "Passarela de Andesito"
-	quest.20000000780072.quest_desc: [
+	quest.0020000000780071.title: "Passarela de Andesito"
+	quest.0020000000780072.quest_desc: [
 		"Grades decorativas de andesito."
 	]
-	quest.20000000780072.title: "Grades de Andesito"
-	quest.20000000780073.quest_desc: [
+	quest.0020000000780072.title: "Grades de Andesito"
+	quest.0020000000780073.quest_desc: [
 		"Porta industrial."
 	]
-	quest.20000000780073.title: "Porta de Andesito"
-	quest.20000000780074.quest_desc: [
+	quest.0020000000780073.title: "Porta de Andesito"
+	quest.0020000000780074.quest_desc: [
 		"Casco para vagões."
 	]
-	quest.20000000780074.title: "Casco de Trem de Andesito"
-	quest.20000000780075.quest_desc: [
+	quest.0020000000780074.title: "Casco de Trem de Andesito"
+	quest.0020000000780075.quest_desc: [
 		"Chapa metálica para decoração."
 	]
-	quest.20000000780075.title: "Chapa de Andesito"
-	quest.20000000780076.quest_desc: [
+	quest.0020000000780075.title: "Chapa de Andesito"
+	quest.0020000000780076.quest_desc: [
 		"Viga de suporte decorativa."
 	]
-	quest.20000000780076.title: "Suporte de Andesito"
-	quest.20000000780077.quest_desc: [
+	quest.0020000000780076.title: "Suporte de Andesito"
+	quest.0020000000780077.quest_desc: [
 		"Passarela decorativa de latão."
 	]
-	quest.20000000780077.title: "Passarela de Latão"
-	quest.20000000780078.quest_desc: [
+	quest.0020000000780077.title: "Passarela de Latão"
+	quest.0020000000780078.quest_desc: [
 		"Grades decorativas de latão."
 	]
-	quest.20000000780078.title: "Grades de Latão"
-	quest.20000000780079.quest_desc: [
+	quest.0020000000780078.title: "Grades de Latão"
+	quest.0020000000780079.quest_desc: [
 		"Pilha de moedas decorativa."
 	]
-	quest.20000000780079.title: "Pilha de Moedas de Latão"
-	quest.20000000780080.quest_desc: [
+	quest.0020000000780079.title: "Pilha de Moedas de Latão"
+	quest.0020000000780080.quest_desc: [
 		"Lâmpada em gaiola de latão."
 	]
-	quest.20000000780080.title: "Lâmpada Gaiola Azul de Latão"
-	quest.20000000780081.quest_desc: [
+	quest.0020000000780080.title: "Lâmpada Gaiola Azul de Latão"
+	quest.0020000000780081.quest_desc: [
 		"Contêiner decorativo."
 	]
-	quest.20000000780081.title: "Contêiner Preto"
-	quest.20000000780082.quest_desc: [
+	quest.0020000000780081.title: "Contêiner Preto"
+	quest.0020000000780082.quest_desc: [
 		"Placa decorativa."
 	]
-	quest.20000000780082.title: "Placa Preta"
+	quest.0020000000780082.title: "Placa Preta"
 }

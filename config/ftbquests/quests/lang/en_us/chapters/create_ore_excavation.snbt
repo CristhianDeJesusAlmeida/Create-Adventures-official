@@ -1,46 +1,46 @@
 {
-	quest.20000000990001.quest_desc: [
+	quest.0020000000990001.quest_desc: [
 		"Points toward the nearest ore vein. It is the first step to excavating."
 	]
-	quest.20000000990001.title: "Vein Finder"
-	quest.20000000990002.quest_desc: [
+	quest.0020000000990001.title: "Vein Finder"
+	quest.0020000000990002.quest_desc: [
 		"Keeps track of the veins you have already found, for later reference."
 	]
-	quest.20000000990002.title: "Vein Atlas"
-	quest.20000000990003.quest_desc: [
+	quest.0020000000990002.title: "Vein Atlas"
+	quest.0020000000990003.quest_desc: [
 		"Shows what a vein holds and how much is left in it. Works with rotational force."
 	]
-	quest.20000000990003.title: "Sample Drill"
-	quest.20000000990004.quest_desc: [
+	quest.0020000000990003.title: "Sample Drill"
+	quest.0020000000990004.quest_desc: [
 		"The basic bit for the drilling machine. Good for most veins."
 	]
-	quest.20000000990004.title: "Iron Drill Bit"
-	quest.20000000990005.quest_desc: [
+	quest.0020000000990004.title: "Iron Drill Bit"
+	quest.0020000000990005.quest_desc: [
 		"A multiblock that drills a vein and delivers the ores. It needs a drill bit and plenty of power."
 	]
-	quest.20000000990005.title: "Drilling Machine"
-	quest.20000000990006.quest_desc: [
+	quest.0020000000990005.title: "Drilling Machine"
+	quest.0020000000990006.quest_desc: [
 		"A stronger bit, for the hardest veins."
 	]
-	quest.20000000990006.title: "Diamond Drill Bit"
-	quest.20000000990007.quest_desc: [
+	quest.0020000000990006.title: "Diamond Drill Bit"
+	quest.0020000000990007.quest_desc: [
 		"The best bit. Netherite and hardened veins also require lava alongside it."
 	]
-	quest.20000000990007.title: "Netherite Drill Bit"
-	quest.20000000990008.quest_desc: [
+	quest.0020000000990007.title: "Netherite Drill Bit"
+	quest.0020000000990008.quest_desc: [
 		"A multiblock that pumps fluids from underground veins, such as water."
 	]
-	quest.20000000990008.title: "Fluid Extractor"
-	quest.20000000990009.quest_desc: [
+	quest.0020000000990008.title: "Fluid Extractor"
+	quest.0020000000990009.quest_desc: [
 		"Comes out of redstone veins in the drilling machine."
 	]
-	quest.20000000990009.title: "Raw Redstone"
-	quest.20000000990010.quest_desc: [
+	quest.0020000000990009.title: "Raw Redstone"
+	quest.0020000000990010.quest_desc: [
 		"Comes out of diamond veins. It must be processed to become diamond."
 	]
-	quest.20000000990010.title: "Raw Diamond"
-	quest.20000000990011.quest_desc: [
+	quest.0020000000990010.title: "Raw Diamond"
+	quest.0020000000990011.quest_desc: [
 		"Comes out of emerald veins. It must be processed to become emerald."
 	]
-	quest.20000000990011.title: "Raw Emerald"
+	quest.0020000000990011.title: "Raw Emerald"
 }

@@ -1,186 +1,186 @@
 {
-	quest.20000000750001.quest_desc: [
+	quest.0020000000750001.quest_desc: [
 		"A glove that changes how you fight: punch and strike with your hands."
 	]
-	quest.20000000750001.title: "Combat Glove"
-	quest.20000000750002.quest_desc: [
+	quest.0020000000750001.title: "Combat Glove"
+	quest.0020000000750002.quest_desc: [
 		"A wooden training sword."
 	]
-	quest.20000000750002.title: "Bokken"
-	quest.20000000750003.quest_desc: [
+	quest.0020000000750002.title: "Bokken"
+	quest.0020000000750003.quest_desc: [
 		"A legendary Japanese sword that gives fast combos."
 	]
-	quest.20000000750003.title: "Uchigatana"
-	quest.20000000750004.quest_desc: [
+	quest.0020000000750003.title: "Uchigatana"
+	quest.0020000000750004.quest_desc: [
 		"Teaches a new combat skill. Open the skills panel to use it."
 	]
-	quest.20000000750004.title: "Skill Book"
-	quest.20000000750005.quest_desc: [
+	quest.0020000000750004.title: "Skill Book"
+	quest.0020000000750005.quest_desc: [
 		"A long, curved Japanese sword, fast and precise."
 	]
-	quest.20000000750005.title: "Iron Tachi"
-	quest.20000000750006.quest_desc: [
+	quest.0020000000750005.title: "Iron Tachi"
+	quest.0020000000750006.quest_desc: [
 		"A long, curved Japanese sword, fast and precise."
 	]
-	quest.20000000750006.title: "Diamond Tachi"
-	quest.20000000750007.quest_desc: [
+	quest.0020000000750006.title: "Diamond Tachi"
+	quest.0020000000750007.quest_desc: [
 		"A long, curved Japanese sword, fast and precise."
 	]
-	quest.20000000750007.title: "Netherite Tachi"
-	quest.20000000750008.quest_desc: [
+	quest.0020000000750007.title: "Netherite Tachi"
+	quest.0020000000750008.quest_desc: [
 		"A two-handed longsword with wide swings."
 	]
-	quest.20000000750008.title: "Iron Longsword"
-	quest.20000000750009.quest_desc: [
+	quest.0020000000750008.title: "Iron Longsword"
+	quest.0020000000750009.quest_desc: [
 		"A two-handed longsword with wide swings."
 	]
-	quest.20000000750009.title: "Diamond Longsword"
-	quest.20000000750010.quest_desc: [
+	quest.0020000000750009.title: "Diamond Longsword"
+	quest.0020000000750010.quest_desc: [
 		"A two-handed longsword with wide swings."
 	]
-	quest.20000000750010.title: "Netherite Longsword"
-	quest.20000000750011.quest_desc: [
+	quest.0020000000750010.title: "Netherite Longsword"
+	quest.0020000000750011.quest_desc: [
 		"A spear that hits from afar and pierces."
 	]
-	quest.20000000750011.title: "Iron Spear"
-	quest.20000000750012.quest_desc: [
+	quest.0020000000750011.title: "Iron Spear"
+	quest.0020000000750012.quest_desc: [
 		"A spear that hits from afar and pierces."
 	]
-	quest.20000000750012.title: "Diamond Spear"
-	quest.20000000750013.quest_desc: [
+	quest.0020000000750012.title: "Diamond Spear"
+	quest.0020000000750013.quest_desc: [
 		"A spear that hits from afar and pierces."
 	]
-	quest.20000000750013.title: "Netherite Spear"
-	quest.20000000750014.quest_desc: [
+	quest.0020000000750013.title: "Netherite Spear"
+	quest.0020000000750014.quest_desc: [
 		"A huge sword: slow, but very strong."
 	]
-	quest.20000000750014.title: "Iron Greatsword"
-	quest.20000000750015.quest_desc: [
+	quest.0020000000750014.title: "Iron Greatsword"
+	quest.0020000000750015.quest_desc: [
 		"A huge sword: slow, but very strong."
 	]
-	quest.20000000750015.title: "Diamond Greatsword"
-	quest.20000000750016.quest_desc: [
+	quest.0020000000750015.title: "Diamond Greatsword"
+	quest.0020000000750016.quest_desc: [
 		"A huge sword: slow, but very strong."
 	]
-	quest.20000000750016.title: "Netherite Greatsword"
-	quest.20000000750017.quest_desc: [
+	quest.0020000000750016.title: "Netherite Greatsword"
+	quest.0020000000750017.quest_desc: [
 		"A short, fast weapon, good for combos."
 	]
-	quest.20000000750017.title: "Iron Dagger"
-	quest.20000000750018.quest_desc: [
+	quest.0020000000750017.title: "Iron Dagger"
+	quest.0020000000750018.quest_desc: [
 		"A short, fast weapon, good for combos."
 	]
-	quest.20000000750018.title: "Diamond Dagger"
-	quest.20000000750019.quest_desc: [
+	quest.0020000000750018.title: "Diamond Dagger"
+	quest.0020000000750019.quest_desc: [
 		"A short, fast weapon, good for combos."
 	]
-	quest.20000000750019.title: "Netherite Dagger"
-	quest.20000000750020.quest_desc: [
+	quest.0020000000750019.title: "Netherite Dagger"
+	quest.0020000000750020.quest_desc: [
 		"Basic material for grips. Two pieces of leather make six strips."
 	]
-	quest.20000000750020.title: "Leather Strip"
-	quest.20000000750021.quest_desc: [
+	quest.0020000000750020.title: "Leather Strip"
+	quest.0020000000750021.quest_desc: [
 		"A medieval weapon grip, made from a stick and a leather strip."
 	]
-	quest.20000000750021.title: "Grip"
-	quest.20000000750022.quest_desc: [
+	quest.0020000000750021.title: "Grip"
+	quest.0020000000750022.quest_desc: [
 		"A long shaft for spears and halberds."
 	]
-	quest.20000000750022.title: "Shaft"
-	quest.20000000750023.quest_desc: [
+	quest.0020000000750022.title: "Shaft"
+	quest.0020000000750023.quest_desc: [
 		"Obtained by smelting iron ingots in a blast furnace."
 	]
-	quest.20000000750023.title: "Steel Ingot"
-	quest.20000000750024.quest_desc: [
+	quest.0020000000750023.title: "Steel Ingot"
+	quest.0020000000750024.quest_desc: [
 		"A small plate made from steel nuggets."
 	]
-	quest.20000000750024.title: "Small Steel Plate"
-	quest.20000000750025.quest_desc: [
+	quest.0020000000750024.title: "Small Steel Plate"
+	quest.0020000000750025.quest_desc: [
 		"A short medieval sword. The base for the larger swords."
 	]
-	quest.20000000750025.title: "Iron Shortsword"
-	quest.20000000750026.quest_desc: [
+	quest.0020000000750025.title: "Iron Shortsword"
+	quest.0020000000750026.quest_desc: [
 		"A large two-handed sword."
 	]
-	quest.20000000750026.title: "Iron Claymore"
-	quest.20000000750027.quest_desc: [
+	quest.0020000000750026.title: "Iron Claymore"
+	quest.0020000000750027.quest_desc: [
 		"A sword used with one hand or two."
 	]
-	quest.20000000750027.title: "Iron Bastard Sword"
-	quest.20000000750028.quest_desc: [
+	quest.0020000000750027.title: "Iron Bastard Sword"
+	quest.0020000000750028.quest_desc: [
 		"A steel greatsword, huge and heavy."
 	]
-	quest.20000000750028.title: "Steel Zweihander"
-	quest.20000000750029.quest_desc: [
+	quest.0020000000750028.title: "Steel Zweihander"
+	quest.0020000000750029.quest_desc: [
 		"A long spear, for keeping enemies at a distance."
 	]
-	quest.20000000750029.title: "Iron Pike"
-	quest.20000000750030.quest_desc: [
+	quest.0020000000750029.title: "Iron Pike"
+	quest.0020000000750030.quest_desc: [
 		"A mace that breaks armor."
 	]
-	quest.20000000750030.title: "Heavy Iron Mace"
-	quest.20000000750031.quest_desc: [
+	quest.0020000000750030.title: "Heavy Iron Mace"
+	quest.0020000000750031.quest_desc: [
 		"A steel hammer, also used as a weapon."
 	]
-	quest.20000000750031.title: "Blacksmith's Hammer"
-	quest.20000000750032.quest_desc: [
+	quest.0020000000750031.title: "Blacksmith's Hammer"
+	quest.0020000000750032.quest_desc: [
 		"A larger bow, with more range."
 	]
-	quest.20000000750032.title: "Longbow"
-	quest.20000000750033.quest_desc: [
+	quest.0020000000750032.title: "Longbow"
+	quest.0020000000750033.quest_desc: [
 		"A steel crossbow, strong and slow."
 	]
-	quest.20000000750033.title: "Heavy Crossbow"
-	quest.20000000750034.quest_desc: [
+	quest.0020000000750033.title: "Heavy Crossbow"
+	quest.0020000000750034.quest_desc: [
 		"A medieval wooden shield. The base for the metal shields."
 	]
-	quest.20000000750034.title: "Wooden Heater Shield"
-	quest.20000000750035.quest_desc: [
+	quest.0020000000750034.title: "Wooden Heater Shield"
+	quest.0020000000750035.quest_desc: [
 		"A shield reinforced with iron."
 	]
-	quest.20000000750035.title: "Iron Heater Shield"
-	quest.20000000750036.quest_desc: [
+	quest.0020000000750035.title: "Iron Heater Shield"
+	quest.0020000000750036.quest_desc: [
 		"A shield reinforced with diamond."
 	]
-	quest.20000000750036.title: "Diamond Heater Shield"
-	quest.20000000750037.quest_desc: [
+	quest.0020000000750036.title: "Diamond Heater Shield"
+	quest.0020000000750037.quest_desc: [
 		"The strongest shield in the mod."
 	]
-	quest.20000000750037.title: "Netherite Heater Shield"
-	quest.20000000750038.quest_desc: [
+	quest.0020000000750037.title: "Netherite Heater Shield"
+	quest.0020000000750038.quest_desc: [
 		"A small, light steel shield."
 	]
-	quest.20000000750038.title: "Steel Buckler"
-	quest.20000000750039.quest_desc: [
+	quest.0020000000750038.title: "Steel Buckler"
+	quest.0020000000750039.quest_desc: [
 		"Padded armor, the first piece of medieval protection."
 	]
-	quest.20000000750039.title: "Gambeson"
-	quest.20000000750040.quest_desc: [
+	quest.0020000000750039.title: "Gambeson"
+	quest.0020000000750040.quest_desc: [
 		"Steel mail armor."
 	]
-	quest.20000000750040.title: "Chainmail"
-	quest.20000000750041.quest_desc: [
+	quest.0020000000750040.title: "Chainmail"
+	quest.0020000000750041.quest_desc: [
 		"A steel breastplate with plates."
 	]
-	quest.20000000750041.title: "Half Armor"
-	quest.20000000750042.quest_desc: [
+	quest.0020000000750041.title: "Half Armor"
+	quest.0020000000750042.quest_desc: [
 		"Full steel plate armor. Evolves from the half armor."
 	]
-	quest.20000000750042.title: "Knight Armor"
-	quest.20000000750043.quest_desc: [
+	quest.0020000000750042.title: "Knight Armor"
+	quest.0020000000750043.quest_desc: [
 		"Crusader armor, with cloth over reinforced mail."
 	]
-	quest.20000000750043.title: "Crusader Armor"
-	quest.20000000750044.quest_desc: [
+	quest.0020000000750043.title: "Crusader Armor"
+	quest.0020000000750044.quest_desc: [
 		"A medieval steel helm."
 	]
-	quest.20000000750044.title: "Barbute"
-	quest.20000000750045.quest_desc: [
+	quest.0020000000750044.title: "Barbute"
+	quest.0020000000750045.quest_desc: [
 		"A closed knight's helm, an evolution of the barbute."
 	]
-	quest.20000000750045.title: "Armet Helm"
-	quest.20000000750046.quest_desc: [
+	quest.0020000000750045.title: "Armet Helm"
+	quest.0020000000750046.quest_desc: [
 		"A large, closed helm, with mail underneath."
 	]
-	quest.20000000750046.title: "Great Helm"
+	quest.0020000000750046.title: "Great Helm"
 }

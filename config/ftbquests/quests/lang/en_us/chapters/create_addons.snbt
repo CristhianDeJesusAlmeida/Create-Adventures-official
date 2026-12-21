@@ -1,330 +1,330 @@
 {
-	quest.20000000780001.quest_desc: [
+	quest.0020000000780001.quest_desc: [
 		"Links Create's stock system to the AE2 ME network."
 	]
-	quest.20000000780001.title: "AE Stock Bridge"
-	quest.20000000780002.quest_desc: [
+	quest.0020000000780001.title: "AE Stock Bridge"
+	quest.0020000000780002.quest_desc: [
 		"A pattern that makes the ME network request items through the stock system."
 	]
-	quest.20000000780002.title: "Request Pattern"
-	quest.20000000780003.quest_desc: [
+	quest.0020000000780002.title: "Request Pattern"
+	quest.0020000000780003.quest_desc: [
 		"A depot that trades with villagers using Create."
 	]
-	quest.20000000780003.title: "Trading Depot"
-	quest.20000000780004.quest_desc: [
+	quest.0020000000780003.title: "Trading Depot"
+	quest.0020000000780004.quest_desc: [
 		"A blank schematic for storing building patterns."
 	]
-	quest.20000000780004.title: "Empty Pattern Schematic"
-	quest.20000000780005.quest_desc: [
+	quest.0020000000780004.title: "Empty Pattern Schematic"
+	quest.0020000000780005.quest_desc: [
 		"A schematic that repeats a block pattern."
 	]
-	quest.20000000780005.title: "Pattern Schematic"
-	quest.20000000780006.quest_desc: [
+	quest.0020000000780005.title: "Pattern Schematic"
+	quest.0020000000780006.quest_desc: [
 		"Generates stone and ores without lava and water. Click with a block to choose what it generates."
 	]
-	quest.20000000780006.title: "Mechanical Generator"
-	quest.20000000780007.quest_desc: [
+	quest.0020000000780006.title: "Mechanical Generator"
+	quest.0020000000780007.quest_desc: [
 		"Cuts food and crops with a blade, hooked up to Create."
 	]
-	quest.20000000780007.title: "Slicer"
-	quest.20000000780008.quest_desc: [
+	quest.0020000000780007.title: "Slicer"
+	quest.0020000000780008.quest_desc: [
 		"Spreads liquid fertilizer over crops."
 	]
-	quest.20000000780008.title: "Sprinkler"
-	quest.20000000780009.quest_desc: [
+	quest.0020000000780008.title: "Sprinkler"
+	quest.0020000000780009.quest_desc: [
 		"Fertilizer for the sprinkler."
 	]
-	quest.20000000780009.title: "Liquid Fertilizer Bucket"
-	quest.20000000780010.quest_desc: [
+	quest.0020000000780009.title: "Liquid Fertilizer Bucket"
+	quest.0020000000780010.quest_desc: [
 		"Create's jetpack, which uses compressed air."
 	]
-	quest.20000000780010.title: "Jetpack"
-	quest.20000000780011.quest_desc: [
+	quest.0020000000780010.title: "Jetpack"
+	quest.0020000000780011.quest_desc: [
 		"A stronger jetpack, resistant to fire."
 	]
-	quest.20000000780011.title: "Netherite Jetpack"
-	quest.20000000780012.quest_desc: [
+	quest.0020000000780011.title: "Netherite Jetpack"
+	quest.0020000000780012.quest_desc: [
 		"A small tire for vehicles."
 	]
-	quest.20000000780012.title: "Small Tire"
-	quest.20000000780013.quest_desc: [
+	quest.0020000000780012.title: "Small Tire"
+	quest.0020000000780013.quest_desc: [
 		"A mount that holds wheels on small vehicles."
 	]
-	quest.20000000780013.title: "Compact Wheel Mount"
-	quest.20000000780014.quest_desc: [
+	quest.0020000000780013.title: "Compact Wheel Mount"
+	quest.0020000000780014.quest_desc: [
 		"An iron casing used in Dreams and Desires machines."
 	]
-	quest.20000000780014.title: "Industrial Casing"
-	quest.20000000780015.quest_desc: [
+	quest.0020000000780014.title: "Industrial Casing"
+	quest.0020000000780015.quest_desc: [
 		"A press stronger and faster than the mechanical one."
 	]
-	quest.20000000780015.title: "Hydraulic Press"
-	quest.20000000780016.quest_desc: [
+	quest.0020000000780015.title: "Hydraulic Press"
+	quest.0020000000780016.quest_desc: [
 		"A strong fan, for cooking and washing many items."
 	]
-	quest.20000000780016.title: "Industrial Fan"
-	quest.20000000780017.quest_desc: [
+	quest.0020000000780016.title: "Industrial Fan"
+	quest.0020000000780017.quest_desc: [
 		"A gold mixer, better than the brass one."
 	]
-	quest.20000000780017.title: "Gilded Mixer"
-	quest.20000000780018.quest_desc: [
+	quest.0020000000780017.title: "Gilded Mixer"
+	quest.0020000000780018.quest_desc: [
 		"A part of the gilded mixer."
 	]
-	quest.20000000780018.title: "Gilded Whisk"
-	quest.20000000780019.quest_desc: [
+	quest.0020000000780018.title: "Gilded Whisk"
+	quest.0020000000780019.quest_desc: [
 		"A funnel that filters what passes."
 	]
-	quest.20000000780019.title: "Smart Funnel"
-	quest.20000000780020.quest_desc: [
+	quest.0020000000780019.title: "Smart Funnel"
+	quest.0020000000780020.quest_desc: [
 		"Generates force from heat."
 	]
-	quest.20000000780020.title: "Stirling Engine"
-	quest.20000000780021.quest_desc: [
+	quest.0020000000780020.title: "Stirling Engine"
+	quest.0020000000780021.quest_desc: [
 		"Fluid input and output for machines."
 	]
-	quest.20000000780021.title: "Fluid Hatch"
-	quest.20000000780022.quest_desc: [
+	quest.0020000000780021.title: "Fluid Hatch"
+	quest.0020000000780022.quest_desc: [
 		"Measures the fluid in tanks and pipes."
 	]
-	quest.20000000780022.title: "Fluid Gauge"
-	quest.20000000780023.quest_desc: [
+	quest.0020000000780022.title: "Fluid Gauge"
+	quest.0020000000780023.quest_desc: [
 		"A small crank, for turning by hand."
 	]
-	quest.20000000780023.title: "Cogwheel Crank"
-	quest.20000000780024.quest_desc: [
+	quest.0020000000780023.title: "Cogwheel Crank"
+	quest.0020000000780024.quest_desc: [
 		"The large version of the crank."
 	]
-	quest.20000000780024.title: "Large Cogwheel Crank"
-	quest.20000000780025.quest_desc: [
+	quest.0020000000780024.title: "Large Cogwheel Crank"
+	quest.0020000000780025.quest_desc: [
 		"Reverses the direction of rotation with a redstone signal."
 	]
-	quest.20000000780025.title: "Reverse Gearshift"
-	quest.20000000780026.quest_desc: [
+	quest.0020000000780025.title: "Reverse Gearshift"
+	quest.0020000000780026.quest_desc: [
 		"A gearbox that connects every side."
 	]
-	quest.20000000780026.title: "Omni Gearbox"
-	quest.20000000780027.quest_desc: [
+	quest.0020000000780026.title: "Omni Gearbox"
+	quest.0020000000780027.quest_desc: [
 		"A speed controller with multiple sides."
 	]
-	quest.20000000780027.title: "Omni Speed Controller"
-	quest.20000000780028.quest_desc: [
+	quest.0020000000780027.title: "Omni Speed Controller"
+	quest.0020000000780028.quest_desc: [
 		"Shows a block's rotation and stress."
 	]
-	quest.20000000780028.title: "Multimeter"
-	quest.20000000780029.quest_desc: [
+	quest.0020000000780028.title: "Multimeter"
+	quest.0020000000780029.quest_desc: [
 		"A drill that uses Create's force."
 	]
-	quest.20000000780029.title: "Hand Drill"
-	quest.20000000780030.quest_desc: [
+	quest.0020000000780029.title: "Hand Drill"
+	quest.0020000000780030.quest_desc: [
 		"A portable saw."
 	]
-	quest.20000000780030.title: "Hand Saw"
-	quest.20000000780031.quest_desc: [
+	quest.0020000000780030.title: "Hand Saw"
+	quest.0020000000780031.quest_desc: [
 		"Breaks blocks very fast."
 	]
-	quest.20000000780031.title: "Gatling Breaker"
-	quest.20000000780032.quest_desc: [
+	quest.0020000000780031.title: "Gatling Breaker"
+	quest.0020000000780032.quest_desc: [
 		"A turret that fires potatoes at enemies."
 	]
-	quest.20000000780032.title: "Potato Sentry"
-	quest.20000000780033.quest_desc: [
+	quest.0020000000780032.title: "Potato Sentry"
+	quest.0020000000780033.quest_desc: [
 		"A roller table for processing items in a line."
 	]
-	quest.20000000780033.title: "Roller Table"
-	quest.20000000780034.quest_desc: [
+	quest.0020000000780033.title: "Roller Table"
+	quest.0020000000780034.quest_desc: [
 		"A catalyst candle that smokes."
 	]
-	quest.20000000780034.title: "Smoking Candle"
-	quest.20000000780035.quest_desc: [
+	quest.0020000000780034.title: "Smoking Candle"
+	quest.0020000000780035.quest_desc: [
 		"A catalyst candle that freezes."
 	]
-	quest.20000000780035.title: "Freezing Candle"
-	quest.20000000780036.quest_desc: [
+	quest.0020000000780035.title: "Freezing Candle"
+	quest.0020000000780036.quest_desc: [
 		"A catalyst candle that haunts."
 	]
-	quest.20000000780036.title: "Haunting Candle"
-	quest.20000000780037.quest_desc: [
+	quest.0020000000780036.title: "Haunting Candle"
+	quest.0020000000780037.quest_desc: [
 		"Liquid chocolate milkshake."
 	]
-	quest.20000000780037.title: "Chocolate Milkshake Bucket"
-	quest.20000000780038.quest_desc: [
+	quest.0020000000780037.title: "Chocolate Milkshake Bucket"
+	quest.0020000000780038.quest_desc: [
 		"Dragon's breath in liquid form."
 	]
-	quest.20000000780038.title: "Dragon's Breath Bucket"
-	quest.20000000780039.quest_desc: [
+	quest.0020000000780038.title: "Dragon's Breath Bucket"
+	quest.0020000000780039.quest_desc: [
 		"A tank that holds fluid, but breaks easily."
 	]
-	quest.20000000780039.title: "Fragile Fluid Tank"
-	quest.20000000780040.quest_desc: [
+	quest.0020000000780039.title: "Fragile Fluid Tank"
+	quest.0020000000780040.quest_desc: [
 		"A fragile tank that floats."
 	]
-	quest.20000000780040.title: "Fragile Levitite Tank"
-	quest.20000000780041.quest_desc: [
+	quest.0020000000780040.title: "Fragile Levitite Tank"
+	quest.0020000000780041.quest_desc: [
 		"The base part of flight computers."
 	]
-	quest.20000000780041.title: "Control Unit"
-	quest.20000000780042.quest_desc: [
+	quest.0020000000780041.title: "Control Unit"
+	quest.0020000000780042.quest_desc: [
 		"A computer that pilots the aircraft."
 	]
-	quest.20000000780042.title: "Flight Control Computer"
-	quest.20000000780043.quest_desc: [
+	quest.0020000000780042.title: "Flight Control Computer"
+	quest.0020000000780043.quest_desc: [
 		"Links seats, indicators and controls."
 	]
-	quest.20000000780043.title: "Flight Tool Gun"
-	quest.20000000780044.quest_desc: [
+	quest.0020000000780043.title: "Flight Tool Gun"
+	quest.0020000000780044.quest_desc: [
 		"Measures the position of an assembled aircraft."
 	]
-	quest.20000000780044.title: "Calculator"
-	quest.20000000780045.quest_desc: [
+	quest.0020000000780044.title: "Calculator"
+	quest.0020000000780045.quest_desc: [
 		"Marks which side is the front of the aircraft."
 	]
-	quest.20000000780045.title: "Forward Indicator"
-	quest.20000000780046.quest_desc: [
+	quest.0020000000780045.title: "Forward Indicator"
+	quest.0020000000780046.quest_desc: [
 		"Shows the aircraft's tilt."
 	]
-	quest.20000000780046.title: "Attitude Indicator"
-	quest.20000000780047.quest_desc: [
+	quest.0020000000780046.title: "Attitude Indicator"
+	quest.0020000000780047.quest_desc: [
 		"Projects flight data into your view."
 	]
-	quest.20000000780047.title: "HUD Projector"
-	quest.20000000780048.quest_desc: [
+	quest.0020000000780047.title: "HUD Projector"
+	quest.0020000000780048.quest_desc: [
 		"Holds the aircraft's tilt."
 	]
-	quest.20000000780048.title: "Attitude Stabilizer"
-	quest.20000000780049.quest_desc: [
+	quest.0020000000780048.title: "Attitude Stabilizer"
+	quest.0020000000780049.quest_desc: [
 		"Holds the flight height."
 	]
-	quest.20000000780049.title: "Altitude Stabilizer"
-	quest.20000000780050.quest_desc: [
+	quest.0020000000780049.title: "Altitude Stabilizer"
+	quest.0020000000780050.quest_desc: [
 		"A terminal where you control the aircraft's flight."
 	]
-	quest.20000000780050.title: "Flight Control Terminal"
-	quest.20000000780051.quest_desc: [
+	quest.0020000000780050.title: "Flight Control Terminal"
+	quest.0020000000780051.quest_desc: [
 		"A thruster that changes direction by itself."
 	]
-	quest.20000000780051.title: "Smart Vector Thruster"
-	quest.20000000780052.quest_desc: [
+	quest.0020000000780051.title: "Smart Vector Thruster"
+	quest.0020000000780052.quest_desc: [
 		"The small version of the vector thruster."
 	]
-	quest.20000000780052.title: "Small Vector Thruster"
-	quest.20000000780053.quest_desc: [
+	quest.0020000000780052.title: "Small Vector Thruster"
+	quest.0020000000780053.quest_desc: [
 		"An ion thruster, more efficient."
 	]
-	quest.20000000780053.title: "Ion Vector Thruster"
-	quest.20000000780054.quest_desc: [
+	quest.0020000000780053.title: "Ion Vector Thruster"
+	quest.0020000000780054.quest_desc: [
 		"A terminal that stores flight routes."
 	]
-	quest.20000000780054.title: "Navigation Terminal"
-	quest.20000000780055.quest_desc: [
+	quest.0020000000780054.title: "Navigation Terminal"
+	quest.0020000000780055.quest_desc: [
 		"A hook for landing on arresting wires."
 	]
-	quest.20000000780055.title: "Landing Hook"
-	quest.20000000780056.quest_desc: [
+	quest.0020000000780055.title: "Landing Hook"
+	quest.0020000000780056.quest_desc: [
 		"A wire that holds the hook on landing."
 	]
-	quest.20000000780056.title: "Arresting Wire"
-	quest.20000000780057.quest_desc: [
+	quest.0020000000780056.title: "Arresting Wire"
+	quest.0020000000780057.quest_desc: [
 		"Cocoa fat, the base of chocolates."
 	]
-	quest.20000000780057.title: "Cocoa Butter"
-	quest.20000000780058.quest_desc: [
+	quest.0020000000780057.title: "Cocoa Butter"
+	quest.0020000000780058.quest_desc: [
 		"Ground cocoa."
 	]
-	quest.20000000780058.title: "Cocoa Powder"
-	quest.20000000780059.quest_desc: [
+	quest.0020000000780058.title: "Cocoa Powder"
+	quest.0020000000780059.quest_desc: [
 		"A simple bonbon."
 	]
-	quest.20000000780059.title: "Chocolate Bonbon"
-	quest.20000000780060.quest_desc: [
+	quest.0020000000780059.title: "Chocolate Bonbon"
+	quest.0020000000780060.quest_desc: [
 		"A whole bar of chocolate."
 	]
-	quest.20000000780060.title: "Chocolate Bar"
-	quest.20000000780061.quest_desc: [
+	quest.0020000000780060.title: "Chocolate Bar"
+	quest.0020000000780061.quest_desc: [
 		"A bar of white chocolate."
 	]
-	quest.20000000780061.title: "White Chocolate Bar"
-	quest.20000000780062.quest_desc: [
+	quest.0020000000780061.title: "White Chocolate Bar"
+	quest.0020000000780062.quest_desc: [
 		"A bar of dark chocolate."
 	]
-	quest.20000000780062.title: "Dark Chocolate Bar"
-	quest.20000000780063.quest_desc: [
+	quest.0020000000780062.title: "Dark Chocolate Bar"
+	quest.0020000000780063.quest_desc: [
 		"A bar of pink chocolate."
 	]
-	quest.20000000780063.title: "Ruby Chocolate Bar"
-	quest.20000000780064.quest_desc: [
+	quest.0020000000780063.title: "Ruby Chocolate Bar"
+	quest.0020000000780064.quest_desc: [
 		"Liquid caramel."
 	]
-	quest.20000000780064.title: "Caramel Bucket"
-	quest.20000000780065.quest_desc: [
+	quest.0020000000780064.title: "Caramel Bucket"
+	quest.0020000000780065.quest_desc: [
 		"Liquid dark chocolate."
 	]
-	quest.20000000780065.title: "Dark Chocolate Bucket"
-	quest.20000000780066.quest_desc: [
+	quest.0020000000780065.title: "Dark Chocolate Bucket"
+	quest.0020000000780066.quest_desc: [
 		"Liquid white chocolate."
 	]
-	quest.20000000780066.title: "White Chocolate Bucket"
-	quest.20000000780067.quest_desc: [
+	quest.0020000000780066.title: "White Chocolate Bucket"
+	quest.0020000000780067.quest_desc: [
 		"Liquid ruby chocolate."
 	]
-	quest.20000000780067.title: "Ruby Chocolate Bucket"
-	quest.20000000780068.quest_desc: [
+	quest.0020000000780067.title: "Ruby Chocolate Bucket"
+	quest.0020000000780068.quest_desc: [
 		"A Christmas sweet."
 	]
-	quest.20000000780068.title: "Candy Cane"
-	quest.20000000780069.quest_desc: [
+	quest.0020000000780068.title: "Candy Cane"
+	quest.0020000000780069.quest_desc: [
 		"A gingerbread cookie."
 	]
-	quest.20000000780069.title: "Gingerbread Man"
-	quest.20000000780070.quest_desc: [
+	quest.0020000000780069.title: "Gingerbread Man"
+	quest.0020000000780070.quest_desc: [
 		"Dough for gingerbread cookies."
 	]
-	quest.20000000780070.title: "Gingerbread Dough"
-	quest.20000000780071.quest_desc: [
+	quest.0020000000780070.title: "Gingerbread Dough"
+	quest.0020000000780071.quest_desc: [
 		"A decorative catwalk."
 	]
-	quest.20000000780071.title: "Andesite Catwalk"
-	quest.20000000780072.quest_desc: [
+	quest.0020000000780071.title: "Andesite Catwalk"
+	quest.0020000000780072.quest_desc: [
 		"Decorative andesite bars."
 	]
-	quest.20000000780072.title: "Andesite Bars"
-	quest.20000000780073.quest_desc: [
+	quest.0020000000780072.title: "Andesite Bars"
+	quest.0020000000780073.quest_desc: [
 		"An industrial door."
 	]
-	quest.20000000780073.title: "Andesite Door"
-	quest.20000000780074.quest_desc: [
+	quest.0020000000780073.title: "Andesite Door"
+	quest.0020000000780074.quest_desc: [
 		"A hull for train cars."
 	]
-	quest.20000000780074.title: "Andesite Train Hull"
-	quest.20000000780075.quest_desc: [
+	quest.0020000000780074.title: "Andesite Train Hull"
+	quest.0020000000780075.quest_desc: [
 		"A metal sheet for decoration."
 	]
-	quest.20000000780075.title: "Andesite Sheet"
-	quest.20000000780076.quest_desc: [
+	quest.0020000000780075.title: "Andesite Sheet"
+	quest.0020000000780076.quest_desc: [
 		"A decorative support beam."
 	]
-	quest.20000000780076.title: "Andesite Support"
-	quest.20000000780077.quest_desc: [
+	quest.0020000000780076.title: "Andesite Support"
+	quest.0020000000780077.quest_desc: [
 		"A decorative brass catwalk."
 	]
-	quest.20000000780077.title: "Brass Catwalk"
-	quest.20000000780078.quest_desc: [
+	quest.0020000000780077.title: "Brass Catwalk"
+	quest.0020000000780078.quest_desc: [
 		"Decorative brass bars."
 	]
-	quest.20000000780078.title: "Brass Bars"
-	quest.20000000780079.quest_desc: [
+	quest.0020000000780078.title: "Brass Bars"
+	quest.0020000000780079.quest_desc: [
 		"A decorative stack of coins."
 	]
-	quest.20000000780079.title: "Brass Coin Stack"
-	quest.20000000780080.quest_desc: [
+	quest.0020000000780079.title: "Brass Coin Stack"
+	quest.0020000000780080.quest_desc: [
 		"A lamp in a brass cage."
 	]
-	quest.20000000780080.title: "Blue Brass Cage Lamp"
-	quest.20000000780081.quest_desc: [
+	quest.0020000000780080.title: "Blue Brass Cage Lamp"
+	quest.0020000000780081.quest_desc: [
 		"A decorative container."
 	]
-	quest.20000000780081.title: "Black Container"
-	quest.20000000780082.quest_desc: [
+	quest.0020000000780081.title: "Black Container"
+	quest.0020000000780082.quest_desc: [
 		"A decorative plate."
 	]
-	quest.20000000780082.title: "Black Plate"
+	quest.0020000000780082.title: "Black Plate"
 }

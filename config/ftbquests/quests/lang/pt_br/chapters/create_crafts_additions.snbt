@@ -1,178 +1,178 @@
 {
-	quest.20000000900001.quest_desc: [
+	quest.0020000000900001.quest_desc: [
 		"O fio de cobre é a base da eletricidade do Crafts & Additions. Faça no laminador ou no cortador."
 	]
-	quest.20000000900001.title: "Fio de Cobre"
-	quest.20000000900002.quest_desc: [
+	quest.0020000000900001.title: "Fio de Cobre"
+	quest.0020000000900002.quest_desc: [
 		"Barra fina de cobre para fabricar peças."
 	]
-	quest.20000000900002.title: "Barra de Cobre"
-	quest.20000000900003.quest_desc: [
+	quest.0020000000900002.title: "Barra de Cobre"
+	quest.0020000000900003.quest_desc: [
 		"Barra de ferro, usada em peças elétricas."
 	]
-	quest.20000000900003.title: "Barra de Ferro"
-	quest.20000000900004.quest_desc: [
+	quest.0020000000900003.title: "Barra de Ferro"
+	quest.0020000000900004.quest_desc: [
 		"Barra de latão, para peças mais resistentes."
 	]
-	quest.20000000900004.title: "Barra de Latão"
-	quest.20000000900005.quest_desc: [
+	quest.0020000000900004.title: "Barra de Latão"
+	quest.0020000000900005.quest_desc: [
 		"Barra de ouro, para bobinas e peças."
 	]
-	quest.20000000900005.title: "Barra de Ouro"
-	quest.20000000900006.quest_desc: [
+	quest.0020000000900005.title: "Barra de Ouro"
+	quest.0020000000900006.quest_desc: [
 		"Fio de ferro."
 	]
-	quest.20000000900006.title: "Fio de Ferro"
-	quest.20000000900007.quest_desc: [
+	quest.0020000000900006.title: "Fio de Ferro"
+	quest.0020000000900007.quest_desc: [
 		"Fio de ouro, que conduz melhor."
 	]
-	quest.20000000900007.title: "Fio de Ouro"
-	quest.20000000900008.quest_desc: [
+	quest.0020000000900007.title: "Fio de Ouro"
+	quest.0020000000900008.quest_desc: [
 		"Liga de ouro e prata (eletro), que resiste a mais corrente."
 	]
-	quest.20000000900008.title: "Electro"
-	quest.20000000900009.quest_desc: [
+	quest.0020000000900008.title: "Electro"
+	quest.0020000000900009.quest_desc: [
 		"Pepita de electro."
 	]
-	quest.20000000900009.title: "Pepita de Electro"
-	quest.20000000900010.quest_desc: [
+	quest.0020000000900009.title: "Pepita de Electro"
+	quest.0020000000900010.quest_desc: [
 		"Chapa de electro."
 	]
-	quest.20000000900010.title: "Chapa de Electro"
-	quest.20000000900011.quest_desc: [
+	quest.0020000000900010.title: "Chapa de Electro"
+	quest.0020000000900011.quest_desc: [
 		"Barra de electro."
 	]
-	quest.20000000900011.title: "Barra de Electro"
-	quest.20000000900012.quest_desc: [
+	quest.0020000000900011.title: "Barra de Electro"
+	quest.0020000000900012.quest_desc: [
 		"Fio de electro, o mais eficiente."
 	]
-	quest.20000000900012.title: "Fio de Electro"
-	quest.20000000900013.quest_desc: [
+	quest.0020000000900012.title: "Fio de Electro"
+	quest.0020000000900013.quest_desc: [
 		"Chapa de zinco."
 	]
-	quest.20000000900013.title: "Chapa de Zinco"
-	quest.20000000900014.quest_desc: [
+	quest.0020000000900013.title: "Chapa de Zinco"
+	quest.0020000000900014.quest_desc: [
 		"Máquina que transforma lingotes em fios e barras."
 	]
-	quest.20000000900014.title: "Laminador"
-	quest.20000000900015.quest_desc: [
+	quest.0020000000900014.title: "Laminador"
+	quest.0020000000900015.quest_desc: [
 		"Suporte para enrolar fio."
 	]
-	quest.20000000900015.title: "Bobina Vazia"
-	quest.20000000900016.quest_desc: [
+	quest.0020000000900015.title: "Bobina Vazia"
+	quest.0020000000900016.quest_desc: [
 		"Bobina com fio de cobre, usada em motores."
 	]
-	quest.20000000900016.title: "Bobina de Cobre"
-	quest.20000000900017.quest_desc: [
+	quest.0020000000900016.title: "Bobina de Cobre"
+	quest.0020000000900017.quest_desc: [
 		"Bobina com fio de ouro."
 	]
-	quest.20000000900017.title: "Bobina de Ouro"
-	quest.20000000900018.quest_desc: [
+	quest.0020000000900017.title: "Bobina de Ouro"
+	quest.0020000000900018.quest_desc: [
 		"Bobina com fio de electro."
 	]
-	quest.20000000900018.title: "Bobina de Electro"
-	quest.20000000900019.quest_desc: [
+	quest.0020000000900018.title: "Bobina de Electro"
+	quest.0020000000900019.quest_desc: [
 		"Gira usando eletricidade. Substitui o motor de manivela em várias máquinas."
 	]
-	quest.20000000900019.title: "Motor Elétrico"
-	quest.20000000900020.quest_desc: [
+	quest.0020000000900019.title: "Motor Elétrico"
+	quest.0020000000900020.quest_desc: [
 		"Gera eletricidade a partir da rotação do Create."
 	]
-	quest.20000000900020.title: "Alternador"
-	quest.20000000900021.quest_desc: [
+	quest.0020000000900020.title: "Alternador"
+	quest.0020000000900021.quest_desc: [
 		"Motor de precisão, que controla a velocidade e o sentido."
 	]
-	quest.20000000900021.title: "Servomotor"
-	quest.20000000900022.quest_desc: [
+	quest.0020000000900021.title: "Servomotor"
+	quest.0020000000900022.quest_desc: [
 		"Guarda um pouco de energia."
 	]
-	quest.20000000900022.title: "Capacitor"
-	quest.20000000900023.quest_desc: [
+	quest.0020000000900022.title: "Capacitor"
+	quest.0020000000900023.quest_desc: [
 		"Banco de energia em várias camadas."
 	]
-	quest.20000000900023.title: "Acumulador"
-	quest.20000000900024.quest_desc: [
+	quest.0020000000900023.title: "Acumulador"
+	quest.0020000000900024.quest_desc: [
 		"Liga os blocos elétricos com cabos."
 	]
-	quest.20000000900024.title: "Conector Pequeno"
-	quest.20000000900025.quest_desc: [
+	quest.0020000000900024.title: "Conector Pequeno"
+	quest.0020000000900025.quest_desc: [
 		"Conector para correntes maiores."
 	]
-	quest.20000000900025.title: "Conector Grande"
-	quest.20000000900026.quest_desc: [
+	quest.0020000000900025.title: "Conector Grande"
+	quest.0020000000900026.quest_desc: [
 		"Conector com luz."
 	]
-	quest.20000000900026.title: "Conector Pequeno com Luz"
-	quest.20000000900027.quest_desc: [
+	quest.0020000000900026.title: "Conector Pequeno com Luz"
+	quest.0020000000900027.quest_desc: [
 		"Liga ou desliga a energia com um sinal."
 	]
-	quest.20000000900027.title: "Relé de Redstone"
-	quest.20000000900029.quest_desc: [
+	quest.0020000000900027.title: "Relé de Redstone"
+	quest.0020000000900029.quest_desc: [
 		"Carrega itens em vagões e engenhocas."
 	]
-	quest.20000000900029.title: "Interface de Energia Portátil"
-	quest.20000000900030.quest_desc: [
+	quest.0020000000900029.title: "Interface de Energia Portátil"
+	quest.0020000000900030.quest_desc: [
 		"Dá choque em criaturas e carrega itens."
 	]
-	quest.20000000900030.title: "Bobina de Tesla"
-	quest.20000000900031.quest_desc: [
+	quest.0020000000900030.title: "Bobina de Tesla"
+	quest.0020000000900031.quest_desc: [
 		"Bomba que usa eletricidade."
 	]
-	quest.20000000900031.title: "Bomba Elétrica"
-	quest.20000000900032.quest_desc: [
+	quest.0020000000900031.title: "Bomba Elétrica"
+	quest.0020000000900032.quest_desc: [
 		"Pó para lixar e polir."
 	]
-	quest.20000000900032.title: "Pó de Diamante"
-	quest.20000000900033.quest_desc: [
+	quest.0020000000900032.title: "Pó de Diamante"
+	quest.0020000000900033.quest_desc: [
 		"Lixa que acelera o polimento."
 	]
-	quest.20000000900033.title: "Lixa de Diamante"
-	quest.20000000900034.quest_desc: [
+	quest.0020000000900033.title: "Lixa de Diamante"
+	quest.0020000000900034.quest_desc: [
 		"Fere quem encosta."
 	]
-	quest.20000000900034.title: "Arame Farpado"
-	quest.20000000900035.quest_desc: [
+	quest.0020000000900034.title: "Arame Farpado"
+	quest.0020000000900035.quest_desc: [
 		"Resto de plantas, prensado pela máquina. Serve de combustível."
 	]
-	quest.20000000900035.title: "Biomassa"
-	quest.20000000900036.quest_desc: [
+	quest.0020000000900035.title: "Biomassa"
+	quest.0020000000900036.quest_desc: [
 		"Biomassa prensada."
 	]
-	quest.20000000900036.title: "Pelota de Biomassa"
-	quest.20000000900037.quest_desc: [
+	quest.0020000000900036.title: "Pelota de Biomassa"
+	quest.0020000000900037.quest_desc: [
 		"Combustível compacto."
 	]
-	quest.20000000900037.title: "Bloco de Biomassa"
-	quest.20000000900038.quest_desc: [
+	quest.0020000000900037.title: "Bloco de Biomassa"
+	quest.0020000000900038.quest_desc: [
 		"Combustível líquido feito de plantas."
 	]
-	quest.20000000900038.title: "Bioetanol"
-	quest.20000000900039.quest_desc: [
+	quest.0020000000900038.title: "Bioetanol"
+	quest.0020000000900039.quest_desc: [
 		"Óleo extraído de sementes."
 	]
-	quest.20000000900039.title: "Óleo de Semente"
-	quest.20000000900040.quest_desc: [
+	quest.0020000000900039.title: "Óleo de Semente"
+	quest.0020000000900040.quest_desc: [
 		"Canudo para beber."
 	]
-	quest.20000000900040.title: "Canudo"
-	quest.20000000900041.quest_desc: [
+	quest.0020000000900040.title: "Canudo"
+	quest.0020000000900041.quest_desc: [
 		"Massa de bolo, para a receita da máquina."
 	]
-	quest.20000000900041.title: "Base de Bolo"
-	quest.20000000900042.quest_desc: [
+	quest.0020000000900041.title: "Base de Bolo"
+	quest.0020000000900042.quest_desc: [
 		"Base de bolo pronta."
 	]
-	quest.20000000900042.title: "Base de Bolo Assada"
-	quest.20000000900043.quest_desc: [
+	quest.0020000000900042.title: "Base de Bolo Assada"
+	quest.0020000000900043.quest_desc: [
 		"Bolo de chocolate, feito no esquema de bolos."
 	]
-	quest.20000000900043.title: "Bolo de Chocolate"
-	quest.20000000900044.quest_desc: [
+	quest.0020000000900043.title: "Bolo de Chocolate"
+	quest.0020000000900044.quest_desc: [
 		"Bolo de mel."
 	]
-	quest.20000000900044.title: "Bolo de Mel"
-	quest.20000000900045.quest_desc: [
+	quest.0020000000900044.title: "Bolo de Mel"
+	quest.0020000000900045.quest_desc: [
 		"Amuleto de electro."
 	]
-	quest.20000000900045.title: "Amuleto de Ouro Pálido"
+	quest.0020000000900045.title: "Amuleto de Ouro Pálido"
 }

@@ -1,146 +1,146 @@
 {
-	quest.20000000980001.quest_desc: [
+	quest.0020000000980001.quest_desc: [
 		"Cristal feito de redstone, base do AppFlux."
 	]
-	quest.20000000980001.title: "Cristal de Redstone"
-	quest.20000000980002.quest_desc: [
+	quest.0020000000980001.title: "Cristal de Redstone"
+	quest.0020000000980002.quest_desc: [
 		"Cristal de redstone com carga."
 	]
-	quest.20000000980002.title: "Cristal de Redstone Carregado"
-	quest.20000000980003.quest_desc: [
+	quest.0020000000980002.title: "Cristal de Redstone Carregado"
+	quest.0020000000980003.quest_desc: [
 		"Bloco do cristal carregado."
 	]
-	quest.20000000980003.title: "Bloco de Cristal de Redstone Carregado"
-	quest.20000000980004.quest_desc: [
+	quest.0020000000980003.title: "Bloco de Cristal de Redstone Carregado"
+	quest.0020000000980004.quest_desc: [
 		"Resina que isola os circuitos de energia."
 	]
-	quest.20000000980004.title: "Resina Isolante"
-	quest.20000000980005.quest_desc: [
+	quest.0020000000980004.title: "Resina Isolante"
+	quest.0020000000980005.quest_desc: [
 		"Resina endurecida."
 	]
-	quest.20000000980005.title: "Resina Isolante Endurecida"
-	quest.20000000980006.quest_desc: [
+	quest.0020000000980005.title: "Resina Isolante Endurecida"
+	quest.0020000000980006.quest_desc: [
 		"Pó de diamante, feito na prensa."
 	]
-	quest.20000000980006.title: "Pó de Diamante"
-	quest.20000000980007.quest_desc: [
+	quest.0020000000980006.title: "Pó de Diamante"
+	quest.0020000000980007.quest_desc: [
 		"Pó de esmeralda."
 	]
-	quest.20000000980007.title: "Pó de Esmeralda"
-	quest.20000000980008.quest_desc: [
+	quest.0020000000980007.title: "Pó de Esmeralda"
+	quest.0020000000980008.quest_desc: [
 		"Circuito impresso, usado no processador de energia."
 	]
-	quest.20000000980008.title: "Circuito de Energia Impresso"
-	quest.20000000980009.quest_desc: [
+	quest.0020000000980008.title: "Circuito de Energia Impresso"
+	quest.0020000000980009.quest_desc: [
 		"Prensa que imprime o circuito."
 	]
-	quest.20000000980009.title: "Prensa de Processador de Energia"
-	quest.20000000980010.quest_desc: [
+	quest.0020000000980009.title: "Prensa de Processador de Energia"
+	quest.0020000000980010.quest_desc: [
 		"Processador que gerencia FE na rede ME."
 	]
-	quest.20000000980010.title: "Processador de Energia"
-	quest.20000000980011.quest_desc: [
+	quest.0020000000980010.title: "Processador de Energia"
+	quest.0020000000980011.quest_desc: [
 		"Caixa para células de FE."
 	]
-	quest.20000000980011.title: "Caixa de Célula FE"
-	quest.20000000980012.quest_desc: [
+	quest.0020000000980011.title: "Caixa de Célula FE"
+	quest.0020000000980012.quest_desc: [
 		"Menor componente de energia."
 	]
-	quest.20000000980012.title: "Componente de Armazenamento 1k"
-	quest.20000000980013.quest_desc: [
+	quest.0020000000980012.title: "Componente de Armazenamento 1k"
+	quest.0020000000980013.quest_desc: [
 		"Componente de energia 4k."
 	]
-	quest.20000000980013.title: "Componente de Armazenamento 4k"
-	quest.20000000980014.quest_desc: [
+	quest.0020000000980013.title: "Componente de Armazenamento 4k"
+	quest.0020000000980014.quest_desc: [
 		"Componente de energia 16k."
 	]
-	quest.20000000980014.title: "Componente de Armazenamento 16k"
-	quest.20000000980015.quest_desc: [
+	quest.0020000000980014.title: "Componente de Armazenamento 16k"
+	quest.0020000000980015.quest_desc: [
 		"Componente de energia 64k."
 	]
-	quest.20000000980015.title: "Componente de Armazenamento 64k"
-	quest.20000000980016.quest_desc: [
+	quest.0020000000980015.title: "Componente de Armazenamento 64k"
+	quest.0020000000980016.quest_desc: [
 		"Componente de energia 256k."
 	]
-	quest.20000000980016.title: "Componente de Armazenamento 256k"
-	quest.20000000980017.quest_desc: [
+	quest.0020000000980016.title: "Componente de Armazenamento 256k"
+	quest.0020000000980017.quest_desc: [
 		"Componente de energia 1M."
 	]
-	quest.20000000980017.title: "Componente de Armazenamento 1M"
-	quest.20000000980018.quest_desc: [
+	quest.0020000000980017.title: "Componente de Armazenamento 1M"
+	quest.0020000000980018.quest_desc: [
 		"Componente de energia 4M."
 	]
-	quest.20000000980018.title: "Componente de Armazenamento 4M"
-	quest.20000000980019.quest_desc: [
+	quest.0020000000980018.title: "Componente de Armazenamento 4M"
+	quest.0020000000980019.quest_desc: [
 		"Componente de energia 16M."
 	]
-	quest.20000000980019.title: "Componente de Armazenamento 16M"
-	quest.20000000980020.quest_desc: [
+	quest.0020000000980019.title: "Componente de Armazenamento 16M"
+	quest.0020000000980020.quest_desc: [
 		"Componente de energia 64M."
 	]
-	quest.20000000980020.title: "Componente de Armazenamento 64M"
-	quest.20000000980021.quest_desc: [
+	quest.0020000000980020.title: "Componente de Armazenamento 64M"
+	quest.0020000000980021.quest_desc: [
 		"O maior componente de energia."
 	]
-	quest.20000000980021.title: "Componente de Armazenamento 256M"
-	quest.20000000980022.quest_desc: [
+	quest.0020000000980021.title: "Componente de Armazenamento 256M"
+	quest.0020000000980022.quest_desc: [
 		"Guarda FE na rede ME."
 	]
-	quest.20000000980022.title: "Célula FE 1k"
-	quest.20000000980023.quest_desc: [
+	quest.0020000000980022.title: "Célula FE 1k"
+	quest.0020000000980023.quest_desc: [
 		"Célula de FE 4k."
 	]
-	quest.20000000980023.title: "Célula FE 4k"
-	quest.20000000980024.quest_desc: [
+	quest.0020000000980023.title: "Célula FE 4k"
+	quest.0020000000980024.quest_desc: [
 		"Célula de FE 16k."
 	]
-	quest.20000000980024.title: "Célula FE 16k"
-	quest.20000000980025.quest_desc: [
+	quest.0020000000980024.title: "Célula FE 16k"
+	quest.0020000000980025.quest_desc: [
 		"Célula de FE 64k."
 	]
-	quest.20000000980025.title: "Célula FE 64k"
-	quest.20000000980026.quest_desc: [
+	quest.0020000000980025.title: "Célula FE 64k"
+	quest.0020000000980026.quest_desc: [
 		"Célula de FE 256k."
 	]
-	quest.20000000980026.title: "Célula FE 256k"
-	quest.20000000980027.quest_desc: [
+	quest.0020000000980026.title: "Célula FE 256k"
+	quest.0020000000980027.quest_desc: [
 		"Célula de FE 1M."
 	]
-	quest.20000000980027.title: "Célula FE 1M"
-	quest.20000000980028.quest_desc: [
+	quest.0020000000980027.title: "Célula FE 1M"
+	quest.0020000000980028.quest_desc: [
 		"Célula de FE 4M."
 	]
-	quest.20000000980028.title: "Célula FE 4M"
-	quest.20000000980029.quest_desc: [
+	quest.0020000000980028.title: "Célula FE 4M"
+	quest.0020000000980029.quest_desc: [
 		"Célula de FE 16M."
 	]
-	quest.20000000980029.title: "Célula FE 16M"
-	quest.20000000980030.quest_desc: [
+	quest.0020000000980029.title: "Célula FE 16M"
+	quest.0020000000980030.quest_desc: [
 		"Célula de FE 64M."
 	]
-	quest.20000000980030.title: "Célula FE 64M"
-	quest.20000000980031.quest_desc: [
+	quest.0020000000980030.title: "Célula FE 64M"
+	quest.0020000000980031.quest_desc: [
 		"A maior célula de FE."
 	]
-	quest.20000000980031.title: "Célula FE 256M"
-	quest.20000000980032.quest_desc: [
+	quest.0020000000980031.title: "Célula FE 256M"
+	quest.0020000000980032.quest_desc: [
 		"Célula FE portátil."
 	]
-	quest.20000000980032.title: "Célula Portátil FE 1k"
-	quest.20000000980033.quest_desc: [
+	quest.0020000000980032.title: "Célula Portátil FE 1k"
+	quest.0020000000980033.quest_desc: [
 		"Célula FE portátil 64k."
 	]
-	quest.20000000980033.title: "Célula Portátil FE 64k"
-	quest.20000000980034.quest_desc: [
+	quest.0020000000980033.title: "Célula Portátil FE 64k"
+	quest.0020000000980034.quest_desc: [
 		"Célula FE portátil 1M."
 	]
-	quest.20000000980034.title: "Célula Portátil FE 1M"
-	quest.20000000980035.quest_desc: [
+	quest.0020000000980034.title: "Célula Portátil FE 1M"
+	quest.0020000000980035.quest_desc: [
 		"Liga a rede ME à energia de máquinas ao lado."
 	]
-	quest.20000000980035.title: "Acessor de Fluxo"
-	quest.20000000980036.quest_desc: [
+	quest.0020000000980035.title: "Acessor de Fluxo"
+	quest.0020000000980036.quest_desc: [
 		"Cartão que carrega energia nas máquinas."
 	]
-	quest.20000000980036.title: "Cartão de Indução"
+	quest.0020000000980036.title: "Cartão de Indução"
 }

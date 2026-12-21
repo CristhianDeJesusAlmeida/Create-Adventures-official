@@ -1,278 +1,278 @@
 {
-	quest.20000000730001.quest_desc: [
+	quest.0020000000730001.quest_desc: [
 		"A decorative lantern made of sourcestone."
 	]
-	quest.20000000730001.title: "Sourcestone Lantern"
-	quest.20000000730002.quest_desc: [
+	quest.0020000000730001.title: "Sourcestone Lantern"
+	quest.0020000000730002.quest_desc: [
 		"A lantern that glows with magelight."
 	]
-	quest.20000000730002.title: "Magelight Lantern"
-	quest.20000000730003.quest_desc: [
+	quest.0020000000730002.title: "Magelight Lantern"
+	quest.0020000000730003.quest_desc: [
 		"An archwood lantern."
 	]
-	quest.20000000730003.title: "Archwood Lantern"
-	quest.20000000730004.quest_desc: [
+	quest.0020000000730003.title: "Archwood Lantern"
+	quest.0020000000730004.quest_desc: [
 		"A golden lantern."
 	]
-	quest.20000000730004.title: "Golden Lantern"
-	quest.20000000730005.quest_desc: [
+	quest.0020000000730004.title: "Golden Lantern"
+	quest.0020000000730005.quest_desc: [
 		"A decorative chain."
 	]
-	quest.20000000730005.title: "Sourcestone Chain"
-	quest.20000000730006.quest_desc: [
+	quest.0020000000730005.title: "Sourcestone Chain"
+	quest.0020000000730006.quest_desc: [
 		"A sourcestone door."
 	]
-	quest.20000000730006.title: "Sourcestone Door"
-	quest.20000000730007.quest_desc: [
+	quest.0020000000730006.title: "Sourcestone Door"
+	quest.0020000000730007.quest_desc: [
 		"A sourcestone wall."
 	]
-	quest.20000000730007.title: "Sourcestone Wall"
-	quest.20000000730008.quest_desc: [
+	quest.0020000000730007.title: "Sourcestone Wall"
+	quest.0020000000730008.quest_desc: [
 		"A decorative magebloom carpet."
 	]
-	quest.20000000730008.title: "Magebloom Carpet"
-	quest.20000000730009.quest_desc: [
+	quest.0020000000730008.title: "Magebloom Carpet"
+	quest.0020000000730009.quest_desc: [
 		"Points the way back to a marked place."
 	]
-	quest.20000000730009.title: "Pathfinder"
-	quest.20000000730010.quest_desc: [
+	quest.0020000000730009.title: "Pathfinder"
+	quest.0020000000730010.quest_desc: [
 		"A bag that stores items to take with you."
 	]
-	quest.20000000730010.title: "Handy Bag"
-	quest.20000000730011.quest_desc: [
+	quest.0020000000730010.title: "Handy Bag"
+	quest.0020000000730011.quest_desc: [
 		"Holds several warp scrolls in a single item."
 	]
-	quest.20000000730011.title: "Warp Index"
-	quest.20000000730012.quest_desc: [
+	quest.0020000000730011.title: "Warp Index"
+	quest.0020000000730012.quest_desc: [
 		"A stable version of the index, with no loss on use."
 	]
-	quest.20000000730012.title: "Stabilized Warp Index"
-	quest.20000000730013.quest_desc: [
+	quest.0020000000730012.title: "Stabilized Warp Index"
+	quest.0020000000730013.quest_desc: [
 		"A block that gathers warp points."
 	]
-	quest.20000000730013.title: "Warp Nexus"
-	quest.20000000730014.quest_desc: [
+	quest.0020000000730013.title: "Warp Nexus"
+	quest.0020000000730014.quest_desc: [
 		"An upgraded version of the dominion wand."
 	]
-	quest.20000000730014.title: "Advanced Dominion Wand"
-	quest.20000000730015.quest_desc: [
+	quest.0020000000730014.title: "Advanced Dominion Wand"
+	quest.0020000000730015.quest_desc: [
 		"Stores the experience of whoever uses it."
 	]
-	quest.20000000730015.title: "Experience Jar"
-	quest.20000000730016.quest_desc: [
+	quest.0020000000730015.title: "Experience Jar"
+	quest.0020000000730016.quest_desc: [
 		"A source jar linked between distant points."
 	]
-	quest.20000000730016.title: "Ender Source Jar"
-	quest.20000000730017.quest_desc: [
+	quest.0020000000730016.title: "Ender Source Jar"
+	quest.0020000000730017.quest_desc: [
 		"Spawns creatures using source."
 	]
-	quest.20000000730017.title: "Source Spawner"
-	quest.20000000730018.quest_desc: [
+	quest.0020000000730017.title: "Source Spawner"
+	quest.0020000000730018.quest_desc: [
 		"Grants night vision while it holds a charge."
 	]
-	quest.20000000730018.title: "Night Vision Charm"
-	quest.20000000730019.quest_desc: [
+	quest.0020000000730018.title: "Night Vision Charm"
+	quest.0020000000730019.quest_desc: [
 		"Prevents fall damage."
 	]
-	quest.20000000730019.title: "Feather Charm"
-	quest.20000000730020.quest_desc: [
+	quest.0020000000730019.title: "Feather Charm"
+	quest.0020000000730020.quest_desc: [
 		"Grants fire resistance."
 	]
-	quest.20000000730020.title: "Fire Resistance Charm"
-	quest.20000000730021.quest_desc: [
+	quest.0020000000730020.title: "Fire Resistance Charm"
+	quest.0020000000730021.quest_desc: [
 		"Lets you breathe underwater."
 	]
-	quest.20000000730021.title: "Ocean Charm"
-	quest.20000000730022.quest_desc: [
+	quest.0020000000730021.title: "Ocean Charm"
+	quest.0020000000730022.quest_desc: [
 		"Saves you from falling into the void."
 	]
-	quest.20000000730022.title: "Void Charm"
-	quest.20000000730023.quest_desc: [
+	quest.0020000000730022.title: "Void Charm"
+	quest.0020000000730023.quest_desc: [
 		"Works like a rechargeable totem of undying."
 	]
-	quest.20000000730023.title: "Second Wind Charm"
-	quest.20000000730024.quest_desc: [
+	quest.0020000000730023.title: "Second Wind Charm"
+	quest.0020000000730024.quest_desc: [
 		"Makes piglins peaceful."
 	]
-	quest.20000000730024.title: "Golden Friendship Charm"
-	quest.20000000730025.quest_desc: [
+	quest.0020000000730024.title: "Golden Friendship Charm"
+	quest.0020000000730025.quest_desc: [
 		"The base part of AE2 source cells."
 	]
-	quest.20000000730025.title: "Source Cell Housing"
-	quest.20000000730026.quest_desc: [
+	quest.0020000000730025.title: "Source Cell Housing"
+	quest.0020000000730026.quest_desc: [
 		"A source jar linked to the ME network."
 	]
-	quest.20000000730026.title: "ME Source Jar"
-	quest.20000000730027.quest_desc: [
+	quest.0020000000730026.title: "ME Source Jar"
+	quest.0020000000730027.quest_desc: [
 		"Passes source from the ME network to other blocks."
 	]
-	quest.20000000730027.title: "ME Source Converter"
-	quest.20000000730028.quest_desc: [
+	quest.0020000000730027.title: "ME Source Converter"
+	quest.0020000000730028.quest_desc: [
 		"Stores source on the ME network."
 	]
-	quest.20000000730028.title: "1k Source Cell"
-	quest.20000000730029.quest_desc: [
+	quest.0020000000730028.title: "1k Source Cell"
+	quest.0020000000730029.quest_desc: [
 		"Stores more source."
 	]
-	quest.20000000730029.title: "4k Source Cell"
-	quest.20000000730030.quest_desc: [
+	quest.0020000000730029.title: "4k Source Cell"
+	quest.0020000000730030.quest_desc: [
 		"Stores even more source."
 	]
-	quest.20000000730030.title: "16k Source Cell"
-	quest.20000000730031.quest_desc: [
+	quest.0020000000730030.title: "16k Source Cell"
+	quest.0020000000730031.quest_desc: [
 		"A source cell you carry with you."
 	]
-	quest.20000000730031.title: "1k Portable Source Cell"
-	quest.20000000730032.quest_desc: [
+	quest.0020000000730031.title: "1k Portable Source Cell"
+	quest.0020000000730032.quest_desc: [
 		"Carries source between two points, with no cables."
 	]
-	quest.20000000730032.title: "Source P2P Tunnel"
-	quest.20000000730033.quest_desc: [
+	quest.0020000000730032.title: "Source P2P Tunnel"
+	quest.0020000000730033.quest_desc: [
 		"Carries spells between two points."
 	]
-	quest.20000000730033.title: "Spell P2P Tunnel"
-	quest.20000000730034.quest_desc: [
+	quest.0020000000730033.title: "Spell P2P Tunnel"
+	quest.0020000000730034.quest_desc: [
 		"An Ars Ocultas altar, used in rituals that link Ars Nouveau to Occultism."
 	]
-	quest.20000000730034.title: "Sacrificial Altar"
-	quest.20000000730035.quest_desc: [
+	quest.0020000000730034.title: "Sacrificial Altar"
+	quest.0020000000730035.quest_desc: [
 		"A mix of fire and air. Made in the imbuement chamber. It is the base of everything in this element."
 	]
-	quest.20000000730035.title: "Ash Essence"
-	quest.20000000730036.quest_desc: [
+	quest.0020000000730035.title: "Ash Essence"
+	quest.0020000000730036.quest_desc: [
 		"A focus that strengthens ash element spells."
 	]
-	quest.20000000730036.title: "Ash Focus"
-	quest.20000000730037.quest_desc: [
+	quest.0020000000730036.title: "Ash Focus"
+	quest.0020000000730037.quest_desc: [
 		"Ash element mage robes. Evolves from two Ars Elemental robes."
 	]
-	quest.20000000730037.title: "Ash Robes"
-	quest.20000000730038.quest_desc: [
+	quest.0020000000730037.title: "Ash Robes"
+	quest.0020000000730038.quest_desc: [
 		"Heavy armor of the ash element. Evolves from two Ars Elemental armors."
 	]
-	quest.20000000730038.title: "Ash Chestplate"
-	quest.20000000730039.quest_desc: [
+	quest.0020000000730038.title: "Ash Chestplate"
+	quest.0020000000730039.quest_desc: [
 		"A bracelet of the ash element."
 	]
-	quest.20000000730039.title: "Ash Bracelet"
-	quest.20000000730040.quest_desc: [
+	quest.0020000000730039.title: "Ash Bracelet"
+	quest.0020000000730040.quest_desc: [
 		"A mix of water and air. Made in the imbuement chamber. It is the base of everything in this element."
 	]
-	quest.20000000730040.title: "Storm Essence"
-	quest.20000000730041.quest_desc: [
+	quest.0020000000730040.title: "Storm Essence"
+	quest.0020000000730041.quest_desc: [
 		"A focus that strengthens storm element spells."
 	]
-	quest.20000000730041.title: "Storm Focus"
-	quest.20000000730042.quest_desc: [
+	quest.0020000000730041.title: "Storm Focus"
+	quest.0020000000730042.quest_desc: [
 		"Storm element mage robes. Evolves from two Ars Elemental robes."
 	]
-	quest.20000000730042.title: "Storm Robes"
-	quest.20000000730043.quest_desc: [
+	quest.0020000000730042.title: "Storm Robes"
+	quest.0020000000730043.quest_desc: [
 		"Heavy armor of the storm element. Evolves from two Ars Elemental armors."
 	]
-	quest.20000000730043.title: "Storm Chestplate"
-	quest.20000000730044.quest_desc: [
+	quest.0020000000730043.title: "Storm Chestplate"
+	quest.0020000000730044.quest_desc: [
 		"A bracelet of the storm element."
 	]
-	quest.20000000730044.title: "Storm Bracelet"
-	quest.20000000730045.quest_desc: [
+	quest.0020000000730044.title: "Storm Bracelet"
+	quest.0020000000730045.quest_desc: [
 		"A mix of water and fire. Made in the imbuement chamber. It is the base of everything in this element."
 	]
-	quest.20000000730045.title: "Steam Essence"
-	quest.20000000730046.quest_desc: [
+	quest.0020000000730045.title: "Steam Essence"
+	quest.0020000000730046.quest_desc: [
 		"A focus that strengthens steam element spells."
 	]
-	quest.20000000730046.title: "Steam Focus"
-	quest.20000000730047.quest_desc: [
+	quest.0020000000730046.title: "Steam Focus"
+	quest.0020000000730047.quest_desc: [
 		"Steam element mage robes. Evolves from two Ars Elemental robes."
 	]
-	quest.20000000730047.title: "Steam Robes"
-	quest.20000000730048.quest_desc: [
+	quest.0020000000730047.title: "Steam Robes"
+	quest.0020000000730048.quest_desc: [
 		"Heavy armor of the steam element. Evolves from two Ars Elemental armors."
 	]
-	quest.20000000730048.title: "Steam Chestplate"
-	quest.20000000730049.quest_desc: [
+	quest.0020000000730048.title: "Steam Chestplate"
+	quest.0020000000730049.quest_desc: [
 		"A bracelet of the steam element."
 	]
-	quest.20000000730049.title: "Steam Bracelet"
-	quest.20000000730050.quest_desc: [
+	quest.0020000000730049.title: "Steam Bracelet"
+	quest.0020000000730050.quest_desc: [
 		"A mix of water and earth. Made in the imbuement chamber. It is the base of everything in this element."
 	]
-	quest.20000000730050.title: "Swamp Essence"
-	quest.20000000730051.quest_desc: [
+	quest.0020000000730050.title: "Swamp Essence"
+	quest.0020000000730051.quest_desc: [
 		"A focus that strengthens swamp element spells."
 	]
-	quest.20000000730051.title: "Swamp Focus"
-	quest.20000000730052.quest_desc: [
+	quest.0020000000730051.title: "Swamp Focus"
+	quest.0020000000730052.quest_desc: [
 		"Swamp element mage robes. Evolves from two Ars Elemental robes."
 	]
-	quest.20000000730052.title: "Swamp Robes"
-	quest.20000000730053.quest_desc: [
+	quest.0020000000730052.title: "Swamp Robes"
+	quest.0020000000730053.quest_desc: [
 		"Heavy armor of the swamp element. Evolves from two Ars Elemental armors."
 	]
-	quest.20000000730053.title: "Swamp Chestplate"
-	quest.20000000730054.quest_desc: [
+	quest.0020000000730053.title: "Swamp Chestplate"
+	quest.0020000000730054.quest_desc: [
 		"A bracelet of the swamp element."
 	]
-	quest.20000000730054.title: "Swamp Bracelet"
-	quest.20000000730055.quest_desc: [
+	quest.0020000000730054.title: "Swamp Bracelet"
+	quest.0020000000730055.quest_desc: [
 		"A mix of fire and earth. Made in the imbuement chamber. It is the base of everything in this element."
 	]
-	quest.20000000730055.title: "Lava Essence"
-	quest.20000000730056.quest_desc: [
+	quest.0020000000730055.title: "Lava Essence"
+	quest.0020000000730056.quest_desc: [
 		"A focus that strengthens lava element spells."
 	]
-	quest.20000000730056.title: "Lava Focus"
-	quest.20000000730057.quest_desc: [
+	quest.0020000000730056.title: "Lava Focus"
+	quest.0020000000730057.quest_desc: [
 		"Lava element mage robes. Evolves from two Ars Elemental robes."
 	]
-	quest.20000000730057.title: "Lava Robes"
-	quest.20000000730058.quest_desc: [
+	quest.0020000000730057.title: "Lava Robes"
+	quest.0020000000730058.quest_desc: [
 		"Heavy armor of the lava element. Evolves from two Ars Elemental armors."
 	]
-	quest.20000000730058.title: "Lava Chestplate"
-	quest.20000000730059.quest_desc: [
+	quest.0020000000730058.title: "Lava Chestplate"
+	quest.0020000000730059.quest_desc: [
 		"A bracelet of the lava element."
 	]
-	quest.20000000730059.title: "Lava Bracelet"
-	quest.20000000730060.quest_desc: [
+	quest.0020000000730059.title: "Lava Bracelet"
+	quest.0020000000730060.quest_desc: [
 		"A mix of earth and air. Made in the imbuement chamber. It is the base of everything in this element."
 	]
-	quest.20000000730060.title: "Sand Essence"
-	quest.20000000730061.quest_desc: [
+	quest.0020000000730060.title: "Sand Essence"
+	quest.0020000000730061.quest_desc: [
 		"A focus that strengthens sand element spells."
 	]
-	quest.20000000730061.title: "Sand Focus"
-	quest.20000000730062.quest_desc: [
+	quest.0020000000730061.title: "Sand Focus"
+	quest.0020000000730062.quest_desc: [
 		"Sand element mage robes. Evolves from two Ars Elemental robes."
 	]
-	quest.20000000730062.title: "Sand Robes"
-	quest.20000000730063.quest_desc: [
+	quest.0020000000730062.title: "Sand Robes"
+	quest.0020000000730063.quest_desc: [
 		"Heavy armor of the sand element. Evolves from two Ars Elemental armors."
 	]
-	quest.20000000730063.title: "Sand Chestplate"
-	quest.20000000730064.quest_desc: [
+	quest.0020000000730063.title: "Sand Chestplate"
+	quest.0020000000730064.quest_desc: [
 		"A bracelet of the sand element."
 	]
-	quest.20000000730064.title: "Sand Bracelet"
-	quest.20000000730065.quest_desc: [
+	quest.0020000000730064.title: "Sand Bracelet"
+	quest.0020000000730065.quest_desc: [
 		"Unites the four elements. Made in the imbuement chamber."
 	]
-	quest.20000000730065.title: "Elemancer Shard"
-	quest.20000000730066.quest_desc: [
+	quest.0020000000730065.title: "Elemancer Shard"
+	quest.0020000000730066.quest_desc: [
 		"Final evolution: combines two items of different elements."
 	]
-	quest.20000000730066.title: "Elemancer Focus"
-	quest.20000000730067.quest_desc: [
+	quest.0020000000730066.title: "Elemancer Focus"
+	quest.0020000000730067.quest_desc: [
 		"Final evolution: combines two items of different elements."
 	]
-	quest.20000000730067.title: "Elemancer Robes"
-	quest.20000000730068.quest_desc: [
+	quest.0020000000730067.title: "Elemancer Robes"
+	quest.0020000000730068.quest_desc: [
 		"Final evolution: combines two items of different elements."
 	]
-	quest.20000000730068.title: "Elemancer Chestplate"
-	quest.20000000730069.quest_desc: [
+	quest.0020000000730068.title: "Elemancer Chestplate"
+	quest.0020000000730069.quest_desc: [
 		"Final evolution: combines two items of different elements."
 	]
-	quest.20000000730069.title: "Elemancer Bracelet"
+	quest.0020000000730069.title: "Elemancer Bracelet"
 }

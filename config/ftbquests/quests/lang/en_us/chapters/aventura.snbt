@@ -1,322 +1,322 @@
 {
-	quest.20000000700001.quest_desc: [
+	quest.0020000000700001.quest_desc: [
 		"Summoning item that opens the way to the Cataclysm bosses."
 	]
-	quest.20000000700001.title: "Netherite Effigy"
-	quest.20000000700002.quest_desc: [
+	quest.0020000000700001.title: "Netherite Effigy"
+	quest.0020000000700002.quest_desc: [
 		"Metal taken from the Ancient Remnant. Used in weapons and in the fusion anvil."
 	]
-	quest.20000000700002.title: "Ancient Metal Ingot"
-	quest.20000000700003.quest_desc: [
+	quest.0020000000700002.title: "Ancient Metal Ingot"
+	quest.0020000000700003.quest_desc: [
 		"A spear of ancient metal."
 	]
-	quest.20000000700003.title: "Ancient Spear"
-	quest.20000000700004.quest_desc: [
+	quest.0020000000700003.title: "Ancient Spear"
+	quest.0020000000700004.quest_desc: [
 		"A dark, tough alloy."
 	]
-	quest.20000000700004.title: "Black Steel"
-	quest.20000000700005.quest_desc: [
+	quest.0020000000700004.title: "Black Steel"
+	quest.0020000000700005.quest_desc: [
 		"A black steel tool."
 	]
-	quest.20000000700005.title: "Black Steel Sword"
-	quest.20000000700006.quest_desc: [
+	quest.0020000000700005.title: "Black Steel Sword"
+	quest.0020000000700006.quest_desc: [
 		"A black steel tool."
 	]
-	quest.20000000700006.title: "Black Steel Pickaxe"
-	quest.20000000700007.quest_desc: [
+	quest.0020000000700006.title: "Black Steel Pickaxe"
+	quest.0020000000700007.quest_desc: [
 		"A black steel tool."
 	]
-	quest.20000000700007.title: "Black Steel Axe"
-	quest.20000000700008.quest_desc: [
+	quest.0020000000700007.title: "Black Steel Axe"
+	quest.0020000000700008.quest_desc: [
 		"A black steel tool."
 	]
-	quest.20000000700008.title: "Black Steel Shovel"
-	quest.20000000700009.quest_desc: [
+	quest.0020000000700008.title: "Black Steel Shovel"
+	quest.0020000000700009.quest_desc: [
 		"A black steel tool."
 	]
-	quest.20000000700009.title: "Black Steel Hoe"
-	quest.20000000700010.quest_desc: [
+	quest.0020000000700009.title: "Black Steel Hoe"
+	quest.0020000000700010.quest_desc: [
 		"A black steel tool."
 	]
-	quest.20000000700010.title: "Black Steel Targe Shield"
-	quest.20000000700011.quest_desc: [
+	quest.0020000000700010.title: "Black Steel Targe Shield"
+	quest.0020000000700011.quest_desc: [
 		"An anvil that fuses boss items into gear."
 	]
-	quest.20000000700011.title: "Mechanical Fusion Anvil"
-	quest.20000000700012.quest_desc: [
+	quest.0020000000700011.title: "Mechanical Fusion Anvil"
+	quest.0020000000700012.quest_desc: [
 		"A forge that creates the most advanced gear."
 	]
-	quest.20000000700012.title: "Void Forge"
-	quest.20000000700013.quest_desc: [
+	quest.0020000000700012.title: "Void Forge"
+	quest.0020000000700013.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700013.title: "Desert Eye"
-	quest.20000000700014.quest_desc: [
+	quest.0020000000700013.title: "Desert Eye"
+	quest.0020000000700014.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700014.title: "Monstrous Eye"
-	quest.20000000700015.quest_desc: [
+	quest.0020000000700014.title: "Monstrous Eye"
+	quest.0020000000700015.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700015.title: "Void Eye"
-	quest.20000000700016.quest_desc: [
+	quest.0020000000700015.title: "Void Eye"
+	quest.0020000000700016.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700016.title: "Flame Eye"
-	quest.20000000700017.quest_desc: [
+	quest.0020000000700016.title: "Flame Eye"
+	quest.0020000000700017.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700017.title: "Storm Eye"
-	quest.20000000700018.quest_desc: [
+	quest.0020000000700017.title: "Storm Eye"
+	quest.0020000000700018.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700018.title: "Mechanical Eye"
-	quest.20000000700019.quest_desc: [
+	quest.0020000000700018.title: "Mechanical Eye"
+	quest.0020000000700019.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700019.title: "Abyss Eye"
-	quest.20000000700020.quest_desc: [
+	quest.0020000000700019.title: "Abyss Eye"
+	quest.0020000000700020.quest_desc: [
 		"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 	]
-	quest.20000000700020.title: "Cursed Eye"
-	quest.20000000700021.quest_desc: [
+	quest.0020000000700020.title: "Cursed Eye"
+	quest.0020000000700021.quest_desc: [
 		"Summoning item from Mowzie's Cataclysm."
 	]
-	quest.20000000700021.title: "Frostmaw Eye"
-	quest.20000000700022.quest_desc: [
+	quest.0020000000700021.title: "Frostmaw Eye"
+	quest.0020000000700022.quest_desc: [
 		"Summoning item from Mowzie's Cataclysm."
 	]
-	quest.20000000700022.title: "Sun Bird Eye"
-	quest.20000000700023.quest_desc: [
+	quest.0020000000700022.title: "Sun Bird Eye"
+	quest.0020000000700023.quest_desc: [
 		"Summoning item from Mowzie's Cataclysm."
 	]
-	quest.20000000700023.title: "Sculptor Eye"
-	quest.20000000700024.quest_desc: [
+	quest.0020000000700023.title: "Sculptor Eye"
+	quest.0020000000700024.quest_desc: [
 		"Summoning item from Mowzie's Cataclysm."
 	]
-	quest.20000000700024.title: "Wrought Eye"
-	quest.20000000700025.quest_desc: [
+	quest.0020000000700024.title: "Wrought Eye"
+	quest.0020000000700025.quest_desc: [
 		"Cursed metal from the Cataclysm bosses."
 	]
-	quest.20000000700025.title: "Cursium Ingot"
-	quest.20000000700026.quest_desc: [
+	quest.0020000000700025.title: "Cursium Ingot"
+	quest.0020000000700026.quest_desc: [
 		"Cursium armor."
 	]
-	quest.20000000700026.title: "Cursium Helmet"
-	quest.20000000700027.quest_desc: [
+	quest.0020000000700026.title: "Cursium Helmet"
+	quest.0020000000700027.quest_desc: [
 		"Cursium armor."
 	]
-	quest.20000000700027.title: "Cursium Chestplate"
-	quest.20000000700028.quest_desc: [
+	quest.0020000000700027.title: "Cursium Chestplate"
+	quest.0020000000700028.quest_desc: [
 		"Cursium armor."
 	]
-	quest.20000000700028.title: "Cursium Leggings"
-	quest.20000000700029.quest_desc: [
+	quest.0020000000700028.title: "Cursium Leggings"
+	quest.0020000000700029.quest_desc: [
 		"Cursium armor."
 	]
-	quest.20000000700029.title: "Cursium Boots"
-	quest.20000000700030.quest_desc: [
+	quest.0020000000700029.title: "Cursium Boots"
+	quest.0020000000700030.quest_desc: [
 		"Fire metal from the Cataclysm."
 	]
-	quest.20000000700030.title: "Ignitium Ingot"
-	quest.20000000700031.quest_desc: [
+	quest.0020000000700030.title: "Ignitium Ingot"
+	quest.0020000000700031.quest_desc: [
 		"Ignitium armor."
 	]
-	quest.20000000700031.title: "Ignitium Helmet"
-	quest.20000000700032.quest_desc: [
+	quest.0020000000700031.title: "Ignitium Helmet"
+	quest.0020000000700032.quest_desc: [
 		"Ignitium armor."
 	]
-	quest.20000000700032.title: "Ignitium Chestplate"
-	quest.20000000700033.quest_desc: [
+	quest.0020000000700032.title: "Ignitium Chestplate"
+	quest.0020000000700033.quest_desc: [
 		"Ignitium armor."
 	]
-	quest.20000000700033.title: "Ignitium Leggings"
-	quest.20000000700034.quest_desc: [
+	quest.0020000000700033.title: "Ignitium Leggings"
+	quest.0020000000700034.quest_desc: [
 		"Ignitium armor."
 	]
-	quest.20000000700034.title: "Ignitium Boots"
-	quest.20000000700035.quest_desc: [
+	quest.0020000000700034.title: "Ignitium Boots"
+	quest.0020000000700035.quest_desc: [
 		"An ignitium chestplate with elytra."
 	]
-	quest.20000000700035.title: "Ignitium Elytra"
-	quest.20000000700036.quest_desc: [
+	quest.0020000000700035.title: "Ignitium Elytra"
+	quest.0020000000700036.quest_desc: [
 		"Dark metal from the Cataclysm."
 	]
-	quest.20000000700036.title: "Witherite Ingot"
-	quest.20000000700037.quest_desc: [
+	quest.0020000000700036.title: "Witherite Ingot"
+	quest.0020000000700037.quest_desc: [
 		"Fire weapon from the Ignis boss."
 	]
-	quest.20000000700037.title: "The Incinerator"
-	quest.20000000700038.quest_desc: [
+	quest.0020000000700037.title: "The Incinerator"
+	quest.0020000000700038.quest_desc: [
 		"A fire weapon."
 	]
-	quest.20000000700038.title: "The Immolator"
-	quest.20000000700039.quest_desc: [
+	quest.0020000000700038.title: "The Immolator"
+	quest.0020000000700039.quest_desc: [
 		"A long-range weapon."
 	]
-	quest.20000000700039.title: "The Annihilator"
-	quest.20000000700040.quest_desc: [
+	quest.0020000000700039.title: "The Annihilator"
+	quest.0020000000700040.quest_desc: [
 		"Bow from the Cursed boss."
 	]
-	quest.20000000700040.title: "Cursed Bow"
-	quest.20000000700041.quest_desc: [
+	quest.0020000000700040.title: "Cursed Bow"
+	quest.0020000000700041.quest_desc: [
 		"The Harbinger's sword."
 	]
-	quest.20000000700041.title: "Soul Render"
-	quest.20000000700042.quest_desc: [
+	quest.0020000000700041.title: "Soul Render"
+	quest.0020000000700042.quest_desc: [
 		"A cutting weapon."
 	]
-	quest.20000000700042.title: "Meat Shredder"
-	quest.20000000700043.quest_desc: [
+	quest.0020000000700042.title: "Meat Shredder"
+	quest.0020000000700043.quest_desc: [
 		"An electric weapon."
 	]
-	quest.20000000700043.title: "Laser Gatling"
-	quest.20000000700044.quest_desc: [
+	quest.0020000000700043.title: "Laser Gatling"
+	quest.0020000000700044.quest_desc: [
 		"A combat gauntlet."
 	]
-	quest.20000000700044.title: "Gauntlet of Guard"
-	quest.20000000700045.quest_desc: [
+	quest.0020000000700044.title: "Gauntlet of Guard"
+	quest.0020000000700045.quest_desc: [
 		"A combat gauntlet."
 	]
-	quest.20000000700045.title: "Gauntlet of Maelstrom"
-	quest.20000000700046.quest_desc: [
+	quest.0020000000700045.title: "Gauntlet of Maelstrom"
+	quest.0020000000700046.quest_desc: [
 		"A fire shield."
 	]
-	quest.20000000700046.title: "Bulwark of the Flame"
-	quest.20000000700047.quest_desc: [
+	quest.0020000000700046.title: "Bulwark of the Flame"
+	quest.0020000000700047.quest_desc: [
 		"Weapon from the desert boss."
 	]
-	quest.20000000700047.title: "Wrath of the Desert"
-	quest.20000000700048.quest_desc: [
+	quest.0020000000700047.title: "Wrath of the Desert"
+	quest.0020000000700048.quest_desc: [
 		"A spear of lightning."
 	]
-	quest.20000000700048.title: "Astrape"
-	quest.20000000700049.quest_desc: [
+	quest.0020000000700048.title: "Astrape"
+	quest.0020000000700049.quest_desc: [
 		"A spear of thunder."
 	]
-	quest.20000000700049.title: "Brontes"
-	quest.20000000700050.quest_desc: [
+	quest.0020000000700049.title: "Brontes"
+	quest.0020000000700050.quest_desc: [
 		"The thunderbolt spear."
 	]
-	quest.20000000700050.title: "Ceraunus"
-	quest.20000000700051.quest_desc: [
+	quest.0020000000700050.title: "Ceraunus"
+	quest.0020000000700051.quest_desc: [
 		"A book that shows the creatures of Alex's Mobs and what they are used for."
 	]
-	quest.20000000700051.title: "Animal Dictionary"
-	quest.20000000700052.quest_desc: [
+	quest.0020000000700051.title: "Animal Dictionary"
+	quest.0020000000700052.quest_desc: [
 		"A glove for use with a falcon."
 	]
-	quest.20000000700052.title: "Falconry Glove"
-	quest.20000000700053.quest_desc: [
+	quest.0020000000700052.title: "Falconry Glove"
+	quest.0020000000700053.quest_desc: [
 		"Shows nearby creatures."
 	]
-	quest.20000000700053.title: "Echolocator"
-	quest.20000000700054.quest_desc: [
+	quest.0020000000700053.title: "Echolocator"
+	quest.0020000000700054.quest_desc: [
 		"Locates things in the End."
 	]
-	quest.20000000700054.title: "Endlocator"
-	quest.20000000700055.quest_desc: [
+	quest.0020000000700054.title: "Endlocator"
+	quest.0020000000700055.quest_desc: [
 		"Finds rare fish."
 	]
-	quest.20000000700055.title: "Strange Fish Finder"
-	quest.20000000700056.quest_desc: [
+	quest.0020000000700055.title: "Strange Fish Finder"
+	quest.0020000000700056.quest_desc: [
 		"A lasso for creatures."
 	]
-	quest.20000000700056.title: "Vine Lasso"
-	quest.20000000700057.quest_desc: [
+	quest.0020000000700056.title: "Vine Lasso"
+	quest.0020000000700057.quest_desc: [
 		"A hook that drags."
 	]
-	quest.20000000700057.title: "Squid Hook"
-	quest.20000000700058.quest_desc: [
+	quest.0020000000700057.title: "Squid Hook"
+	quest.0020000000700058.quest_desc: [
 		"A whip weapon."
 	]
-	quest.20000000700058.title: "Tendon Whip"
-	quest.20000000700059.quest_desc: [
+	quest.0020000000700058.title: "Tendon Whip"
+	quest.0020000000700059.quest_desc: [
 		"Opens portals."
 	]
-	quest.20000000700059.title: "Dimensional Carver"
-	quest.20000000700060.quest_desc: [
+	quest.0020000000700059.title: "Dimensional Carver"
+	quest.0020000000700060.quest_desc: [
 		"Swaps items."
 	]
-	quest.20000000700060.title: "Transmutation Table"
-	quest.20000000700061.quest_desc: [
+	quest.0020000000700060.title: "Transmutation Table"
+	quest.0020000000700061.quest_desc: [
 		"A blood weapon."
 	]
-	quest.20000000700061.title: "Hemolymph Blaster"
-	quest.20000000700062.quest_desc: [
+	quest.0020000000700061.title: "Hemolymph Blaster"
+	quest.0020000000700062.quest_desc: [
 		"A sonic weapon."
 	]
-	quest.20000000700062.title: "Sculk Boomer"
-	quest.20000000700063.quest_desc: [
+	quest.0020000000700062.title: "Sculk Boomer"
+	quest.0020000000700063.quest_desc: [
 		"Creates wind."
 	]
-	quest.20000000700063.title: "Gust Maker"
-	quest.20000000700064.quest_desc: [
+	quest.0020000000700063.title: "Gust Maker"
+	quest.0020000000700064.quest_desc: [
 		"Sprays blood."
 	]
-	quest.20000000700064.title: "Blood Sprayer"
-	quest.20000000700065.quest_desc: [
+	quest.0020000000700064.title: "Blood Sprayer"
+	quest.0020000000700065.quest_desc: [
 		"A board that glides over lava."
 	]
-	quest.20000000700065.title: "Straddleboard"
-	quest.20000000700066.quest_desc: [
+	quest.0020000000700065.title: "Straddleboard"
+	quest.0020000000700066.quest_desc: [
 		"Boots that grant speed."
 	]
-	quest.20000000700066.title: "Roadrunner Boots"
-	quest.20000000700067.quest_desc: [
+	quest.0020000000700066.title: "Roadrunner Boots"
+	quest.0020000000700067.quest_desc: [
 		"Swimming boots."
 	]
-	quest.20000000700067.title: "Flying Fish Boots"
-	quest.20000000700068.quest_desc: [
+	quest.0020000000700067.title: "Flying Fish Boots"
+	quest.0020000000700068.quest_desc: [
 		"Armor with a bonus in water."
 	]
-	quest.20000000700068.title: "Crocodile Chestplate"
-	quest.20000000700069.quest_desc: [
+	quest.0020000000700068.title: "Crocodile Chestplate"
+	quest.0020000000700069.quest_desc: [
 		"Cave leggings."
 	]
-	quest.20000000700069.title: "Centipede Leggings"
-	quest.20000000700070.quest_desc: [
+	quest.0020000000700069.title: "Centipede Leggings"
+	quest.0020000000700070.quest_desc: [
 		"Emu leggings."
 	]
-	quest.20000000700070.title: "Outback Leggings"
-	quest.20000000700071.quest_desc: [
+	quest.0020000000700070.title: "Outback Leggings"
+	quest.0020000000700071.quest_desc: [
 		"An exploring hat."
 	]
-	quest.20000000700071.title: "Explorer's Hat"
-	quest.20000000700072.quest_desc: [
+	quest.0020000000700071.title: "Explorer's Hat"
+	quest.0020000000700072.quest_desc: [
 		"A moose headdress."
 	]
-	quest.20000000700072.title: "Moose Antlers"
-	quest.20000000700073.quest_desc: [
+	quest.0020000000700072.title: "Moose Antlers"
+	quest.0020000000700073.quest_desc: [
 		"Stone armor."
 	]
-	quest.20000000700073.title: "Stone Chestplate"
-	quest.20000000700074.quest_desc: [
+	quest.0020000000700073.title: "Stone Chestplate"
+	quest.0020000000700074.quest_desc: [
 		"A helmet for the cold."
 	]
-	quest.20000000700074.title: "Froststalker Helmet"
-	quest.20000000700075.quest_desc: [
+	quest.0020000000700074.title: "Froststalker Helmet"
+	quest.0020000000700075.quest_desc: [
 		"Insect elytra."
 	]
-	quest.20000000700075.title: "Wasp Elytra"
-	quest.20000000700076.quest_desc: [
+	quest.0020000000700075.title: "Wasp Elytra"
+	quest.0020000000700076.quest_desc: [
 		"A shell with spikes."
 	]
-	quest.20000000700076.title: "Spiked Turtle Shell"
-	quest.20000000700077.quest_desc: [
+	quest.0020000000700076.title: "Spiked Turtle Shell"
+	quest.0020000000700077.quest_desc: [
 		"A blowing weapon."
 	]
-	quest.20000000700077.title: "Blowgun"
-	quest.20000000700078.quest_desc: [
+	quest.0020000000700077.title: "Blowgun"
+	quest.0020000000700078.quest_desc: [
 		"Blowgun ammunition."
 	]
-	quest.20000000700078.title: "Dart"
-	quest.20000000700079.quest_desc: [
+	quest.0020000000700078.title: "Dart"
+	quest.0020000000700079.quest_desc: [
 		"A fast dagger."
 	]
-	quest.20000000700079.title: "Naga Fang Dagger"
-	quest.20000000700080.quest_desc: [
+	quest.0020000000700079.title: "Naga Fang Dagger"
+	quest.0020000000700080.quest_desc: [
 		"An iron spear."
 	]
-	quest.20000000700080.title: "Mowzie Spear"
+	quest.0020000000700080.title: "Mowzie Spear"
 }
