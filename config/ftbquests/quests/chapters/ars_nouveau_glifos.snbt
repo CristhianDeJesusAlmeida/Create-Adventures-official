@@ -31,7 +31,7 @@
 	]
 	quests: [
 		{
-			title: "Forma: Toque"
+			title: "Form: Touch"
 			dependencies: [
 				"2000000000013004"
 			]
@@ -58,11 +58,11 @@
 				}
 			]
 			description: [
-				"§eComo um Feitiço Funciona§r"
+				"§eHow a Spell Works§r"
 				""
-				"Um feitiço é uma sequência: uma §aforma§r, depois os §aefeitos§r, e por fim os §aaumentos§r que os modificam."
+				"A spell is a sequence: a §aform§r, then the §aeffects§r, and finally the §aaugments§r that modify them."
 				""
-				"O glifo de §aToque§r faz o feitiço agir sobre o bloco ou a criatura que você toca."
+				"The §aTouch§r glyph makes the spell act on the block or creature you touch."
 			]
 			tasks: [
 				{
@@ -79,7 +79,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Forma: Projétil"
+			title: "Form: Projectile"
 			dependencies: [
 				"2000000000013005"
 			]
@@ -106,7 +106,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aProjétil§r dispara o feitiço à distância, até o primeiro alvo que encontrar."
+				"The §aProjectile§r glyph fires the spell at a distance, at the first target it finds."
 			]
 			tasks: [
 				{
@@ -123,7 +123,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Forma: Si Mesmo"
+			title: "Form: Self"
 			dependencies: [
 				"2000000000013004"
 			]
@@ -150,7 +150,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aSi Mesmo§r aplica o feitiço em você, o conjurador."
+				"The §aSelf§r glyph applies the spell to you, the caster."
 			]
 			tasks: [
 				{
@@ -167,7 +167,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Efeito: Quebrar"
+			title: "Effect: Break"
 			dependencies: [
 				"2000000000013006"
 			]
@@ -194,9 +194,9 @@
 				}
 			]
 			description: [
-				"§eEfeitos§r"
+				"§eEffects§r"
 				""
-				"O glifo de §aQuebrar§r destrói o bloco alvo."
+				"The §aBreak§r glyph destroys the target block."
 			]
 			tasks: [
 				{
@@ -213,7 +213,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Efeito: Ferir"
+			title: "Effect: Harm"
 			dependencies: [
 				"2000000000013007"
 			]
@@ -240,7 +240,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aFerir§r causa dano à criatura alvo."
+				"The §aHarm§r glyph damages the target creature."
 			]
 			tasks: [
 				{
@@ -257,7 +257,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Efeito: Curar"
+			title: "Effect: Heal"
 			dependencies: [
 				"2000000000013008"
 			]
@@ -284,7 +284,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aCurar§r restaura a vida do alvo."
+				"The §aHeal§r glyph restores the target's health."
 			]
 			tasks: [
 				{
@@ -301,7 +301,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Efeito: Incendiar"
+			title: "Effect: Ignite"
 			dependencies: [
 				"2000000000013007"
 			]
@@ -328,7 +328,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aIncendiar§r coloca fogo no alvo."
+				"The §aIgnite§r glyph sets the target on fire."
 			]
 			tasks: [
 				{
@@ -345,7 +345,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Efeito: Luz"
+			title: "Effect: Light"
 			dependencies: [
 				"2000000000013006"
 			]
@@ -372,7 +372,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aLuz§r cria uma fonte de luz onde o feitiço acerta."
+				"The §aLight§r glyph creates a light source where the spell lands."
 			]
 			tasks: [
 				{
@@ -389,7 +389,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Efeito: Salto"
+			title: "Effect: Leap"
 			dependencies: [
 				"2000000000013008"
 			]
@@ -416,7 +416,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aSalto§r lança o alvo para a frente."
+				"The §aLeap§r glyph launches the target forward."
 			]
 			tasks: [
 				{
@@ -433,7 +433,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Efeito: Piscar"
+			title: "Effect: Blink"
 			dependencies: [
 				"2000000000013014"
 			]
@@ -460,7 +460,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aPiscar§r teleporta você alguns blocos à frente."
+				"The §aBlink§r glyph teleports you a few blocks ahead."
 			]
 			tasks: [
 				{
@@ -477,7 +477,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Efeito: Explosão"
+			title: "Effect: Explosion"
 			dependencies: [
 				"2000000000013012"
 			]
@@ -504,7 +504,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aExplosão§r provoca uma explosão no ponto de impacto."
+				"The §aExplosion§r glyph causes an explosion at the point of impact."
 			]
 			tasks: [
 				{
@@ -521,7 +521,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Efeito: Raio"
+			title: "Effect: Lightning"
 			dependencies: [
 				"2000000000013010"
 			]
@@ -548,7 +548,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aRaio§r invoca um relâmpago sobre o alvo."
+				"The §aLightning§r glyph calls down a bolt of lightning on the target."
 			]
 			tasks: [
 				{
@@ -565,7 +565,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Efeito: Crescimento"
+			title: "Effect: Growth"
 			dependencies: [
 				"2000000000013006"
 			]
@@ -592,7 +592,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aCrescimento§r faz plantas crescerem, como se você usasse farinha de osso."
+				"The §aGrowth§r glyph makes plants grow, as if you had used bone meal."
 			]
 			tasks: [
 				{
@@ -609,7 +609,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Efeito: Fundir"
+			title: "Effect: Smelt"
 			dependencies: [
 				"2000000000013006"
 			]
@@ -636,7 +636,7 @@
 				}
 			]
 			description: [
-				"O glifo de §aFundir§r derrete itens e blocos, como uma fornalha."
+				"The §aSmelt§r glyph melts items and blocks, like a furnace."
 			]
 			tasks: [
 				{
@@ -653,7 +653,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Aumentos"
+			title: "Augments"
 			dependencies: [
 				"2000000000013007"
 			]
@@ -680,9 +680,9 @@
 				}
 			]
 			description: [
-				"§eRefinando Feitiços§r"
+				"§eRefining Spells§r"
 				""
-				"Os §aaumentos§r modificam o glifo anterior: §aAmplificar§r aumenta a potência, §aÁrea de Efeito§r amplia o alcance e §aExtender Tempo§r prolonga a duração."
+				"§aAugments§r modify the previous glyph: §aAmplify§r increases power, §aAOE§r widens the reach and §aExtend Time§r lengthens the duration."
 			]
 			tasks: [
 				{
@@ -717,7 +717,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Propagadores"
+			title: "Propagators"
 			dependencies: [
 				"2000000000013020"
 			]
@@ -744,7 +744,7 @@
 				}
 			]
 			description: [
-				"Os §apropagadores§r fazem o feitiço se repetir ou se espalhar a partir do ponto de impacto, como §aPerfurar§r, §aDividir§r, §aPermanecer§r e §aÓrbita§r."
+				"§aPropagators§r make the spell repeat or spread from the point of impact, such as §aPierce§r, §aSplit§r, §aLinger§r and §aOrbit§r."
 			]
 			tasks: [
 				{
@@ -788,5 +788,5 @@
 			y: 0.0d
 		}
 	]
-	title: "Ars Nouveau: Glifos"
+	title: "Ars Nouveau: Glyphs"
 }

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "o_nether"
-	title: "O Nether"
+	title: "The Nether"
 	group: ""
 	icon: {
 		id: "minecraft:netherrack"
@@ -21,7 +21,7 @@
 	]
 	quests: [
 		{
-			title: "Obsidiana"
+			title: "Obsidian"
 			icon: {
 				id: "minecraft:obsidian"
 			}
@@ -47,7 +47,7 @@
 				}
 			]
 			description: [
-				"A obsidiana nasce quando a água encontra uma fonte de lava parada, e só uma picareta de diamante a quebra. Dez blocos bastam para o portal."
+				"Obsidian forms when water meets a still lava source, and only a diamond pickaxe can break it. Ten blocks are enough for the portal."
 			]
 			tasks: [
 				{
@@ -61,7 +61,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Isqueiro"
+			title: "Flint and Steel"
 			dependencies: [
 				"2000000000091001"
 			]
@@ -85,7 +85,7 @@
 				}
 			]
 			description: [
-				"Um lingote de ferro e um sílex dão o isqueiro, que acende o portal. Sílex sai ao quebrar cascalho."
+				"An iron ingot and a piece of flint make a flint and steel, which lights the portal. Flint drops from breaking gravel."
 			]
 			tasks: [
 				{
@@ -98,7 +98,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Armadura de Ouro"
+			title: "Golden Armor"
 			dependencies: [
 				"2000000000091002"
 			]
@@ -117,7 +117,7 @@
 				}
 			]
 			description: [
-				"Os piglins ficam hostis com quem aparece sem ouro. Vista ao menos uma peça de armadura de ouro antes de entrar."
+				"Piglins turn hostile to anyone who shows up without gold. Wear at least one piece of golden armor before going in."
 			]
 			tasks: [
 				{
@@ -130,7 +130,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Portal do Nether"
+			title: "Nether Portal"
 			dependencies: [
 				"2000000000091002"
 			]
@@ -156,7 +156,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Monte a moldura, acenda o portal e atravesse. Leve blocos, comida e água, porque lava e ghasts não perdoam."
+				"Build the frame, light the portal and step through. Bring blocks, food and water, because lava and ghasts show no mercy."
 			]
 			tasks: [
 				{
@@ -170,7 +170,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Fortaleza do Nether"
+			title: "Nether Fortress"
 			dependencies: [
 				"2000000000091004"
 			]
@@ -194,7 +194,7 @@
 				}
 			]
 			description: [
-				"As fortalezas são grandes construções de tijolos do Nether, cheias de blazes e de verrugas."
+				"Fortresses are large Nether brick structures, full of blazes and warts."
 			]
 			tasks: [
 				{
@@ -208,7 +208,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Hastes de Blaze"
+			title: "Blaze Rods"
 			dependencies: [
 				"2000000000091005"
 			]
@@ -232,7 +232,7 @@
 				}
 			]
 			description: [
-				"Os blazes patrulham as fortalezas. Leve um arco e proteção contra fogo, e junte hastes para poções e olhos de ender."
+				"Blazes patrol the fortresses. Bring a bow and fire protection, and collect rods for potions and eyes of ender."
 			]
 			tasks: [
 				{
@@ -246,7 +246,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Bastião"
+			title: "Bastion"
 			dependencies: [
 				"2000000000091004"
 			]
@@ -269,7 +269,7 @@
 				}
 			]
 			description: [
-				"Os bastiões guardam tesouros e são cheios de piglins. Vá bem equipado e com ouro vestido."
+				"Bastions guard treasure and are full of piglins. Go well equipped and wearing gold."
 			]
 			tasks: [
 				{
@@ -283,7 +283,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Verruga do Nether"
+			title: "Nether Wart"
 			dependencies: [
 				"2000000000091005"
 			]
@@ -302,7 +302,7 @@
 				}
 			]
 			description: [
-				"A verruga cresce na areia de almas dentro das fortalezas e é a base de quase todas as poções."
+				"Wart grows on soul sand inside fortresses and is the base of almost every potion."
 			]
 			tasks: [
 				{
@@ -316,7 +316,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Cervejaria Local"
+			title: "Local Brewery"
 			dependencies: [
 				"2000000000091006"
 				"2000000000091008"
@@ -341,7 +341,7 @@
 				}
 			]
 			description: [
-				"Com uma haste de blaze e uma verruga você monta o seu suporte de poções e prepara a primeira poção."
+				"With a blaze rod and a wart you can build your brewing stand and make your first potion."
 			]
 			tasks: [
 				{
@@ -355,7 +355,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Detritos Antigos"
+			title: "Ancient Debris"
 			dependencies: [
 				"2000000000091004"
 			]
@@ -379,7 +379,7 @@
 				}
 			]
 			description: [
-				"Os detritos antigos são raros e ficam bem fundo no Nether. Leve a picareta de diamante e muita paciência."
+				"Ancient debris is rare and sits deep in the Nether. Bring a diamond pickaxe and plenty of patience."
 			]
 			tasks: [
 				{
@@ -393,7 +393,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Lingote de Netherita"
+			title: "Netherite Ingot"
 			dependencies: [
 				"2000000000091010"
 			]
@@ -419,7 +419,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Funda os detritos para obter fragmentos e combine-os com ouro. A netherita é o melhor material do jogo base."
+				"Smelt the debris to get scraps and combine them with gold. Netherite is the best material in the base game."
 			]
 			tasks: [
 				{
@@ -432,7 +432,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Areia de Almas"
+			title: "Soul Sand"
 			dependencies: [
 				"2000000000091004"
 			]
@@ -452,7 +452,7 @@
 			x: 2.0d
 			y: -2.0d
 			description: [
-				"A areia de almas atrasa quem anda nela e dá a base de várias construções. Procure nos vales de almas."
+				"Soul sand slows anyone walking on it and is the base of several builds. Look in the soul sand valleys."
 			]
 			tasks: [
 				{
@@ -466,7 +466,7 @@
 			]
 		}
 		{
-			title: "Quartzo do Nether"
+			title: "Nether Quartz"
 			dependencies: [
 				"2000000000091004"
 			]
@@ -486,7 +486,7 @@
 			x: 4.0d
 			y: -2.0d
 			description: [
-				"O quartzo do Nether aparece no minério das paredes e é usado em redstone e em blocos de construção."
+				"Nether quartz shows up as ore in the walls and is used in redstone and building blocks."
 			]
 			tasks: [
 				{
@@ -520,7 +520,7 @@
 			x: 6.0d
 			y: -2.0d
 			description: [
-				"O pó de glowstone amplifica poções e ilumina bem. Ele cai das pedras brilhantes penduradas no teto."
+				"Glowstone dust amplifies potions and lights things up well. It drops from the glowing stones hanging from the ceiling."
 			]
 			tasks: [
 				{
@@ -534,7 +534,7 @@
 			]
 		}
 		{
-			title: "Ouro"
+			title: "Gold"
 			dependencies: [
 				"2000000000091007"
 			]
@@ -554,7 +554,7 @@
 			x: 8.0d
 			y: 2.0d
 			description: [
-				"O ouro é a moeda dos piglins e entra em várias receitas. No Nether ele aparece muito."
+				"Gold is the piglins' currency and goes into many recipes. It is common in the Nether."
 			]
 			tasks: [
 				{
@@ -568,7 +568,7 @@
 			]
 		}
 		{
-			title: "Âncora de Renascimento"
+			title: "Respawn Anchor"
 			dependencies: [
 				"2000000000091007"
 			]
@@ -588,7 +588,7 @@
 			x: 10.0d
 			y: 2.0d
 			description: [
-				"A âncora define o seu ponto de renascimento no Nether. Obsidiana chorosa, dos baús dos bastiões, é a chave."
+				"The anchor sets your respawn point in the Nether. Crying obsidian, from bastion chests, is the key."
 			]
 			tasks: [
 				{
@@ -602,7 +602,7 @@
 			]
 		}
 		{
-			title: "Crânio de Wither"
+			title: "Wither Skull"
 			dependencies: [
 				"2000000000091005"
 			]
@@ -622,7 +622,7 @@
 			x: 10.0d
 			y: 0.0d
 			description: [
-				"Os esqueletos do Wither vivem nas fortalezas. Leve uma espada com saque e fique atento: o crânio é raro."
+				"Wither skeletons live in the fortresses. Bring a sword with looting and stay alert: the skull is rare."
 			]
 			tasks: [
 				{
@@ -636,7 +636,7 @@
 			]
 		}
 		{
-			title: "Convocar o Wither"
+			title: "Summon the Wither"
 			dependencies: [
 				"1000000000950006"
 			]
@@ -656,7 +656,7 @@
 			x: 12.0d
 			y: 0.0d
 			description: [
-				"Três crânios e areia de almas chamam o Wither. Faça isso longe da base, em campo aberto, e com armadura boa. Ele destrói blocos ao redor."
+				"Three skulls and soul sand summon the Wither. Do it far from your base, in the open, and with good armor. It destroys blocks around it."
 			]
 			tasks: [
 				{
@@ -668,7 +668,7 @@
 			]
 		}
 		{
-			title: "Farol"
+			title: "Beacon"
 			dependencies: [
 				"1000000000950007"
 			]
@@ -688,7 +688,7 @@
 			x: 14.0d
 			y: 0.0d
 			description: [
-				"A estrela do Nether, o vidro e a obsidiana dão o farol. Monte uma pirâmide de blocos de ferro, ouro ou diamante para ele funcionar."
+				"A nether star, glass and obsidian make the beacon. Build a pyramid of iron, gold or diamond blocks for it to work."
 			]
 			tasks: [
 				{

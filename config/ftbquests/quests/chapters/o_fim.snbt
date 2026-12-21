@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "o_fim"
-	title: "O Fim"
+	title: "The End"
 	group: ""
 	icon: {
 		id: "minecraft:ender_eye"
@@ -21,7 +21,7 @@
 	]
 	quests: [
 		{
-			title: "Pérolas de Ender"
+			title: "Ender Pearls"
 			dependencies: [
 				"2000000000091006"
 			]
@@ -45,7 +45,7 @@
 				}
 			]
 			description: [
-				"Os endermen carregam pérolas e aparecem muito nas florestas deformadas do Nether. Olhar nos olhos deles os deixa hostis, então tenha cuidado."
+				"Endermen carry pearls and spawn often in the Nether's warped forests. Looking them in the eye makes them hostile, so be careful."
 			]
 			tasks: [
 				{
@@ -59,7 +59,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Pó de Blaze"
+			title: "Blaze Powder"
 			dependencies: [
 				"2000000000091006"
 			]
@@ -78,7 +78,7 @@
 				}
 			]
 			description: [
-				"Triture hastes de blaze para obter o pó, o outro ingrediente do olho de ender."
+				"Grind blaze rods to get powder, the other ingredient of the eye of ender."
 			]
 			tasks: [
 				{
@@ -92,7 +92,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Olho de Ender"
+			title: "Eye of Ender"
 			dependencies: [
 				"2000000000092001"
 				"2000000000092002"
@@ -117,7 +117,7 @@
 				}
 			]
 			description: [
-				"Uma pérola e um pó de blaze formam o olho de ender. Faça um punhado deles, porque alguns se perdem no caminho."
+				"One pearl and one blaze powder make an eye of ender. Craft a handful, because some get lost along the way."
 			]
 			tasks: [
 				{
@@ -131,7 +131,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Olho Espião"
+			title: "Spy Eye"
 			dependencies: [
 				"2000000000092003"
 			]
@@ -155,7 +155,7 @@
 				}
 			]
 			description: [
-				"Arremesse o olho de ender e siga o caminho que ele aponta. Ele leva até a fortaleza com o portal do Fim."
+				"Throw the eye of ender and follow the path it points to. It leads to the stronghold with the End portal."
 			]
 			tasks: [
 				{
@@ -169,7 +169,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Preparação para o Fim"
+			title: "Preparing for the End"
 			dependencies: [
 				"2000000000092003"
 			]
@@ -193,7 +193,7 @@
 				}
 			]
 			description: [
-				"Leve arco e muitas flechas e uma abóbora esculpida na cabeça para não irritar os endermen. Ninguém volta do Fim sem preparo."
+				"Bring a bow, plenty of arrows and a carved pumpkin on your head so you don't anger the endermen. Nobody comes back from the End unprepared."
 			]
 			tasks: [
 				{
@@ -217,7 +217,7 @@
 			y: 3.0d
 		}
 		{
-			title: "Entrar no Fim"
+			title: "Enter the End"
 			dependencies: [
 				"2000000000092004"
 				"2000000000092005"
@@ -244,7 +244,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Ative o portal com os olhos de ender e pule. Do outro lado, uma ilha flutuante e um dragão esperam por você."
+				"Activate the portal with the eyes of ender and jump in. On the other side, a floating island and a dragon are waiting for you."
 			]
 			tasks: [
 				{
@@ -258,7 +258,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Libertar o Fim"
+			title: "Free the End"
 			dependencies: [
 				"2000000000092006"
 			]
@@ -284,7 +284,7 @@
 			shape: "gear"
 			size: 2.0d
 			description: [
-				"Destrua os cristais que curam o dragão e derrube-o. Esta é a luta mais famosa do jogo base."
+				"Destroy the crystals that heal the dragon and bring it down. This is the most famous fight in the base game."
 			]
 			tasks: [
 				{
@@ -298,7 +298,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Portal Remoto"
+			title: "Remote Portal"
 			dependencies: [
 				"2000000000092007"
 			]
@@ -322,7 +322,7 @@
 				}
 			]
 			description: [
-				"Depois do dragão, um portal de passagem aparece. Entre nele para chegar às ilhas externas."
+				"After the dragon, a gateway portal appears. Step into it to reach the outer islands."
 			]
 			tasks: [
 				{
@@ -336,7 +336,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Cidade do Fim"
+			title: "End City"
 			dependencies: [
 				"2000000000092008"
 			]
@@ -360,7 +360,7 @@
 				}
 			]
 			description: [
-				"As cidades do Fim ficam nas ilhas externas e guardam tesouros e shulkers. Vá preparado."
+				"End cities sit on the outer islands and guard treasure and shulkers. Go prepared."
 			]
 			tasks: [
 				{
@@ -374,7 +374,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Os Céus são o Limite"
+			title: "The Sky's the Limit"
 			dependencies: [
 				"2000000000092009"
 			]
@@ -400,7 +400,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Um navio do Fim guarda as asas. Com élitros e foguetes, o mundo inteiro fica ao seu alcance."
+				"An End ship holds the wings. With an elytra and rockets, the whole world is within your reach."
 			]
 			tasks: [
 				{
@@ -414,7 +414,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Cristal do Fim"
+			title: "End Crystal"
 			dependencies: [
 				"2000000000092007"
 			]
@@ -434,7 +434,7 @@
 			x: 8.0d
 			y: 3.0d
 			description: [
-				"Cristais de vidro, olho de ender e lágrima de ghast dão o cristal do Fim."
+				"Glass, an eye of ender and a ghast tear make the End crystal."
 			]
 			tasks: [
 				{
@@ -448,7 +448,7 @@
 			]
 		}
 		{
-			title: "O Fim... Outra Vez"
+			title: "The End... Again"
 			dependencies: [
 				"1000000000960001"
 			]
@@ -468,7 +468,7 @@
 			x: 10.0d
 			y: 3.0d
 			description: [
-				"Quatro cristais ao redor do portal chamam o dragão de novo. Dá para repetir a luta quantas vezes quiser."
+				"Four crystals around the portal call the dragon back. You can repeat the fight as many times as you like."
 			]
 			tasks: [
 				{
@@ -480,7 +480,7 @@
 			]
 		}
 		{
-			title: "Concha de Shulker"
+			title: "Shulker Shell"
 			dependencies: [
 				"2000000000092009"
 			]
@@ -500,7 +500,7 @@
 			x: 12.0d
 			y: 3.0d
 			description: [
-				"Os shulkers das cidades do Fim soltam conchas. Elas levitam e dão a base da caixa de shulker."
+				"The shulkers in End cities drop shells. They make you levitate and are the base of the shulker box."
 			]
 			tasks: [
 				{
@@ -514,7 +514,7 @@
 			]
 		}
 		{
-			title: "Caixa de Shulker"
+			title: "Shulker Box"
 			dependencies: [
 				"1000000000960003"
 			]
@@ -534,7 +534,7 @@
 			x: 14.0d
 			y: 3.0d
 			description: [
-				"A caixa de shulker guarda itens e mantém o conteúdo ao ser quebrada. É o melhor armazenamento portátil do jogo base."
+				"The shulker box stores items and keeps its contents when broken. It is the best portable storage in the base game."
 			]
 			tasks: [
 				{
@@ -548,7 +548,7 @@
 			]
 		}
 		{
-			title: "Levitação"
+			title: "Levitation"
 			dependencies: [
 				"2000000000092009"
 			]
@@ -568,7 +568,7 @@
 			x: 16.0d
 			y: 3.0d
 			description: [
-				"Tome um tiro de shulker e levite. Cuidado com a queda no final."
+				"Take a shulker bullet and levitate. Watch out for the fall at the end."
 			]
 			tasks: [
 				{

@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "o_comeco"
-	title: "O Começo"
+	title: "The Beginning"
 	group: ""
 	id: "1000000000007700"
 	images: [ ]
@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "A Primeira Bancada"
+			title: "The First Workbench"
 			icon: {
 				id: "minecraft:crafting_table"
 			}
@@ -30,9 +30,9 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"Toda jornada começa com madeira. Reúna troncos de qualquer árvore, faça tábuas e monte a sua bancada de trabalho."
+				"Every journey starts with wood. Gather logs from any tree, make planks and build your crafting table."
 				""
-				"Os biomas daqui têm árvores bem variadas, e qualquer madeira serve."
+				"The biomes here have a wide variety of trees, and any wood will do."
 			]
 			tasks: [
 				{
@@ -47,7 +47,7 @@
 			]
 		}
 		{
-			title: "Picareta de Pedra"
+			title: "Stone Pickaxe"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -71,7 +71,7 @@
 			x: 2.0d
 			y: 0.0d
 			description: [
-				"Com a picareta de madeira, colete pedra e faça uma ferramenta melhor. Ela abre caminho para o carvão e para o ferro."
+				"With the wooden pickaxe, collect stone and make a better tool. It opens the way to coal and iron."
 			]
 			tasks: [
 				{
@@ -86,7 +86,7 @@
 			]
 		}
 		{
-			title: "Fornalha"
+			title: "Furnace"
 			dependencies: [
 				"1000000000000005"
 			]
@@ -110,7 +110,7 @@
 			x: 4.0d
 			y: 0.0d
 			description: [
-				"Cozinhe comida, funda minérios e faça vidro. Mais adiante você vai trocar a fornalha por máquinas, mas ela continua útil durante todo o jogo."
+				"Cook food, smelt ores and make glass. Later you will swap the furnace for machines, but it stays useful throughout the game."
 			]
 			tasks: [
 				{
@@ -125,7 +125,7 @@
 			]
 		}
 		{
-			title: "Primeiro Ferro"
+			title: "First Iron"
 			dependencies: [
 				"1000000000000006"
 			]
@@ -154,7 +154,7 @@
 			x: 6.0d
 			y: 0.0d
 			description: [
-				"O ferro é a base de ferramentas, armas e de muitas receitas dos mods. Procure em cavernas e nas encostas das montanhas e funda os minérios na fornalha."
+				"Iron is the base of tools, weapons and many mod recipes. Look in caves and on mountainsides, and smelt the ores in the furnace."
 			]
 			tasks: [
 				{
@@ -169,7 +169,7 @@
 			]
 		}
 		{
-			title: "Andesito: a Porta do Create"
+			title: "Andesite: the Gateway to Create"
 			dependencies: [
 				"1000000000000005"
 			]
@@ -193,9 +193,9 @@
 			x: 2.0d
 			y: -2.0d
 			description: [
-				"O andesito é a pedra que abre o §2Create§r. Ele aparece em cavernas e também pode ser feito misturando diorito e pedregulho."
+				"Andesite is the stone that opens up §2Create§r. It shows up in caves and can also be made by mixing diorite and cobblestone."
 				""
-				"Ao completar esta quest, o capítulo §2Create§r continua a partir daqui."
+				"Once you complete this quest, the §2Create§r chapter continues from here."
 			]
 			tasks: [
 				{
@@ -210,7 +210,7 @@
 			]
 		}
 		{
-			title: "Equipamento de Combate"
+			title: "Combat Gear"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -238,9 +238,9 @@
 			x: 6.0d
 			y: 2.0d
 			description: [
-				"Este mundo tem criaturas perigosas, e várias são bem mais fortes que as do jogo base. Vista uma armadura antes de se afastar da base."
+				"This world has dangerous creatures, and many are much stronger than the ones in the base game. Put on armor before you leave your base."
 				""
-				"O §cEpic Fight§r muda o combate corpo a corpo. Treine os ataques da sua arma antes de encarar chefes."
+				"§cEpic Fight§r changes melee combat. Practice your weapon's attacks before facing bosses."
 			]
 			tasks: [
 				{
@@ -252,7 +252,7 @@
 			]
 		}
 		{
-			title: "Escudo"
+			title: "Shield"
 			dependencies: [
 				"1000000000007701"
 			]
@@ -281,7 +281,7 @@
 			x: 8.0d
 			y: 2.0d
 			description: [
-				"O §aEscudo§r bloqueia flechas e ataques corpo a corpo. Vale muito a pena nos primeiros combates."
+				"The §aShield§r blocks arrows and melee attacks. It is well worth having in your first fights."
 			]
 			tasks: [
 				{
@@ -296,7 +296,7 @@
 			]
 		}
 		{
-			title: "Uma Cama para Chamar de Sua"
+			title: "A Bed to Call Your Own"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -325,7 +325,7 @@
 			x: 0.0d
 			y: 2.0d
 			description: [
-				"Dormir passa a noite e define o seu ponto de renascimento. Faça uma cama com lã e tábuas."
+				"Sleeping skips the night and sets your respawn point. Make a bed from wool and planks."
 			]
 			tasks: [
 				{
@@ -342,7 +342,7 @@
 			]
 		}
 		{
-			title: "Comida na Mesa"
+			title: "Food on the Table"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -371,7 +371,7 @@
 			x: 2.0d
 			y: 2.0d
 			description: [
-				"Plante trigo e faça pão. Com o §6Farmer's Delight§r no pack, há muitas outras receitas de cozinha para explorar."
+				"Plant wheat and bake bread. With §6Farmer's Delight§r in the pack, there are many more cooking recipes to explore."
 			]
 			tasks: [
 				{
@@ -386,7 +386,7 @@
 			]
 		}
 		{
-			title: "Organização"
+			title: "Organization"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -415,7 +415,7 @@
 			x: 4.0d
 			y: 2.0d
 			description: [
-				"Em pouco tempo você terá itens demais. Comece com um baú e, quando puder, passe para o §6Storage Drawers§r e o §6Functional Storage§r, que guardam muito mais em menos espaço."
+				"Before long you will have too many items. Start with a chest and, when you can, move on to §6Storage Drawers§r and §6Functional Storage§r, which hold far more in less space."
 			]
 			tasks: [
 				{
@@ -430,7 +430,7 @@
 			]
 		}
 		{
-			title: "Balde"
+			title: "Bucket"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -454,7 +454,7 @@
 				}
 			]
 			description: [
-				"Um balde de água salva a sua vida perto de lava e abre caminho para muita coisa. Faça um com três lingotes de ferro."
+				"A bucket of water saves your life near lava and opens the way to a lot of things. Make one from three iron ingots."
 			]
 			tasks: [
 				{
@@ -467,7 +467,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Diamantes!"
+			title: "Diamonds!"
 			dependencies: [
 				"2000000000093001"
 			]
@@ -491,7 +491,7 @@
 				}
 			]
 			description: [
-				"Os diamantes ficam bem fundo, perto da lava. Leve água, tenha cuidado e use a picareta de ferro."
+				"Diamonds sit deep underground, near the lava. Bring water, be careful and use the iron pickaxe."
 			]
 			tasks: [
 				{
@@ -505,7 +505,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Picareta de Diamante"
+			title: "Diamond Pickaxe"
 			dependencies: [
 				"2000000000093002"
 			]
@@ -529,7 +529,7 @@
 				}
 			]
 			description: [
-				"Ela é a única que minera obsidiana, a chave do Nether. A próxima etapa da sua jornada começa aqui."
+				"It is the only one that mines obsidian, the key to the Nether. The next stage of your journey starts here."
 			]
 			tasks: [
 				{
@@ -542,7 +542,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Mesa de Encantamento"
+			title: "Enchanting Table"
 			dependencies: [
 				"2000000000093002"
 			]
@@ -566,7 +566,7 @@
 				}
 			]
 			description: [
-				"Quatro blocos de obsidiana, dois diamantes e um livro formam a mesa de encantamento. Este pack tem o §6Apothic Enchanting§r, que amplia muito esse sistema: o capítulo dele explica as estantes."
+				"Four obsidian blocks, two diamonds and a book make the enchanting table. This pack has §6Apothic Enchanting§r, which expands that system a lot: its chapter explains the shelves."
 			]
 			tasks: [
 				{
@@ -579,7 +579,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Luz nas Cavernas"
+			title: "Light in the Caves"
 			dependencies: [
 				"1000000000000005"
 			]
@@ -599,9 +599,9 @@
 			x: 4.0d
 			y: -2.0d
 			description: [
-				"Monstros nascem no escuro. Faça tochas com carvão e gravetos e ilumine a sua base e as cavernas."
+				"Monsters spawn in the dark. Make torches from coal and sticks and light up your base and the caves."
 				""
-				"Carvão aparece em quase toda caverna. Também dá para fazer carvão vegetal queimando troncos."
+				"Coal shows up in almost every cave. You can also make charcoal by smelting logs."
 			]
 			tasks: [
 				{
@@ -615,7 +615,7 @@
 			]
 		}
 		{
-			title: "Cobre"
+			title: "Copper"
 			dependencies: [
 				"1000000000000005"
 			]
@@ -635,7 +635,7 @@
 			x: 6.0d
 			y: -2.0d
 			description: [
-				"O cobre é comum e muito usado nos mods, principalmente no §2Create§r. Funda o minério bruto na fornalha."
+				"Copper is common and widely used in the mods, especially §2Create§r. Smelt the raw ore in the furnace."
 			]
 			tasks: [
 				{
@@ -649,7 +649,7 @@
 			]
 		}
 		{
-			title: "Pó de Redstone"
+			title: "Redstone Dust"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -669,7 +669,7 @@
 			x: 8.0d
 			y: -2.0d
 			description: [
-				"A redstone leva energia e sinal a mecanismos. Ela fica um pouco abaixo da camada do ferro, em cavernas profundas."
+				"Redstone carries power and signals to mechanisms. It is found a bit below the iron layer, in deep caves."
 			]
 			tasks: [
 				{
@@ -683,7 +683,7 @@
 			]
 		}
 		{
-			title: "Lápis-lazúli"
+			title: "Lapis Lazuli"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -703,7 +703,7 @@
 			x: 10.0d
 			y: -2.0d
 			description: [
-				"O lápis-lazúli é o combustível dos encantamentos. Junte bastante antes de usar a mesa de encantamento."
+				"Lapis lazuli is the fuel for enchanting. Collect plenty before using the enchanting table."
 			]
 			tasks: [
 				{
@@ -717,7 +717,7 @@
 			]
 		}
 		{
-			title: "Bússola"
+			title: "Compass"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -737,7 +737,7 @@
 			x: 12.0d
 			y: -2.0d
 			description: [
-				"A bússola aponta para o ponto de nascimento do mundo. Ela ajuda a voltar para casa quando você se perde."
+				"The compass points to the world spawn. It helps you get home when you are lost."
 			]
 			tasks: [
 				{
@@ -751,7 +751,7 @@
 			]
 		}
 		{
-			title: "Pescaria"
+			title: "Fishing"
 			dependencies: [
 				"1000000000000005"
 			]
@@ -771,7 +771,7 @@
 			x: 0.0d
 			y: 4.0d
 			description: [
-				"Uma vara de pesca rende comida, encantamentos e itens raros, e ainda ajuda com a sede e a fome."
+				"A fishing rod gives you food, enchantments and rare items, and also helps with thirst and hunger."
 			]
 			tasks: [
 				{
@@ -785,7 +785,7 @@
 			]
 		}
 		{
-			title: "Carne Cozida"
+			title: "Cooked Meat"
 			dependencies: [
 				"1000000000000006"
 			]
@@ -805,7 +805,7 @@
 			x: 2.0d
 			y: 4.0d
 			description: [
-				"Carne crua sacia pouco. Cozinhe na fornalha para recuperar muito mais fome."
+				"Raw meat barely fills you up. Cook it in the furnace to restore much more hunger."
 			]
 			tasks: [
 				{
@@ -819,7 +819,7 @@
 			]
 		}
 		{
-			title: "Tesoura"
+			title: "Shears"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -839,7 +839,7 @@
 			x: 4.0d
 			y: 4.0d
 			description: [
-				"A tesoura tosquia ovelhas sem machucá-las e colhe folhas, teias e vinhas."
+				"Shears sheer sheep without hurting them and harvest leaves, cobwebs and vines."
 			]
 			tasks: [
 				{
@@ -853,7 +853,7 @@
 			]
 		}
 		{
-			title: "Arco e Flecha"
+			title: "Bow and Arrow"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -873,9 +873,9 @@
 			x: 6.0d
 			y: 4.0d
 			description: [
-				"Um arco permite atacar de longe. Você vai precisar dele contra blazes e para o Fim."
+				"A bow lets you attack from a distance. You will need it against blazes and for the End."
 				""
-				"Flechas pedem sílex, graveto e pena."
+				"Arrows call for flint, a stick and a feather."
 			]
 			tasks: [
 				{
@@ -889,7 +889,7 @@
 			]
 		}
 		{
-			title: "Armadura de Ferro"
+			title: "Iron Armor"
 			dependencies: [
 				"1000000000007701"
 			]
@@ -918,7 +918,7 @@
 			x: 8.0d
 			y: 4.0d
 			description: [
-				"O peitoral de ferro é um bom salto de proteção. Complete o conjunto antes de explorar o Nether."
+				"The iron chestplate is a big step up in protection. Complete the set before exploring the Nether."
 			]
 			tasks: [
 				{
@@ -932,7 +932,7 @@
 			]
 		}
 		{
-			title: "Negociando com Aldeões"
+			title: "Trading with Villagers"
 			dependencies: [
 				"1000000000007701"
 			]
@@ -952,7 +952,7 @@
 			x: 10.0d
 			y: 4.0d
 			description: [
-				"Os aldeões trocam itens por esmeraldas. Vale a pena montar uma vila de troca para conseguir livros encantados e ferramentas."
+				"Villagers trade items for emeralds. It is worth setting up a trading village to get enchanted books and tools."
 			]
 			tasks: [
 				{
@@ -964,7 +964,7 @@
 			]
 		}
 		{
-			title: "Primeiro Encantamento"
+			title: "First Enchantment"
 			dependencies: [
 				"2000000000093004"
 			]
@@ -984,7 +984,7 @@
 			x: 12.0d
 			y: 2.0d
 			description: [
-				"Coloque um item e lápis-lazúli na mesa de encantamento e escolha uma opção. Este mundo tem o §6Apothic Enchanting§r, que vai bem além disso."
+				"Put an item and lapis lazuli in the enchanting table and choose an option. This world has §6Apothic Enchanting§r, which goes well beyond that."
 			]
 			tasks: [
 				{
@@ -996,7 +996,7 @@
 			]
 		}
 		{
-			title: "Estantes de Livros"
+			title: "Bookshelves"
 			dependencies: [
 				"2000000000093004"
 			]
@@ -1016,7 +1016,7 @@
 			x: 14.0d
 			y: 2.0d
 			description: [
-				"Estantes ao redor da mesa liberam encantamentos mais fortes. Pegue livros de papel e couro e monte um quadrado de estantes."
+				"Bookshelves around the table unlock stronger enchantments. Get paper and leather for books and build a ring of shelves."
 			]
 			tasks: [
 				{
@@ -1030,7 +1030,7 @@
 			]
 		}
 		{
-			title: "Bigorna"
+			title: "Anvil"
 			dependencies: [
 				"2000000000093004"
 			]
@@ -1050,7 +1050,7 @@
 			x: 14.0d
 			y: 0.0d
 			description: [
-				"A bigorna combina encantamentos, conserta itens e renomeia equipamentos. É feita com blocos de ferro."
+				"The anvil combines enchantments, repairs items and renames gear. It is made from iron blocks."
 			]
 			tasks: [
 				{

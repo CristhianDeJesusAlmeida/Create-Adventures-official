@@ -12,7 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "Bem-vindo ao Electrodynamics"
+			title: "Welcome to Electrodynamics"
 			icon: {
 				id: "electrodynamics:multimeter"
 			}
@@ -35,11 +35,11 @@
 				}
 			]
 			description: [
-				"§eEletricidade de Verdade§r"
+				"§eReal Electricity§r"
 				""
-				"O §aElectrodynamics§r é um mod de eletricidade realista: voltagem, corrente e resistência importam de verdade, então ele funciona de um jeito bem diferente de outros mods de tecnologia."
+				"§aElectrodynamics§r is a realistic electricity mod: voltage, current and resistance truly matter, so it works very differently from other tech mods."
 				""
-				"Leia o capítulo de Eletricidade do guia do mod e use o JEI para ver as receitas. Este mod também é a base de outros, como o Nuclear Science."
+				"Read the Electricity chapter of the mod's guide and use JEI to see the recipes. This mod is also the base for others, such as Nuclear Science."
 			]
 			tasks: [
 				{
@@ -51,7 +51,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Mineração"
+			title: "Mining"
 			icon: {
 				id: "electrodynamics:raworetin"
 			}
@@ -78,7 +78,7 @@
 				}
 			]
 			description: [
-				"Estanho (cassiterita), chumbo (galena) e prata (acantita) são os primeiros minérios do mod. Cobre e ferro você usa os do jogo base."
+				"Tin (cassiterite), lead (galena) and silver (acanthite) are the mod's first ores. For copper and iron you use the base game's."
 			]
 			tasks: [
 				{
@@ -113,7 +113,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Aço"
+			title: "Steel"
 			icon: {
 				id: "electrodynamics:ingotsteel"
 			}
@@ -140,7 +140,7 @@
 				}
 			]
 			description: [
-				"Para começar você precisa de §aaço§r e de uma fonte de energia. O aço sai de lingotes de ferro fundidos em um Alto-Forno (Blast Furnace)."
+				"To get started you need §asteel§r and a power source. Steel comes from iron ingots smelted in a Blast Furnace."
 			]
 			tasks: [
 				{
@@ -157,7 +157,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Gerador Termelétrico"
+			title: "Thermoelectric Generator"
 			icon: {
 				id: "electrodynamics:thermoelectricgenerator"
 			}
@@ -184,7 +184,7 @@
 				}
 			]
 			description: [
-				"É a primeira fonte de energia indicada pelo guia do mod. Coloque uma fonte de calor, como lava, na parte de trás da máquina."
+				"It is the first power source the mod's guide recommends. Place a heat source, such as lava, at the back of the machine."
 			]
 			tasks: [
 				{
@@ -201,7 +201,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Fio de Cobre"
+			title: "Copper Wire"
 			icon: {
 				id: "electrodynamics:wirecopper"
 			}
@@ -228,7 +228,7 @@
 				}
 			]
 			description: [
-				"Os fios levam energia entre geradores e máquinas. Neste mod eles não armazenam energia e perdem uma parte dela por resistência."
+				"Wires carry energy between generators and machines. In this mod they do not store energy, and lose some of it to resistance."
 			]
 			tasks: [
 				{
@@ -245,7 +245,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Isolamento"
+			title: "Insulation"
 			icon: {
 				id: "electrodynamics:insulation"
 			}
@@ -272,7 +272,7 @@
 				}
 			]
 			description: [
-				"O isolamento de lã evita choques e incêndios. Fios sem isolamento suficiente podem eletrocutar você."
+				"Wool insulation prevents shocks and fires. Wires without enough insulation can electrocute you."
 			]
 			tasks: [
 				{
@@ -289,7 +289,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Fio Isolado"
+			title: "Insulated Wire"
 			icon: {
 				id: "electrodynamics:wireinsulatedcopperblack"
 			}
@@ -316,7 +316,7 @@
 				}
 			]
 			description: [
-				"O fio isolado de cobre usa isolamento de lã. Preto é a cor padrão e conecta com qualquer cor; tingir os fios permite passar vários em paralelo sem que se liguem."
+				"Insulated copper wire uses wool insulation. Black is the default color and connects to any color; dyeing wires lets you run several in parallel without them linking."
 			]
 			tasks: [
 				{
@@ -333,7 +333,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Fio Grosso"
+			title: "Thick Wire"
 			icon: {
 				id: "electrodynamics:wirehighlyinsulatedcopperblack"
 			}
@@ -360,7 +360,7 @@
 				}
 			]
 			description: [
-				"O fio grosso de cobre tem isolamento reforçado, para redes mais exigentes."
+				"Thick copper wire has reinforced insulation, for more demanding networks."
 			]
 			tasks: [
 				{
@@ -377,7 +377,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Multímetro de Mão"
+			title: "Handheld Multimeter"
 			icon: {
 				id: "electrodynamics:multimeter"
 			}
@@ -404,7 +404,7 @@
 				}
 			]
 			description: [
-				"O Multímetro mostra voltagem, corrente e outros dados de fios e máquinas. É a ferramenta de diagnóstico do mod."
+				"The Multimeter shows voltage, current and other data of wires and machines. It is the mod's diagnostic tool."
 			]
 			tasks: [
 				{
@@ -421,7 +421,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Moinho de Fios"
+			title: "Wire Mill"
 			icon: {
 				id: "electrodynamics:wiremill"
 			}
@@ -449,7 +449,7 @@
 				}
 			]
 			description: [
-				"O Moinho de Fios produz fios de forma muito mais eficiente do que fabricar à mão."
+				"The Wire Mill makes wires far more efficiently than hand crafting."
 			]
 			tasks: [
 				{
@@ -466,7 +466,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Gerador a Carvão"
+			title: "Coal Generator"
 			icon: {
 				id: "electrodynamics:coalgenerator"
 			}
@@ -493,7 +493,7 @@
 				}
 			]
 			description: [
-				"O Gerador a Carvão queima carvão e vai esquentando aos poucos para produzir energia. Geradores que queimam combustível podem ser desligados com um sinal de redstone."
+				"The Coal Generator burns coal and warms up gradually to produce energy. Generators that burn fuel can be shut off with a redstone signal."
 			]
 			tasks: [
 				{
@@ -510,7 +510,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Painel Solar"
+			title: "Solar Panel"
 			icon: {
 				id: "electrodynamics:solarpanel"
 			}
@@ -538,7 +538,7 @@
 				}
 			]
 			description: [
-				"O Painel Solar gera energia durante o dia. Biomas mais quentes produzem mais, e a chuva reduz a produção."
+				"The Solar Panel generates energy during the day. Warmer biomes produce more, and rain reduces output."
 			]
 			tasks: [
 				{
@@ -555,7 +555,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Painel Solar Avançado"
+			title: "Advanced Solar Panel"
 			icon: {
 				id: "electrodynamics:advancedsolarpanel"
 			}
@@ -582,7 +582,7 @@
 				}
 			]
 			description: [
-				"O Painel Solar Avançado é a versão melhorada do painel solar."
+				"The Advanced Solar Panel is the improved version of the solar panel."
 			]
 			tasks: [
 				{
@@ -599,7 +599,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Moinho de Vento"
+			title: "Wind Mill"
 			icon: {
 				id: "electrodynamics:windmill"
 			}
@@ -627,7 +627,7 @@
 				}
 			]
 			description: [
-				"O Moinho de Vento gera mais energia quanto mais alto ele estiver."
+				"The Wind Mill generates more energy the higher it is."
 			]
 			tasks: [
 				{
@@ -644,7 +644,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Gerador Hidrelétrico"
+			title: "Hydroelectric Generator"
 			icon: {
 				id: "electrodynamics:hydroelectricgenerator"
 			}
@@ -671,7 +671,7 @@
 				}
 			]
 			description: [
-				"O Gerador Hidrelétrico gera energia com a força da água."
+				"The Hydroelectric Generator generates energy from the force of water."
 			]
 			tasks: [
 				{
@@ -688,7 +688,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Câmara de Combustão"
+			title: "Combustion Chamber"
 			icon: {
 				id: "electrodynamics:combustionchamber"
 			}
@@ -716,7 +716,7 @@
 				}
 			]
 			description: [
-				"A Câmara de Combustão queima etanol ou hidrogênio para gerar energia."
+				"The Combustion Chamber burns ethanol or hydrogen to generate energy."
 			]
 			tasks: [
 				{
@@ -733,7 +733,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Planta de Fermentação"
+			title: "Fermentation Plant"
 			icon: {
 				id: "electrodynamics:fermentationplant"
 			}
@@ -761,7 +761,7 @@
 				}
 			]
 			description: [
-				"A Planta de Fermentação processa matéria orgânica em etanol, combustível da Câmara de Combustão."
+				"The Fermentation Plant processes organic matter into ethanol, the Combustion Chamber's fuel."
 			]
 			tasks: [
 				{
@@ -778,7 +778,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Bateria"
+			title: "Battery"
 			icon: {
 				id: "electrodynamics:battery"
 			}
@@ -805,7 +805,7 @@
 				}
 			]
 			description: [
-				"A Bateria guarda energia para itens elétricos. Em muitas ferramentas do mod ela pode ser trocada."
+				"The Battery stores energy for electric items. In many of the mod's tools it can be swapped."
 			]
 			tasks: [
 				{
@@ -822,7 +822,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Caixa de Baterias"
+			title: "Battery Box"
 			icon: {
 				id: "electrodynamics:batterybox"
 			}
@@ -850,9 +850,9 @@
 				}
 			]
 			description: [
-				"§eGuarde Energia§r"
+				"§eStore Energy§r"
 				""
-				"A Caixa de Baterias armazena energia na sua rede. O upgrade de capacidade aumenta a capacidade e também a voltagem de saída. Use armazenamento em todas as fases do jogo."
+				"The Battery Box stores energy on your network. The capacity upgrade increases capacity and also output voltage. Use storage at every stage of the game."
 			]
 			tasks: [
 				{
@@ -869,7 +869,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Baterias de Lítio"
+			title: "Lithium Batteries"
 			icon: {
 				id: "electrodynamics:lithiumbattery"
 			}
@@ -897,7 +897,7 @@
 				}
 			]
 			description: [
-				"A bateria e a Caixa de Baterias de lítio guardam bem mais energia que as comuns."
+				"The lithium battery and Battery Box store far more energy than the regular ones."
 			]
 			tasks: [
 				{
@@ -923,7 +923,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Baterias de Carbino"
+			title: "Carbyne Batteries"
 			icon: {
 				id: "electrodynamics:carbynebattery"
 			}
@@ -950,7 +950,7 @@
 				}
 			]
 			description: [
-				"A bateria e a Caixa de Baterias de carbino são o nível mais alto de armazenamento do mod."
+				"The carbyne battery and Battery Box are the mod's highest tier of storage."
 			]
 			tasks: [
 				{
@@ -976,7 +976,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Carregadores"
+			title: "Chargers"
 			icon: {
 				id: "electrodynamics:chargerlv"
 			}
@@ -1004,7 +1004,7 @@
 				}
 			]
 			description: [
-				"Os Carregadores (120 V, 240 V e 480 V) recarregam itens. Escolha a voltagem certa: se for menor que a do item, ele carrega só em parte; se for maior, o carregador explode."
+				"Chargers (120 V, 240 V and 480 V) recharge items. Pick the right voltage: if it is lower than the item's, it charges only partially; if it is higher, the charger explodes."
 			]
 			tasks: [
 				{
@@ -1039,7 +1039,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Disjuntor"
+			title: "Circuit Breaker"
 			icon: {
 				id: "electrodynamics:circuitbreaker"
 			}
@@ -1067,7 +1067,7 @@
 				}
 			]
 			description: [
-				"O Disjuntor protege a rede contra sobrecargas."
+				"The Circuit Breaker protects the network from overloads."
 			]
 			tasks: [
 				{
@@ -1084,7 +1084,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Transformador Elevador"
+			title: "Step-Up Transformer"
 			icon: {
 				id: "electrodynamics:upgradetransformer"
 			}
@@ -1112,7 +1112,7 @@
 				}
 			]
 			description: [
-				"O Transformador Elevador sobe a voltagem (razão de espiras 0,5, ou seja, dobra a voltagem). Transmita energia em voltagem alta e reduza perto das máquinas: dá para usar fios mais simples."
+				"The Step-Up Transformer raises the voltage (turn ratio 0.5, meaning it doubles the voltage). Transmit power at high voltage and step it down near the machines: you can use simpler wires."
 			]
 			tasks: [
 				{
@@ -1129,7 +1129,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Transformador Redutor"
+			title: "Step-Down Transformer"
 			icon: {
 				id: "electrodynamics:downgradetransformer"
 			}
@@ -1157,7 +1157,7 @@
 				}
 			]
 			description: [
-				"O Transformador Redutor desce a voltagem (razão de espiras 2, ou seja, divide pela metade) na hora de distribuir a energia."
+				"The Step-Down Transformer lowers the voltage (turn ratio 2, meaning it halves it) when distributing power."
 			]
 			tasks: [
 				{
@@ -1174,7 +1174,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Triturador de Minérios"
+			title: "Ore Crusher"
 			icon: {
 				id: "electrodynamics:mineralcrusher"
 			}
@@ -1202,9 +1202,9 @@
 				}
 			]
 			description: [
-				"§eMultiplicando Minérios§r"
+				"§eMultiplying Ores§r"
 				""
-				"O Triturador de Minérios transforma minérios e minérios brutos em três poeiras impuras, e também faz placas de metal a partir de lingotes. Funciona a 240 V."
+				"The Ore Crusher turns ores and raw ores into three impure dusts, and also makes metal plates from ingots. Runs at 240 V."
 			]
 			tasks: [
 				{
@@ -1221,7 +1221,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Moedor de Minérios"
+			title: "Ore Grinder"
 			icon: {
 				id: "electrodynamics:mineralgrinder"
 			}
@@ -1249,7 +1249,7 @@
 				}
 			]
 			description: [
-				"O Moedor de Minérios é o passo seguinte do processamento de minérios. Veja as receitas no JEI."
+				"The Ore Grinder is the next step of ore processing. See the recipes in JEI."
 			]
 			tasks: [
 				{
@@ -1266,7 +1266,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Lavador de Minérios"
+			title: "Ore Washer"
 			icon: {
 				id: "electrodynamics:mineralwasher"
 			}
@@ -1295,7 +1295,7 @@
 				}
 			]
 			description: [
-				"O Lavador de Minérios completa a cadeia de processamento, usando água. Juntas, essas máquinas multiplicam o rendimento dos minérios."
+				"The Ore Washer completes the processing chain, using water. Together, these machines multiply ore yield."
 			]
 			tasks: [
 				{
@@ -1312,7 +1312,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Fornalha Elétrica"
+			title: "Electric Furnace"
 			icon: {
 				id: "electrodynamics:electricfurnace"
 			}
@@ -1340,7 +1340,7 @@
 				}
 			]
 			description: [
-				"A Fornalha Elétrica funde itens sem precisar de combustível."
+				"The Electric Furnace smelts items with no fuel needed."
 			]
 			tasks: [
 				{
@@ -1357,7 +1357,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Fornalhas Dupla e Tripla"
+			title: "Double and Triple Furnaces"
 			icon: {
 				id: "electrodynamics:electricfurnacedouble"
 			}
@@ -1385,7 +1385,7 @@
 				}
 			]
 			description: [
-				"As versões dupla e tripla da Fornalha Elétrica processam mais itens ao mesmo tempo, em voltagens maiores."
+				"The double and triple versions of the Electric Furnace process more items at once, at higher voltages."
 			]
 			tasks: [
 				{
@@ -1411,7 +1411,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Forno a Arco Elétrico"
+			title: "Electric Arc Furnace"
 			icon: {
 				id: "electrodynamics:electricarcfurnace"
 			}
@@ -1438,7 +1438,7 @@
 				}
 			]
 			description: [
-				"O Forno a Arco Elétrico é a versão elétrica do alto-forno, ideal para fazer aço."
+				"The Electric Arc Furnace is the electric version of the blast furnace, ideal for making steel."
 			]
 			tasks: [
 				{
@@ -1455,7 +1455,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Processamento Duplo"
+			title: "Double Processing"
 			icon: {
 				id: "electrodynamics:mineralcrusherdouble"
 			}
@@ -1484,7 +1484,7 @@
 				}
 			]
 			description: [
-				"As máquinas duplas usam 480 V e processam 2 itens ao mesmo tempo."
+				"Double machines use 480 V and process 2 items at once."
 			]
 			tasks: [
 				{
@@ -1519,7 +1519,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Processamento Triplo"
+			title: "Triple Processing"
 			icon: {
 				id: "electrodynamics:mineralcrushertriple"
 			}
@@ -1548,7 +1548,7 @@
 				}
 			]
 			description: [
-				"As máquinas triplas usam 960 V e processam 3 itens ao mesmo tempo."
+				"Triple machines use 960 V and process 3 items at once."
 			]
 			tasks: [
 				{
@@ -1583,7 +1583,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Torno"
+			title: "Lathe"
 			icon: {
 				id: "electrodynamics:lathe"
 			}
@@ -1611,7 +1611,7 @@
 				}
 			]
 			description: [
-				"O Torno trabalha o metal em peças como hastes, usadas em ferramentas e brocas."
+				"The Lathe works metal into parts such as rods, used in tools and drill bits."
 			]
 			tasks: [
 				{
@@ -1628,7 +1628,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Fundidores de Liga"
+			title: "Alloy Smelters"
 			icon: {
 				id: "electrodynamics:energizedalloyer"
 			}
@@ -1655,7 +1655,7 @@
 				}
 			]
 			description: [
-				"O Fundidor de Liga Energizado e o Reforçado criam ligas avançadas."
+				"The Energized Alloyer and the Reinforced one create advanced alloys."
 			]
 			tasks: [
 				{
@@ -1708,7 +1708,7 @@
 				}
 			]
 			description: [
-				"O bronze é uma liga de cobre e estanho. Placas e engrenagens de bronze aparecem em várias máquinas."
+				"Bronze is a copper and tin alloy. Bronze plates and gears appear in several machines."
 			]
 			tasks: [
 				{
@@ -1725,7 +1725,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Placas de Metal"
+			title: "Metal Plates"
 			icon: {
 				id: "electrodynamics:plateiron"
 			}
@@ -1752,7 +1752,7 @@
 				}
 			]
 			description: [
-				"As placas, feitas no Triturador de Minérios a partir de lingotes, são a base de muitas máquinas."
+				"Plates, made in the Ore Crusher from ingots, are the base of many machines."
 			]
 			tasks: [
 				{
@@ -1778,7 +1778,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Engrenagens"
+			title: "Gears"
 			icon: {
 				id: "electrodynamics:geariron"
 			}
@@ -1805,7 +1805,7 @@
 				}
 			]
 			description: [
-				"Engrenagens de metal fazem parte da receita de várias máquinas."
+				"Metal gears are part of the recipe for several machines."
 			]
 			tasks: [
 				{
@@ -1831,7 +1831,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Circuito Básico"
+			title: "Basic Circuit"
 			icon: {
 				id: "electrodynamics:circuitbasic"
 			}
@@ -1858,9 +1858,9 @@
 				}
 			]
 			description: [
-				"§eEletrônica§r"
+				"§eElectronics§r"
 				""
-				"O Circuito Básico é o primeiro componente eletrônico do mod."
+				"The Basic Circuit is the mod's first electronic component."
 			]
 			tasks: [
 				{
@@ -1877,7 +1877,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Circuito Avançado"
+			title: "Advanced Circuit"
 			icon: {
 				id: "electrodynamics:circuitadvanced"
 			}
@@ -1904,7 +1904,7 @@
 				}
 			]
 			description: [
-				"O Circuito Avançado é usado em máquinas como o Triturador de Minérios."
+				"The Advanced Circuit is used in machines such as the Ore Crusher."
 			]
 			tasks: [
 				{
@@ -1921,7 +1921,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Circuito de Elite"
+			title: "Elite Circuit"
 			icon: {
 				id: "electrodynamics:circuitelite"
 			}
@@ -1948,7 +1948,7 @@
 				}
 			]
 			description: [
-				"O Circuito de Elite é o passo seguinte da eletrônica do mod."
+				"The Elite Circuit is the next step of the mod's electronics."
 			]
 			tasks: [
 				{
@@ -1965,7 +1965,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Circuito Supremo"
+			title: "Ultimate Circuit"
 			icon: {
 				id: "electrodynamics:circuitultimate"
 			}
@@ -1992,7 +1992,7 @@
 				}
 			]
 			description: [
-				"O Circuito Supremo é o componente eletrônico mais avançado do mod."
+				"The Ultimate Circuit is the mod's most advanced electronic component."
 			]
 			tasks: [
 				{
@@ -2037,7 +2037,7 @@
 				}
 			]
 			description: [
-				"O Motor é um componente de máquinas e ferramentas."
+				"The Motor is a component of machines and tools."
 			]
 			tasks: [
 				{
@@ -2054,7 +2054,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Bobinas de Cobre"
+			title: "Copper Coils"
 			icon: {
 				id: "electrodynamics:coil"
 			}
@@ -2081,7 +2081,7 @@
 				}
 			]
 			description: [
-				"As bobinas de cobre fazem parte de motores e outros componentes elétricos."
+				"Copper coils are part of motors and other electric components."
 			]
 			tasks: [
 				{
@@ -2107,7 +2107,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Misturador Químico"
+			title: "Chemical Mixer"
 			icon: {
 				id: "electrodynamics:chemicalmixer"
 			}
@@ -2135,9 +2135,9 @@
 				}
 			]
 			description: [
-				"§eQuímica§r"
+				"§eChemistry§r"
 				""
-				"O Misturador Químico mistura substâncias e produz outras novas. Ele também enche as botas de combate com fluido hidráulico."
+				"The Chemical Mixer mixes substances and produces new ones. It also fills the combat boots with hydraulic fluid."
 			]
 			tasks: [
 				{
@@ -2154,7 +2154,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Reator Químico"
+			title: "Chemical Reactor"
 			icon: {
 				id: "electrodynamics:chemicalreactor"
 			}
@@ -2183,7 +2183,7 @@
 				}
 			]
 			description: [
-				"O Reator Químico faz reações avançadas, como lavar minérios com água régia e ácido sulfúrico."
+				"The Chemical Reactor runs advanced reactions, such as washing ores with aqua regia and sulfuric acid."
 			]
 			tasks: [
 				{
@@ -2200,7 +2200,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Cristalizador Químico"
+			title: "Chemical Crystallizer"
 			icon: {
 				id: "electrodynamics:chemicalcrystallizer"
 			}
@@ -2229,7 +2229,7 @@
 				}
 			]
 			description: [
-				"O Cristalizador Químico forma cristais a partir de soluções."
+				"The Chemical Crystallizer forms crystals from solutions."
 			]
 			tasks: [
 				{
@@ -2246,7 +2246,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Forno Químico"
+			title: "Chemical Furnace"
 			icon: {
 				id: "electrodynamics:oxidationfurnace"
 			}
@@ -2275,7 +2275,7 @@
 				}
 			]
 			description: [
-				"O Forno Químico faz reações em alta temperatura."
+				"The Chemical Furnace runs high-temperature reactions."
 			]
 			tasks: [
 				{
@@ -2292,7 +2292,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Separador Eletrolítico"
+			title: "Electrolytic Separator"
 			icon: {
 				id: "electrodynamics:electrolyticseparator"
 			}
@@ -2320,7 +2320,7 @@
 				}
 			]
 			description: [
-				"O Separador Eletrolítico divide substâncias com eletricidade, como água em hidrogênio e oxigênio. O hidrogênio abastece o Jetpack."
+				"The Electrolytic Separator splits substances with electricity, such as water into hydrogen and oxygen. Hydrogen fuels the Jetpack."
 			]
 			tasks: [
 				{
@@ -2337,7 +2337,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Câmara de Eletrólise"
+			title: "Electrolysis Chamber"
 			icon: {
 				id: "electrodynamics:electrolosischamber"
 			}
@@ -2364,11 +2364,11 @@
 				}
 			]
 			description: [
-				"§eProcessamento de Fim de Jogo§r"
+				"§eEndgame Processing§r"
 				""
-				"A Câmara de Eletrólise é a solução de processamento de minérios para o fim do jogo, limitada só pela eletricidade. É um multibloco 5x5x3."
+				"The Electrolysis Chamber is the endgame ore processing solution, limited only by electricity. It is a 5x5x3 multiblock."
 				""
-				"Antes, o minério precisa ser lavado com água régia e ácido sulfúrico no Reator Químico."
+				"Beforehand, the ore must be washed with aqua regia and sulfuric acid in the Chemical Reactor."
 			]
 			tasks: [
 				{
@@ -2385,7 +2385,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Canos de Fluidos"
+			title: "Fluid Pipes"
 			icon: {
 				id: "electrodynamics:pipecopper"
 			}
@@ -2412,9 +2412,9 @@
 				}
 			]
 			description: [
-				"§eFluidos e Gases§r"
+				"§eFluids and Gases§r"
 				""
-				"Os canos de cobre e de aço levam fluidos entre máquinas. Eles não guardam fluido: só transferem se houver para onde ir."
+				"Copper and steel pipes carry fluids between machines. They do not hold fluid: they only transfer if there is somewhere to go."
 			]
 			tasks: [
 				{
@@ -2440,7 +2440,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Bomba Elétrica"
+			title: "Electric Pump"
 			icon: {
 				id: "electrodynamics:electricpump"
 			}
@@ -2466,7 +2466,7 @@
 				}
 			]
 			description: [
-				"A Bomba Elétrica retira fluidos do mundo, como água."
+				"The Electric Pump draws fluids from the world, such as water."
 			]
 			tasks: [
 				{
@@ -2483,7 +2483,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Compressores"
+			title: "Compressors"
 			icon: {
 				id: "electrodynamics:compressor"
 			}
@@ -2513,7 +2513,7 @@
 				}
 			]
 			description: [
-				"O Compressor e o Descompressor mudam a pressão dos gases. Pressão e temperatura importam muito ao lidar com gases."
+				"The Compressor and the Decompressor change the pressure of gases. Pressure and temperature matter a lot when handling gases."
 			]
 			tasks: [
 				{
@@ -2539,7 +2539,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Coletor de Gás"
+			title: "Gas Collector"
 			icon: {
 				id: "electrodynamics:gascollector"
 			}
@@ -2568,7 +2568,7 @@
 				}
 			]
 			description: [
-				"O Coletor de Gás coleta gases do ambiente. Os cartões de cromatografia escolhem qual gás coletar."
+				"The Gas Collector collects gases from the environment. Chromatography cards choose which gas to collect."
 			]
 			tasks: [
 				{
@@ -2585,7 +2585,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Canos de Gás"
+			title: "Gas Pipes"
 			icon: {
 				id: "electrodynamics:gaspipeuninsulatedcopper"
 			}
@@ -2612,7 +2612,7 @@
 				}
 			]
 			description: [
-				"Canos de gás não guardam gás e têm pressão máxima. Alguns gases corroem canos de metal; nesses casos, use o de plástico."
+				"Gas pipes do not store gas and have a maximum pressure. Some gases corrode metal pipes; in those cases, use the plastic one."
 			]
 			tasks: [
 				{
@@ -2647,7 +2647,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cilindros de Gás"
+			title: "Gas Cylinders"
 			icon: {
 				id: "electrodynamics:gastanksteel"
 			}
@@ -2675,7 +2675,7 @@
 				}
 			]
 			description: [
-				"Os cilindros de gás armazenam gases sob pressão. Há de aço, reforçado e de aço HSLA."
+				"Gas cylinders store gases under pressure. There are steel, reinforced and HSLA steel ones."
 			]
 			tasks: [
 				{
@@ -2710,7 +2710,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Tanque de Aço"
+			title: "Steel Tank"
 			icon: {
 				id: "electrodynamics:tanksteel"
 			}
@@ -2737,7 +2737,7 @@
 				}
 			]
 			description: [
-				"O Tanque de Aço armazena grandes volumes de fluido."
+				"The Steel Tank stores large volumes of fluid."
 			]
 			tasks: [
 				{
@@ -2754,7 +2754,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Marcadores Sísmicos"
+			title: "Seismic Markers"
 			icon: {
 				id: "electrodynamics:seismicmarker"
 			}
@@ -2781,9 +2781,9 @@
 				}
 			]
 			description: [
-				"§eMineração Automática§r"
+				"§eAutomatic Mining§r"
 				""
-				"Monte um anel com 4 Marcadores Sísmicos, um em cada canto: no mínimo 3x3 e, por padrão, no máximo 66x66. Um sinal de redstone ao lado mostra as linhas-guia."
+				"Set up a ring with 4 Seismic Markers, one at each corner: at least 3x3 and, by default, at most 66x66. A redstone signal beside one shows the guide lines."
 			]
 			tasks: [
 				{
@@ -2800,7 +2800,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Relé Sísmico"
+			title: "Seismic Relay"
 			icon: {
 				id: "electrodynamics:seismicrelay"
 			}
@@ -2828,7 +2828,7 @@
 				}
 			]
 			description: [
-				"Coloque o Relé Sísmico do lado de fora de um dos cantos, ao lado de um marcador. Ao ouvir o som de bigorna, deu certo: ele recolhe os marcadores."
+				"Place the Seismic Relay outside one of the corners, next to a marker. If you hear the anvil sound, it worked: it picks up the markers."
 			]
 			tasks: [
 				{
@@ -2845,7 +2845,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Pedreira"
+			title: "Quarry"
 			icon: {
 				id: "electrodynamics:quarry"
 			}
@@ -2871,7 +2871,7 @@
 				}
 			]
 			description: [
-				"A Pedreira é a mineração automática do mod. Coloque-a ao lado do Relé, virada para a mesma direção."
+				"The Quarry is the mod's automatic mining. Place it next to the Relay, facing the same direction."
 			]
 			tasks: [
 				{
@@ -2888,7 +2888,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Reservatório de Refrigeração"
+			title: "Cooling Reservoir"
 			icon: {
 				id: "electrodynamics:coolantresavoir"
 			}
@@ -2916,7 +2916,7 @@
 				}
 			]
 			description: [
-				"Coloque o Reservatório em cima da Pedreira. Ela precisa de um fornecimento constante de água, e quanto mais rápido trabalha, mais água gasta."
+				"Place the Reservoir on top of the Quarry. It needs a constant water supply, and the faster it works, the more water it uses."
 			]
 			tasks: [
 				{
@@ -2933,7 +2933,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Complexo de Motores"
+			title: "Motor Complex"
 			icon: {
 				id: "electrodynamics:motorcomplex"
 			}
@@ -2962,7 +2962,7 @@
 				}
 			]
 			description: [
-				"O Complexo de Motores fica do lado oposto ao Relé e controla a velocidade da Pedreira, até 1 bloco por tick com upgrades de velocidade. A Pedreira e o Complexo usam 240 V."
+				"The Motor Complex sits on the side opposite the Relay and controls the Quarry's speed, up to 1 block per tick with speed upgrades. The Quarry and the Complex use 240 V."
 			]
 			tasks: [
 				{
@@ -2979,7 +2979,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Furadeira Elétrica"
+			title: "Electric Drill"
 			icon: {
 				id: "electrodynamics:electricdrill"
 			}
@@ -3007,9 +3007,9 @@
 				}
 			]
 			description: [
-				"§eFerramentas§r"
+				"§eTools§r"
 				""
-				"A Furadeira Elétrica dispensa picaretas e aceita upgrades. A bateria pode ser trocada."
+				"The Electric Drill makes pickaxes unnecessary and accepts upgrades. The battery can be swapped."
 			]
 			tasks: [
 				{
@@ -3026,7 +3026,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Brocas"
+			title: "Drill Bits"
 			icon: {
 				id: "electrodynamics:drillheadsteel"
 			}
@@ -3053,7 +3053,7 @@
 				}
 			]
 			description: [
-				"Trocar a broca aumenta a velocidade de mineração, e esse bônus não aumenta o consumo de energia."
+				"Swapping the bit increases mining speed, and this bonus does not increase energy use."
 			]
 			tasks: [
 				{
@@ -3088,7 +3088,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Motosserra Elétrica"
+			title: "Electric Chainsaw"
 			icon: {
 				id: "electrodynamics:electricchainsaw"
 			}
@@ -3116,7 +3116,7 @@
 				}
 			]
 			description: [
-				"A Motosserra Elétrica corta madeira usando a energia da bateria."
+				"The Electric Chainsaw cuts wood using the battery's energy."
 			]
 			tasks: [
 				{
@@ -3133,7 +3133,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Scanner Sônico"
+			title: "Sonic Scanner"
 			icon: {
 				id: "electrodynamics:seismicscanner"
 			}
@@ -3161,7 +3161,7 @@
 				}
 			]
 			description: [
-				"O Scanner Sônico procura o bloco escolhido em um raio de 16 blocos."
+				"The Sonic Scanner searches for the chosen block within a 16-block radius."
 			]
 			tasks: [
 				{
@@ -3178,7 +3178,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Canhão Cinético"
+			title: "Kinetic Rifle"
 			icon: {
 				id: "electrodynamics:railgunkinetic"
 			}
@@ -3207,7 +3207,7 @@
 				}
 			]
 			description: [
-				"O Canhão Cinético usa a munição que você segura na outra mão e gera calor a cada tiro."
+				"The Kinetic Rifle uses the ammo you hold in the other hand and generates heat with every shot."
 			]
 			tasks: [
 				{
@@ -3224,7 +3224,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Canhão de Plasma"
+			title: "Plasma Rail Gun"
 			icon: {
 				id: "electrodynamics:railgunplasma"
 			}
@@ -3251,7 +3251,7 @@
 				}
 			]
 			description: [
-				"O Canhão de Plasma gera calor a cada tiro. Encher o canhão de amônia líquida reduz esse calor."
+				"The Plasma Rail Gun generates heat with every shot. Filling the gun with liquid ammonia reduces that heat."
 			]
 			tasks: [
 				{
@@ -3268,7 +3268,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Botas de Borracha"
+			title: "Rubber Boots"
 			icon: {
 				id: "electrodynamics:rubberboots"
 			}
@@ -3295,9 +3295,9 @@
 				}
 			]
 			description: [
-				"§eEquipamento§r"
+				"§eEquipment§r"
 				""
-				"As Botas de Borracha ajudam a se proteger de choques elétricos."
+				"Rubber Boots help protect you from electric shocks."
 			]
 			tasks: [
 				{
@@ -3314,7 +3314,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Óculos de Visão Noturna"
+			title: "Night Vision Goggles"
 			icon: {
 				id: "electrodynamics:nightvisiongoggles"
 			}
@@ -3342,7 +3342,7 @@
 				}
 			]
 			description: [
-				"Os Óculos de Visão Noturna deixam você enxergar no escuro."
+				"Night Vision Goggles let you see in the dark."
 			]
 			tasks: [
 				{
@@ -3359,7 +3359,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Armadura Composta"
+			title: "Composite Armor"
 			icon: {
 				id: "electrodynamics:compositearmorhelmet"
 			}
@@ -3386,7 +3386,7 @@
 				}
 			]
 			description: [
-				"Clique com uma Placa de Cerâmica no peitoral e vista o conjunto completo: ao sofrer mais de 16 de dano, a placa quebra e protege você."
+				"Click a Ceramic Plate onto the chestplate and wear the full set: when you take more than 16 damage, the plate breaks and protects you."
 			]
 			tasks: [
 				{
@@ -3430,7 +3430,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Armadura de Combate"
+			title: "Combat Armor"
 			icon: {
 				id: "electrodynamics:combatarmorhelmet"
 			}
@@ -3460,7 +3460,7 @@
 				}
 			]
 			description: [
-				"A Armadura de Combate também usa Placas de Cerâmica. O capacete tem um tanque de oxigênio para respirar debaixo d'água, e as botas usam fluido hidráulico para reduzir o dano de queda."
+				"Combat Armor also uses Ceramic Plates. The helmet has an oxygen tank for breathing underwater, and the boots use hydraulic fluid to reduce fall damage."
 			]
 			tasks: [
 				{
@@ -3532,7 +3532,7 @@
 				}
 			]
 			description: [
-				"O Jetpack usa hidrogênio como combustível e tem quatro modos: normal, pairar, elytra e desligado."
+				"The Jetpack uses hydrogen as fuel and has four modes: normal, hover, elytra and off."
 			]
 			tasks: [
 				{
@@ -3549,7 +3549,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Alumínio"
+			title: "Aluminum"
 			icon: {
 				id: "electrodynamics:ingotaluminum"
 			}
@@ -3575,9 +3575,9 @@
 				}
 			]
 			description: [
-				"§eMetais Avançados§r"
+				"§eAdvanced Metals§r"
 				""
-				"O alumínio vem da bauxita. Ele também leva ao ALON, o vidro avançado do mod."
+				"Aluminum comes from bauxite. It also leads to ALON, the mod's advanced glass."
 			]
 			tasks: [
 				{
@@ -3594,7 +3594,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Titânio"
+			title: "Titanium"
 			icon: {
 				id: "electrodynamics:ingottitanium"
 			}
@@ -3621,7 +3621,7 @@
 				}
 			]
 			description: [
-				"O titânio vem do rutilo e é a base de ferramentas e máquinas avançadas."
+				"Titanium comes from rutile and is the base of advanced tools and machines."
 			]
 			tasks: [
 				{
@@ -3638,7 +3638,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Cromo"
+			title: "Chromium"
 			icon: {
 				id: "electrodynamics:ingotchromium"
 			}
@@ -3664,7 +3664,7 @@
 				}
 			]
 			description: [
-				"O cromo vem da cromita e é ingrediente de ligas."
+				"Chromium comes from chromite and is an alloy ingredient."
 			]
 			tasks: [
 				{
@@ -3681,7 +3681,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Vanádio"
+			title: "Vanadium"
 			icon: {
 				id: "electrodynamics:ingotvanadium"
 			}
@@ -3708,7 +3708,7 @@
 				}
 			]
 			description: [
-				"O vanádio vem da vanadinita e é ingrediente de ligas de aço."
+				"Vanadium comes from vanadinite and is an ingredient in steel alloys."
 			]
 			tasks: [
 				{
@@ -3725,7 +3725,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Aço de Vanádio"
+			title: "Vanadium Steel"
 			icon: {
 				id: "electrodynamics:ingotvanadiumsteel"
 			}
@@ -3752,7 +3752,7 @@
 				}
 			]
 			description: [
-				"O aço de vanádio é uma liga de aço resistente."
+				"Vanadium steel is a tough steel alloy."
 			]
 			tasks: [
 				{
@@ -3769,7 +3769,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Aço HSLA"
+			title: "HSLA Steel"
 			icon: {
 				id: "electrodynamics:ingothslasteel"
 			}
@@ -3796,7 +3796,7 @@
 				}
 			]
 			description: [
-				"O aço HSLA é uma liga de aço de alta resistência, usada em brocas e cilindros de gás."
+				"HSLA steel is a high-strength steel alloy, used in drill bits and gas cylinders."
 			]
 			tasks: [
 				{
@@ -3813,7 +3813,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Aço Inoxidável"
+			title: "Stainless Steel"
 			icon: {
 				id: "electrodynamics:ingotstainlesssteel"
 			}
@@ -3840,7 +3840,7 @@
 				}
 			]
 			description: [
-				"O aço inoxidável é feito com cromo e resiste à corrosão."
+				"Stainless steel is made with chromium and resists corrosion."
 			]
 			tasks: [
 				{
@@ -3857,7 +3857,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Carboneto de Titânio"
+			title: "Titanium Carbide"
 			icon: {
 				id: "electrodynamics:ingottitaniumcarbide"
 			}
@@ -3884,7 +3884,7 @@
 				}
 			]
 			description: [
-				"O carboneto de titânio é uma das ligas mais duras do mod, usada nas melhores brocas."
+				"Titanium carbide is one of the mod's hardest alloys, used in the best drill bits."
 			]
 			tasks: [
 				{
@@ -3901,7 +3901,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Supercondutor"
+			title: "Superconductor"
 			icon: {
 				id: "electrodynamics:ingotsuperconductive"
 			}
@@ -3927,7 +3927,7 @@
 				}
 			]
 			description: [
-				"O supercondutor é o material dos fios sem resistência."
+				"The superconductor is the material of resistance-free wires."
 			]
 			tasks: [
 				{
@@ -3944,7 +3944,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Minérios Radioativos"
+			title: "Radioactive Ores"
 			icon: {
 				id: "electrodynamics:raworeuranium"
 			}
@@ -3971,9 +3971,9 @@
 				}
 			]
 			description: [
-				"§eRadiação§r"
+				"§eRadiation§r"
 				""
-				"O urânio (uraninita) e o tório (torianita) são radioativos, e o mod tem efeitos de radiação. Eles são a base do Nuclear Science."
+				"Uranium (uraninite) and thorium (thorianite) are radioactive, and the mod has radiation effects. They are the base of Nuclear Science."
 			]
 			tasks: [
 				{
@@ -3999,7 +3999,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Isolamento de Cerâmica"
+			title: "Ceramic Insulation"
 			icon: {
 				id: "electrodynamics:insulationceramic"
 			}
@@ -4026,7 +4026,7 @@
 				}
 			]
 			description: [
-				"O isolamento de cerâmica é à prova de fogo, bom perto de lava, mas menos eficaz que o de lã. Marrom é a cor padrão dos fios de cerâmica."
+				"Ceramic insulation is fireproof, good near lava, but less effective than wool. Brown is the default color of ceramic wires."
 			]
 			tasks: [
 				{
@@ -4052,7 +4052,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Fio Logístico"
+			title: "Logistics Wire"
 			icon: {
 				id: "electrodynamics:wirelogisticscopperblack"
 			}
@@ -4079,7 +4079,7 @@
 				}
 			]
 			description: [
-				"O fio logístico emite um sinal de redstone quando passa energia por ele."
+				"The logistics wire emits a redstone signal when power passes through it."
 			]
 			tasks: [
 				{
@@ -4096,7 +4096,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Fios de Prata e Ouro"
+			title: "Silver and Gold Wires"
 			icon: {
 				id: "electrodynamics:wiresilver"
 			}
@@ -4123,7 +4123,7 @@
 				}
 			]
 			description: [
-				"Prata e ouro conduzem melhor que o cobre."
+				"Silver and gold conduct better than copper."
 			]
 			tasks: [
 				{
@@ -4149,7 +4149,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Fio Supercondutor"
+			title: "Superconductive Wire"
 			icon: {
 				id: "electrodynamics:wiresuperconductive"
 			}
@@ -4177,7 +4177,7 @@
 				}
 			]
 			description: [
-				"O fio supercondutor transporta energia quase sem perdas."
+				"The superconductive wire carries energy with almost no losses."
 			]
 			tasks: [
 				{
@@ -4194,7 +4194,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Andaime de Aço"
+			title: "Steel Scaffold"
 			icon: {
 				id: "electrodynamics:steelscaffold"
 			}
@@ -4221,7 +4221,7 @@
 				}
 			]
 			description: [
-				"Use o Andaime de Aço para camuflar fios e canos como outros blocos. Ele é devolvido ao quebrar o cabo."
+				"Use the Steel Scaffold to disguise wires and pipes as other blocks. It is returned when you break the cable."
 			]
 			tasks: [
 				{

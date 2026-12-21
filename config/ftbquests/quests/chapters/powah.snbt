@@ -21,7 +21,7 @@
 	]
 	quests: [
 		{
-			title: "Pasta Dielétrica"
+			title: "Dielectric Paste"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -47,7 +47,7 @@
 			shape: "gear"
 			size: 2.0d
 			description: [
-				"A pasta dielétrica é a base de quase tudo no Powah: carcaças, hastes e cabos dependem dela."
+				"Dielectric paste is the base of almost everything in Powah: casings, rods and cables all depend on it."
 			]
 			tasks: [
 				{
@@ -61,7 +61,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Carcaça Dielétrica"
+			title: "Dielectric Casing"
 			dependencies: [
 				"2000000000094003"
 			]
@@ -80,7 +80,7 @@
 				}
 			]
 			description: [
-				"A carcaça é o corpo dos geradores, das células e do Orbe de Energização."
+				"The casing is the body of generators, cells and the Energizing Orb."
 			]
 			tasks: [
 				{
@@ -93,7 +93,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Hastes Dielétricas"
+			title: "Dielectric Rods"
 			dependencies: [
 				"2000000000094001"
 			]
@@ -112,7 +112,7 @@
 				}
 			]
 			description: [
-				"As hastes isolam e conectam as peças. Você precisa da vertical e da horizontal."
+				"Rods insulate and connect the parts. You need both the vertical and the horizontal one."
 			]
 			tasks: [
 				{
@@ -130,7 +130,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Haste de Energização"
+			title: "Energizing Rod"
 			dependencies: [
 				"2000000000094002"
 			]
@@ -149,7 +149,7 @@
 				}
 			]
 			description: [
-				"A haste manda energia para o Orbe. Só as hastes precisam de energia; o Orbe não."
+				"The rod sends energy to the Orb. Only the rods need energy; the Orb does not."
 			]
 			tasks: [
 				{
@@ -162,7 +162,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Orbe de Energização"
+			title: "Energizing Orb"
 			dependencies: [
 				"2000000000094002"
 			]
@@ -188,7 +188,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"O Orbe é a porta de entrada para tudo acima do tier inicial. Coloque-o e deixe hastes energizadas por perto."
+				"The Orb is the gateway to everything above the starter tier. Place it and leave energized rods nearby."
 			]
 			tasks: [
 				{
@@ -201,7 +201,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Aço Energizado"
+			title: "Energized Steel"
 			dependencies: [
 				"2000000000094004"
 				"2000000000094005"
@@ -226,7 +226,7 @@
 				}
 			]
 			description: [
-				"O aço energizado é feito no Orbe a partir de ferro e ouro, e abre as máquinas mais avançadas."
+				"Energized steel is made in the Orb from iron and gold, and unlocks the most advanced machines."
 			]
 			tasks: [
 				{
@@ -239,7 +239,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Chave Inglesa do Powah"
+			title: "Powah Wrench"
 			dependencies: [
 				"2000000000094001"
 			]
@@ -258,7 +258,7 @@
 				}
 			]
 			description: [
-				"A chave serve para configurar e retirar as máquinas do mod."
+				"The wrench configures and picks up the mod's machines."
 			]
 			tasks: [
 				{
@@ -271,7 +271,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Uraninita Bruta"
+			title: "Raw Uraninite"
 			dependencies: [
 				"2000000000094001"
 			]
@@ -295,7 +295,7 @@
 				}
 			]
 			description: [
-				"A uraninita bruta vem do minério de uraninita, que gera no subsolo do Overworld."
+				"Raw uraninite comes from uraninite ore, which generates underground in the Overworld."
 			]
 			tasks: [
 				{
@@ -309,7 +309,7 @@
 			y: 3.0d
 		}
 		{
-			title: "Gelo Seco"
+			title: "Dry Ice"
 			dependencies: [
 				"2000000000094004"
 				"2000000000094005"
@@ -329,7 +329,7 @@
 				}
 			]
 			description: [
-				"O gelo seco é um material do Powah que gera em biomas do Overworld."
+				"Dry ice is a Powah material that generates in Overworld biomes."
 			]
 			tasks: [
 				{
@@ -343,7 +343,7 @@
 			y: 5.0d
 		}
 		{
-			title: "Uraninita"
+			title: "Uraninite"
 			dependencies: [
 				"2000000000094004"
 				"2000000000094005"
@@ -368,7 +368,7 @@
 				}
 			]
 			description: [
-				"A uraninita é feita no Orbe de Energização a partir do minério e alimenta o Reator."
+				"Uraninite is made in the Energizing Orb from the ore and fuels the Reactor."
 			]
 			tasks: [
 				{
@@ -382,7 +382,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Cristal Blazing"
+			title: "Blazing Crystal"
 			hide_dependency_lines: true
 			dependencies: [
 				"2000000000094004"
@@ -402,7 +402,7 @@
 				}
 			]
 			description: [
-				"O cristal blazing é feito no Orbe e abre o tier Blazing."
+				"The blazing crystal is made in the Orb and unlocks the Blazing tier."
 			]
 			tasks: [
 				{
@@ -415,7 +415,7 @@
 			y: -3.0d
 		}
 		{
-			title: "Cristal Niotic"
+			title: "Niotic Crystal"
 			dependencies: [
 				"2000000000094004"
 				"2000000000094005"
@@ -435,7 +435,7 @@
 				}
 			]
 			description: [
-				"O próximo cristal da escada de materiais do Powah."
+				"The next crystal in Powah's material ladder."
 			]
 			tasks: [
 				{
@@ -448,7 +448,7 @@
 			y: -3.0d
 		}
 		{
-			title: "Cristal Spirited"
+			title: "Spirited Crystal"
 			dependencies: [
 				"2000000000094004"
 				"2000000000094005"
@@ -468,7 +468,7 @@
 				}
 			]
 			description: [
-				"O penúltimo cristal da escada."
+				"The second-to-last crystal in the ladder."
 			]
 			tasks: [
 				{
@@ -481,7 +481,7 @@
 			y: -3.0d
 		}
 		{
-			title: "Cristal Nitro"
+			title: "Nitro Crystal"
 			dependencies: [
 				"2000000000094011"
 			]
@@ -500,7 +500,7 @@
 				}
 			]
 			description: [
-				"O cristal do tier mais alto do Powah."
+				"The crystal of Powah's highest tier."
 			]
 			tasks: [
 				{
@@ -520,7 +520,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094015"
 			description: [
-				"Furnator Inicial. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+				"Starter Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -556,7 +556,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094016"
 			description: [
-				"Furnator Básico. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+				"Basic Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -593,7 +593,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094017"
 			description: [
-				"Furnator Reforçado. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+				"Hardened Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -629,7 +629,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094018"
 			description: [
-				"Furnator Flamejante. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+				"Blazing Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -666,7 +666,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094019"
 			description: [
-				"Furnator Niótico. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+				"Niotic Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -703,7 +703,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094020"
 			description: [
-				"Furnator Espiritual. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+				"Spirited Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -740,7 +740,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094021"
 			description: [
-				"Furnator Nitro. Queima carvão e outros combustíveis para gerar energia. Níveis mais altos rendem mais."
+				"Nitro Furnator. Burns coal and other fuels to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -775,7 +775,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094022"
 			description: [
-				"Magmator Inicial. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+				"Starter Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -811,7 +811,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094023"
 			description: [
-				"Magmator Básico. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+				"Basic Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -848,7 +848,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094024"
 			description: [
-				"Magmator Reforçado. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+				"Hardened Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -884,7 +884,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094025"
 			description: [
-				"Magmator Flamejante. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+				"Blazing Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -921,7 +921,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094026"
 			description: [
-				"Magmator Niótico. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+				"Niotic Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -958,7 +958,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094027"
 			description: [
-				"Magmator Espiritual. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+				"Spirited Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -995,7 +995,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094028"
 			description: [
-				"Magmator Nitro. Usa lava e outros fluidos quentes para gerar energia. Níveis mais altos rendem mais."
+				"Nitro Magmator. Uses lava and other hot fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1030,7 +1030,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094029"
 			description: [
-				"Painel Solar Inicial. Gera energia durante o dia. Níveis mais altos rendem mais."
+				"Starter Solar Panel. Generates energy during the day. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1066,7 +1066,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094030"
 			description: [
-				"Painel Solar Básico. Gera energia durante o dia. Níveis mais altos rendem mais."
+				"Basic Solar Panel. Generates energy during the day. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1103,7 +1103,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094031"
 			description: [
-				"Painel Solar Reforçado. Gera energia durante o dia. Níveis mais altos rendem mais."
+				"Hardened Solar Panel. Generates energy during the day. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1139,7 +1139,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094032"
 			description: [
-				"Painel Solar Flamejante. Gera energia durante o dia. Níveis mais altos rendem mais."
+				"Blazing Solar Panel. Generates energy during the day. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1176,7 +1176,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094033"
 			description: [
-				"Painel Solar Niótico. Gera energia durante o dia. Níveis mais altos rendem mais."
+				"Niotic Solar Panel. Generates energy during the day. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1213,7 +1213,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094034"
 			description: [
-				"Painel Solar Espiritual. Gera energia durante o dia. Níveis mais altos rendem mais."
+				"Spirited Solar Panel. Generates energy during the day. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1250,7 +1250,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094035"
 			description: [
-				"Painel Solar Nitro. Gera energia durante o dia. Níveis mais altos rendem mais."
+				"Nitro Solar Panel. Generates energy during the day. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1285,7 +1285,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094036"
 			description: [
-				"Gerador Termoelétrico Inicial. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+				"Starter Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1321,7 +1321,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094037"
 			description: [
-				"Gerador Termoelétrico Básico. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+				"Basic Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1358,7 +1358,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094038"
 			description: [
-				"Gerador Termoelétrico Reforçado. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+				"Hardened Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1394,7 +1394,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094039"
 			description: [
-				"Gerador Termoelétrico Flamejante. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+				"Blazing Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1431,7 +1431,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094040"
 			description: [
-				"Gerador Termoelétrico Niótico. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+				"Niotic Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1468,7 +1468,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094041"
 			description: [
-				"Gerador Termoelétrico Espiritual. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+				"Spirited Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1505,7 +1505,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094042"
 			description: [
-				"Gerador Termoelétrico Nitro. Usa diferença de temperatura de líquidos para gerar energia. Níveis mais altos rendem mais."
+				"Nitro Thermoelectric Generator. Uses the temperature difference between fluids to generate energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1540,7 +1540,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094043"
 			description: [
-				"Reator Inicial. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+				"Starter Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1576,7 +1576,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094044"
 			description: [
-				"Reator Básico. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+				"Basic Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1613,7 +1613,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094045"
 			description: [
-				"Reator Reforçado. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+				"Hardened Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1649,7 +1649,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094046"
 			description: [
-				"Reator Flamejante. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+				"Blazing Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1686,7 +1686,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094047"
 			description: [
-				"Reator Niótico. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+				"Niotic Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1723,7 +1723,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094048"
 			description: [
-				"Reator Espiritual. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+				"Spirited Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1760,7 +1760,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094049"
 			description: [
-				"Reator Nitro. Usa Uraninita e água como refrigerante para gerar muita energia. Níveis mais altos rendem mais."
+				"Nitro Reactor. Uses Uraninite and water as coolant to generate a lot of energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1795,7 +1795,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094050"
 			description: [
-				"Célula de Energia Inicial. Guarda energia. Níveis mais altos rendem mais."
+				"Starter Energy Cell. Stores energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1831,7 +1831,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094051"
 			description: [
-				"Célula de Energia Básico. Guarda energia. Níveis mais altos rendem mais."
+				"Basic Energy Cell. Stores energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1868,7 +1868,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094052"
 			description: [
-				"Célula de Energia Reforçado. Guarda energia. Níveis mais altos rendem mais."
+				"Hardened Energy Cell. Stores energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1904,7 +1904,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094053"
 			description: [
-				"Célula de Energia Flamejante. Guarda energia. Níveis mais altos rendem mais."
+				"Blazing Energy Cell. Stores energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1941,7 +1941,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094054"
 			description: [
-				"Célula de Energia Niótico. Guarda energia. Níveis mais altos rendem mais."
+				"Niotic Energy Cell. Stores energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -1978,7 +1978,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094055"
 			description: [
-				"Célula de Energia Espiritual. Guarda energia. Níveis mais altos rendem mais."
+				"Spirited Energy Cell. Stores energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2015,7 +2015,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094056"
 			description: [
-				"Célula de Energia Nitro. Guarda energia. Níveis mais altos rendem mais."
+				"Nitro Energy Cell. Stores energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2050,7 +2050,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094057"
 			description: [
-				"Bateria Inicial. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+				"Starter Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2086,7 +2086,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094058"
 			description: [
-				"Bateria Básico. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+				"Basic Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2123,7 +2123,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094059"
 			description: [
-				"Bateria Reforçado. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+				"Hardened Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2159,7 +2159,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094060"
 			description: [
-				"Bateria Flamejante. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+				"Blazing Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2196,7 +2196,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094061"
 			description: [
-				"Bateria Niótico. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+				"Niotic Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2233,7 +2233,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094062"
 			description: [
-				"Bateria Espiritual. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+				"Spirited Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2270,7 +2270,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094063"
 			description: [
-				"Bateria Nitro. Guarda energia e pode ser carregada e levada no inventário. Níveis mais altos rendem mais."
+				"Nitro Battery. Stores energy and can be charged and carried in your inventory. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2306,7 +2306,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094064"
 			description: [
-				"Célula Ender Inicial. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+				"Starter Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2343,7 +2343,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094065"
 			description: [
-				"Célula Ender Básico. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+				"Basic Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2379,7 +2379,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094066"
 			description: [
-				"Célula Ender Reforçado. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+				"Hardened Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2414,7 +2414,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094067"
 			description: [
-				"Célula Ender Flamejante. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+				"Blazing Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2450,7 +2450,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094068"
 			description: [
-				"Célula Ender Niótico. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+				"Niotic Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2486,7 +2486,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094069"
 			description: [
-				"Célula Ender Espiritual. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+				"Spirited Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2522,7 +2522,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094070"
 			description: [
-				"Célula Ender Nitro. Guarda energia e envia a Ender Gates. Níveis mais altos rendem mais."
+				"Nitro Ender Cell. Stores energy and sends it to Ender Gates. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2557,7 +2557,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094071"
 			description: [
-				"Cabo de Energia Inicial. Leva energia entre blocos. Níveis mais altos rendem mais."
+				"Starter Energy Cable. Carries energy between blocks. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2593,7 +2593,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094072"
 			description: [
-				"Cabo de Energia Básico. Leva energia entre blocos. Níveis mais altos rendem mais."
+				"Basic Energy Cable. Carries energy between blocks. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2629,7 +2629,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094073"
 			description: [
-				"Cabo de Energia Reforçado. Leva energia entre blocos. Níveis mais altos rendem mais."
+				"Hardened Energy Cable. Carries energy between blocks. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2664,7 +2664,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094074"
 			description: [
-				"Cabo de Energia Flamejante. Leva energia entre blocos. Níveis mais altos rendem mais."
+				"Blazing Energy Cable. Carries energy between blocks. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2700,7 +2700,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094075"
 			description: [
-				"Cabo de Energia Niótico. Leva energia entre blocos. Níveis mais altos rendem mais."
+				"Niotic Energy Cable. Carries energy between blocks. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2736,7 +2736,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094076"
 			description: [
-				"Cabo de Energia Espiritual. Leva energia entre blocos. Níveis mais altos rendem mais."
+				"Spirited Energy Cable. Carries energy between blocks. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2772,7 +2772,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094077"
 			description: [
-				"Cabo de Energia Nitro. Leva energia entre blocos. Níveis mais altos rendem mais."
+				"Nitro Energy Cable. Carries energy between blocks. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2809,7 +2809,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094078"
 			description: [
-				"Ender Gate Inicial. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+				"Starter Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2847,7 +2847,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094079"
 			description: [
-				"Ender Gate Básico. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+				"Basic Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2883,7 +2883,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094080"
 			description: [
-				"Ender Gate Reforçado. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+				"Hardened Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2918,7 +2918,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094081"
 			description: [
-				"Ender Gate Flamejante. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+				"Blazing Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2954,7 +2954,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094082"
 			description: [
-				"Ender Gate Niótico. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+				"Niotic Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -2990,7 +2990,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094083"
 			description: [
-				"Ender Gate Espiritual. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+				"Spirited Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3026,7 +3026,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094084"
 			description: [
-				"Ender Gate Nitro. Retira energia de Ender Cells ligadas, sem cabos. Níveis mais altos rendem mais."
+				"Nitro Ender Gate. Pulls energy from linked Ender Cells, with no cables. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3061,7 +3061,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094085"
 			description: [
-				"Funil de Energia Inicial. Carrega itens colocados nele. Níveis mais altos rendem mais."
+				"Starter Energy Hopper. Charges items placed in it. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3097,7 +3097,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094086"
 			description: [
-				"Funil de Energia Básico. Carrega itens colocados nele. Níveis mais altos rendem mais."
+				"Basic Energy Hopper. Charges items placed in it. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3134,7 +3134,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094087"
 			description: [
-				"Funil de Energia Reforçado. Carrega itens colocados nele. Níveis mais altos rendem mais."
+				"Hardened Energy Hopper. Charges items placed in it. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3170,7 +3170,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094088"
 			description: [
-				"Funil de Energia Flamejante. Carrega itens colocados nele. Níveis mais altos rendem mais."
+				"Blazing Energy Hopper. Charges items placed in it. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3207,7 +3207,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094089"
 			description: [
-				"Funil de Energia Niótico. Carrega itens colocados nele. Níveis mais altos rendem mais."
+				"Niotic Energy Hopper. Charges items placed in it. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3244,7 +3244,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094090"
 			description: [
-				"Funil de Energia Espiritual. Carrega itens colocados nele. Níveis mais altos rendem mais."
+				"Spirited Energy Hopper. Charges items placed in it. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3281,7 +3281,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094091"
 			description: [
-				"Funil de Energia Nitro. Carrega itens colocados nele. Níveis mais altos rendem mais."
+				"Nitro Energy Hopper. Charges items placed in it. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3316,7 +3316,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094092"
 			description: [
-				"Descarregador de Energia Inicial. Descarrega energia de itens. Níveis mais altos rendem mais."
+				"Starter Energy Discharger. Drains energy from items. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3352,7 +3352,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094093"
 			description: [
-				"Descarregador de Energia Básico. Descarrega energia de itens. Níveis mais altos rendem mais."
+				"Basic Energy Discharger. Drains energy from items. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3388,7 +3388,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094094"
 			description: [
-				"Descarregador de Energia Reforçado. Descarrega energia de itens. Níveis mais altos rendem mais."
+				"Hardened Energy Discharger. Drains energy from items. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3423,7 +3423,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094095"
 			description: [
-				"Descarregador de Energia Flamejante. Descarrega energia de itens. Níveis mais altos rendem mais."
+				"Blazing Energy Discharger. Drains energy from items. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3459,7 +3459,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094096"
 			description: [
-				"Descarregador de Energia Niótico. Descarrega energia de itens. Níveis mais altos rendem mais."
+				"Niotic Energy Discharger. Drains energy from items. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3495,7 +3495,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094097"
 			description: [
-				"Descarregador de Energia Espiritual. Descarrega energia de itens. Níveis mais altos rendem mais."
+				"Spirited Energy Discharger. Drains energy from items. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3531,7 +3531,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094098"
 			description: [
-				"Descarregador de Energia Nitro. Descarrega energia de itens. Níveis mais altos rendem mais."
+				"Nitro Energy Discharger. Drains energy from items. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3566,7 +3566,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094099"
 			description: [
-				"Transmissor de Jogador Inicial. Carrega a energia do jogador. Níveis mais altos rendem mais."
+				"Starter Player Transmitter. Charges the player's energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3602,7 +3602,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094100"
 			description: [
-				"Transmissor de Jogador Básico. Carrega a energia do jogador. Níveis mais altos rendem mais."
+				"Basic Player Transmitter. Charges the player's energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3639,7 +3639,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094101"
 			description: [
-				"Transmissor de Jogador Reforçado. Carrega a energia do jogador. Níveis mais altos rendem mais."
+				"Hardened Player Transmitter. Charges the player's energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3675,7 +3675,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094102"
 			description: [
-				"Transmissor de Jogador Flamejante. Carrega a energia do jogador. Níveis mais altos rendem mais."
+				"Blazing Player Transmitter. Charges the player's energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3712,7 +3712,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094103"
 			description: [
-				"Transmissor de Jogador Niótico. Carrega a energia do jogador. Níveis mais altos rendem mais."
+				"Niotic Player Transmitter. Charges the player's energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3749,7 +3749,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094104"
 			description: [
-				"Transmissor de Jogador Espiritual. Carrega a energia do jogador. Níveis mais altos rendem mais."
+				"Spirited Player Transmitter. Charges the player's energy. Higher tiers yield more."
 			]
 			rewards: [
 				{
@@ -3786,7 +3786,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000094105"
 			description: [
-				"Transmissor de Jogador Nitro. Carrega a energia do jogador. Níveis mais altos rendem mais."
+				"Nitro Player Transmitter. Charges the player's energy. Higher tiers yield more."
 			]
 			rewards: [
 				{

@@ -20,7 +20,7 @@
 	]
 	quests: [
 		{
-			title: "O Berço das Almas"
+			title: "The Cradle of Souls"
 			icon: {
 				id: "minecraft:spawner"
 			}
@@ -36,7 +36,7 @@
 			shape: "gear"
 			size: 1.5d
 			description: [
-				"O §aGerador de Monstros§r é a base das fazendas deste capítulo. Com um item com §bSilk Touch§r você pode coletá-lo, com todas as configurações, e levá-lo para onde quiser."
+				"The §aSpawner§r is the base of the farms in this chapter. With an item that has §bSilk Touch§r you can collect it, with all its settings, and take it wherever you want."
 			]
 			tasks: [
 				{
@@ -52,7 +52,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Contenção e Transporte"
+			title: "Containment and Transport"
 			dependencies: [
 				"1000000000001063"
 			]
@@ -71,7 +71,7 @@
 				}
 			]
 			description: [
-				"A §aCorrente de Spawner§r é um item do módulo de spawners do Apotheosis. Veja a receita no JEI."
+				"The §aSpawner Chain§r is an item from Apotheosis's spawner module. See the recipe in JEI."
 			]
 			tasks: [
 				{
@@ -90,7 +90,7 @@
 			}
 		}
 		{
-			title: "Runas Fundamentais"
+			title: "Fundamental Runes"
 			dependencies: [
 				"1000000000001064"
 			]
@@ -110,7 +110,7 @@
 			]
 			size: 1.25d
 			description: [
-				"A §aRuna de Spawner§r é o ingrediente base das runas de melhoria do módulo. As runas abaixo alteram o comportamento do spawner; os modificadores básicos usam itens comuns do jogo."
+				"The §aSpawner Rune§r is the base ingredient of the module's upgrade runes. The runes below change the spawner's behavior; the basic modifiers use common game items."
 			]
 			tasks: [
 				{
@@ -126,7 +126,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Operação Silenciosa"
+			title: "Silent Operation"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -141,7 +141,7 @@
 				}
 			]
 			description: [
-				"Torna o funcionamento do gerador completamente silencioso, eliminando o som ambiente durante a invocação."
+				"Makes the spawner run completely silent, removing the ambient sound while it summons."
 			]
 			tasks: [
 				{
@@ -157,7 +157,7 @@
 			y: -1.5d
 		}
 		{
-			title: "Runa da Imolação"
+			title: "Rune of Immolation"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -172,7 +172,7 @@
 				}
 			]
 			description: [
-				"A §aRuna da Imolação§r aplica um efeito de fogo às criaturas geradas. Confira o efeito exato no JEI."
+				"The §aRune of Immolation§r applies a fire effect to spawned creatures. Check the exact effect in JEI."
 			]
 			tasks: [
 				{
@@ -188,7 +188,7 @@
 			y: 1.5d
 		}
 		{
-			title: "Runa da Debilitação"
+			title: "Rune of Debilitation"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -203,7 +203,7 @@
 				}
 			]
 			description: [
-				"A §aRuna da Debilitação§r altera a vida inicial das criaturas geradas, deixando-as mais fracas."
+				"The §aRune of Debilitation§r changes the starting health of spawned creatures, making them weaker."
 			]
 			tasks: [
 				{
@@ -219,7 +219,7 @@
 			y: 1.5d
 		}
 		{
-			title: "Runa da Juventude"
+			title: "Rune of Youth"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -234,7 +234,7 @@
 				}
 			]
 			description: [
-				"A §aRuna da Juventude§r faz as criaturas nascerem na fase jovem, o que muda os itens que elas soltam."
+				"The §aRune of Youth§r makes creatures spawn in their young stage, which changes the items they drop."
 			]
 			tasks: [
 				{
@@ -250,7 +250,7 @@
 			y: 1.5d
 		}
 		{
-			title: "Alcance de Geração"
+			title: "Spawn Range"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -265,7 +265,7 @@
 				}
 			]
 			description: [
-				"A §aRuna do Alcance de Geração§r aumenta o raio em que o spawner tenta gerar criaturas."
+				"The §aSpawn Range Rune§r increases the radius in which the spawner tries to spawn creatures."
 			]
 			tasks: [
 				{
@@ -281,7 +281,7 @@
 			y: 1.5d
 		}
 		{
-			title: "Crepúsculo Perpétuo"
+			title: "Perpetual Twilight"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -296,7 +296,7 @@
 				}
 			]
 			description: [
-				"A §aRuna do Crepúsculo Perpétuo§r faz o spawner funcionar independentemente do nível de luz."
+				"The §aRune of Perpetual Twilight§r makes the spawner work regardless of light level."
 			]
 			tasks: [
 				{
@@ -312,7 +312,7 @@
 			y: 1.5d
 		}
 		{
-			title: "Aceleração de Invocação"
+			title: "Summoning Acceleration"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -327,9 +327,9 @@
 				}
 			]
 			description: [
-				"O §aAçúcar§r, usado com o botão direito no spawner, reduz o tempo mínimo entre uma geração e outra."
+				"§aSugar§r, right-clicked on the spawner, reduces the minimum time between spawns."
 				""
-				"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+				"Tip: press U over a spawner in JEI to see all the modifiers."
 			]
 			tasks: [
 				{
@@ -348,7 +348,7 @@
 			}
 		}
 		{
-			title: "Teto de Espera"
+			title: "Wait Ceiling"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003043"
@@ -365,9 +365,9 @@
 				}
 			]
 			description: [
-				"O §aRelógio§r reduz o tempo máximo de espera entre as gerações do spawner."
+				"The §aClock§r reduces the maximum wait time between the spawner's spawns."
 				""
-				"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+				"Tip: press U over a spawner in JEI to see all the modifiers."
 			]
 			tasks: [
 				{
@@ -386,7 +386,7 @@
 			}
 		}
 		{
-			title: "Mais Criaturas por Ciclo"
+			title: "More Creatures per Cycle"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -401,9 +401,9 @@
 				}
 			]
 			description: [
-				"O §aOlho de Aranha Fermentado§r aumenta o número de criaturas geradas a cada ciclo."
+				"The §aFermented Spider Eye§r increases the number of creatures spawned each cycle."
 				""
-				"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+				"Tip: press U over a spawner in JEI to see all the modifiers."
 			]
 			tasks: [
 				{
@@ -422,7 +422,7 @@
 			}
 		}
 		{
-			title: "Limite de Criaturas"
+			title: "Creature Cap"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -437,9 +437,9 @@
 				}
 			]
 			description: [
-				"A §aLágrima de Ghast§r aumenta quantas criaturas podem ficar por perto antes de o spawner parar de gerar."
+				"The §aGhast Tear§r increases how many creatures can stay nearby before the spawner stops spawning."
 				""
-				"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+				"Tip: press U over a spawner in JEI to see all the modifiers."
 			]
 			tasks: [
 				{
@@ -458,7 +458,7 @@
 			}
 		}
 		{
-			title: "Alcance de Ativação"
+			title: "Activation Range"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -473,9 +473,9 @@
 				}
 			]
 			description: [
-				"O §aCristal de Prismarina§r aumenta a distância máxima em que o jogador pode estar para o spawner funcionar."
+				"The §aPrismarine Crystals§r increase the maximum distance the player can be from the spawner for it to work."
 				""
-				"Dica: aperte U sobre um spawner no JEI para ver todos os modificadores."
+				"Tip: press U over a spawner in JEI to see all the modifiers."
 			]
 			tasks: [
 				{
@@ -494,7 +494,7 @@
 			}
 		}
 		{
-			title: "Runa da Solidão"
+			title: "Rune of Solitude"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -511,7 +511,7 @@
 			shape: "diamond"
 			size: 1.2d
 			description: [
-				"A §aRuna da Solidão§r faz o spawner ignorar a distância do jogador e funcionar mesmo sem ninguém por perto."
+				"The §aRune of Solitude§r makes the spawner ignore the player's distance and work even with nobody around."
 			]
 			tasks: [
 				{
@@ -527,7 +527,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Sintonização de Almas"
+			title: "Soul Attunement"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -544,9 +544,9 @@
 			shape: "rsquare"
 			size: 1.1d
 			description: [
-				"Ao utilizar um §eOvo de Invocação§r num gerador, podes alterar permanentemente o tipo de entidade que ele invoca."
+				"Using a §eSpawn Egg§r on a spawner lets you permanently change the type of entity it summons."
 				""
-				"Combina isto com as tuas runas de melhoria para criar quintas automatizadas altamente eficientes para qualquer criatura."
+				"Combine this with your upgrade runes to build highly efficient automated farms for any creature."
 			]
 			tasks: [
 				{
@@ -558,7 +558,7 @@
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
 					}
-					title: "Qualquer Ovo de Invocação"
+					title: "Any Spawn Egg"
 					type: "item"
 				}
 			]
@@ -566,7 +566,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Controle por Redstone"
+			title: "Redstone Control"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -584,7 +584,7 @@
 				}
 			]
 			description: [
-				"A §aRuna do Controle§r faz o spawner funcionar apenas quando recebe um sinal de redstone, permitindo ligar e desligar a fazenda."
+				"The §aRune of Control§r makes the spawner work only when it receives a redstone signal, letting you switch the farm on and off."
 			]
 			tasks: [
 				{
@@ -600,7 +600,7 @@
 			y: 3.5d
 		}
 		{
-			title: "Desafio às Regras"
+			title: "Defying the Rules"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -618,7 +618,7 @@
 				}
 			]
 			description: [
-				"A §aRuna do Desafio§r faz o spawner ignorar as regras de geração da criatura, como luz e espaço disponível."
+				"The §aRune of Defiance§r makes the spawner ignore the creature's spawn rules, such as light and available space."
 			]
 			tasks: [
 				{
@@ -634,7 +634,7 @@
 			y: 3.5d
 		}
 		{
-			title: "Criaturas sem IA"
+			title: "Creatures with No AI"
 			dependencies: [
 				"1000000000001065"
 			]
@@ -652,7 +652,7 @@
 				}
 			]
 			description: [
-				"A §aRuna do Torpor§r faz as criaturas nascerem sem IA. Ótimo para fazendas mais seguras e fáceis de coletar."
+				"The §aRune of Torpor§r makes creatures spawn with no AI. Great for safer farms that are easier to collect from."
 			]
 			tasks: [
 				{
@@ -668,7 +668,7 @@
 			y: 3.5d
 		}
 		{
-			title: "Invertendo Modificadores"
+			title: "Inverting Modifiers"
 			dependencies: [
 				"1000000000001072"
 			]
@@ -686,7 +686,7 @@
 				}
 			]
 			description: [
-				"Segure um §aQuartzo§r na mão secundária ao usar um modificador para inverter o efeito dele, por exemplo para diminuir o alcance em vez de aumentar."
+				"Hold a §aQuartz§r in your off hand when using a modifier to invert its effect, for example to shorten the range instead of lengthening it."
 			]
 			tasks: [
 				{
@@ -702,7 +702,7 @@
 			y: 3.5d
 		}
 		{
-			title: "Capturando Criaturas"
+			title: "Capturing Creatures"
 			dependencies: [
 				"1000000000001078"
 			]
@@ -720,9 +720,9 @@
 				}
 			]
 			description: [
-				"O encantamento §aCapturing§r, do Apothic Spawners, vale para espadas e dá chance de a criatura soltar o ovo de invocação ao morrer."
+				"The §aCapturing§r enchantment, from Apothic Spawners, works on swords and gives a chance for the creature to drop its spawn egg on death."
 				""
-				"Use o ovo em um spawner para trocar o tipo de criatura que ele gera."
+				"Use the egg on a spawner to change the type of creature it spawns."
 			]
 			tasks: [
 				{

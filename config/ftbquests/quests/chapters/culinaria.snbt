@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "culinaria"
-	title: "Culinária"
+	title: "Cooking"
 	group: "21C0000000000006"
 	icon: {
 		id: "farmersdelight:cooking_pot"
@@ -39,7 +39,7 @@
 	]
 	quests: [
 		{
-			title: "Faca de Pederneira"
+			title: "Flint Knife"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -69,7 +69,7 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"A primeira faca: corta ingredientes e colhe palha."
+				"The first knife: it cuts ingredients and harvests straw."
 			]
 			tasks: [
 				{
@@ -83,7 +83,7 @@
 			]
 		}
 		{
-			title: "Faca de Ferro"
+			title: "Iron Knife"
 			dependencies: [
 				"2000000000850001"
 				"1000000000000007"
@@ -114,7 +114,7 @@
 			x: 2.6d
 			y: 1.1d
 			description: [
-				"Faca resistente para a cozinha."
+				"A sturdy knife for the kitchen."
 			]
 			tasks: [
 				{
@@ -128,7 +128,7 @@
 			]
 		}
 		{
-			title: "Faca de Ouro"
+			title: "Golden Knife"
 			dependencies: [
 				"2000000000850002"
 			]
@@ -158,7 +158,7 @@
 			x: 5.2d
 			y: 0.0d
 			description: [
-				"Corta rápido, mas desgasta depressa."
+				"Cuts fast, but wears out quickly."
 			]
 			tasks: [
 				{
@@ -172,7 +172,7 @@
 			]
 		}
 		{
-			title: "Faca de Diamante"
+			title: "Diamond Knife"
 			dependencies: [
 				"2000000000093002"
 				"2000000000850002"
@@ -203,7 +203,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Faca durável e afiada."
+				"A durable, sharp knife."
 			]
 			tasks: [
 				{
@@ -217,7 +217,7 @@
 			]
 		}
 		{
-			title: "Faca de Netherite"
+			title: "Netherite Knife"
 			dependencies: [
 				"2000000000850004"
 			]
@@ -247,7 +247,7 @@
 			x: 7.8d
 			y: 2.3d
 			description: [
-				"A melhor faca de cozinha."
+				"The best kitchen knife."
 			]
 			tasks: [
 				{
@@ -261,7 +261,7 @@
 			]
 		}
 		{
-			title: "Tábua de Corte"
+			title: "Cutting Board"
 			dependencies: [
 				"2000000000850001"
 			]
@@ -291,7 +291,7 @@
 			x: 2.6d
 			y: 3.4d
 			description: [
-				"Corte ingredientes com a faca sobre a tábua."
+				"Cut ingredients with the knife on the board."
 			]
 			tasks: [
 				{
@@ -305,7 +305,7 @@
 			]
 		}
 		{
-			title: "Panela"
+			title: "Cooking Pot"
 			dependencies: [
 				"1000000000000006"
 			]
@@ -335,7 +335,7 @@
 			x: 0.0d
 			y: 2.3d
 			description: [
-				"Cozinha refeições com vários ingredientes."
+				"Cooks meals with several ingredients."
 			]
 			tasks: [
 				{
@@ -349,7 +349,7 @@
 			]
 		}
 		{
-			title: "Frigideira"
+			title: "Skillet"
 			dependencies: [
 				"1000000000000006"
 			]
@@ -379,7 +379,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Frita alimentos sobre uma fonte de calor."
+				"Fries food over a heat source."
 			]
 			tasks: [
 				{
@@ -393,7 +393,7 @@
 			]
 		}
 		{
-			title: "Fogão"
+			title: "Stove"
 			dependencies: [
 				"1000000000000006"
 			]
@@ -423,7 +423,7 @@
 			x: 0.0d
 			y: 6.9d
 			description: [
-				"Cozinha com panelas e frigideiras em cima."
+				"Cooks with pots and skillets on top."
 			]
 			tasks: [
 				{
@@ -437,7 +437,7 @@
 			]
 		}
 		{
-			title: "Corda"
+			title: "Rope"
 			dependencies: [
 				"2000000000850011"
 			]
@@ -467,7 +467,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Corda trançada de palha, boa para a lavoura e para a construção."
+				"Braided straw rope, good for farming and building."
 			]
 			tasks: [
 				{
@@ -481,7 +481,7 @@
 			]
 		}
 		{
-			title: "Palha"
+			title: "Straw"
 			dependencies: [
 				"2000000000850001"
 			]
@@ -511,7 +511,7 @@
 			x: 2.6d
 			y: 5.8d
 			description: [
-				"Obtida ao cortar plantas com a faca."
+				"Obtained by cutting plants with the knife."
 			]
 			tasks: [
 				{
@@ -525,7 +525,7 @@
 			]
 		}
 		{
-			title: "Composto Orgânico"
+			title: "Organic Compost"
 			dependencies: [
 				"2000000000850011"
 			]
@@ -555,7 +555,7 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Fertiliza o solo e acelera as plantações."
+				"Fertilizes the soil and speeds up crops."
 			]
 			tasks: [
 				{
@@ -569,7 +569,7 @@
 			]
 		}
 		{
-			title: "Lona"
+			title: "Canvas"
 			dependencies: [
 				"2000000000850011"
 				"2000000000850010"
@@ -600,7 +600,7 @@
 			x: 7.8d
 			y: 4.6d
 			description: [
-				"Tecido de corda e palha para tendas e placas."
+				"Rope and straw fabric for tents and signs."
 			]
 			tasks: [
 				{
@@ -614,7 +614,7 @@
 			]
 		}
 		{
-			title: "Cesta de Madeira"
+			title: "Wicker Basket"
 			dependencies: [
 				"2000000000850013"
 				"2000000000850011"
@@ -645,7 +645,7 @@
 			x: 10.4d
 			y: 3.4d
 			description: [
-				"Guarda alimentos e itens soltos."
+				"Holds food and loose items."
 			]
 			tasks: [
 				{
@@ -659,7 +659,7 @@
 			]
 		}
 		{
-			title: "Massa de Trigo"
+			title: "Wheat Dough"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -689,7 +689,7 @@
 			x: 17.6d
 			y: 1.1d
 			description: [
-				"Base para massas, pães e tortas."
+				"Base for pasta, bread and pies."
 			]
 			tasks: [
 				{
@@ -703,7 +703,7 @@
 			]
 		}
 		{
-			title: "Massa de Torta"
+			title: "Pie Crust"
 			dependencies: [
 				"2000000000850015"
 			]
@@ -733,7 +733,7 @@
 			x: 22.8d
 			y: 0.0d
 			description: [
-				"Casca para tortas e bolos."
+				"Crust for pies and cakes."
 			]
 			tasks: [
 				{
@@ -747,7 +747,7 @@
 			]
 		}
 		{
-			title: "Sementes de Tomate"
+			title: "Tomato Seeds"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -777,7 +777,7 @@
 			x: 17.6d
 			y: 3.4d
 			description: [
-				"Plante em solo fértil para colher tomates."
+				"Plant in fertile soil to harvest tomatoes."
 			]
 			tasks: [
 				{
@@ -791,7 +791,7 @@
 			]
 		}
 		{
-			title: "Tomate"
+			title: "Tomato"
 			dependencies: [
 				"2000000000850017"
 			]
@@ -821,7 +821,7 @@
 			x: 22.8d
 			y: 2.3d
 			description: [
-				"Ingrediente de molhos e saladas."
+				"An ingredient for sauces and salads."
 			]
 			tasks: [
 				{
@@ -835,7 +835,7 @@
 			]
 		}
 		{
-			title: "Molho de Tomate"
+			title: "Tomato Sauce"
 			dependencies: [
 				"2000000000850018"
 				"2000000000850007"
@@ -866,7 +866,7 @@
 			x: 25.4d
 			y: 3.4d
 			description: [
-				"Base de massas e ensopados."
+				"Base of pasta and stews."
 			]
 			tasks: [
 				{
@@ -880,7 +880,7 @@
 			]
 		}
 		{
-			title: "Sementes de Repolho"
+			title: "Cabbage Seeds"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -910,7 +910,7 @@
 			x: 17.6d
 			y: 5.8d
 			description: [
-				"Plante para colher repolhos."
+				"Plant to harvest cabbages."
 			]
 			tasks: [
 				{
@@ -924,7 +924,7 @@
 			]
 		}
 		{
-			title: "Repolho"
+			title: "Cabbage"
 			dependencies: [
 				"2000000000850020"
 			]
@@ -954,7 +954,7 @@
 			x: 22.8d
 			y: 6.9d
 			description: [
-				"Ingrediente de saladas e rolinhos."
+				"An ingredient for salads and rolls."
 			]
 			tasks: [
 				{
@@ -968,7 +968,7 @@
 			]
 		}
 		{
-			title: "Cebola"
+			title: "Onion"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -998,7 +998,7 @@
 			x: 20.2d
 			y: 1.1d
 			description: [
-				"Tempera quase tudo na cozinha."
+				"Seasons almost everything in the kitchen."
 			]
 			tasks: [
 				{
@@ -1012,7 +1012,7 @@
 			]
 		}
 		{
-			title: "Arroz"
+			title: "Rice"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -1042,7 +1042,7 @@
 			x: 20.2d
 			y: 3.4d
 			description: [
-				"Cultivado na água rasa."
+				"Grown in shallow water."
 			]
 			tasks: [
 				{
@@ -1056,7 +1056,7 @@
 			]
 		}
 		{
-			title: "Arroz Cozido"
+			title: "Cooked Rice"
 			dependencies: [
 				"2000000000850023"
 				"2000000000850007"
@@ -1087,7 +1087,7 @@
 			x: 22.8d
 			y: 4.6d
 			description: [
-				"Cozido na panela, acompanha muitos pratos."
+				"Cooked in the pot, goes with many dishes."
 			]
 			tasks: [
 				{
@@ -1101,7 +1101,7 @@
 			]
 		}
 		{
-			title: "Ovo Frito"
+			title: "Fried Egg"
 			dependencies: [
 				"2000000000850008"
 			]
@@ -1131,7 +1131,7 @@
 			x: 15.0d
 			y: 2.3d
 			description: [
-				"Ovo feito na frigideira."
+				"An egg cooked in the skillet."
 			]
 			tasks: [
 				{
@@ -1145,7 +1145,7 @@
 			]
 		}
 		{
-			title: "Hambúrguer de Carne"
+			title: "Beef Patty"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -1175,7 +1175,7 @@
 			x: 20.2d
 			y: 5.8d
 			description: [
-				"Carne moída pronta para grelhar."
+				"Ground meat ready to grill."
 			]
 			tasks: [
 				{
@@ -1189,7 +1189,7 @@
 			]
 		}
 		{
-			title: "Bacon Cozido"
+			title: "Cooked Bacon"
 			dependencies: [
 				"2000000000850008"
 			]
@@ -1219,7 +1219,7 @@
 			x: 15.0d
 			y: 4.6d
 			description: [
-				"Bacon crocante."
+				"Crispy bacon."
 			]
 			tasks: [
 				{
@@ -1233,7 +1233,7 @@
 			]
 		}
 		{
-			title: "Hambúrguer"
+			title: "Hamburger"
 			dependencies: [
 				"2000000000850026"
 			]
@@ -1263,7 +1263,7 @@
 			x: 7.8d
 			y: 14.0d
 			description: [
-				"Pão, carne e vegetais."
+				"Bread, meat and vegetables."
 			]
 			tasks: [
 				{
@@ -1277,7 +1277,7 @@
 			]
 		}
 		{
-			title: "Sanduíche de Bacon"
+			title: "Bacon Sandwich"
 			dependencies: [
 				"2000000000850027"
 			]
@@ -1307,7 +1307,7 @@
 			x: 5.2d
 			y: 11.7d
 			description: [
-				"Bacon, pão e vegetais."
+				"Bacon, bread and vegetables."
 			]
 			tasks: [
 				{
@@ -1321,7 +1321,7 @@
 			]
 		}
 		{
-			title: "Sanduíche de Frango"
+			title: "Chicken Sandwich"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -1351,7 +1351,7 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Frango, pão e vegetais."
+				"Chicken, bread and vegetables."
 			]
 			tasks: [
 				{
@@ -1365,7 +1365,7 @@
 			]
 		}
 		{
-			title: "Salada Mista"
+			title: "Mixed Salad"
 			dependencies: [
 				"2000000000850021"
 				"2000000000850018"
@@ -1396,7 +1396,7 @@
 			x: 10.4d
 			y: 12.8d
 			description: [
-				"Salada de verduras e legumes."
+				"A salad of greens and vegetables."
 			]
 			tasks: [
 				{
@@ -1410,7 +1410,7 @@
 			]
 		}
 		{
-			title: "Salada de Frutas"
+			title: "Fruit Salad"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -1440,7 +1440,7 @@
 			x: 5.2d
 			y: 16.3d
 			description: [
-				"Frutas picadas."
+				"Chopped fruit."
 			]
 			tasks: [
 				{
@@ -1454,7 +1454,7 @@
 			]
 		}
 		{
-			title: "Sopa de Legumes"
+			title: "Vegetable Soup"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -1484,7 +1484,7 @@
 			x: 0.0d
 			y: 12.8d
 			description: [
-				"Legumes cozidos na panela."
+				"Vegetables cooked in the pot."
 			]
 			tasks: [
 				{
@@ -1498,7 +1498,7 @@
 			]
 		}
 		{
-			title: "Ensopado de Carne"
+			title: "Beef Stew"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -1528,7 +1528,7 @@
 			x: 0.0d
 			y: 15.1d
 			description: [
-				"Carne e legumes na panela."
+				"Beef and vegetables in the pot."
 			]
 			tasks: [
 				{
@@ -1542,7 +1542,7 @@
 			]
 		}
 		{
-			title: "Sopa de Frango"
+			title: "Chicken Soup"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -1572,7 +1572,7 @@
 			x: 0.0d
 			y: 17.4d
 			description: [
-				"Frango e legumes na panela."
+				"Chicken and vegetables in the pot."
 			]
 			tasks: [
 				{
@@ -1586,7 +1586,7 @@
 			]
 		}
 		{
-			title: "Ensopado de Peixe"
+			title: "Fish Stew"
 			dependencies: [
 				"2000000000850019"
 				"2000000000850007"
@@ -1617,7 +1617,7 @@
 			x: 13.0d
 			y: 14.0d
 			description: [
-				"Peixe e legumes na panela."
+				"Fish and vegetables in the pot."
 			]
 			tasks: [
 				{
@@ -1631,7 +1631,7 @@
 			]
 		}
 		{
-			title: "Caldo de Osso"
+			title: "Bone Broth"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -1661,7 +1661,7 @@
 			x: 0.0d
 			y: 19.8d
 			description: [
-				"Caldo de osso na panela."
+				"Bone broth in the pot."
 			]
 			tasks: [
 				{
@@ -1675,7 +1675,7 @@
 			]
 		}
 		{
-			title: "Sopa de Macarrão"
+			title: "Noodle Soup"
 			dependencies: [
 				"2000000000850037"
 			]
@@ -1705,7 +1705,7 @@
 			x: 5.2d
 			y: 18.6d
 			description: [
-				"Caldo com massa."
+				"Broth with noodles."
 			]
 			tasks: [
 				{
@@ -1719,7 +1719,7 @@
 			]
 		}
 		{
-			title: "Macarrão com Almôndegas"
+			title: "Pasta with Meatballs"
 			dependencies: [
 				"2000000000850019"
 			]
@@ -1749,7 +1749,7 @@
 			x: 13.0d
 			y: 16.3d
 			description: [
-				"Massa com carne e molho."
+				"Pasta with meat and sauce."
 			]
 			tasks: [
 				{
@@ -1794,7 +1794,7 @@
 			x: 7.8d
 			y: 16.3d
 			description: [
-				"Legumes refogados."
+				"Sauteed vegetables."
 			]
 			tasks: [
 				{
@@ -1808,7 +1808,7 @@
 			]
 		}
 		{
-			title: "Batata Recheada"
+			title: "Stuffed Potato"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -1838,7 +1838,7 @@
 			x: 2.6d
 			y: 12.8d
 			description: [
-				"Batata assada recheada."
+				"A baked stuffed potato."
 			]
 			tasks: [
 				{
@@ -1852,7 +1852,7 @@
 			]
 		}
 		{
-			title: "Bife com Batatas"
+			title: "Steak and Potatoes"
 			dependencies: [
 				"2000000000850024"
 				"2000000000850007"
@@ -1883,7 +1883,7 @@
 			x: 10.4d
 			y: 15.1d
 			description: [
-				"Prato forte."
+				"A hearty dish."
 			]
 			tasks: [
 				{
@@ -1897,7 +1897,7 @@
 			]
 		}
 		{
-			title: "Pastéis Cozidos"
+			title: "Cooked Dumplings"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -1927,7 +1927,7 @@
 			x: 2.6d
 			y: 15.1d
 			description: [
-				"Massa recheada."
+				"Filled dough."
 			]
 			tasks: [
 				{
@@ -1941,7 +1941,7 @@
 			]
 		}
 		{
-			title: "Rolinho de Alga"
+			title: "Kelp Roll"
 			dependencies: [
 				"2000000000850024"
 			]
@@ -1971,7 +1971,7 @@
 			x: 10.4d
 			y: 17.4d
 			description: [
-				"Alga, arroz e recheio."
+				"Kelp, rice and filling."
 			]
 			tasks: [
 				{
@@ -1985,7 +1985,7 @@
 			]
 		}
 		{
-			title: "Rolinho de Salmão"
+			title: "Salmon Roll"
 			dependencies: [
 				"2000000000850024"
 				"2000000000850044"
@@ -2016,7 +2016,7 @@
 			x: 13.0d
 			y: 18.6d
 			description: [
-				"Rolinho com salmão."
+				"A roll with salmon."
 			]
 			tasks: [
 				{
@@ -2030,7 +2030,7 @@
 			]
 		}
 		{
-			title: "Cidra de Maçã"
+			title: "Apple Cider"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -2060,7 +2060,7 @@
 			x: 2.6d
 			y: 17.4d
 			description: [
-				"Bebida de maçã."
+				"An apple drink."
 			]
 			tasks: [
 				{
@@ -2074,7 +2074,7 @@
 			]
 		}
 		{
-			title: "Chocolate Quente"
+			title: "Hot Chocolate"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -2104,7 +2104,7 @@
 			x: 2.6d
 			y: 19.8d
 			description: [
-				"Bebida quente que dá bônus."
+				"A hot drink that grants a bonus."
 			]
 			tasks: [
 				{
@@ -2118,7 +2118,7 @@
 			]
 		}
 		{
-			title: "Suco de Melancia"
+			title: "Melon Juice"
 			dependencies: [
 				"2000000000850006"
 			]
@@ -2148,7 +2148,7 @@
 			x: 5.2d
 			y: 20.9d
 			description: [
-				"Suco refrescante."
+				"A refreshing juice."
 			]
 			tasks: [
 				{
@@ -2162,7 +2162,7 @@
 			]
 		}
 		{
-			title: "Cheesecake de Frutas Vermelhas"
+			title: "Berry Cheesecake"
 			dependencies: [
 				"2000000000850016"
 			]
@@ -2192,7 +2192,7 @@
 			x: 10.4d
 			y: 19.8d
 			description: [
-				"Torta doce de frutas vermelhas."
+				"A sweet berry pie."
 			]
 			tasks: [
 				{
@@ -2206,7 +2206,7 @@
 			]
 		}
 		{
-			title: "Biscoito de Mel"
+			title: "Honey Cookie"
 			dependencies: [
 				"2000000000850015"
 			]
@@ -2236,7 +2236,7 @@
 			x: 7.8d
 			y: 18.6d
 			description: [
-				"Doce de mel."
+				"A honey treat."
 			]
 			tasks: [
 				{
@@ -2250,7 +2250,7 @@
 			]
 		}
 		{
-			title: "Livro de Receitas"
+			title: "Recipe Book"
 			dependencies: [
 				"2000000000850007"
 			]
@@ -2280,7 +2280,7 @@
 			x: 17.6d
 			y: 15.1d
 			description: [
-				"Livro que mostra o que dá para fazer com o que está na cozinha."
+				"A book that shows what you can make with what is in the kitchen."
 			]
 			tasks: [
 				{
@@ -2294,7 +2294,7 @@
 			]
 		}
 		{
-			title: "Mesa de Cozinha"
+			title: "Kitchen Table"
 			dependencies: [
 				"2000000000850051"
 			]
@@ -2324,7 +2324,7 @@
 			x: 20.2d
 			y: 15.1d
 			description: [
-				"Fabrica pratos usando itens dos baús ao redor."
+				"Crafts dishes using items from the chests around it."
 			]
 			tasks: [
 				{
@@ -2338,7 +2338,7 @@
 			]
 		}
 		{
-			title: "Balcão de Cozinha"
+			title: "Kitchen Counter"
 			dependencies: [
 				"2000000000850052"
 			]
@@ -2368,7 +2368,7 @@
 			x: 22.8d
 			y: 15.1d
 			description: [
-				"Balcão que guarda ingredientes."
+				"A counter that stores ingredients."
 			]
 			tasks: [
 				{
@@ -2382,7 +2382,7 @@
 			]
 		}
 		{
-			title: "Armário de Cozinha"
+			title: "Kitchen Cabinet"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2412,7 +2412,7 @@
 			x: 25.4d
 			y: 11.7d
 			description: [
-				"Armário que guarda ingredientes."
+				"A cabinet that stores ingredients."
 			]
 			tasks: [
 				{
@@ -2426,7 +2426,7 @@
 			]
 		}
 		{
-			title: "Conector de Cozinha"
+			title: "Kitchen Connector"
 			dependencies: [
 				"2000000000850054"
 			]
@@ -2456,7 +2456,7 @@
 			x: 30.6d
 			y: 12.8d
 			description: [
-				"Liga móveis de cozinha à mesa."
+				"Links kitchen furniture to the table."
 			]
 			tasks: [
 				{
@@ -2470,7 +2470,7 @@
 			]
 		}
 		{
-			title: "Pia"
+			title: "Sink"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2500,7 +2500,7 @@
 			x: 25.4d
 			y: 14.0d
 			description: [
-				"Fornece água para a cozinha."
+				"Supplies water to the kitchen."
 			]
 			tasks: [
 				{
@@ -2514,7 +2514,7 @@
 			]
 		}
 		{
-			title: "Unidade de Aquecimento"
+			title: "Heating Unit"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2544,7 +2544,7 @@
 			x: 25.4d
 			y: 16.3d
 			description: [
-				"Esquenta os pratos que vão ao forno."
+				"Heats the dishes that go in the oven."
 			]
 			tasks: [
 				{
@@ -2558,7 +2558,7 @@
 			]
 		}
 		{
-			title: "Unidade de Gelo"
+			title: "Ice Unit"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2588,7 +2588,7 @@
 			x: 25.4d
 			y: 18.6d
 			description: [
-				"Resfria ingredientes."
+				"Chills ingredients."
 			]
 			tasks: [
 				{
@@ -2602,7 +2602,7 @@
 			]
 		}
 		{
-			title: "Jarra de Leite"
+			title: "Milk Jug"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2632,7 +2632,7 @@
 			x: 28.0d
 			y: 11.7d
 			description: [
-				"Guarda leite."
+				"Stores milk."
 			]
 			tasks: [
 				{
@@ -2646,7 +2646,7 @@
 			]
 		}
 		{
-			title: "Cesta de Frutas"
+			title: "Fruit Basket"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2676,7 +2676,7 @@
 			x: 28.0d
 			y: 14.0d
 			description: [
-				"Guarda frutas."
+				"Stores fruit."
 			]
 			tasks: [
 				{
@@ -2690,7 +2690,7 @@
 			]
 		}
 		{
-			title: "Porta-Temperos"
+			title: "Spice Rack"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2720,7 +2720,7 @@
 			x: 28.0d
 			y: 16.3d
 			description: [
-				"Guarda temperos."
+				"Stores spices."
 			]
 			tasks: [
 				{
@@ -2734,7 +2734,7 @@
 			]
 		}
 		{
-			title: "Porta-Ferramentas"
+			title: "Utensil Rack"
 			dependencies: [
 				"2000000000850053"
 			]
@@ -2764,7 +2764,7 @@
 			x: 28.0d
 			y: 18.6d
 			description: [
-				"Guarda ferramentas de cozinha."
+				"Stores kitchen tools."
 			]
 			tasks: [
 				{
@@ -2778,7 +2778,7 @@
 			]
 		}
 		{
-			title: "Torradeira"
+			title: "Toaster"
 			dependencies: [
 				"2000000000850057"
 			]
@@ -2808,7 +2808,7 @@
 			x: 30.6d
 			y: 15.1d
 			description: [
-				"Faz torradas."
+				"Makes toast."
 			]
 			tasks: [
 				{
@@ -2822,7 +2822,7 @@
 			]
 		}
 		{
-			title: "Câmara de Conservação"
+			title: "Preservation Chamber"
 			dependencies: [
 				"2000000000850058"
 			]
@@ -2852,7 +2852,7 @@
 			x: 30.6d
 			y: 17.4d
 			description: [
-				"Guarda alimentos por mais tempo."
+				"Keeps food fresh for longer."
 			]
 			tasks: [
 				{

@@ -12,7 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "Níquel"
+			title: "Nickel"
 			icon: {
 				id: "oritech:nickel_ingot"
 			}
@@ -35,9 +35,9 @@
 				}
 			]
 			description: [
-				"§eO Metal-Chave do Começo§r"
+				"§eThe Key Early Metal§r"
 				""
-				"O §aNíquel§r aparece em várias receitas de máquinas e ligas do início do jogo. Procure em cavernas e em pedregulhos de minério na superfície."
+				"§aNickel§r appears in many early machine and alloy recipes. Look in caves and in ore boulders on the surface."
 			]
 			tasks: [
 				{
@@ -54,7 +54,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Bobina Magnética"
+			title: "Magnetic Coil"
 			dependencies: [
 				"1000000000007201"
 			]
@@ -81,7 +81,7 @@
 				}
 			]
 			description: [
-				"A §aBobina Magnética§r é um componente básico de geradores e máquinas do Oritech."
+				"The §aMagnetic Coil§r is a basic component of Oritech's generators and machines."
 			]
 			tasks: [
 				{
@@ -98,7 +98,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Gerador Básico"
+			title: "Basic Generator"
 			dependencies: [
 				"1000000000007202"
 			]
@@ -125,9 +125,9 @@
 				}
 			]
 			description: [
-				"§eSua Primeira Energia§r"
+				"§eYour First Power§r"
 				""
-				"O §aGerador Básico§r queima combustíveis comuns de fornalha e gera 32 RF/t, o suficiente para as primeiras máquinas."
+				"The §aBasic Generator§r burns ordinary furnace fuels and generates 32 RF/t, enough for the first machines."
 			]
 			tasks: [
 				{
@@ -144,7 +144,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Fornalha Elétrica"
+			title: "Electric Furnace"
 			dependencies: [
 				"1000000000007203"
 			]
@@ -171,7 +171,7 @@
 				}
 			]
 			description: [
-				"A §aFornalha Elétrica§r funde itens usando energia. É um ótimo primeiro upgrade de conveniência."
+				"The §aElectric Furnace§r smelts items using energy. It is a great first convenience upgrade."
 			]
 			tasks: [
 				{
@@ -188,7 +188,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Aço"
+			title: "Steel"
 			dependencies: [
 				"1000000000007203"
 			]
@@ -215,7 +215,7 @@
 				}
 			]
 			description: [
-				"O §aAço§r pode ser feito à mão com ferro e carvão, mas sai caro. Assim que puder, passe para o Pulverizador e a Fundição."
+				"§aSteel§r can be made by hand with iron and coal, but it is costly. As soon as you can, move on to the Pulverizer and the Foundry."
 			]
 			tasks: [
 				{
@@ -232,7 +232,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Pulverizador"
+			title: "Pulverizer"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007204"
@@ -260,7 +260,7 @@
 				}
 			]
 			description: [
-				"O §aPulverizador§r tritura itens e minérios em pó. Ele é a base do processamento de metais."
+				"The §aPulverizer§r grinds items and ores into dust. It is the base of metal processing."
 			]
 			tasks: [
 				{
@@ -277,7 +277,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Fundição"
+			title: "Foundry"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007206"
@@ -306,7 +306,7 @@
 				}
 			]
 			description: [
-				"A §aFundição§r produz ligas a partir de pós e lingotes, e é bem mais eficiente que fabricar à mão."
+				"The §aFoundry§r makes alloys from dusts and ingots, and is far more efficient than hand crafting."
 			]
 			tasks: [
 				{
@@ -323,7 +323,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Montador"
+			title: "Assembler"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007228"
@@ -352,9 +352,9 @@
 				}
 			]
 			description: [
-				"§eO Próximo Grande Passo§r"
+				"§eThe Next Big Step§r"
 				""
-				"O §aMontador§r fabrica componentes automaticamente em uma grade 2x2 e é necessário para várias peças que não podem ser feitas à mão."
+				"The §aAssembler§r crafts components automatically on a 2x2 grid and is needed for several parts that cannot be made by hand."
 			]
 			tasks: [
 				{
@@ -371,7 +371,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Centrífuga"
+			title: "Centrifuge"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007208"
@@ -399,7 +399,7 @@
 				}
 			]
 			description: [
-				"A §aCentrífuga§r faz conversões de recursos, como aglomerados de minério e fibra de carbono. Mais tarde, com o addon certo, ela processa fluidos."
+				"The §aCentrifuge§r does resource conversions, such as ore clumps and carbon fiber. Later, with the right add-on, it processes fluids."
 			]
 			tasks: [
 				{
@@ -416,7 +416,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Forja de Fragmentos"
+			title: "Shard Forge"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007209"
@@ -444,7 +444,7 @@
 				}
 			]
 			description: [
-				"A §aForja de Fragmentos§r quebra minérios em aglomerados e aglomerados pequenos. Nove pequenos formam um grande, que a Centrífuga transforma em pó."
+				"The §aShard Forge§r breaks ores into clumps and small clumps. Nine small ones make a large one, which the Centrifuge turns into dust."
 			]
 			tasks: [
 				{
@@ -461,7 +461,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Armazenamento de Energia Portátil"
+			title: "Portable Energy Storage"
 			dependencies: [
 				"1000000000007212"
 			]
@@ -488,7 +488,7 @@
 				}
 			]
 			description: [
-				"O §aArmazenamento de Energia Portátil§r guarda energia para a sua base e pode ser ligado a cabos."
+				"The §aPortable Energy Storage§r stores energy for your base and can be connected to cables."
 			]
 			tasks: [
 				{
@@ -505,7 +505,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Bateria Básica"
+			title: "Basic Battery"
 			dependencies: [
 				"1000000000007202"
 			]
@@ -532,7 +532,7 @@
 				}
 			]
 			description: [
-				"A §aBateria Básica§r armazena energia e aparece em várias receitas."
+				"The §aBasic Battery§r stores energy and appears in several recipes."
 			]
 			tasks: [
 				{
@@ -549,7 +549,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Cabos de Energia"
+			title: "Energy Cables"
 			dependencies: [
 				"1000000000007203"
 			]
@@ -576,7 +576,7 @@
 				}
 			]
 			description: [
-				"Os §aCabos de Energia§r levam energia entre geradores e máquinas."
+				"§aEnergy Cables§r carry energy between generators and machines."
 			]
 			tasks: [
 				{
@@ -593,7 +593,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Painel Solar"
+			title: "Solar Panel"
 			dependencies: [
 				"1000000000007233"
 				"1000000000007219"
@@ -622,7 +622,7 @@
 				}
 			]
 			description: [
-				"O §aPainel Solar§r gera energia durante o dia, sem precisar de combustível."
+				"The §aSolar Panel§r generates energy during the day, with no fuel needed."
 			]
 			tasks: [
 				{
@@ -639,7 +639,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Gerador de Biomassa"
+			title: "Biomass Generator"
 			dependencies: [
 				"1000000000007229"
 				"1000000000007203"
@@ -667,7 +667,7 @@
 				}
 			]
 			description: [
-				"O §aGerador de Biomassa§r produz energia com biocombustível, a base de fazendas sustentáveis."
+				"The §aBiomass Generator§r produces energy from biofuel, the basis of sustainable farms."
 			]
 			tasks: [
 				{
@@ -684,7 +684,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Gerador de Combustível"
+			title: "Fuel Generator"
 			dependencies: [
 				"1000000000007215"
 			]
@@ -711,7 +711,7 @@
 				}
 			]
 			description: [
-				"O §aGerador de Combustível§r queima combustíveis fósseis para gerar energia."
+				"The §aFuel Generator§r burns fossil fuels to generate energy."
 			]
 			tasks: [
 				{
@@ -728,7 +728,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Gerador de Lava"
+			title: "Lava Generator"
 			dependencies: [
 				"1000000000007216"
 			]
@@ -755,7 +755,7 @@
 				}
 			]
 			description: [
-				"O §aGerador de Lava§r gera energia a partir de lava."
+				"The §aLava Generator§r generates energy from lava."
 			]
 			tasks: [
 				{
@@ -772,7 +772,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Motor a Vapor"
+			title: "Steam Engine"
 			dependencies: [
 				"1000000000007217"
 			]
@@ -799,7 +799,7 @@
 				}
 			]
 			description: [
-				"O §aMotor a Vapor§r gera energia a partir de vapor."
+				"The §aSteam Engine§r generates energy from steam."
 			]
 			tasks: [
 				{
@@ -816,7 +816,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Bateria Avançada"
+			title: "Advanced Battery"
 			dependencies: [
 				"1000000000007208"
 			]
@@ -843,7 +843,7 @@
 				}
 			]
 			description: [
-				"A §aBateria Avançada§r guarda muito mais energia que a básica e aparece em receitas de nível superior."
+				"The §aAdvanced Battery§r stores far more energy than the basic one and appears in higher-tier recipes."
 			]
 			tasks: [
 				{
@@ -860,7 +860,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Plástico"
+			title: "Plastic"
 			dependencies: [
 				"1000000000007207"
 			]
@@ -887,7 +887,7 @@
 				}
 			]
 			description: [
-				"O §aPlástico§r pode ser produzido com itens de fazenda ou por meio do processamento de petróleo."
+				"§aPlastic§r can be produced from farm items or by processing oil."
 			]
 			tasks: [
 				{
@@ -904,7 +904,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Silício"
+			title: "Silicon"
 			dependencies: [
 				"1000000000007206"
 			]
@@ -931,7 +931,7 @@
 				}
 			]
 			description: [
-				"O §aSilício§r é a base dos chips e dos componentes eletrônicos do Oritech."
+				"§aSilicon§r is the base of Oritech's chips and electronic components."
 			]
 			tasks: [
 				{
@@ -948,7 +948,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Wafer de Silício"
+			title: "Silicon Wafer"
 			dependencies: [
 				"1000000000007221"
 			]
@@ -975,7 +975,7 @@
 				}
 			]
 			description: [
-				"O §aWafer de Silício§r é usado para fabricar processadores."
+				"The §aSilicon Wafer§r is used to make processors."
 			]
 			tasks: [
 				{
@@ -992,7 +992,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Unidade de Processamento"
+			title: "Processing Unit"
 			dependencies: [
 				"1000000000007222"
 				"1000000000007208"
@@ -1020,7 +1020,7 @@
 				}
 			]
 			description: [
-				"A §aUnidade de Processamento§r é um componente eletrônico central das máquinas avançadas."
+				"The §aProcessing Unit§r is a core electronic component of advanced machines."
 			]
 			tasks: [
 				{
@@ -1064,7 +1064,7 @@
 				}
 			]
 			description: [
-				"O §aMotor§r é um componente mecânico usado em máquinas e equipamentos."
+				"The §aMotor§r is a mechanical component used in machines and equipment."
 			]
 			tasks: [
 				{
@@ -1081,7 +1081,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Fibra de Carbono"
+			title: "Carbon Fiber"
 			dependencies: [
 				"1000000000007209"
 			]
@@ -1108,7 +1108,7 @@
 				}
 			]
 			description: [
-				"A §aFibra de Carbono§r é produzida na Centrífuga e usada em componentes leves e resistentes."
+				"§aCarbon Fiber§r is produced in the Centrifuge and used in light, strong components."
 			]
 			tasks: [
 				{
@@ -1125,7 +1125,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Folha de Carbono Reforçada"
+			title: "Reinforced Carbon Sheet"
 			dependencies: [
 				"1000000000007225"
 			]
@@ -1152,7 +1152,7 @@
 				}
 			]
 			description: [
-				"A §aFolha de Carbono Reforçada§r é um material resistente usado em receitas avançadas."
+				"The §aReinforced Carbon Sheet§r is a sturdy material used in advanced recipes."
 			]
 			tasks: [
 				{
@@ -1196,7 +1196,7 @@
 				}
 			]
 			description: [
-				"O §aElectrum§r é uma liga inicial. Dá para fazer à mão, mas rende mais na Fundição."
+				"§aElectrum§r is an early alloy. You can make it by hand, but it yields more in the Foundry."
 			]
 			tasks: [
 				{
@@ -1213,7 +1213,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Adamantita"
+			title: "Adamant"
 			dependencies: [
 				"1000000000007227"
 			]
@@ -1240,7 +1240,7 @@
 				}
 			]
 			description: [
-				"A §aAdamantita§r é outra liga inicial que também pode ser feita à mão, mas rende mais na Fundição."
+				"§aAdamant§r is another early alloy that can also be made by hand, but yields more in the Foundry."
 			]
 			tasks: [
 				{
@@ -1257,7 +1257,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Bioaço"
+			title: "Biosteel"
 			dependencies: [
 				"1000000000007228"
 			]
@@ -1284,7 +1284,7 @@
 				}
 			]
 			description: [
-				"O §aBioaço§r é uma liga avançada do Oritech. Veja a receita no JEI."
+				"§aBiosteel§r is an advanced Oritech alloy. See the recipe in JEI."
 			]
 			tasks: [
 				{
@@ -1301,7 +1301,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Platina"
+			title: "Platinum"
 			dependencies: [
 				"1000000000007210"
 			]
@@ -1328,7 +1328,7 @@
 				}
 			]
 			description: [
-				"A §aPlatina§r vem como subproduto do processamento de níquel e é uma das principais fontes no início."
+				"§aPlatinum§r comes as a byproduct of nickel processing and is one of the main early sources."
 			]
 			tasks: [
 				{
@@ -1345,7 +1345,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Laser Enderiano"
+			title: "Ender Laser"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007208"
@@ -1373,9 +1373,9 @@
 				}
 			]
 			description: [
-				"§eMáquinas que Viram Sistemas§r"
+				"§eMachines That Become Systems§r"
 				""
-				"O §aLaser Enderiano§r é a base de várias cadeias avançadas, como a produção de fluxita. Ele também alimenta a Forja Atômica."
+				"The §aEnder Laser§r is the base of several advanced chains, such as fluxite production. It also powers the Atomic Forge."
 			]
 			tasks: [
 				{
@@ -1392,7 +1392,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Designador de Alvo"
+			title: "Target Designator"
 			dependencies: [
 				"1000000000007223"
 				"1000000000007231"
@@ -1420,7 +1420,7 @@
 				}
 			]
 			description: [
-				"O §aDesignador de Alvo§r define onde o laser deve atirar."
+				"The §aTarget Designator§r sets where the laser should fire."
 			]
 			tasks: [
 				{
@@ -1437,7 +1437,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Fluxita"
+			title: "Fluxite"
 			dependencies: [
 				"1000000000007232"
 			]
@@ -1464,7 +1464,7 @@
 				}
 			]
 			description: [
-				"A §aFluxita§r é obtida usando o Laser Enderiano com o Designador de Alvo em aglomerados de ametista. Muitas máquinas fortes exigem fluxita."
+				"§aFluxite§r is obtained by using the Ender Laser with the Target Designator on amethyst clusters. Many strong machines require fluxite."
 			]
 			tasks: [
 				{
@@ -1481,7 +1481,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Forja Atômica"
+			title: "Atomic Forge"
 			dependencies: [
 				"1000000000007236"
 				"1000000000007233"
@@ -1509,7 +1509,7 @@
 				}
 			]
 			description: [
-				"A §aForja Atômica§r é uma máquina de processamento avançada alimentada por lasers."
+				"The §aAtomic Forge§r is an advanced processing machine powered by lasers."
 			]
 			tasks: [
 				{
@@ -1526,7 +1526,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Energita"
+			title: "Energite"
 			dependencies: [
 				"1000000000007233"
 			]
@@ -1553,7 +1553,7 @@
 				}
 			]
 			description: [
-				"A §aEnergita§r é uma liga avançada, usada em receitas de energia e de máquinas de alto nível."
+				"§aEnergite§r is an advanced alloy, used in energy recipes and high-tier machines."
 			]
 			tasks: [
 				{
@@ -1597,7 +1597,7 @@
 				}
 			]
 			description: [
-				"O §aDuratium§r é uma liga avançada e resistente."
+				"§aDuratium§r is an advanced, sturdy alloy."
 			]
 			tasks: [
 				{
@@ -1614,7 +1614,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Prometeu"
+			title: "Promethium"
 			dependencies: [
 				"1000000000007236"
 			]
@@ -1641,7 +1641,7 @@
 				}
 			]
 			description: [
-				"O §aPrometeu§r é um dos metais mais avançados e é usado nas ferramentas de topo, como a picareta e o machado."
+				"§aPromethium§r is one of the most advanced metals and is used in top-tier tools, like the pickaxe and the axe."
 			]
 			tasks: [
 				{
@@ -1658,7 +1658,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Chave de Cano"
+			title: "Pipe Wrench"
 			dependencies: [
 				"1000000000007203"
 			]
@@ -1685,7 +1685,7 @@
 				}
 			]
 			description: [
-				"A §aChave de Cano§r configura as conexões entre canos e máquinas."
+				"The §aPipe Wrench§r configures the connections between pipes and machines."
 			]
 			tasks: [
 				{
@@ -1702,7 +1702,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Cano de Itens"
+			title: "Item Pipe"
 			dependencies: [
 				"1000000000007238"
 			]
@@ -1729,7 +1729,7 @@
 				}
 			]
 			description: [
-				"O §aCano de Itens§r move itens entre máquinas e inventários."
+				"The §aItem Pipe§r moves items between machines and inventories."
 			]
 			tasks: [
 				{
@@ -1746,7 +1746,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Cano de Fluidos"
+			title: "Fluid Pipe"
 			dependencies: [
 				"1000000000007239"
 			]
@@ -1773,7 +1773,7 @@
 				}
 			]
 			description: [
-				"O §aCano de Fluidos§r transporta fluidos, como água e petróleo."
+				"The §aFluid Pipe§r carries fluids, such as water and oil."
 			]
 			tasks: [
 				{
@@ -1790,7 +1790,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Filtro de Itens"
+			title: "Item Filter"
 			dependencies: [
 				"1000000000007223"
 				"1000000000007239"
@@ -1818,7 +1818,7 @@
 				}
 			]
 			description: [
-				"O §aFiltro de Itens§r escolhe quais itens podem passar por uma linha de canos."
+				"The §aItem Filter§r chooses which items can pass through a line of pipes."
 			]
 			tasks: [
 				{
@@ -1835,7 +1835,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Bomba"
+			title: "Pump"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007240"
@@ -1863,7 +1863,7 @@
 				}
 			]
 			description: [
-				"A §aBomba§r extrai fluidos do mundo, como água e petróleo bruto."
+				"The §aPump§r extracts fluids from the world, such as water and crude oil."
 			]
 			tasks: [
 				{
@@ -1880,7 +1880,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Tanque de Fluidos Portátil"
+			title: "Portable Fluid Tank"
 			dependencies: [
 				"1000000000007240"
 			]
@@ -1907,7 +1907,7 @@
 				}
 			]
 			description: [
-				"O §aTanque de Fluidos Portátil§r armazena fluidos e pode ser carregado com o conteúdo."
+				"The §aPortable Fluid Tank§r stores fluids and can be carried with its contents."
 			]
 			tasks: [
 				{
@@ -1924,7 +1924,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Poste de Energia"
+			title: "Energy Pylon"
 			dependencies: [
 				"1000000000007211"
 				"1000000000007225"
@@ -1953,7 +1953,7 @@
 				}
 			]
 			description: [
-				"O §aPoste de Energia§r ajuda a levar energia por distâncias maiores."
+				"The §aEnergy Pylon§r helps carry energy over longer distances."
 			]
 			tasks: [
 				{
@@ -1970,7 +1970,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Addon de Velocidade"
+			title: "Speed Addon"
 			dependencies: [
 				"1000000000007208"
 			]
@@ -1997,9 +1997,9 @@
 				}
 			]
 			description: [
-				"§eMelhorando Máquinas§r"
+				"§eUpgrading Machines§r"
 				""
-				"O §aAddon de Velocidade§r faz a máquina trabalhar mais rápido, ao custo de mais energia. As máquinas do Oritech são melhoradas com addons colocados ao lado delas."
+				"The §aSpeed Addon§r makes the machine work faster, at the cost of more energy. Oritech machines are upgraded with addons placed next to them."
 			]
 			tasks: [
 				{
@@ -2016,7 +2016,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Addon de Eficiência"
+			title: "Efficiency Addon"
 			dependencies: [
 				"1000000000007245"
 			]
@@ -2043,7 +2043,7 @@
 				}
 			]
 			description: [
-				"O §aAddon de Eficiência§r reduz o consumo de energia da máquina."
+				"The §aEfficiency Addon§r reduces the machine's energy use."
 			]
 			tasks: [
 				{
@@ -2060,7 +2060,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Addon de Capacitor"
+			title: "Capacitor Addon"
 			dependencies: [
 				"1000000000007235"
 				"1000000000007245"
@@ -2088,7 +2088,7 @@
 				}
 			]
 			description: [
-				"O §aAddon de Capacitor§r aumenta a energia que a máquina consegue armazenar."
+				"The §aCapacitor Addon§r increases the energy the machine can store."
 			]
 			tasks: [
 				{
@@ -2105,7 +2105,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Addon de Aceitador"
+			title: "Acceptor Addon"
 			dependencies: [
 				"1000000000007235"
 				"1000000000007247"
@@ -2133,7 +2133,7 @@
 				}
 			]
 			description: [
-				"O §aAddon de Aceitador§r melhora a entrada de energia da máquina."
+				"The §aAcceptor Addon§r improves the machine's energy input."
 			]
 			tasks: [
 				{
@@ -2150,7 +2150,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Câmara de Processamento Auxiliar"
+			title: "Auxiliary Processing Chamber"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007209"
@@ -2179,7 +2179,7 @@
 				}
 			]
 			description: [
-				"O §aAddon de Câmara de Processamento Auxiliar§r permite que a Centrífuga processe receitas normais e de fluidos."
+				"The §aAuxiliary Processing Chamber Addon§r lets the Centrifuge process both normal and fluid recipes."
 			]
 			tasks: [
 				{
@@ -2196,7 +2196,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Addon de Fluidos"
+			title: "Fluid Addon"
 			dependencies: [
 				"1000000000007240"
 				"1000000000007245"
@@ -2224,7 +2224,7 @@
 				}
 			]
 			description: [
-				"O §aAddon de Fluidos§r dá à máquina entrada e saída de fluidos."
+				"The §aFluid Addon§r gives the machine fluid input and output."
 			]
 			tasks: [
 				{
@@ -2241,7 +2241,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Addon de Controle"
+			title: "Control Addon"
 			dependencies: [
 				"1000000000007245"
 			]
@@ -2268,7 +2268,7 @@
 				}
 			]
 			description: [
-				"O §aAddon de Unidade de Controle§r permite controlar a máquina com sinais de redstone."
+				"The §aControl Unit Addon§r lets you control the machine with redstone signals."
 			]
 			tasks: [
 				{
@@ -2285,7 +2285,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Coração da Máquina"
+			title: "Machine Core"
 			dependencies: [
 				"1000000000007234"
 			]
@@ -2312,7 +2312,7 @@
 				}
 			]
 			description: [
-				"O §aCoração da Máquina§r reúne efeitos de addons em um só item, para as máquinas mais avançadas."
+				"The §aMachine Core§r gathers addon effects into a single item, for the most advanced machines."
 			]
 			tasks: [
 				{
@@ -2329,7 +2329,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Extrator de Bedrock"
+			title: "Bedrock Extractor"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007236"
@@ -2358,9 +2358,9 @@
 				}
 			]
 			description: [
-				"§eMetais Renováveis§r"
+				"§eRenewable Metals§r"
 				""
-				"O §aExtrator de Bedrock§r extrai metais de nós de recurso encontrados no mundo, de forma renovável."
+				"The §aBedrock Extractor§r extracts metals from resource nodes found in the world, renewably."
 			]
 			tasks: [
 				{
@@ -2377,7 +2377,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Cortador de Árvores"
+			title: "Tree Cutter"
 			dependencies: [
 				"1000000000007224"
 			]
@@ -2404,7 +2404,7 @@
 				}
 			]
 			description: [
-				"O §aCortador de Árvores§r derruba árvores automaticamente."
+				"The §aTree Cutter§r fells trees automatically."
 			]
 			tasks: [
 				{
@@ -2421,7 +2421,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Bloco Destruidor"
+			title: "Destroyer Block"
 			dependencies: [
 				"1000000000007231"
 				"1000000000007224"
@@ -2449,7 +2449,7 @@
 				}
 			]
 			description: [
-				"O §aBloco Destruidor§r quebra blocos automaticamente."
+				"The §aDestroyer Block§r breaks blocks automatically."
 			]
 			tasks: [
 				{
@@ -2466,7 +2466,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Bloco Colocador"
+			title: "Placer Block"
 			dependencies: [
 				"1000000000007223"
 				"1000000000007255"
@@ -2494,7 +2494,7 @@
 				}
 			]
 			description: [
-				"O §aBloco Colocador§r coloca blocos automaticamente."
+				"The §aPlacer Block§r places blocks automatically."
 			]
 			tasks: [
 				{
@@ -2511,7 +2511,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Bloco Fertilizante"
+			title: "Fertilizer Block"
 			dependencies: [
 				"1000000000007223"
 				"1000000000007256"
@@ -2539,7 +2539,7 @@
 				}
 			]
 			description: [
-				"O §aBloco Fertilizante§r aplica fertilizante em plantações automaticamente."
+				"The §aFertilizer Block§r applies fertilizer to crops automatically."
 			]
 			tasks: [
 				{
@@ -2556,7 +2556,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Porto de Drones"
+			title: "Drone Port"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007223"
@@ -2584,7 +2584,7 @@
 				}
 			]
 			description: [
-				"O §aPorto de Drones§r usa drones para transportar itens por longas distâncias."
+				"The §aDrone Port§r uses drones to carry items over long distances."
 			]
 			tasks: [
 				{
@@ -2601,7 +2601,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Carregador de Equipamento"
+			title: "Gear Charger"
 			dependencies: [
 				"1000000000007213"
 				"1000000000007219"
@@ -2629,7 +2629,7 @@
 				}
 			]
 			description: [
-				"O §aCarregador de Equipamento§r recarrega as ferramentas e armaduras elétricas."
+				"The §aGear Charger§r recharges electric tools and armor."
 			]
 			tasks: [
 				{
@@ -2646,7 +2646,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Furadeira de Mão"
+			title: "Hand Drill"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007228"
@@ -2675,7 +2675,7 @@
 				}
 			]
 			description: [
-				"A §aFuradeira de Mão§r é uma ferramenta elétrica de mineração."
+				"The §aHand Drill§r is an electric mining tool."
 			]
 			tasks: [
 				{
@@ -2692,7 +2692,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Motosserra"
+			title: "Chainsaw"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007228"
@@ -2721,7 +2721,7 @@
 				}
 			]
 			description: [
-				"A §aMotosserra§r é uma ferramenta elétrica para cortar madeira."
+				"The §aChainsaw§r is an electric tool for cutting wood."
 			]
 			tasks: [
 				{
@@ -2738,7 +2738,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Laser Portátil"
+			title: "Portable Laser"
 			dependencies: [
 				"1000000000007281"
 				"1000000000007228"
@@ -2768,7 +2768,7 @@
 				}
 			]
 			description: [
-				"O §aLaser Portátil§r é uma versão de mão do laser."
+				"The §aPortable Laser§r is a handheld version of the laser."
 			]
 			tasks: [
 				{
@@ -2785,7 +2785,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Maça Elétrica"
+			title: "Electric Mace"
 			dependencies: [
 				"1000000000007225"
 				"1000000000007228"
@@ -2814,7 +2814,7 @@
 				}
 			]
 			description: [
-				"A §aMaça Elétrica§r é uma arma corpo a corpo elétrica."
+				"The §aElectric Mace§r is an electric melee weapon."
 			]
 			tasks: [
 				{
@@ -2831,7 +2831,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Exotraje"
+			title: "Exosuit"
 			dependencies: [
 				"1000000000007259"
 				"1000000000007226"
@@ -2859,7 +2859,7 @@
 				}
 			]
 			description: [
-				"O §aExotraje§r é a armadura elétrica do Oritech."
+				"The §aExosuit§r is Oritech's electric armor."
 			]
 			tasks: [
 				{
@@ -2903,7 +2903,7 @@
 				}
 			]
 			description: [
-				"O §aJetpack§r permite voar."
+				"The §aJetpack§r lets you fly."
 			]
 			tasks: [
 				{
@@ -2920,7 +2920,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Picareta de Prometeu"
+			title: "Promethium Pickaxe"
 			dependencies: [
 				"1000000000007255"
 				"1000000000007237"
@@ -2949,7 +2949,7 @@
 				}
 			]
 			description: [
-				"A §aPicareta de Prometeu§r é uma das ferramentas mais avançadas do Oritech."
+				"The §aPromethium Pickaxe§r is one of Oritech's most advanced tools."
 			]
 			tasks: [
 				{
@@ -2966,7 +2966,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Estação de Pesquisa Básica"
+			title: "Basic Research Station"
 			dependencies: [
 				"1000000000007223"
 			]
@@ -2993,9 +2993,9 @@
 				}
 			]
 			description: [
-				"§eAprimoramentos Cibernéticos§r"
+				"§eCybernetic Enhancements§r"
 				""
-				"A §aEstação de Pesquisa Básica§r desbloqueia as primeiras melhorias cibernéticas para o jogador."
+				"The §aBasic Research Station§r unlocks the first cybernetic upgrades for the player."
 			]
 			tasks: [
 				{
@@ -3012,7 +3012,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Estação de Pesquisa Quântica"
+			title: "Quantum Research Station"
 			dependencies: [
 				"1000000000007236"
 				"1000000000007209"
@@ -3041,7 +3041,7 @@
 				}
 			]
 			description: [
-				"A §aEstação de Pesquisa Quântica§r desbloqueia melhorias mais avançadas."
+				"The §aQuantum Research Station§r unlocks more advanced upgrades."
 			]
 			tasks: [
 				{
@@ -3058,7 +3058,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Estação de Pesquisa Arcana"
+			title: "Arcane Research Station"
 			dependencies: [
 				"1000000000007268"
 			]
@@ -3085,7 +3085,7 @@
 				}
 			]
 			description: [
-				"A §aEstação de Pesquisa Arcana§r desbloqueia melhorias arcanas."
+				"The §aArcane Research Station§r unlocks arcane upgrades."
 			]
 			tasks: [
 				{
@@ -3102,7 +3102,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Centro de Aumento Cibernético"
+			title: "Cybernetic Augmentation Center"
 			dependencies: [
 				"1000000000007224"
 				"1000000000007267"
@@ -3130,7 +3130,7 @@
 				}
 			]
 			description: [
-				"O §aCentro de Aumento Cibernético§r aplica as melhorias cibernéticas no jogador."
+				"The §aCybernetic Augmentation Center§r applies the cybernetic upgrades to the player."
 			]
 			tasks: [
 				{
@@ -3147,7 +3147,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Encantador Estabilizado"
+			title: "Stabilized Enchanter"
 			dependencies: [
 				"1000000000007235"
 				"1000000000007236"
@@ -3176,7 +3176,7 @@
 				}
 			]
 			description: [
-				"O §aEncantador Estabilizado§r é o encantador do Oritech, um parente avançado da mesa de encantamento."
+				"The §aStabilized Enchanter§r is Oritech's enchanter, an advanced relative of the enchanting table."
 			]
 			tasks: [
 				{
@@ -3193,7 +3193,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Pellet de Urânio"
+			title: "Uranium Pellet"
 			dependencies: [
 				"1000000000007209"
 			]
@@ -3220,9 +3220,9 @@
 				}
 			]
 			description: [
-				"§eEnergia Nuclear§r"
+				"§eNuclear Power§r"
 				""
-				"O §aPellet de Urânio§r é o combustível do reator, feito do processamento do urânio."
+				"The §aUranium Pellet§r is the reactor's fuel, made from processing uranium."
 			]
 			tasks: [
 				{
@@ -3239,7 +3239,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Controlador do Reator"
+			title: "Reactor Controller"
 			dependencies: [
 				"1000000000007274"
 				"1000000000007272"
@@ -3268,7 +3268,7 @@
 				}
 			]
 			description: [
-				"O §aControlador do Reator Nuclear§r é o centro de um reator de tamanho variável. Estude o projeto antes de ligar."
+				"The §aNuclear Reactor Controller§r is the center of a reactor of variable size. Study the design before turning it on."
 			]
 			tasks: [
 				{
@@ -3285,7 +3285,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Parede do Reator"
+			title: "Reactor Wall"
 			dependencies: [
 			]
 			dependency_requirement: "all_completed"
@@ -3311,7 +3311,7 @@
 				}
 			]
 			description: [
-				"A §aParede do Reator§r forma a estrutura externa do reator."
+				"The §aReactor Wall§r forms the reactor's outer structure."
 			]
 			tasks: [
 				{
@@ -3328,7 +3328,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Haste de Combustível"
+			title: "Fuel Rod"
 			dependencies: [
 				"1000000000007235"
 				"1000000000007273"
@@ -3356,7 +3356,7 @@
 				}
 			]
 			description: [
-				"A §aHaste de Combustível§r abriga o combustível do reator."
+				"The §aFuel Rod§r houses the reactor's fuel."
 			]
 			tasks: [
 				{
@@ -3373,7 +3373,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Porta de Combustível"
+			title: "Fuel Port"
 			dependencies: [
 				"1000000000007239"
 				"1000000000007274"
@@ -3402,7 +3402,7 @@
 				}
 			]
 			description: [
-				"A §aPorta de Combustível§r é por onde o combustível entra no reator."
+				"The §aFuel Port§r is where fuel enters the reactor."
 			]
 			tasks: [
 				{
@@ -3419,7 +3419,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Porta de Energia"
+			title: "Energy Port"
 			dependencies: [
 				"1000000000007213"
 				"1000000000007274"
@@ -3447,7 +3447,7 @@
 				}
 			]
 			description: [
-				"A §aPorta de Energia§r é por onde a energia sai do reator."
+				"The §aEnergy Port§r is where energy leaves the reactor."
 			]
 			tasks: [
 				{
@@ -3464,7 +3464,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Cano de Calor"
+			title: "Heat Pipe"
 			dependencies: [
 				"1000000000007274"
 			]
@@ -3491,7 +3491,7 @@
 				}
 			]
 			description: [
-				"O §aCano de Calor§r move calor dentro do reator."
+				"The §aHeat Pipe§r moves heat inside the reactor."
 			]
 			tasks: [
 				{
@@ -3508,7 +3508,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Refletor de Nêutrons"
+			title: "Neutron Reflector"
 			dependencies: [
 				"1000000000007228"
 				"1000000000007236"
@@ -3538,7 +3538,7 @@
 				}
 			]
 			description: [
-				"O §aRefletor de Nêutrons§r ajuda a aumentar o rendimento do reator."
+				"The §aNeutron Reflector§r helps increase the reactor's output."
 			]
 			tasks: [
 				{
@@ -3555,7 +3555,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Controlador do Acelerador"
+			title: "Accelerator Controller"
 			dependencies: [
 				"1000000000007281"
 				"1000000000007236"
@@ -3585,9 +3585,9 @@
 				}
 			]
 			description: [
-				"§eFísica de Partículas§r"
+				"§eParticle Physics§r"
 				""
-				"O §aControlador do Acelerador§r é o centro do acelerador de partículas, um multibloco do Oritech."
+				"The §aAccelerator Controller§r is the center of the particle accelerator, an Oritech multiblock."
 			]
 			tasks: [
 				{
@@ -3604,7 +3604,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Motor do Acelerador"
+			title: "Accelerator Motor"
 			dependencies: [
 				"1000000000007236"
 			]
@@ -3631,7 +3631,7 @@
 				}
 			]
 			description: [
-				"O §aMotor do Acelerador§r acelera as partículas dentro do anel."
+				"The §aAccelerator Motor§r speeds up the particles inside the ring."
 			]
 			tasks: [
 				{
@@ -3648,7 +3648,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Anel Guia do Acelerador"
+			title: "Accelerator Guide Ring"
 			dependencies: [
 				"1000000000007280"
 			]
@@ -3675,7 +3675,7 @@
 				}
 			]
 			description: [
-				"O §aAnel Guia§r forma o caminho circular das partículas."
+				"The §aGuide Ring§r forms the circular path of the particles."
 			]
 			tasks: [
 				{
@@ -3692,7 +3692,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Sensor de Velocidade do Acelerador"
+			title: "Accelerator Speed Sensor"
 			dependencies: [
 				"1000000000007282"
 			]
@@ -3719,7 +3719,7 @@
 				}
 			]
 			description: [
-				"O §aSensor de Velocidade§r mede a velocidade das partículas no acelerador."
+				"The §aSpeed Sensor§r measures the speed of the particles in the accelerator."
 			]
 			tasks: [
 				{
@@ -3736,7 +3736,7 @@
 			y: 20.0d
 		}
 		{
-			title: "Coletor de Táquions"
+			title: "Tachyon Collector"
 			dependencies: [
 				"1000000000007214"
 				"1000000000007283"
@@ -3764,7 +3764,7 @@
 				}
 			]
 			description: [
-				"O §aColetor de Táquions§r faz parte do acelerador de partículas."
+				"The §aTachyon Collector§r is part of the particle accelerator."
 			]
 			tasks: [
 				{

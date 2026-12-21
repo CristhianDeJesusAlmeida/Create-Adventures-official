@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "armazenamento"
-	title: "Armazenamento"
+	title: "Storage"
 	group: "21C0000000000003"
 	icon: {
 		id: "sophisticatedbackpacks:backpack"
@@ -75,7 +75,7 @@
 	]
 	quests: [
 		{
-			title: "Baú Sofisticado"
+			title: "Sophisticated Chest"
 			dependencies: [
 				"1000000000007705"
 			]
@@ -105,7 +105,9 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"O baú de madeira que aceita melhorias. Ele é o começo de tudo no Sophisticated Storage."
+				"Wooden chest with upgrade slots. It is the base of Sophisticated Storage: every other chest tier and upgrade builds on it."
+				""
+				"§eUse:§r Place it, open the upgrade tab on the side and slot in stack, void or hopper upgrades."
 			]
 			tasks: [
 				{
@@ -119,7 +121,7 @@
 			]
 		}
 		{
-			title: "Barril Sofisticado"
+			title: "Sophisticated Barrel"
 			dependencies: [
 				"2000000000820001"
 			]
@@ -149,7 +151,9 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Versão em barril, que guarda itens e aceita as mesmas melhorias."
+				"Barrel version of the chest. Same upgrades, same tiers, but with a more compact look."
+				""
+				"§eUse:§r Good for tight spaces and for builds that already use barrels."
 			]
 			tasks: [
 				{
@@ -163,7 +167,7 @@
 			]
 		}
 		{
-			title: "Base de Melhoria"
+			title: "Upgrade Base"
 			dependencies: [
 				"2000000000820001"
 			]
@@ -193,7 +197,9 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Peça usada para fabricar todas as melhorias dos baús e barris."
+				"Base part of every Sophisticated Storage upgrade. Crafted once, it is combined with other items to make each upgrade."
+				""
+				"§eUse:§r Craft a few before you start upgrading chests."
 			]
 			tasks: [
 				{
@@ -207,7 +213,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Pilha I"
+			title: "Stack Upgrade I"
 			dependencies: [
 				"2000000000820003"
 			]
@@ -237,7 +243,9 @@
 			x: 7.8d
 			y: 2.3d
 			description: [
-				"Multiplica o tamanho das pilhas guardadas."
+				"Raises how many items fit in each slot of the chest, so the same number of slots holds many more items."
+				""
+				"§eUse:§r Best on chests that hold a single bulk item, like cobblestone or crops."
 			]
 			tasks: [
 				{
@@ -251,7 +259,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Vazio"
+			title: "Void Upgrade"
 			dependencies: [
 				"2000000000820003"
 			]
@@ -281,7 +289,9 @@
 			x: 7.8d
 			y: 4.6d
 			description: [
-				"Descarta o excesso de itens em vez de travar o baú."
+				"Destroys items that no longer fit in the chest. It has a filter, so you choose what gets discarded."
+				""
+				"§eUse:§r Put it on a chest that receives farm or mob-farm output, set the filter to junk and the chest never clogs."
 			]
 			tasks: [
 				{
@@ -295,7 +305,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Funil"
+			title: "Hopper Upgrade"
 			dependencies: [
 				"2000000000820003"
 			]
@@ -325,7 +335,9 @@
 			x: 7.8d
 			y: 6.9d
 			description: [
-				"Move itens de e para o baú sozinho."
+				"Moves items between the chest and the inventory next to it, with no pipes."
+				""
+				"§eUse:§r Use it to feed a machine or empty one into storage. Set a filter to move only what you want."
 			]
 			tasks: [
 				{
@@ -339,7 +351,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Compressão"
+			title: "Compression Upgrade"
 			dependencies: [
 				"2000000000820003"
 			]
@@ -369,7 +381,9 @@
 			x: 7.8d
 			y: 9.2d
 			description: [
-				"Comprime itens em blocos para guardar mais."
+				"Compresses items into blocks inside the chest, like ingots into blocks, so they take less room."
+				""
+				"§eUse:§r Pairs well with a stack upgrade on chests that store ores and ingots."
 			]
 			tasks: [
 				{
@@ -383,7 +397,7 @@
 			]
 		}
 		{
-			title: "Tier: de Básico para Cobre"
+			title: "Tier: Basic to Copper"
 			dependencies: [
 				"2000000000820003"
 			]
@@ -413,7 +427,9 @@
 			x: 10.4d
 			y: 0.0d
 			description: [
-				"Aumenta a capacidade do baú para o nível de cobre."
+				"Upgrades a wooden chest to copper in place. Items and settings stay where they are."
+				""
+				"§eUse:§r Right-click the chest with it instead of crafting and moving everything to a new one."
 			]
 			tasks: [
 				{
@@ -427,7 +443,7 @@
 			]
 		}
 		{
-			title: "Baú de Cobre"
+			title: "Copper Chest"
 			dependencies: [
 				"2000000000820001"
 			]
@@ -457,7 +473,9 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Primeiro tier metálico, com mais espaço que o de madeira."
+				"First metal tier of the chest, with more slots than the wooden one."
+				""
+				"§eUse:§r Swap it in when your wooden chests start filling up."
 			]
 			tasks: [
 				{
@@ -471,7 +489,7 @@
 			]
 		}
 		{
-			title: "Baú de Ferro"
+			title: "Iron Chest"
 			dependencies: [
 				"2000000000820009"
 			]
@@ -501,7 +519,9 @@
 			x: 10.4d
 			y: 4.6d
 			description: [
-				"Mais espaço que o de cobre."
+				"Tier above copper, with more slots and more upgrade slots."
+				""
+				"§eUse:§r Use it for the chests you open all the time, like the main base storage."
 			]
 			tasks: [
 				{
@@ -515,7 +535,7 @@
 			]
 		}
 		{
-			title: "Baú de Ouro"
+			title: "Gold Chest"
 			dependencies: [
 				"2000000000820010"
 			]
@@ -545,7 +565,9 @@
 			x: 13.0d
 			y: 4.6d
 			description: [
-				"Mais espaço que o de ferro."
+				"Tier above iron, with even more storage and upgrade slots."
+				""
+				"§eUse:§r Worth it for chests that take several upgrades at once."
 			]
 			tasks: [
 				{
@@ -559,7 +581,7 @@
 			]
 		}
 		{
-			title: "Baú de Diamante"
+			title: "Diamond Chest"
 			dependencies: [
 				"2000000000820011"
 			]
@@ -589,7 +611,9 @@
 			x: 15.6d
 			y: 4.6d
 			description: [
-				"Tier avançado, com muito espaço."
+				"Advanced chest tier, with lots of room and upgrade slots."
+				""
+				"§eUse:§r Good as a central chest tied to a controller."
 			]
 			tasks: [
 				{
@@ -603,7 +627,7 @@
 			]
 		}
 		{
-			title: "Baú de Netherite"
+			title: "Netherite Chest"
 			dependencies: [
 				"2000000000820012"
 			]
@@ -633,7 +657,9 @@
 			x: 18.2d
 			y: 4.6d
 			description: [
-				"O maior tier de baú."
+				"Top chest tier, with the most room and upgrade slots."
+				""
+				"§eUse:§r The last upgrade step. Finish the diamond tier first."
 			]
 			tasks: [
 				{
@@ -647,7 +673,7 @@
 			]
 		}
 		{
-			title: "Caixa de Shulker Sofisticada"
+			title: "Sophisticated Shulker Box"
 			dependencies: [
 				"2000000000820001"
 			]
@@ -677,7 +703,9 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Caixa de shulker que aceita melhorias e guarda o conteúdo ao ser quebrada."
+				"A shulker box that accepts Sophisticated Storage upgrades and keeps its contents when broken."
+				""
+				"§eUse:§r Carry it to move a whole stash, like when relocating the base."
 			]
 			tasks: [
 				{
@@ -691,7 +719,7 @@
 			]
 		}
 		{
-			title: "Tanque Sofisticado"
+			title: "Sophisticated Tank"
 			dependencies: [
 				"2000000000820001"
 			]
@@ -721,7 +749,9 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Guarda fluidos em grande quantidade."
+				"A tank that stores fluids and accepts upgrades."
+				""
+				"§eUse:§r Use it to store water, lava or other fluids without buckets everywhere."
 			]
 			tasks: [
 				{
@@ -735,7 +765,7 @@
 			]
 		}
 		{
-			title: "Barril Limitado"
+			title: "Limited Barrel"
 			dependencies: [
 				"2000000000820002"
 			]
@@ -765,7 +795,9 @@
 			x: 7.8d
 			y: 0.0d
 			description: [
-				"Barril que limita quantos itens cada espaço aceita."
+				"A barrel that exposes a limited number of slots to hoppers and pipes, instead of all of them."
+				""
+				"§eUse:§r Use it as a buffer in front of a machine so it never takes more than you allow."
 			]
 			tasks: [
 				{
@@ -779,7 +811,7 @@
 			]
 		}
 		{
-			title: "Mesa de Decoração"
+			title: "Decoration Table"
 			dependencies: [
 				"2000000000820003"
 			]
@@ -809,7 +841,9 @@
 			x: 10.4d
 			y: 2.3d
 			description: [
-				"Pinta e personaliza baús e barris."
+				"Lets you paint chests and barrels and change their materials."
+				""
+				"§eUse:§r Use it to color-code storage by type, like ores in one color and food in another."
 			]
 			tasks: [
 				{
@@ -823,7 +857,7 @@
 			]
 		}
 		{
-			title: "Controlador de Armazenamento"
+			title: "Storage Controller"
 			dependencies: [
 				"2000000000820001"
 			]
@@ -853,7 +887,9 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Liga baús e barris próximos numa rede única."
+				"The heart of a storage network. It connects the chests and barrels around it."
+				""
+				"§eUse:§r Place it in the middle of the storage room and put the chests within reach."
 			]
 			tasks: [
 				{
@@ -867,7 +903,7 @@
 			]
 		}
 		{
-			title: "Ligação de Armazenamento"
+			title: "Storage Link"
 			dependencies: [
 				"2000000000820018"
 			]
@@ -897,7 +933,9 @@
 			x: 10.4d
 			y: 6.9d
 			description: [
-				"Liga um baú ao controlador, mesmo longe."
+				"Connects a chest to the controller even when it is outside the controller's range."
+				""
+				"§eUse:§r Use it for chests in other rooms that should still be part of the same network."
 			]
 			tasks: [
 				{
@@ -911,7 +949,7 @@
 			]
 		}
 		{
-			title: "Entrada/Saída de Armazenamento"
+			title: "Storage Input/Output"
 			dependencies: [
 				"2000000000820018"
 			]
@@ -941,7 +979,9 @@
 			x: 10.4d
 			y: 9.2d
 			description: [
-				"Porta de entrada e saída da rede do controlador."
+				"A single port to insert and extract items from the whole network."
+				""
+				"§eUse:§r Hook a hopper or pipe to it to feed in an automatic line, or pull items out of the network."
 			]
 			tasks: [
 				{
@@ -955,7 +995,7 @@
 			]
 		}
 		{
-			title: "Mochila Sofisticada"
+			title: "Sophisticated Backpack"
 			dependencies: [
 				"1000000000007705"
 			]
@@ -985,7 +1025,9 @@
 			x: 22.8d
 			y: 4.6d
 			description: [
-				"A mochila básica, com espaço e espaço para melhorias."
+				"Backpack that keeps its contents and takes upgrades. It can be worn and also placed on the ground like a chest."
+				""
+				"§eUse:§r Craft this one first. Every other backpack tier and upgrade builds on it."
 			]
 			tasks: [
 				{
@@ -999,7 +1041,7 @@
 			]
 		}
 		{
-			title: "Base de Melhoria da Mochila"
+			title: "Backpack Upgrade Base"
 			dependencies: [
 				"2000000000820021"
 			]
@@ -1029,7 +1071,9 @@
 			x: 25.4d
 			y: 3.4d
 			description: [
-				"Peça usada para fabricar as melhorias da mochila."
+				"Base part of every backpack upgrade."
+				""
+				"§eUse:§r Craft a few before making the upgrades below."
 			]
 			tasks: [
 				{
@@ -1043,7 +1087,7 @@
 			]
 		}
 		{
-			title: "Mochila de Cobre"
+			title: "Copper Backpack"
 			dependencies: [
 				"2000000000820021"
 			]
@@ -1073,7 +1117,9 @@
 			x: 25.4d
 			y: 5.8d
 			description: [
-				"Mais espaço que a mochila básica."
+				"First metal tier of the backpack, with more slots than the basic one."
+				""
+				"§eUse:§r Swap it in when the basic backpack fills up."
 			]
 			tasks: [
 				{
@@ -1087,7 +1133,7 @@
 			]
 		}
 		{
-			title: "Mochila de Ferro"
+			title: "Iron Backpack"
 			dependencies: [
 				"2000000000820023"
 			]
@@ -1117,7 +1163,9 @@
 			x: 33.2d
 			y: 9.2d
 			description: [
-				"Mais espaço e mais slots de melhoria."
+				"Tier above copper, with more room and more upgrade slots."
+				""
+				"§eUse:§r Good for a day-to-day backpack with several upgrades."
 			]
 			tasks: [
 				{
@@ -1131,7 +1179,7 @@
 			]
 		}
 		{
-			title: "Mochila de Ouro"
+			title: "Gold Backpack"
 			dependencies: [
 				"2000000000820024"
 			]
@@ -1161,7 +1209,9 @@
 			x: 35.8d
 			y: 6.9d
 			description: [
-				"Mais espaço que a de ferro."
+				"Tier above iron, with more room and upgrade slots."
+				""
+				"§eUse:§r Pick it when you want to carry a magnet, a feeding upgrade and a crafting upgrade together."
 			]
 			tasks: [
 				{
@@ -1175,7 +1225,7 @@
 			]
 		}
 		{
-			title: "Mochila de Diamante"
+			title: "Diamond Backpack"
 			dependencies: [
 				"2000000000820025"
 			]
@@ -1205,7 +1255,9 @@
 			x: 38.4d
 			y: 6.9d
 			description: [
-				"Tier avançado."
+				"Advanced backpack tier, with lots of room and upgrade slots."
+				""
+				"§eUse:§r Good for long expeditions."
 			]
 			tasks: [
 				{
@@ -1219,7 +1271,7 @@
 			]
 		}
 		{
-			title: "Mochila de Netherite"
+			title: "Netherite Backpack"
 			dependencies: [
 				"2000000000820026"
 			]
@@ -1249,7 +1301,9 @@
 			x: 41.0d
 			y: 5.8d
 			description: [
-				"O maior tier de mochila."
+				"Top backpack tier, with the most room and upgrade slots."
+				""
+				"§eUse:§r The last upgrade step for the backpack."
 			]
 			tasks: [
 				{
@@ -1263,7 +1317,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Pilha I"
+			title: "Stack Upgrade I"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1293,7 +1347,9 @@
 			x: 28.0d
 			y: 0.0d
 			description: [
-				"Aumenta o tamanho das pilhas na mochila."
+				"Raises how many items fit in each slot of the backpack."
+				""
+				"§eUse:§r The cheapest way to carry more without changing tier."
 			]
 			tasks: [
 				{
@@ -1307,7 +1363,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Pilha II"
+			title: "Stack Upgrade II"
 			dependencies: [
 				"2000000000820028"
 			]
@@ -1337,7 +1393,9 @@
 			x: 35.8d
 			y: 2.3d
 			description: [
-				"Aumenta ainda mais as pilhas."
+				"A stronger stack multiplier than tier I, for the same backpack."
+				""
+				"§eUse:§r Use it when tier I is no longer enough. Check the backpack's upgrade tab to see the resulting stack size."
 			]
 			tasks: [
 				{
@@ -1351,7 +1409,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Pilha III"
+			title: "Stack Upgrade III"
 			dependencies: [
 				"2000000000820029"
 			]
@@ -1381,7 +1439,9 @@
 			x: 38.4d
 			y: 2.3d
 			description: [
-				"Pilhas ainda maiores."
+				"A stronger stack multiplier than tier II."
+				""
+				"§eUse:§r Worth it for backpacks that carry bulk blocks like cobblestone."
 			]
 			tasks: [
 				{
@@ -1395,7 +1455,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Pilha IV"
+			title: "Stack Upgrade IV"
 			dependencies: [
 				"2000000000820030"
 			]
@@ -1425,7 +1485,9 @@
 			x: 41.0d
 			y: 3.4d
 			description: [
-				"O maior multiplicador de pilha."
+				"The strongest stack multiplier of the line."
+				""
+				"§eUse:§r Use it on backpacks that carry bulk materials like cobblestone and dirt."
 			]
 			tasks: [
 				{
@@ -1439,7 +1501,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Coleta"
+			title: "Pickup Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1469,7 +1531,9 @@
 			x: 28.0d
 			y: 2.3d
 			description: [
-				"Pega itens do chão automaticamente."
+				"Picks up items from the ground into the backpack when you walk over them, with an optional filter."
+				""
+				"§eUse:§r Set a filter so you pick up only ores and skip the junk."
 			]
 			tasks: [
 				{
@@ -1483,7 +1547,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Ímã"
+			title: "Magnet Upgrade"
 			dependencies: [
 				"2000000000820032"
 			]
@@ -1513,7 +1577,9 @@
 			x: 35.8d
 			y: 4.6d
 			description: [
-				"Atrai itens próximos para a mochila."
+				"Pulls nearby items into the backpack without you having to touch them."
+				""
+				"§eUse:§r Great for mining and for collecting farm drops."
 			]
 			tasks: [
 				{
@@ -1527,7 +1593,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Ímã Avançada"
+			title: "Advanced Magnet Upgrade"
 			dependencies: [
 				"2000000000820033"
 			]
@@ -1557,7 +1623,9 @@
 			x: 38.4d
 			y: 4.6d
 			description: [
-				"Ímã com filtro e alcance maior."
+				"A magnet with a filter and a larger range than the basic one."
+				""
+				"§eUse:§r Use it when the basic magnet grabs too much junk."
 			]
 			tasks: [
 				{
@@ -1571,7 +1639,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Filtro"
+			title: "Filter Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1601,7 +1669,9 @@
 			x: 28.0d
 			y: 4.6d
 			description: [
-				"Define o que a mochila aceita ou recusa."
+				"Sets which items the backpack accepts or refuses."
+				""
+				"§eUse:§r Use it to keep a backpack for a single job, like only tools and ores."
 			]
 			tasks: [
 				{
@@ -1615,7 +1685,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Alimentação"
+			title: "Feeding Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1645,7 +1715,9 @@
 			x: 28.0d
 			y: 6.9d
 			description: [
-				"Come sozinho quando você está com fome."
+				"Eats food from the backpack by itself when you are hungry."
+				""
+				"§eUse:§r Fill the backpack with food and stop worrying about the hunger bar."
 			]
 			tasks: [
 				{
@@ -1659,7 +1731,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Reabastecimento"
+			title: "Restock Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1689,7 +1761,9 @@
 			x: 28.0d
 			y: 9.2d
 			description: [
-				"Repõe pilhas da mão a partir da mochila."
+				"Refills the stack in your hand from the backpack as it runs out."
+				""
+				"§eUse:§r Great for building: blocks never run out in the middle of the wall."
 			]
 			tasks: [
 				{
@@ -1703,7 +1777,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Depósito"
+			title: "Deposit Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1733,7 +1807,9 @@
 			x: 30.6d
 			y: 0.0d
 			description: [
-				"Deposita itens em baús próximos."
+				"Deposits the backpack's items into nearby chests."
+				""
+				"§eUse:§r Use it at the end of an expedition to empty the backpack into the base's storage."
 			]
 			tasks: [
 				{
@@ -1747,7 +1823,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Vazio da Mochila"
+			title: "Backpack Void Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1777,7 +1853,9 @@
 			x: 30.6d
 			y: 2.3d
 			description: [
-				"Descarta o que você não quer."
+				"Destroys items you do not want to carry, with a filter."
+				""
+				"§eUse:§r Put your junk (dirt, flint, rotten flesh) in the filter so it disappears as you collect."
 			]
 			tasks: [
 				{
@@ -1791,7 +1869,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Fabricação"
+			title: "Crafting Upgrade"
 			dependencies: [
 				"2000000000820022"
 				"1000000000000004"
@@ -1822,7 +1900,9 @@
 			x: 30.6d
 			y: 4.6d
 			description: [
-				"Uma bancada de fabricação dentro da mochila."
+				"A crafting table inside the backpack."
+				""
+				"§eUse:§r Craft on the go without a table nearby."
 			]
 			tasks: [
 				{
@@ -1836,7 +1916,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Fundição"
+			title: "Smelting Upgrade"
 			dependencies: [
 				"2000000000820022"
 				"1000000000000006"
@@ -1867,7 +1947,9 @@
 			x: 30.6d
 			y: 6.9d
 			description: [
-				"Uma fornalha dentro da mochila."
+				"A furnace inside the backpack."
+				""
+				"§eUse:§r Smelt ores in the field, as long as the backpack has fuel."
 			]
 			tasks: [
 				{
@@ -1881,7 +1963,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Tanque"
+			title: "Tank Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -1911,7 +1993,9 @@
 			x: 30.6d
 			y: 9.2d
 			description: [
-				"Guarda fluidos na mochila."
+				"Stores fluids in the backpack."
+				""
+				"§eUse:§r Carry water or lava with you without filling the inventory with buckets."
 			]
 			tasks: [
 				{
@@ -1925,7 +2009,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Bomba"
+			title: "Pump Upgrade"
 			dependencies: [
 				"2000000000820022"
 				"2000000000093001"
@@ -1956,7 +2040,9 @@
 			x: 33.2d
 			y: 0.0d
 			description: [
-				"Enche e esvazia fluidos do mundo."
+				"Fills and empties fluids from the world, working together with a tank upgrade."
+				""
+				"§eUse:§r Use it to collect lava or place water without buckets."
 			]
 			tasks: [
 				{
@@ -1970,7 +2056,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Bateria"
+			title: "Battery Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -2000,7 +2086,9 @@
 			x: 33.2d
 			y: 2.3d
 			description: [
-				"Guarda energia na mochila."
+				"Stores power in the backpack."
+				""
+				"§eUse:§r Use it as the energy source for upgrades that need power."
 			]
 			tasks: [
 				{
@@ -2014,7 +2102,7 @@
 			]
 		}
 		{
-			title: "Melhoria Eterna"
+			title: "Everlasting Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -2044,7 +2132,9 @@
 			x: 33.2d
 			y: 4.6d
 			description: [
-				"A mochila não some ao cair no vazio ou no fogo."
+				"The backpack does not disappear when it falls into the void or fire, and it never despawns."
+				""
+				"§eUse:§r Use it on a backpack with valuable items."
 			]
 			tasks: [
 				{
@@ -2058,7 +2148,7 @@
 			]
 		}
 		{
-			title: "Melhoria Inception"
+			title: "Inception Upgrade"
 			dependencies: [
 				"2000000000820022"
 			]
@@ -2088,7 +2178,9 @@
 			x: 33.2d
 			y: 6.9d
 			description: [
-				"Permite guardar outras mochilas dentro dela."
+				"Lets you store other backpacks inside this one."
+				""
+				"§eUse:§r Use it to organize backpacks by purpose inside one main backpack."
 			]
 			tasks: [
 				{
@@ -2102,7 +2194,7 @@
 			]
 		}
 		{
-			title: "Gaveta 1x1"
+			title: "1x1 Drawer"
 			dependencies: [
 				"1000000000007705"
 			]
@@ -2132,7 +2224,9 @@
 			x: 0.0d
 			y: 17.4d
 			description: [
-				"Uma gaveta que guarda uma pilha enorme de um item."
+				"A drawer that holds a huge amount of a single item. It is the base of the Storage Drawers line."
+				""
+				"§eUse:§r Place a few together in a wall and use each for one item."
 			]
 			tasks: [
 				{
@@ -2146,7 +2240,7 @@
 			]
 		}
 		{
-			title: "Gaveta 1x2"
+			title: "1x2 Drawer"
 			dependencies: [
 				"2000000000820047"
 			]
@@ -2176,7 +2270,9 @@
 			x: 2.6d
 			y: 14.0d
 			description: [
-				"Duas gavetas lado a lado."
+				"Two drawers side by side, each for a different item."
+				""
+				"§eUse:§r A good middle ground: two items in one block."
 			]
 			tasks: [
 				{
@@ -2190,7 +2286,7 @@
 			]
 		}
 		{
-			title: "Gaveta 2x2"
+			title: "2x2 Drawer"
 			dependencies: [
 				"2000000000820048"
 			]
@@ -2220,7 +2316,9 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Quatro gavetas na mesma caixa."
+				"Four drawers in the same block, each for a different item."
+				""
+				"§eUse:§r Saves space for items you do not have in huge amounts."
 			]
 			tasks: [
 				{
@@ -2234,7 +2332,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Armazenamento I"
+			title: "Storage Upgrade I"
 			dependencies: [
 				"2000000000820047"
 			]
@@ -2264,7 +2362,9 @@
 			x: 2.6d
 			y: 16.3d
 			description: [
-				"A primeira melhoria de capacidade das gavetas."
+				"First capacity upgrade for drawers, which raises how much each one holds."
+				""
+				"§eUse:§r Right-click a drawer with it, or put it in the drawer's upgrade slot."
 			]
 			tasks: [
 				{
@@ -2278,7 +2378,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Armazenamento II"
+			title: "Storage Upgrade II"
 			dependencies: [
 				"2000000000820050"
 			]
@@ -2308,7 +2408,9 @@
 			x: 5.2d
 			y: 16.3d
 			description: [
-				"Mais capacidade."
+				"Capacity upgrade with a bigger boost than the obsidian one."
+				""
+				"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 			]
 			tasks: [
 				{
@@ -2322,7 +2424,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Armazenamento III"
+			title: "Storage Upgrade III"
 			dependencies: [
 				"2000000000820051"
 			]
@@ -2352,7 +2454,9 @@
 			x: 10.4d
 			y: 17.4d
 			description: [
-				"Mais capacidade."
+				"Capacity upgrade with a bigger boost than the copper one."
+				""
+				"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 			]
 			tasks: [
 				{
@@ -2366,7 +2470,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Armazenamento IV"
+			title: "Storage Upgrade IV"
 			dependencies: [
 				"2000000000820052"
 			]
@@ -2396,7 +2500,9 @@
 			x: 13.0d
 			y: 17.4d
 			description: [
-				"Mais capacidade."
+				"Capacity upgrade with a bigger boost than the iron one."
+				""
+				"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 			]
 			tasks: [
 				{
@@ -2410,7 +2516,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Armazenamento V"
+			title: "Storage Upgrade V"
 			dependencies: [
 				"2000000000820053"
 			]
@@ -2440,7 +2546,9 @@
 			x: 15.6d
 			y: 17.4d
 			description: [
-				"Mais capacidade."
+				"Capacity upgrade with a bigger boost than the gold one."
+				""
+				"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 			]
 			tasks: [
 				{
@@ -2454,7 +2562,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Armazenamento VI"
+			title: "Storage Upgrade VI"
 			dependencies: [
 				"2000000000820054"
 			]
@@ -2484,7 +2592,9 @@
 			x: 18.2d
 			y: 17.4d
 			description: [
-				"Mais capacidade."
+				"Capacity upgrade with a bigger boost than the emerald one."
+				""
+				"§eUse:§r Drawers take several upgrades, so combine tiers until you reach the capacity you want."
 			]
 			tasks: [
 				{
@@ -2498,7 +2608,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Armazenamento VII"
+			title: "Storage Upgrade VII"
 			dependencies: [
 				"2000000000820055"
 			]
@@ -2528,7 +2638,9 @@
 			x: 20.8d
 			y: 17.4d
 			description: [
-				"A maior melhoria de capacidade."
+				"The largest drawer capacity upgrade."
+				""
+				"§eUse:§r The last step for drawers that hold farm output."
 			]
 			tasks: [
 				{
@@ -2542,7 +2654,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Vazio"
+			title: "Void Upgrade"
 			dependencies: [
 				"2000000000820050"
 			]
@@ -2572,7 +2684,9 @@
 			x: 5.2d
 			y: 18.6d
 			description: [
-				"Descarta o excesso em vez de travar a gaveta."
+				"Destroys items that no longer fit in the drawer."
+				""
+				"§eUse:§r Put it on a drawer that receives farm output so it never backs up the line."
 			]
 			tasks: [
 				{
@@ -2586,7 +2700,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Redstone"
+			title: "Redstone Upgrade"
 			dependencies: [
 				"2000000000820050"
 			]
@@ -2616,7 +2730,9 @@
 			x: 5.2d
 			y: 20.9d
 			description: [
-				"Emite sinal conforme a gaveta enche."
+				"Makes the drawer emit a redstone signal that grows as it fills."
+				""
+				"§eUse:§r Use it to turn a farm off when the drawer is almost full."
 			]
 			tasks: [
 				{
@@ -2630,7 +2746,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Funil"
+			title: "Hopper Upgrade"
 			dependencies: [
 				"2000000000820050"
 			]
@@ -2660,7 +2776,9 @@
 			x: 7.8d
 			y: 15.2d
 			description: [
-				"Move itens para a gaveta e dela."
+				"Moves items between the drawer and the inventory next to it."
+				""
+				"§eUse:§r Use it to fill a machine from a drawer, or store the machine's output."
 			]
 			tasks: [
 				{
@@ -2674,7 +2792,7 @@
 			]
 		}
 		{
-			title: "Gaveta Compactadora"
+			title: "Compacting Drawer"
 			dependencies: [
 				"2000000000820047"
 			]
@@ -2704,7 +2822,9 @@
 			x: 2.6d
 			y: 18.6d
 			description: [
-				"Guarda um item e seus blocos compactados na mesma gaveta."
+				"A drawer that stores an item and its compressed forms (ingot, block) in one place and converts between them."
+				""
+				"§eUse:§r Great for ores and ingots: you get both ingot and block access in one drawer."
 			]
 			tasks: [
 				{
@@ -2718,7 +2838,7 @@
 			]
 		}
 		{
-			title: "Controlador de Gavetas"
+			title: "Drawer Controller"
 			dependencies: [
 				"2000000000820047"
 			]
@@ -2748,7 +2868,9 @@
 			x: 2.6d
 			y: 20.9d
 			description: [
-				"Liga todas as gavetas próximas numa rede só."
+				"Connects all the drawers around it into one network, so you access them from a single point."
+				""
+				"§eUse:§r Place it next to a wall of drawers and use it as the interface of the whole room."
 			]
 			tasks: [
 				{
@@ -2762,7 +2884,7 @@
 			]
 		}
 		{
-			title: "Controlador de E/S"
+			title: "I/O Controller"
 			dependencies: [
 				"2000000000820061"
 			]
@@ -2792,7 +2914,9 @@
 			x: 7.8d
 			y: 17.4d
 			description: [
-				"Porta de entrada e saída da rede."
+				"The network port for pipes and hoppers."
+				""
+				"§eUse:§r Connect a pipe to it to feed in or pull out items from all the drawers."
 			]
 			tasks: [
 				{
@@ -2806,7 +2930,7 @@
 			]
 		}
 		{
-			title: "Chave de Gaveta"
+			title: "Drawer Key"
 			dependencies: [
 				"2000000000820061"
 			]
@@ -2836,7 +2960,9 @@
 			x: 7.8d
 			y: 19.8d
 			description: [
-				"Trava e destrava o conteúdo das gavetas."
+				"Locks or unlocks what each drawer holds."
+				""
+				"§eUse:§r Lock a drawer so it keeps its item even when empty."
 			]
 			tasks: [
 				{
@@ -2850,7 +2976,7 @@
 			]
 		}
 		{
-			title: "Gaveta Funcional 1x1"
+			title: "1x1 Functional Drawer"
 			dependencies: [
 				"1000000000007705"
 			]
@@ -2880,7 +3006,9 @@
 			x: 25.4d
 			y: 18.6d
 			description: [
-				"A gaveta do Functional Storage, com espaço para melhorias."
+				"The Functional Storage drawer, with slots for upgrades."
+				""
+				"§eUse:§r Use it when you want pull, push or collector upgrades."
 			]
 			tasks: [
 				{
@@ -2894,7 +3022,7 @@
 			]
 		}
 		{
-			title: "Controlador Funcional"
+			title: "Functional Controller"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -2924,7 +3052,9 @@
 			x: 28.0d
 			y: 14.0d
 			description: [
-				"Liga as gavetas funcionais numa rede."
+				"The controller of the Functional Storage network. It connects the drawers around it."
+				""
+				"§eUse:§r Place it by the drawers and link them with the linking tool."
 			]
 			tasks: [
 				{
@@ -2938,7 +3068,7 @@
 			]
 		}
 		{
-			title: "Extensão do Controlador"
+			title: "Controller Extension"
 			dependencies: [
 				"2000000000820065"
 			]
@@ -2968,7 +3098,9 @@
 			x: 33.2d
 			y: 17.4d
 			description: [
-				"Estende o alcance da rede do controlador."
+				"Extends the reach of the controller's network."
+				""
+				"§eUse:§r Use it to add drawers that are out of the controller's range."
 			]
 			tasks: [
 				{
@@ -2982,7 +3114,7 @@
 			]
 		}
 		{
-			title: "Gaveta Compactadora Funcional"
+			title: "Functional Compacting Drawer"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3012,7 +3144,9 @@
 			x: 28.0d
 			y: 16.3d
 			description: [
-				"Compacta itens em blocos automaticamente."
+				"Compacts an item into its blocks (ingots into blocks) and converts between them automatically."
+				""
+				"§eUse:§r Use it for ores and ingots, like the Storage Drawers compacting drawer."
 			]
 			tasks: [
 				{
@@ -3026,7 +3160,7 @@
 			]
 		}
 		{
-			title: "Gaveta Compactadora Simples"
+			title: "Simple Compacting Drawer"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3056,7 +3190,9 @@
 			x: 28.0d
 			y: 18.6d
 			description: [
-				"Versão mais simples da compactadora."
+				"A simpler version of the compacting drawer, without the extra slots."
+				""
+				"§eUse:§r Pick it if you only want to compress one item."
 			]
 			tasks: [
 				{
@@ -3070,7 +3206,7 @@
 			]
 		}
 		{
-			title: "Gaveta do Ender"
+			title: "Ender Drawer"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3100,7 +3236,9 @@
 			x: 28.0d
 			y: 20.9d
 			description: [
-				"Compartilha o conteúdo entre gavetas de mesmo código."
+				"Drawers with the same code share contents across the world."
+				""
+				"§eUse:§r Use it to leave items in the base and pick them up in the field."
 			]
 			tasks: [
 				{
@@ -3114,7 +3252,7 @@
 			]
 		}
 		{
-			title: "Gaveta de Fluido"
+			title: "Fluid Drawer"
 			dependencies: [
 				"2000000000093001"
 				"2000000000820064"
@@ -3145,7 +3283,9 @@
 			x: 28.0d
 			y: 23.2d
 			description: [
-				"Guarda fluidos como uma gaveta."
+				"Stores fluids like a drawer."
+				""
+				"§eUse:§r Use it to store water or lava in the same wall as the item drawers."
 			]
 			tasks: [
 				{
@@ -3159,7 +3299,7 @@
 			]
 		}
 		{
-			title: "Armário de Armas"
+			title: "Armory Cabinet"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3189,7 +3329,9 @@
 			x: 30.6d
 			y: 14.0d
 			description: [
-				"Guarda armas e ferramentas."
+				"Stores weapons, armor and tools in a compact block."
+				""
+				"§eUse:§r Good as the base's armory, with all gear in view."
 			]
 			tasks: [
 				{
@@ -3203,7 +3345,7 @@
 			]
 		}
 		{
-			title: "Ferramenta de Ligação"
+			title: "Linking Tool"
 			dependencies: [
 				"2000000000093002"
 				"2000000000820065"
@@ -3234,7 +3376,9 @@
 			x: 33.2d
 			y: 19.8d
 			description: [
-				"Liga gavetas a um controlador."
+				"Links drawers to the controller."
+				""
+				"§eUse:§r Right-click the controller, then the drawers you want to link."
 			]
 			tasks: [
 				{
@@ -3248,7 +3392,7 @@
 			]
 		}
 		{
-			title: "Ferramenta de Configuração"
+			title: "Configuration Tool"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3278,7 +3422,9 @@
 			x: 30.6d
 			y: 16.3d
 			description: [
-				"Copia e cola ajustes entre gavetas."
+				"Copies the settings of one drawer and pastes them into another."
+				""
+				"§eUse:§r Use it to configure a row of identical drawers once."
 			]
 			tasks: [
 				{
@@ -3292,7 +3438,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Puxar"
+			title: "Pull Upgrade"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3322,7 +3468,9 @@
 			x: 30.6d
 			y: 18.6d
 			description: [
-				"Puxa itens de blocos vizinhos."
+				"Pulls items from neighboring blocks into the drawer."
+				""
+				"§eUse:§r Use it to empty a machine's output into a drawer with no pipes."
 			]
 			tasks: [
 				{
@@ -3336,7 +3484,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Empurrar"
+			title: "Push Upgrade"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3366,7 +3514,9 @@
 			x: 30.6d
 			y: 20.9d
 			description: [
-				"Empurra itens para blocos vizinhos."
+				"Pushes items from the drawer into neighboring blocks."
+				""
+				"§eUse:§r Use it to feed a machine directly from a drawer."
 			]
 			tasks: [
 				{
@@ -3380,7 +3530,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Coleta"
+			title: "Collector Upgrade"
 			dependencies: [
 				"2000000000820064"
 			]
@@ -3410,7 +3560,9 @@
 			x: 30.6d
 			y: 23.2d
 			description: [
-				"Pega itens do chão."
+				"Picks up items that drop on the ground near the drawer."
+				""
+				"§eUse:§r Place a drawer under a farm and it collects the drops."
 			]
 			tasks: [
 				{
@@ -3424,7 +3576,7 @@
 			]
 		}
 		{
-			title: "Baú do Ender (Ender Storage)"
+			title: "Ender Chest (Ender Storage)"
 			dependencies: [
 				"2000000000093002"
 			]
@@ -3454,7 +3606,9 @@
 			x: 0.0d
 			y: 29.1d
 			description: [
-				"Dois baús com a mesma cor compartilham o conteúdo, em qualquer lugar."
+				"Two chests with the same color combination share the same contents, anywhere in the world."
+				""
+				"§eUse:§r Leave one at the base and carry the other, to reach your stash from the field."
 			]
 			tasks: [
 				{
@@ -3468,7 +3622,7 @@
 			]
 		}
 		{
-			title: "Tanque do Ender"
+			title: "Ender Tank"
 			dependencies: [
 				"2000000000820077"
 			]
@@ -3498,7 +3652,9 @@
 			x: 2.6d
 			y: 28.0d
 			description: [
-				"Tanques de mesma cor compartilham fluidos."
+				"Tanks of the same color combination share fluids across the world."
+				""
+				"§eUse:§r Use it to send fluids from the base to a distant machine."
 			]
 			tasks: [
 				{
@@ -3512,7 +3668,7 @@
 			]
 		}
 		{
-			title: "Bolsa do Ender"
+			title: "Ender Pouch"
 			dependencies: [
 				"2000000000820077"
 			]
@@ -3542,7 +3698,9 @@
 			x: 2.6d
 			y: 30.3d
 			description: [
-				"Leva um baú do Ender no bolso."
+				"Carries an Ender chest in your pocket and opens it anywhere."
+				""
+				"§eUse:§r Pair it with a chest of the same color at the base."
 			]
 			tasks: [
 				{

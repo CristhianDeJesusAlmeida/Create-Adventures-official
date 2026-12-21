@@ -105,7 +105,7 @@
 	]
 	quests: [
 		{
-			title: "Localizador de Veios"
+			title: "Vein Finder"
 			dependencies: [
 				"2000000000092003"
 				"2000000000003001"
@@ -136,7 +136,7 @@
 			x: 0.0d
 			y: 1.1d
 			description: [
-				"Aponta a direção do veio de minério mais próximo. Ele é o primeiro passo para escavar."
+				"Points toward the nearest ore vein. It is the first step to excavating."
 			]
 			tasks: [
 				{
@@ -150,7 +150,7 @@
 			]
 		}
 		{
-			title: "Atlas de Veios"
+			title: "Vein Atlas"
 			dependencies: [
 				"20000000990001"
 			]
@@ -180,7 +180,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Guarda os veios que você já encontrou, para consultar depois."
+				"Keeps track of the veins you have already found, for later reference."
 			]
 			tasks: [
 				{
@@ -194,7 +194,7 @@
 			]
 		}
 		{
-			title: "Broca de Amostra"
+			title: "Sample Drill"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003020"
@@ -227,7 +227,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Mostra o que existe em um veio e quanto ainda resta nele. Funciona com força de rotação."
+				"Shows what a vein holds and how much is left in it. Works with rotational force."
 			]
 			tasks: [
 				{
@@ -241,7 +241,7 @@
 			]
 		}
 		{
-			title: "Broca de Ferro"
+			title: "Iron Drill Bit"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -271,7 +271,7 @@
 			x: 7.2d
 			y: 1.1d
 			description: [
-				"A broca básica da máquina de perfuração. Serve para a maioria dos veios."
+				"The basic bit for the drilling machine. Good for most veins."
 			]
 			tasks: [
 				{
@@ -285,7 +285,7 @@
 			]
 		}
 		{
-			title: "Máquina de Perfuração"
+			title: "Drilling Machine"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003020"
@@ -321,7 +321,7 @@
 			x: 9.8d
 			y: 0.0d
 			description: [
-				"Multibloco que perfura um veio e entrega os minérios. Precisa de uma broca e de bastante força."
+				"A multiblock that drills a vein and delivers the ores. It needs a drill bit and plenty of power."
 			]
 			tasks: [
 				{
@@ -335,7 +335,7 @@
 			]
 		}
 		{
-			title: "Broca de Diamante"
+			title: "Diamond Drill Bit"
 			dependencies: [
 				"20000000990004"
 				"2000000000093002"
@@ -366,7 +366,7 @@
 			x: 9.8d
 			y: 2.3d
 			description: [
-				"Broca mais forte, para os veios mais difíceis."
+				"A stronger bit, for the hardest veins."
 			]
 			tasks: [
 				{
@@ -380,7 +380,7 @@
 			]
 		}
 		{
-			title: "Broca de Netherita"
+			title: "Netherite Drill Bit"
 			dependencies: [
 				"20000000990006"
 				"2000000000091011"
@@ -411,7 +411,7 @@
 			x: 12.4d
 			y: 1.1d
 			description: [
-				"A melhor broca. Os veios de netherita e os endurecidos exigem lava junto com ela."
+				"The best bit. Netherite and hardened veins also require lava alongside it."
 			]
 			tasks: [
 				{
@@ -425,7 +425,7 @@
 			]
 		}
 		{
-			title: "Extrator de Fluidos"
+			title: "Fluid Extractor"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003020"
@@ -460,7 +460,7 @@
 			x: 0.0d
 			y: 7.1d
 			description: [
-				"Multibloco que bombeia fluidos de veios subterrâneos, como água."
+				"A multiblock that pumps fluids from underground veins, such as water."
 			]
 			tasks: [
 				{
@@ -474,7 +474,7 @@
 			]
 		}
 		{
-			title: "Redstone Bruta"
+			title: "Raw Redstone"
 			dependencies: [
 				"20000000990005"
 			]
@@ -504,7 +504,7 @@
 			x: 4.6d
 			y: 7.1d
 			description: [
-				"Sai dos veios de redstone da máquina de perfuração."
+				"Comes out of redstone veins in the drilling machine."
 			]
 			tasks: [
 				{
@@ -518,7 +518,7 @@
 			]
 		}
 		{
-			title: "Diamante Bruto"
+			title: "Raw Diamond"
 			dependencies: [
 				"20000000990006"
 			]
@@ -548,7 +548,7 @@
 			x: 4.6d
 			y: 9.4d
 			description: [
-				"Sai dos veios de diamante. Precisa ser processado para virar diamante."
+				"Comes out of diamond veins. It must be processed to become diamond."
 			]
 			tasks: [
 				{
@@ -562,7 +562,7 @@
 			]
 		}
 		{
-			title: "Esmeralda Bruta"
+			title: "Raw Emerald"
 			dependencies: [
 				"20000000990006"
 			]
@@ -592,7 +592,7 @@
 			x: 4.6d
 			y: 11.7d
 			description: [
-				"Sai dos veios de esmeralda. Precisa ser processada para virar esmeralda."
+				"Comes out of emerald veins. It must be processed to become emerald."
 			]
 			tasks: [
 				{

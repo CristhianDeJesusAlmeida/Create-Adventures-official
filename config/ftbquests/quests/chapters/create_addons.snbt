@@ -369,7 +369,7 @@
 	]
 	quests: [
 		{
-			title: "Ponte de Estoque AE"
+			title: "AE Stock Bridge"
 			dependencies: [
 				"1000000000007452"
 				"1000000000007413"
@@ -403,7 +403,7 @@
 			x: 0.0d
 			y: 1.1d
 			description: [
-				"Liga o sistema de estoque do Create à rede ME do AE2."
+				"Links Create's stock system to the AE2 ME network."
 			]
 			tasks: [
 				{
@@ -417,7 +417,7 @@
 			]
 		}
 		{
-			title: "Padrão de Pedido"
+			title: "Request Pattern"
 			dependencies: [
 				"20000000780001"
 			]
@@ -447,7 +447,7 @@
 			x: 5.2d
 			y: 0.0d
 			description: [
-				"Padrão que faz a rede ME pedir itens pelo sistema de estoque."
+				"A pattern that makes the ME network request items through the stock system."
 			]
 			tasks: [
 				{
@@ -461,7 +461,7 @@
 			]
 		}
 		{
-			title: "Depósito de Troca"
+			title: "Trading Depot"
 			dependencies: [
 				"2000000000003048"
 			]
@@ -491,7 +491,7 @@
 			x: 0.0d
 			y: 3.4d
 			description: [
-				"Depósito que negocia com aldeões usando o Create."
+				"A depot that trades with villagers using Create."
 			]
 			tasks: [
 				{
@@ -505,7 +505,7 @@
 			]
 		}
 		{
-			title: "Esquema de Padrão Vazio"
+			title: "Empty Pattern Schematic"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -535,7 +535,7 @@
 			x: 0.0d
 			y: 5.8d
 			description: [
-				"Esquema em branco para guardar padrões de construção."
+				"A blank schematic for storing building patterns."
 			]
 			tasks: [
 				{
@@ -549,7 +549,7 @@
 			]
 		}
 		{
-			title: "Esquema de Padrão"
+			title: "Pattern Schematic"
 			dependencies: [
 				"20000000780004"
 			]
@@ -579,7 +579,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Esquema que repete um padrão de blocos."
+				"A schematic that repeats a block pattern."
 			]
 			tasks: [
 				{
@@ -593,7 +593,7 @@
 			]
 		}
 		{
-			title: "Gerador Mecânico"
+			title: "Mechanical Generator"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003020"
@@ -625,7 +625,7 @@
 			x: 0.0d
 			y: 8.0d
 			description: [
-				"Gera pedra e minérios sem lava e água. Clique com o bloco para escolher o que gera."
+				"Generates stone and ores without lava and water. Click with a block to choose what it generates."
 			]
 			tasks: [
 				{
@@ -639,7 +639,7 @@
 			]
 		}
 		{
-			title: "Fatiador"
+			title: "Slicer"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003044"
@@ -671,7 +671,7 @@
 			x: 2.6d
 			y: 1.1d
 			description: [
-				"Corta alimentos e cultivos com uma lâmina, ligado ao Create."
+				"Cuts food and crops with a blade, hooked up to Create."
 			]
 			tasks: [
 				{
@@ -685,7 +685,7 @@
 			]
 		}
 		{
-			title: "Irrigador"
+			title: "Sprinkler"
 			dependencies: [
 				"2000000000003050"
 			]
@@ -715,7 +715,7 @@
 			x: 2.6d
 			y: 3.4d
 			description: [
-				"Espalha fertilizante líquido nas plantações."
+				"Spreads liquid fertilizer over crops."
 			]
 			tasks: [
 				{
@@ -729,7 +729,7 @@
 			]
 		}
 		{
-			title: "Balde de Fertilizante Líquido"
+			title: "Liquid Fertilizer Bucket"
 			dependencies: [
 				"20000000780008"
 			]
@@ -759,7 +759,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Fertilizante para o irrigador."
+				"Fertilizer for the sprinkler."
 			]
 			tasks: [
 				{
@@ -806,7 +806,7 @@
 			x: 2.6d
 			y: 5.8d
 			description: [
-				"Mochila a jato do Create, que usa ar comprimido."
+				"Create's jetpack, which uses compressed air."
 			]
 			tasks: [
 				{
@@ -820,7 +820,7 @@
 			]
 		}
 		{
-			title: "Jetpack de Netherita"
+			title: "Netherite Jetpack"
 			dependencies: [
 				"2000000000003031"
 				"2000000000003002"
@@ -853,7 +853,7 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Jetpack mais forte, resistente ao fogo."
+				"A stronger jetpack, resistant to fire."
 			]
 			tasks: [
 				{
@@ -867,7 +867,7 @@
 			]
 		}
 		{
-			title: "Pneu Pequeno"
+			title: "Small Tire"
 			dependencies: [
 				"2000000000003002"
 				"2000000000003043"
@@ -898,7 +898,7 @@
 			x: 2.6d
 			y: 8.0d
 			description: [
-				"Pneu pequeno para veículos."
+				"A small tire for vehicles."
 			]
 			tasks: [
 				{
@@ -912,7 +912,7 @@
 			]
 		}
 		{
-			title: "Suporte de Roda Compacto"
+			title: "Compact Wheel Mount"
 			dependencies: [
 				"1000000000001048"
 				"1000000000001056"
@@ -944,7 +944,7 @@
 			x: 5.2d
 			y: 9.2d
 			description: [
-				"Suporte que prende rodas em veículos pequenos."
+				"A mount that holds wheels on small vehicles."
 			]
 			tasks: [
 				{
@@ -958,7 +958,7 @@
 			]
 		}
 		{
-			title: "Carcaça Industrial"
+			title: "Industrial Casing"
 			dependencies: [
 				"2000000000003025"
 				"2000000000003061"
@@ -989,7 +989,7 @@
 			x: 9.8d
 			y: 2.3d
 			description: [
-				"Carcaça de ferro usada nas máquinas do Dreams and Desires."
+				"An iron casing used in Dreams and Desires machines."
 			]
 			tasks: [
 				{
@@ -1003,7 +1003,7 @@
 			]
 		}
 		{
-			title: "Prensa Hidráulica"
+			title: "Hydraulic Press"
 			dependencies: [
 				"2000000000003046"
 				"2000000000003009"
@@ -1035,7 +1035,7 @@
 			x: 15.0d
 			y: 0.0d
 			description: [
-				"Prensa mais forte e rápida que a mecânica."
+				"A press stronger and faster than the mechanical one."
 			]
 			tasks: [
 				{
@@ -1049,7 +1049,7 @@
 			]
 		}
 		{
-			title: "Ventilador Industrial"
+			title: "Industrial Fan"
 			dependencies: [
 				"2000000000003043"
 				"20000000780014"
@@ -1081,7 +1081,7 @@
 			x: 15.0d
 			y: 2.3d
 			description: [
-				"Ventilador forte, para cozinhar e lavar muitos itens."
+				"A strong fan, for cooking and washing many items."
 			]
 			tasks: [
 				{
@@ -1095,7 +1095,7 @@
 			]
 		}
 		{
-			title: "Misturador Dourado"
+			title: "Gilded Mixer"
 			dependencies: [
 				"2000000000003062"
 				"2000000000003061"
@@ -1128,7 +1128,7 @@
 			x: 15.0d
 			y: 4.6d
 			description: [
-				"Misturador de ouro, melhor que o de latão."
+				"A gold mixer, better than the brass one."
 			]
 			tasks: [
 				{
@@ -1142,7 +1142,7 @@
 			]
 		}
 		{
-			title: "Batedor Dourado"
+			title: "Gilded Whisk"
 			dependencies: [
 				"2000000000003001"
 				"20000000780017"
@@ -1173,7 +1173,7 @@
 			x: 22.8d
 			y: 5.8d
 			description: [
-				"Peça do misturador dourado."
+				"A part of the gilded mixer."
 			]
 			tasks: [
 				{
@@ -1187,7 +1187,7 @@
 			]
 		}
 		{
-			title: "Funil Inteligente"
+			title: "Smart Funnel"
 			dependencies: [
 				"20000000780014"
 			]
@@ -1217,7 +1217,7 @@
 			x: 15.0d
 			y: 6.9d
 			description: [
-				"Funil que filtra o que passa."
+				"A funnel that filters what passes."
 			]
 			tasks: [
 				{
@@ -1231,7 +1231,7 @@
 			]
 		}
 		{
-			title: "Motor Stirling"
+			title: "Stirling Engine"
 			dependencies: [
 				"2000000000003001"
 				"20000000780014"
@@ -1263,7 +1263,7 @@
 			x: 15.0d
 			y: 9.2d
 			description: [
-				"Gera força a partir de calor."
+				"Generates force from heat."
 			]
 			tasks: [
 				{
@@ -1277,7 +1277,7 @@
 			]
 		}
 		{
-			title: "Escotilha de Fluidos"
+			title: "Fluid Hatch"
 			dependencies: [
 				"2000000000003001"
 				"20000000780014"
@@ -1309,7 +1309,7 @@
 			x: 17.6d
 			y: 0.0d
 			description: [
-				"Entrada e saída de fluidos para máquinas."
+				"Fluid input and output for machines."
 			]
 			tasks: [
 				{
@@ -1323,7 +1323,7 @@
 			]
 		}
 		{
-			title: "Medidor de Fluidos"
+			title: "Fluid Gauge"
 			dependencies: [
 				"1000000000940002"
 				"1000000000940005"
@@ -1355,7 +1355,7 @@
 			x: 20.2d
 			y: 1.1d
 			description: [
-				"Mede o fluido em tanques e canos."
+				"Measures the fluid in tanks and pipes."
 			]
 			tasks: [
 				{
@@ -1369,7 +1369,7 @@
 			]
 		}
 		{
-			title: "Manivela de Engrenagem"
+			title: "Cogwheel Crank"
 			dependencies: [
 				"2000000000003047"
 				"2000000000003043"
@@ -1400,7 +1400,7 @@
 			x: 9.8d
 			y: 4.6d
 			description: [
-				"Manivela pequena, para girar à mão."
+				"A small crank, for turning by hand."
 			]
 			tasks: [
 				{
@@ -1414,7 +1414,7 @@
 			]
 		}
 		{
-			title: "Manivela de Engrenagem Grande"
+			title: "Large Cogwheel Crank"
 			dependencies: [
 				"20000000780023"
 			]
@@ -1444,7 +1444,7 @@
 			x: 17.6d
 			y: 9.2d
 			description: [
-				"Versão grande da manivela."
+				"The large version of the crank."
 			]
 			tasks: [
 				{
@@ -1458,7 +1458,7 @@
 			]
 		}
 		{
-			title: "Seletor de Marcha Inverso"
+			title: "Reverse Gearshift"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003044"
@@ -1490,7 +1490,7 @@
 			x: 9.8d
 			y: 6.9d
 			description: [
-				"Inverte o sentido da rotação com sinal de redstone."
+				"Reverses the direction of rotation with a redstone signal."
 			]
 			tasks: [
 				{
@@ -1504,7 +1504,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio Omni"
+			title: "Omni Gearbox"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003004"
@@ -1536,7 +1536,7 @@
 			x: 12.4d
 			y: 2.3d
 			description: [
-				"Caixa de câmbio que liga todos os lados."
+				"A gearbox that connects every side."
 			]
 			tasks: [
 				{
@@ -1550,7 +1550,7 @@
 			]
 		}
 		{
-			title: "Controlador de Velocidade Omni"
+			title: "Omni Speed Controller"
 			dependencies: [
 				"2000000000003088"
 				"2000000000003043"
@@ -1581,7 +1581,7 @@
 			x: 12.4d
 			y: 4.6d
 			description: [
-				"Controlador de velocidade de vários lados."
+				"A speed controller with multiple sides."
 			]
 			tasks: [
 				{
@@ -1595,7 +1595,7 @@
 			]
 		}
 		{
-			title: "Multímetro"
+			title: "Multimeter"
 			dependencies: [
 				"2000000000003015"
 				"2000000000003014"
@@ -1627,7 +1627,7 @@
 			x: 12.4d
 			y: 6.9d
 			description: [
-				"Mostra a rotação e o estresse de um bloco."
+				"Shows a block's rotation and stress."
 			]
 			tasks: [
 				{
@@ -1641,7 +1641,7 @@
 			]
 		}
 		{
-			title: "Furadeira de Mão"
+			title: "Hand Drill"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003061"
@@ -1674,7 +1674,7 @@
 			x: 17.6d
 			y: 2.3d
 			description: [
-				"Furadeira que usa força do Create."
+				"A drill that uses Create's force."
 			]
 			tasks: [
 				{
@@ -1688,7 +1688,7 @@
 			]
 		}
 		{
-			title: "Serra de Mão"
+			title: "Hand Saw"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003044"
@@ -1721,7 +1721,7 @@
 			x: 20.2d
 			y: 3.4d
 			description: [
-				"Serra portátil."
+				"A portable saw."
 			]
 			tasks: [
 				{
@@ -1735,7 +1735,7 @@
 			]
 		}
 		{
-			title: "Quebrador Gatling"
+			title: "Gatling Breaker"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003062"
@@ -1767,7 +1767,7 @@
 			x: 20.2d
 			y: 5.8d
 			description: [
-				"Quebra blocos muito rápido."
+				"Breaks blocks very fast."
 			]
 			tasks: [
 				{
@@ -1781,7 +1781,7 @@
 			]
 		}
 		{
-			title: "Sentinela de Batata"
+			title: "Potato Sentry"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003025"
@@ -1814,7 +1814,7 @@
 			x: 17.6d
 			y: 4.6d
 			description: [
-				"Torre que dispara batatas nos inimigos."
+				"A turret that fires potatoes at enemies."
 			]
 			tasks: [
 				{
@@ -1828,7 +1828,7 @@
 			]
 		}
 		{
-			title: "Mesa de Rolos"
+			title: "Roller Table"
 			dependencies: [
 				"2000000000003048"
 				"20000000780014"
@@ -1859,7 +1859,7 @@
 			x: 17.6d
 			y: 6.9d
 			description: [
-				"Mesa de rolos para processar itens em linha."
+				"A roller table for processing items in a line."
 			]
 			tasks: [
 				{
@@ -1873,7 +1873,7 @@
 			]
 		}
 		{
-			title: "Vela de Defumação"
+			title: "Smoking Candle"
 			dependencies: [
 				"20000000780016"
 			]
@@ -1903,7 +1903,7 @@
 			x: 20.2d
 			y: 8.0d
 			description: [
-				"Vela de catalisador que defuma."
+				"A catalyst candle that smokes."
 			]
 			tasks: [
 				{
@@ -1917,7 +1917,7 @@
 			]
 		}
 		{
-			title: "Vela de Congelamento"
+			title: "Freezing Candle"
 			dependencies: [
 				"20000000780016"
 			]
@@ -1947,7 +1947,7 @@
 			x: 22.8d
 			y: 1.1d
 			description: [
-				"Vela de catalisador que congela."
+				"A catalyst candle that freezes."
 			]
 			tasks: [
 				{
@@ -1961,7 +1961,7 @@
 			]
 		}
 		{
-			title: "Vela de Assombração"
+			title: "Haunting Candle"
 			dependencies: [
 				"20000000780016"
 			]
@@ -1991,7 +1991,7 @@
 			x: 22.8d
 			y: 3.4d
 			description: [
-				"Vela de catalisador que assombra."
+				"A catalyst candle that haunts."
 			]
 			tasks: [
 				{
@@ -2005,7 +2005,7 @@
 			]
 		}
 		{
-			title: "Balde de Milkshake de Chocolate"
+			title: "Chocolate Milkshake Bucket"
 			dependencies: [
 				"20000000780017"
 			]
@@ -2035,7 +2035,7 @@
 			x: 22.8d
 			y: 8.0d
 			description: [
-				"Milkshake líquido de chocolate."
+				"Liquid chocolate milkshake."
 			]
 			tasks: [
 				{
@@ -2049,7 +2049,7 @@
 			]
 		}
 		{
-			title: "Balde de Sopro do Dragão"
+			title: "Dragon's Breath Bucket"
 			dependencies: [
 				"2000000000003046"
 			]
@@ -2079,7 +2079,7 @@
 			x: 0.0d
 			y: 14.0d
 			description: [
-				"Sopro do dragão em estado líquido."
+				"Dragon's breath in liquid form."
 			]
 			tasks: [
 				{
@@ -2093,7 +2093,7 @@
 			]
 		}
 		{
-			title: "Tanque de Fluidos Frágil"
+			title: "Fragile Fluid Tank"
 			dependencies: [
 				"1000000000950004"
 				"2000000000003046"
@@ -2124,7 +2124,7 @@
 			x: 0.0d
 			y: 16.3d
 			description: [
-				"Tanque que guarda fluido, mas quebra fácil."
+				"A tank that holds fluid, but breaks easily."
 			]
 			tasks: [
 				{
@@ -2138,7 +2138,7 @@
 			]
 		}
 		{
-			title: "Tanque Frágil de Levitita"
+			title: "Fragile Levitite Tank"
 			dependencies: [
 				"20000000780039"
 				"20000000780038"
@@ -2169,7 +2169,7 @@
 			x: 2.6d
 			y: 15.2d
 			description: [
-				"Tanque frágil que flutua."
+				"A fragile tank that floats."
 			]
 			tasks: [
 				{
@@ -2183,7 +2183,7 @@
 			]
 		}
 		{
-			title: "Unidade de Controle"
+			title: "Control Unit"
 			dependencies: [
 				"1000000000940005"
 				"2000000000093002"
@@ -2215,7 +2215,7 @@
 			x: 7.2d
 			y: 18.6d
 			description: [
-				"Peça base dos computadores de voo."
+				"The base part of flight computers."
 			]
 			tasks: [
 				{
@@ -2229,7 +2229,7 @@
 			]
 		}
 		{
-			title: "Computador de Controle de Voo"
+			title: "Flight Control Computer"
 			dependencies: [
 				"2000000000003061"
 				"20000000780041"
@@ -2260,7 +2260,7 @@
 			x: 9.8d
 			y: 15.2d
 			description: [
-				"Computador que pilota a aeronave."
+				"A computer that pilots the aircraft."
 			]
 			tasks: [
 				{
@@ -2274,7 +2274,7 @@
 			]
 		}
 		{
-			title: "Pistola de Ferramentas de Voo"
+			title: "Flight Tool Gun"
 			dependencies: [
 				"1000000000000007"
 				"20000000780042"
@@ -2305,7 +2305,7 @@
 			x: 12.4d
 			y: 14.0d
 			description: [
-				"Liga assentos, indicadores e controles."
+				"Links seats, indicators and controls."
 			]
 			tasks: [
 				{
@@ -2319,7 +2319,7 @@
 			]
 		}
 		{
-			title: "Calculadora"
+			title: "Calculator"
 			dependencies: [
 				"20000000780041"
 			]
@@ -2349,7 +2349,7 @@
 			x: 9.8d
 			y: 17.4d
 			description: [
-				"Mede a posição de uma aeronave montada."
+				"Measures the position of an assembled aircraft."
 			]
 			tasks: [
 				{
@@ -2363,7 +2363,7 @@
 			]
 		}
 		{
-			title: "Indicador de Frente"
+			title: "Forward Indicator"
 			dependencies: [
 				"2000000000003061"
 				"20000000780041"
@@ -2395,7 +2395,7 @@
 			x: 12.4d
 			y: 16.3d
 			description: [
-				"Marca qual lado é a frente da aeronave."
+				"Marks which side is the front of the aircraft."
 			]
 			tasks: [
 				{
@@ -2409,7 +2409,7 @@
 			]
 		}
 		{
-			title: "Mostrador de Atitude"
+			title: "Attitude Indicator"
 			dependencies: [
 				"2000000000003061"
 				"20000000780041"
@@ -2442,7 +2442,7 @@
 			x: 12.4d
 			y: 18.6d
 			description: [
-				"Mostra a inclinação da aeronave."
+				"Shows the aircraft's tilt."
 			]
 			tasks: [
 				{
@@ -2456,7 +2456,7 @@
 			]
 		}
 		{
-			title: "Projetor de HUD"
+			title: "HUD Projector"
 			dependencies: [
 				"2000000000003061"
 				"20000000780041"
@@ -2489,7 +2489,7 @@
 			x: 17.6d
 			y: 18.6d
 			description: [
-				"Projeta dados de voo na sua visão."
+				"Projects flight data into your view."
 			]
 			tasks: [
 				{
@@ -2503,7 +2503,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Atitude"
+			title: "Attitude Stabilizer"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003002"
@@ -2536,7 +2536,7 @@
 			x: 12.4d
 			y: 20.9d
 			description: [
-				"Mantém a inclinação da aeronave."
+				"Holds the aircraft's tilt."
 			]
 			tasks: [
 				{
@@ -2550,7 +2550,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Altitude"
+			title: "Altitude Stabilizer"
 			dependencies: [
 				"2000000000003061"
 				"20000000780041"
@@ -2584,7 +2584,7 @@
 			x: 12.4d
 			y: 23.2d
 			description: [
-				"Mantém a altura de voo."
+				"Holds the flight height."
 			]
 			tasks: [
 				{
@@ -2598,7 +2598,7 @@
 			]
 		}
 		{
-			title: "Terminal de Controle de Voo"
+			title: "Flight Control Terminal"
 			dependencies: [
 				"1000000000000007"
 				"1000000000940005"
@@ -2633,7 +2633,7 @@
 			x: 15.0d
 			y: 14.0d
 			description: [
-				"Terminal onde você controla o voo da aeronave."
+				"A terminal where you control the aircraft's flight."
 			]
 			tasks: [
 				{
@@ -2647,7 +2647,7 @@
 			]
 		}
 		{
-			title: "Propulsor Vetorial Inteligente"
+			title: "Smart Vector Thruster"
 			dependencies: [
 				"2000000000003025"
 				"2000000000003046"
@@ -2679,7 +2679,7 @@
 			x: 9.8d
 			y: 19.8d
 			description: [
-				"Propulsor que muda de direção sozinho."
+				"A thruster that changes direction by itself."
 			]
 			tasks: [
 				{
@@ -2693,7 +2693,7 @@
 			]
 		}
 		{
-			title: "Propulsor Vetorial Pequeno"
+			title: "Small Vector Thruster"
 			dependencies: [
 				"2000000000003064"
 				"2000000000003046"
@@ -2726,7 +2726,7 @@
 			x: 15.0d
 			y: 18.6d
 			description: [
-				"Versão pequena do propulsor vetorial."
+				"The small version of the vector thruster."
 			]
 			tasks: [
 				{
@@ -2740,7 +2740,7 @@
 			]
 		}
 		{
-			title: "Propulsor Vetorial Iônico"
+			title: "Ion Vector Thruster"
 			dependencies: [
 				"2000000000003025"
 				"20000000900023"
@@ -2773,7 +2773,7 @@
 			x: 15.0d
 			y: 20.9d
 			description: [
-				"Propulsor iônico, mais eficiente."
+				"An ion thruster, more efficient."
 			]
 			tasks: [
 				{
@@ -2787,7 +2787,7 @@
 			]
 		}
 		{
-			title: "Terminal de Navegação"
+			title: "Navigation Terminal"
 			dependencies: [
 				"20000000780041"
 				"2000000000003001"
@@ -2820,7 +2820,7 @@
 			x: 15.0d
 			y: 16.3d
 			description: [
-				"Terminal que guarda rotas de voo."
+				"A terminal that stores flight routes."
 			]
 			tasks: [
 				{
@@ -2834,7 +2834,7 @@
 			]
 		}
 		{
-			title: "Gancho de Pouso"
+			title: "Landing Hook"
 			dependencies: [
 				"1000000000000007"
 				"20000000780041"
@@ -2865,7 +2865,7 @@
 			x: 9.8d
 			y: 22.0d
 			description: [
-				"Gancho para pousar em fios de parada."
+				"A hook for landing on arresting wires."
 			]
 			tasks: [
 				{
@@ -2879,7 +2879,7 @@
 			]
 		}
 		{
-			title: "Fio de Parada"
+			title: "Arresting Wire"
 			dependencies: [
 				"1000000000000007"
 				"20000000780041"
@@ -2911,7 +2911,7 @@
 			x: 15.0d
 			y: 23.2d
 			description: [
-				"Fio que segura o gancho no pouso."
+				"A wire that holds the hook on landing."
 			]
 			tasks: [
 				{
@@ -2925,7 +2925,7 @@
 			]
 		}
 		{
-			title: "Manteiga de Cacau"
+			title: "Cocoa Butter"
 			dependencies: [
 				"2000000000003011"
 			]
@@ -2955,7 +2955,7 @@
 			x: 0.0d
 			y: 31.4d
 			description: [
-				"Gordura do cacau, base dos chocolates."
+				"Cocoa fat, the base of chocolates."
 			]
 			tasks: [
 				{
@@ -2969,7 +2969,7 @@
 			]
 		}
 		{
-			title: "Cacau em Pó"
+			title: "Cocoa Powder"
 			dependencies: [
 				"2000000000003009"
 			]
@@ -2999,7 +2999,7 @@
 			x: 0.0d
 			y: 33.8d
 			description: [
-				"Cacau moído."
+				"Ground cocoa."
 			]
 			tasks: [
 				{
@@ -3013,7 +3013,7 @@
 			]
 		}
 		{
-			title: "Bombom de Chocolate"
+			title: "Chocolate Bonbon"
 			dependencies: [
 				"20000000780058"
 			]
@@ -3043,7 +3043,7 @@
 			x: 5.2d
 			y: 32.6d
 			description: [
-				"Bombom simples."
+				"A simple bonbon."
 			]
 			tasks: [
 				{
@@ -3057,7 +3057,7 @@
 			]
 		}
 		{
-			title: "Barra de Chocolate"
+			title: "Chocolate Bar"
 			dependencies: [
 				"20000000780057"
 				"20000000780058"
@@ -3088,7 +3088,7 @@
 			x: 5.2d
 			y: 30.3d
 			description: [
-				"Barra inteira de chocolate."
+				"A whole bar of chocolate."
 			]
 			tasks: [
 				{
@@ -3102,7 +3102,7 @@
 			]
 		}
 		{
-			title: "Barra de Chocolate Branco"
+			title: "White Chocolate Bar"
 			dependencies: [
 				"20000000780060"
 			]
@@ -3132,7 +3132,7 @@
 			x: 7.8d
 			y: 30.3d
 			description: [
-				"Barra de chocolate branco."
+				"A bar of white chocolate."
 			]
 			tasks: [
 				{
@@ -3146,7 +3146,7 @@
 			]
 		}
 		{
-			title: "Barra de Chocolate Amargo"
+			title: "Dark Chocolate Bar"
 			dependencies: [
 				"20000000780060"
 			]
@@ -3176,7 +3176,7 @@
 			x: 7.8d
 			y: 32.6d
 			description: [
-				"Barra de chocolate amargo."
+				"A bar of dark chocolate."
 			]
 			tasks: [
 				{
@@ -3190,7 +3190,7 @@
 			]
 		}
 		{
-			title: "Barra de Chocolate Ruby"
+			title: "Ruby Chocolate Bar"
 			dependencies: [
 				"20000000780060"
 			]
@@ -3220,7 +3220,7 @@
 			x: 7.8d
 			y: 34.9d
 			description: [
-				"Barra de chocolate rosado."
+				"A bar of pink chocolate."
 			]
 			tasks: [
 				{
@@ -3234,7 +3234,7 @@
 			]
 		}
 		{
-			title: "Balde de Caramelo"
+			title: "Caramel Bucket"
 			dependencies: [
 				"20000000780057"
 			]
@@ -3264,7 +3264,7 @@
 			x: 2.6d
 			y: 29.1d
 			description: [
-				"Caramelo líquido."
+				"Liquid caramel."
 			]
 			tasks: [
 				{
@@ -3278,7 +3278,7 @@
 			]
 		}
 		{
-			title: "Balde de Chocolate Amargo"
+			title: "Dark Chocolate Bucket"
 			dependencies: [
 				"20000000780057"
 			]
@@ -3308,7 +3308,7 @@
 			x: 2.6d
 			y: 31.4d
 			description: [
-				"Chocolate amargo líquido."
+				"Liquid dark chocolate."
 			]
 			tasks: [
 				{
@@ -3322,7 +3322,7 @@
 			]
 		}
 		{
-			title: "Balde de Chocolate Branco"
+			title: "White Chocolate Bucket"
 			dependencies: [
 				"20000000780057"
 			]
@@ -3352,7 +3352,7 @@
 			x: 2.6d
 			y: 33.8d
 			description: [
-				"Chocolate branco líquido."
+				"Liquid white chocolate."
 			]
 			tasks: [
 				{
@@ -3366,7 +3366,7 @@
 			]
 		}
 		{
-			title: "Balde de Chocolate Ruby"
+			title: "Ruby Chocolate Bucket"
 			dependencies: [
 				"20000000780057"
 			]
@@ -3396,7 +3396,7 @@
 			x: 2.6d
 			y: 36.0d
 			description: [
-				"Chocolate ruby líquido."
+				"Liquid ruby chocolate."
 			]
 			tasks: [
 				{
@@ -3410,7 +3410,7 @@
 			]
 		}
 		{
-			title: "Bengala Doce"
+			title: "Candy Cane"
 			dependencies: [
 				"20000000780064"
 			]
@@ -3440,7 +3440,7 @@
 			x: 7.8d
 			y: 28.0d
 			description: [
-				"Doce de Natal."
+				"A Christmas sweet."
 			]
 			tasks: [
 				{
@@ -3454,7 +3454,7 @@
 			]
 		}
 		{
-			title: "Homem de Gengibre"
+			title: "Gingerbread Man"
 			dependencies: [
 				"20000000780070"
 			]
@@ -3484,7 +3484,7 @@
 			x: 7.8d
 			y: 37.2d
 			description: [
-				"Biscoito de gengibre."
+				"A gingerbread cookie."
 			]
 			tasks: [
 				{
@@ -3498,7 +3498,7 @@
 			]
 		}
 		{
-			title: "Massa de Gengibre"
+			title: "Gingerbread Dough"
 			dependencies: [
 				"20000000780058"
 			]
@@ -3528,7 +3528,7 @@
 			x: 5.2d
 			y: 34.9d
 			description: [
-				"Massa para biscoitos de gengibre."
+				"Dough for gingerbread cookies."
 			]
 			tasks: [
 				{
@@ -3542,7 +3542,7 @@
 			]
 		}
 		{
-			title: "Passarela de Andesito"
+			title: "Andesite Catwalk"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -3572,7 +3572,7 @@
 			x: 12.4d
 			y: 28.0d
 			description: [
-				"Passarela decorativa."
+				"A decorative catwalk."
 			]
 			tasks: [
 				{
@@ -3586,7 +3586,7 @@
 			]
 		}
 		{
-			title: "Grades de Andesito"
+			title: "Andesite Bars"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -3616,7 +3616,7 @@
 			x: 12.4d
 			y: 30.3d
 			description: [
-				"Grades decorativas de andesito."
+				"Decorative andesite bars."
 			]
 			tasks: [
 				{
@@ -3630,7 +3630,7 @@
 			]
 		}
 		{
-			title: "Porta de Andesito"
+			title: "Andesite Door"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003044"
@@ -3661,7 +3661,7 @@
 			x: 12.4d
 			y: 32.6d
 			description: [
-				"Porta industrial."
+				"An industrial door."
 			]
 			tasks: [
 				{
@@ -3675,7 +3675,7 @@
 			]
 		}
 		{
-			title: "Casco de Trem de Andesito"
+			title: "Andesite Train Hull"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -3705,7 +3705,7 @@
 			x: 12.4d
 			y: 34.9d
 			description: [
-				"Casco para vagões."
+				"A hull for train cars."
 			]
 			tasks: [
 				{
@@ -3719,7 +3719,7 @@
 			]
 		}
 		{
-			title: "Chapa de Andesito"
+			title: "Andesite Sheet"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -3749,7 +3749,7 @@
 			x: 15.0d
 			y: 28.0d
 			description: [
-				"Chapa metálica para decoração."
+				"A metal sheet for decoration."
 			]
 			tasks: [
 				{
@@ -3763,7 +3763,7 @@
 			]
 		}
 		{
-			title: "Suporte de Andesito"
+			title: "Andesite Support"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003044"
@@ -3794,7 +3794,7 @@
 			x: 15.0d
 			y: 30.3d
 			description: [
-				"Viga de suporte decorativa."
+				"A decorative support beam."
 			]
 			tasks: [
 				{
@@ -3808,7 +3808,7 @@
 			]
 		}
 		{
-			title: "Passarela de Latão"
+			title: "Brass Catwalk"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -3838,7 +3838,7 @@
 			x: 15.0d
 			y: 32.6d
 			description: [
-				"Passarela decorativa de latão."
+				"A decorative brass catwalk."
 			]
 			tasks: [
 				{
@@ -3852,7 +3852,7 @@
 			]
 		}
 		{
-			title: "Grades de Latão"
+			title: "Brass Bars"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -3882,7 +3882,7 @@
 			x: 15.0d
 			y: 34.9d
 			description: [
-				"Grades decorativas de latão."
+				"Decorative brass bars."
 			]
 			tasks: [
 				{
@@ -3896,7 +3896,7 @@
 			]
 		}
 		{
-			title: "Pilha de Moedas de Latão"
+			title: "Brass Coin Stack"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -3926,7 +3926,7 @@
 			x: 17.6d
 			y: 28.0d
 			description: [
-				"Pilha de moedas decorativa."
+				"A decorative stack of coins."
 			]
 			tasks: [
 				{
@@ -3940,7 +3940,7 @@
 			]
 		}
 		{
-			title: "Lâmpada Gaiola Azul de Latão"
+			title: "Blue Brass Cage Lamp"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -3970,7 +3970,7 @@
 			x: 17.6d
 			y: 30.3d
 			description: [
-				"Lâmpada em gaiola de latão."
+				"A lamp in a brass cage."
 			]
 			tasks: [
 				{
@@ -3984,7 +3984,7 @@
 			]
 		}
 		{
-			title: "Contêiner Preto"
+			title: "Black Container"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -4014,7 +4014,7 @@
 			x: 17.6d
 			y: 32.6d
 			description: [
-				"Contêiner decorativo."
+				"A decorative container."
 			]
 			tasks: [
 				{
@@ -4028,7 +4028,7 @@
 			]
 		}
 		{
-			title: "Placa Preta"
+			title: "Black Plate"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -4058,7 +4058,7 @@
 			x: 17.6d
 			y: 34.9d
 			description: [
-				"Placa decorativa."
+				"A decorative plate."
 			]
 			tasks: [
 				{

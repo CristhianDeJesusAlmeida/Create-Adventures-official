@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: ""
 	filename: "apotheosis_gear"
-	title: "Apotheosis: Equipamentos"
+	title: "Apotheosis: Gear"
 	group: "21C0000000000004"
 	icon: {
 		id: "apotheosis:godforged_pearl"
@@ -13,7 +13,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "O Poder das Gemas Estelares"
+			title: "The Power of Starry Gems"
 			icon: {
 				components: {
 					"apotheosis:gem": "apotheosis:core/solar"
@@ -42,7 +42,7 @@
 			shape: "gear"
 			size: 2.0d
 			description: [
-				"As gemas do Apotheosis podem ser incrustadas em armaduras, armas e ferramentas para conceder bónus extraordinários de atributos, melhorando drasticamente a combatividade do jogador."
+				"Apotheosis gems can be socketed into armor, weapons and tools to grant extraordinary attribute bonuses, drastically improving your combat ability."
 			]
 			tasks: [
 				{
@@ -61,7 +61,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Poeira Cristalina"
+			title: "Crystalline Dust"
 			dependencies: [
 				"1000000000001090"
 			]
@@ -81,7 +81,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Triture gemas imperfeitas para obter pó de gemas, essencial para os rituais de refino e fabrico de componentes avançados de equipamento."
+				"Grind flawed gems to get gem dust, essential for refining rituals and crafting advanced gear components."
 			]
 			tasks: [
 				{
@@ -97,7 +97,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Ardósia Fundida de Gema"
+			title: "Gem-Fused Slate"
 			dependencies: [
 				"1000000000001091"
 			]
@@ -127,7 +127,7 @@
 			shape: "rsquare"
 			size: 0.9d
 			description: [
-				"Placas estabilizadas infundidas com energia pura de gemas, utilizadas em procedimentos de alta precisão nas mesas de processamento."
+				"Stabilized plates infused with pure gem energy, used in high-precision procedures at the processing tables."
 			]
 			tasks: [
 				{
@@ -143,7 +143,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Reciclagem de Relíquias"
+			title: "Relic Recycling"
 			dependencies: [
 				"1000000000001091"
 			]
@@ -169,7 +169,7 @@
 			shape: "square"
 			size: 1.1d
 			description: [
-				"A Mesa de Reciclagem (Salvaging Table) permite desmontar equipamentos raros e mágicos indesejados para extrair materiais de raridade puros e poeira de gemas."
+				"The Salvaging Table lets you break down unwanted rare and magical gear to extract pure rarity materials and gem dust."
 			]
 			tasks: [
 				{
@@ -185,7 +185,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Sucata Misteriosa"
+			title: "Mysterious Scrap"
 			dependencies: [
 				"1000000000001093"
 			]
@@ -204,7 +204,7 @@
 				}
 			]
 			description: [
-				"Reciclar equipamentos na mesa devolve materiais como a §aSucata Misteriosa§r, além de Pó de Gema. Eles pagam reforjamentos e outras criações do Apotheosis."
+				"Recycling gear at the table returns materials such as §aMysterious Scrap§r, as well as Gem Dust. They pay for reforging and other Apotheosis crafts."
 			]
 			tasks: [
 				{
@@ -223,7 +223,7 @@
 			}
 		}
 		{
-			title: "A Arte do Reforjamento"
+			title: "The Art of Reforging"
 			dependencies: [
 				"1000000000001091"
 			]
@@ -249,9 +249,9 @@
 			shape: "hexagon"
 			size: 1.3d
 			description: [
-				"Utilize a Mesa de Reforjamento para alterar aleatoriamente os atributos prefixados e sufixados de qualquer ferramenta, arma ou armadura."
+				"Use the Reforging Table to randomly change the prefixed and suffixed attributes of any tool, weapon or armor."
 				""
-				"Consome materiais de raridade, poeira de gemas e níveis de experiência."
+				"It consumes rarity materials, gem dust and experience levels."
 			]
 			tasks: [
 				{
@@ -267,7 +267,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Combustível de Reforjamento"
+			title: "Reforging Fuel"
 			dependencies: [
 				"1000000000001095"
 			]
@@ -286,7 +286,7 @@
 				}
 			]
 			description: [
-				"O §aSigil of Rebirth§r é o combustível usado nas mesas de reforjamento. Feito de Gem-Fused Slate e Pó de Gema."
+				"The §aSigil of Rebirth§r is the fuel used at reforging tables. Made from Gem-Fused Slate and Gem Dust."
 			]
 			tasks: [
 				{
@@ -305,7 +305,7 @@
 			}
 		}
 		{
-			title: "Selo dos Engastes"
+			title: "Sigil of Sockets"
 			dependencies: [
 				"1000000000001095"
 			]
@@ -322,9 +322,9 @@
 			shape: "diamond"
 			size: 1.2d
 			description: [
-				"O §eSigil of Socketing§r permite perfurar um soquete adicional no teu equipamento, criando espaço para incrustar mais uma gema estelar."
+				"The §eSigil of Socketing§r lets you drill an extra socket into your gear, making room to socket one more starry gem."
 				""
-				"Pode ser utilizado até ao limite máximo de soquetes permitido pela raridade do item."
+				"It can be used up to the maximum number of sockets allowed by the item's rarity."
 			]
 			tasks: [
 				{
@@ -340,7 +340,7 @@
 			y: 5.5d
 		}
 		{
-			title: "Mesa de Corte de Gemas"
+			title: "Gem Cutting Table"
 			dependencies: [
 				"1000000000001097"
 			]
@@ -359,7 +359,7 @@
 				}
 			]
 			description: [
-				"Na §aMesa de Corte de Gemas§r você combina duas gemas idênticas com Pó de Gema e materiais de raridade para aumentar a pureza da gema."
+				"At the §aGem Cutting Table§r you combine two identical gems with Gem Dust and rarity materials to increase the gem's purity."
 			]
 			tasks: [
 				{
@@ -378,7 +378,7 @@
 			}
 		}
 		{
-			title: "Extração Segura de Gemas"
+			title: "Safe Gem Extraction"
 			dependencies: [
 				"1000000000001095"
 			]
@@ -393,7 +393,7 @@
 				}
 			]
 			description: [
-				"O §3Sigil of Withdrawal§r remove todas as gemas de um item, devolvendo tanto o item quanto as gemas."
+				"The §3Sigil of Withdrawal§r removes all gems from an item, returning both the item and the gems."
 			]
 			tasks: [
 				{
@@ -412,7 +412,7 @@
 			}
 		}
 		{
-			title: "Reforjamento Simples"
+			title: "Simple Reforging"
 			dependencies: [
 				"1000000000001095"
 			]
@@ -427,7 +427,7 @@
 				}
 			]
 			description: [
-				"A §aMesa de Reforjamento Simples§r reforja itens de até raridade Rara. É feita com uma mesa de encantamento, Pó de Gema, pedra lisa e um lingote de ferro."
+				"The §aSimple Reforging Table§r reforges items up to Rare rarity. It is made from an enchanting table, Gem Dust, smooth stone and an iron ingot."
 			]
 			tasks: [
 				{
@@ -446,7 +446,7 @@
 			}
 		}
 		{
-			title: "Guardando suas Gemas"
+			title: "Keeping Your Gems"
 			dependencies: [
 				"1000000000001095"
 			]
@@ -467,7 +467,7 @@
 			shape: "pentagon"
 			size: 1.2d
 			description: [
-				"O §aGem Case§r guarda e organiza as suas gemas lapidadas."
+				"The §aGem Case§r stores and organizes your cut gems."
 			]
 			tasks: [
 				{
@@ -486,7 +486,7 @@
 			}
 		}
 		{
-			title: "A Pérola Forjada pelos Deuses"
+			title: "The Pearl Forged by the Gods"
 			dependencies: [
 				"1000000000001101"
 			]
@@ -512,7 +512,7 @@
 			shape: "gear"
 			size: 1.5d
 			description: [
-				"A §eGodforged Pearl§r é um material raríssimo do Apotheosis, ligado ao topo da progressão de raridade (Mítica)."
+				"The §eGodforged Pearl§r is an extremely rare Apotheosis material, tied to the top of the rarity progression (Mythic)."
 			]
 			tasks: [
 				{
@@ -528,7 +528,7 @@
 			y: 9.5d
 		}
 		{
-			title: "Convocando Invasores"
+			title: "Summoning Raiders"
 			dependencies: [
 				"1000000000001102"
 			]
@@ -545,7 +545,7 @@
 			shape: "circle"
 			size: 1.1d
 			description: [
-				"O §aInvocador de Invasores§r chama os Invasores Apotícos, que têm chances maiores de soltar gemas e equipamentos."
+				"The §aRaider Summoner§r calls the Apothic Raiders, which have better chances of dropping gems and gear."
 			]
 			tasks: [
 				{
@@ -564,7 +564,7 @@
 			}
 		}
 		{
-			title: "Dominium Absoluto do Equipamento"
+			title: "Absolute Mastery of Gear"
 			dependencies: [
 				"1000000000001102"
 			]
@@ -581,14 +581,14 @@
 			shape: "star"
 			size: 1.3d
 			description: [
-				"Parabéns! Dominaste todas as mecânicas de reforjamento, extração, engastes e alinhamento de gemas do Apotheosis."
+				"Congratulations! You have mastered all of Apotheosis's reforging, extraction, socketing and gem alignment mechanics."
 				""
-				"O teu equipamento agora rivaliza com o poder dos próprios deuses!"
+				"Your gear now rivals the power of the gods themselves!"
 			]
 			tasks: [
 				{
 					id: "2000000000001238"
-					title: "Mestre do Forjamento Divino"
+					title: "Master of Divine Forging"
 					type: "checkmark"
 				}
 			]

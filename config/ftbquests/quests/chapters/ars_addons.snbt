@@ -219,7 +219,7 @@
 	]
 	quests: [
 		{
-			title: "Lanterna de Pedra-Fonte"
+			title: "Sourcestone Lantern"
 			dependencies: [
 				"1000000000940001"
 				"2000000000013002"
@@ -250,7 +250,7 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"Lanterna decorativa feita de pedra-fonte."
+				"A decorative lantern made of sourcestone."
 			]
 			tasks: [
 				{
@@ -264,7 +264,7 @@
 			]
 		}
 		{
-			title: "Lanterna de Luz Mágica"
+			title: "Magelight Lantern"
 			dependencies: [
 				"1000000000000007"
 				"2000000000013002"
@@ -296,7 +296,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Lanterna que brilha com luz mágica."
+				"A lantern that glows with magelight."
 			]
 			tasks: [
 				{
@@ -310,7 +310,7 @@
 			]
 		}
 		{
-			title: "Lanterna de Madeira Arcana"
+			title: "Archwood Lantern"
 			dependencies: [
 				"1000000000940001"
 				"20000000730001"
@@ -341,7 +341,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Lanterna de madeira arcana."
+				"An archwood lantern."
 			]
 			tasks: [
 				{
@@ -355,7 +355,7 @@
 			]
 		}
 		{
-			title: "Lanterna Dourada"
+			title: "Golden Lantern"
 			dependencies: [
 				"1000000000940001"
 				"20000000730001"
@@ -386,7 +386,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Lanterna dourada."
+				"A golden lantern."
 			]
 			tasks: [
 				{
@@ -400,7 +400,7 @@
 			]
 		}
 		{
-			title: "Corrente de Pedra-Fonte"
+			title: "Sourcestone Chain"
 			dependencies: [
 				"20000000730001"
 			]
@@ -430,7 +430,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Corrente decorativa."
+				"A decorative chain."
 			]
 			tasks: [
 				{
@@ -444,7 +444,7 @@
 			]
 		}
 		{
-			title: "Porta de Pedra-Fonte"
+			title: "Sourcestone Door"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -474,7 +474,7 @@
 			x: 0.0d
 			y: 2.3d
 			description: [
-				"Porta de pedra-fonte."
+				"A sourcestone door."
 			]
 			tasks: [
 				{
@@ -488,7 +488,7 @@
 			]
 		}
 		{
-			title: "Muro de Pedra-Fonte"
+			title: "Sourcestone Wall"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -518,7 +518,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Muro de pedra-fonte."
+				"A sourcestone wall."
 			]
 			tasks: [
 				{
@@ -532,7 +532,7 @@
 			]
 		}
 		{
-			title: "Tapete de Magebloom"
+			title: "Magebloom Carpet"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -562,7 +562,7 @@
 			x: 0.0d
 			y: 6.9d
 			description: [
-				"Tapete decorativo de magebloom."
+				"A decorative magebloom carpet."
 			]
 			tasks: [
 				{
@@ -576,7 +576,7 @@
 			]
 		}
 		{
-			title: "Guia de Caminho"
+			title: "Pathfinder"
 			dependencies: [
 				"1000000000950004"
 				"2000000000013046"
@@ -607,7 +607,7 @@
 			x: 7.2d
 			y: 0.0d
 			description: [
-				"Aponta o caminho de volta para um lugar marcado."
+				"Points the way back to a marked place."
 			]
 			tasks: [
 				{
@@ -621,7 +621,7 @@
 			]
 		}
 		{
-			title: "Bolsa Prática"
+			title: "Handy Bag"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -651,7 +651,7 @@
 			x: 7.2d
 			y: 2.3d
 			description: [
-				"Bolsa que guarda itens para levar com você."
+				"A bag that stores items to take with you."
 			]
 			tasks: [
 				{
@@ -665,7 +665,7 @@
 			]
 		}
 		{
-			title: "Índice de Dobra"
+			title: "Warp Index"
 			dependencies: [
 				"2000000000013038"
 				"2000000000013046"
@@ -697,7 +697,7 @@
 			x: 7.2d
 			y: 4.6d
 			description: [
-				"Guarda vários pergaminhos de dobra em um item só."
+				"Holds several warp scrolls in a single item."
 			]
 			tasks: [
 				{
@@ -711,7 +711,7 @@
 			]
 		}
 		{
-			title: "Índice de Dobra Estabilizado"
+			title: "Stabilized Warp Index"
 			dependencies: [
 				"2000000000091011"
 				"20000000730011"
@@ -742,7 +742,7 @@
 			x: 12.4d
 			y: 2.3d
 			description: [
-				"Versão estável do índice, sem perda ao usar."
+				"A stable version of the index, with no loss on use."
 			]
 			tasks: [
 				{
@@ -756,7 +756,7 @@
 			]
 		}
 		{
-			title: "Nexus de Dobra"
+			title: "Warp Nexus"
 			dependencies: [
 				"20000000730011"
 			]
@@ -786,7 +786,7 @@
 			x: 12.4d
 			y: 4.6d
 			description: [
-				"Bloco que reúne pontos de dobra."
+				"A block that gathers warp points."
 			]
 			tasks: [
 				{
@@ -800,7 +800,7 @@
 			]
 		}
 		{
-			title: "Varinha de Domínio Avançada"
+			title: "Advanced Dominion Wand"
 			dependencies: [
 				"1000000000950004"
 				"2000000000013024"
@@ -831,7 +831,7 @@
 			x: 7.2d
 			y: 6.9d
 			description: [
-				"Versão melhorada da varinha de domínio."
+				"An upgraded version of the dominion wand."
 			]
 			tasks: [
 				{
@@ -845,7 +845,7 @@
 			]
 		}
 		{
-			title: "Jarra de Experiência"
+			title: "Experience Jar"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -875,7 +875,7 @@
 			x: 9.8d
 			y: 1.1d
 			description: [
-				"Guarda a experiência de quem a usa."
+				"Stores the experience of whoever uses it."
 			]
 			tasks: [
 				{
@@ -889,7 +889,7 @@
 			]
 		}
 		{
-			title: "Jarra de Fonte do Ender"
+			title: "Ender Source Jar"
 			dependencies: [
 				"2000000000092001"
 				"2000000000013022"
@@ -920,7 +920,7 @@
 			x: 9.8d
 			y: 3.4d
 			description: [
-				"Jarra de fonte ligada entre pontos distantes."
+				"A source jar linked between distant points."
 			]
 			tasks: [
 				{
@@ -934,7 +934,7 @@
 			]
 		}
 		{
-			title: "Gerador de Fonte"
+			title: "Source Spawner"
 			dependencies: [
 				"2000000000013040"
 			]
@@ -964,7 +964,7 @@
 			x: 9.8d
 			y: 5.8d
 			description: [
-				"Gera criaturas usando fonte."
+				"Spawns creatures using source."
 			]
 			tasks: [
 				{
@@ -978,7 +978,7 @@
 			]
 		}
 		{
-			title: "Amuleto de Visão Noturna"
+			title: "Night Vision Charm"
 			dependencies: [
 				"1000000000940001"
 				"2000000000013030"
@@ -1009,7 +1009,7 @@
 			x: 0.0d
 			y: 14.0d
 			description: [
-				"Dá visão noturna enquanto tem carga."
+				"Grants night vision while it holds a charge."
 			]
 			tasks: [
 				{
@@ -1023,7 +1023,7 @@
 			]
 		}
 		{
-			title: "Amuleto Pluma"
+			title: "Feather Charm"
 			dependencies: [
 				"20000000730018"
 			]
@@ -1053,7 +1053,7 @@
 			x: 2.6d
 			y: 11.7d
 			description: [
-				"Evita dano de queda."
+				"Prevents fall damage."
 			]
 			tasks: [
 				{
@@ -1067,7 +1067,7 @@
 			]
 		}
 		{
-			title: "Amuleto Anti-Fogo"
+			title: "Fire Resistance Charm"
 			dependencies: [
 				"2000000000091002"
 				"20000000730018"
@@ -1098,7 +1098,7 @@
 			x: 2.6d
 			y: 14.0d
 			description: [
-				"Dá resistência ao fogo."
+				"Grants fire resistance."
 			]
 			tasks: [
 				{
@@ -1112,7 +1112,7 @@
 			]
 		}
 		{
-			title: "Amuleto do Oceano"
+			title: "Ocean Charm"
 			dependencies: [
 				"20000000730018"
 			]
@@ -1142,7 +1142,7 @@
 			x: 2.6d
 			y: 16.3d
 			description: [
-				"Permite respirar debaixo d'água."
+				"Lets you breathe underwater."
 			]
 			tasks: [
 				{
@@ -1156,7 +1156,7 @@
 			]
 		}
 		{
-			title: "Amuleto do Vazio"
+			title: "Void Charm"
 			dependencies: [
 				"20000000730018"
 			]
@@ -1186,7 +1186,7 @@
 			x: 5.2d
 			y: 11.7d
 			description: [
-				"Salva você de cair no vazio."
+				"Saves you from falling into the void."
 			]
 			tasks: [
 				{
@@ -1200,7 +1200,7 @@
 			]
 		}
 		{
-			title: "Amuleto do Segundo Fôlego"
+			title: "Second Wind Charm"
 			dependencies: [
 				"20000000730018"
 			]
@@ -1230,7 +1230,7 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Funciona como um totem da imortalidade recarregável."
+				"Works like a rechargeable totem of undying."
 			]
 			tasks: [
 				{
@@ -1244,7 +1244,7 @@
 			]
 		}
 		{
-			title: "Amuleto de Amizade Dourada"
+			title: "Golden Friendship Charm"
 			dependencies: [
 				"2000000000091003"
 				"20000000730018"
@@ -1275,7 +1275,7 @@
 			x: 5.2d
 			y: 16.3d
 			description: [
-				"Deixa piglins pacíficos."
+				"Makes piglins peaceful."
 			]
 			tasks: [
 				{
@@ -1289,7 +1289,7 @@
 			]
 		}
 		{
-			title: "Carcaça de Célula de Fonte"
+			title: "Source Cell Housing"
 			dependencies: [
 				"2000000000013002"
 				"1000000000950004"
@@ -1323,7 +1323,7 @@
 			x: 9.8d
 			y: 14.0d
 			description: [
-				"Peça base das células de fonte do AE2."
+				"The base part of AE2 source cells."
 			]
 			tasks: [
 				{
@@ -1337,7 +1337,7 @@
 			]
 		}
 		{
-			title: "Jarra de Fonte ME"
+			title: "ME Source Jar"
 			dependencies: [
 				"2000000000013022"
 				"20000000730025"
@@ -1368,7 +1368,7 @@
 			x: 12.4d
 			y: 11.7d
 			description: [
-				"Jarra de fonte ligada à rede ME."
+				"A source jar linked to the ME network."
 			]
 			tasks: [
 				{
@@ -1382,7 +1382,7 @@
 			]
 		}
 		{
-			title: "Conversor de Fonte ME"
+			title: "ME Source Converter"
 			dependencies: [
 				"1000000000007416"
 				"20000000730025"
@@ -1413,7 +1413,7 @@
 			x: 12.4d
 			y: 14.0d
 			description: [
-				"Passa fonte da rede ME para outros blocos."
+				"Passes source from the ME network to other blocks."
 			]
 			tasks: [
 				{
@@ -1427,7 +1427,7 @@
 			]
 		}
 		{
-			title: "Célula de Fonte 1k"
+			title: "1k Source Cell"
 			dependencies: [
 				"20000000730025"
 				"1000000000007429"
@@ -1458,7 +1458,7 @@
 			x: 12.4d
 			y: 16.3d
 			description: [
-				"Armazena fonte na rede ME."
+				"Stores source on the ME network."
 			]
 			tasks: [
 				{
@@ -1472,7 +1472,7 @@
 			]
 		}
 		{
-			title: "Célula de Fonte 4k"
+			title: "4k Source Cell"
 			dependencies: [
 				"20000000730025"
 				"1000000000007432"
@@ -1504,7 +1504,7 @@
 			x: 15.0d
 			y: 11.7d
 			description: [
-				"Armazena mais fonte."
+				"Stores more source."
 			]
 			tasks: [
 				{
@@ -1518,7 +1518,7 @@
 			]
 		}
 		{
-			title: "Célula de Fonte 16k"
+			title: "16k Source Cell"
 			dependencies: [
 				"20000000730025"
 				"1000000000007433"
@@ -1550,7 +1550,7 @@
 			x: 17.6d
 			y: 12.8d
 			description: [
-				"Armazena ainda mais fonte."
+				"Stores even more source."
 			]
 			tasks: [
 				{
@@ -1564,7 +1564,7 @@
 			]
 		}
 		{
-			title: "Célula de Fonte Portátil 1k"
+			title: "1k Portable Source Cell"
 			dependencies: [
 				"1000000000007427"
 				"1000000000007429"
@@ -1598,7 +1598,7 @@
 			x: 15.0d
 			y: 14.0d
 			description: [
-				"Célula de fonte que você leva com você."
+				"A source cell you carry with you."
 			]
 			tasks: [
 				{
@@ -1612,7 +1612,7 @@
 			]
 		}
 		{
-			title: "Túnel P2P de Fonte"
+			title: "Source P2P Tunnel"
 			dependencies: [
 				"20000000730027"
 			]
@@ -1642,7 +1642,7 @@
 			x: 15.0d
 			y: 16.3d
 			description: [
-				"Leva fonte entre dois pontos, sem cabos."
+				"Carries source between two points, with no cables."
 			]
 			tasks: [
 				{
@@ -1656,7 +1656,7 @@
 			]
 		}
 		{
-			title: "Túnel P2P de Feitiços"
+			title: "Spell P2P Tunnel"
 			dependencies: [
 				"20000000730032"
 			]
@@ -1686,7 +1686,7 @@
 			x: 17.6d
 			y: 15.1d
 			description: [
-				"Leva feitiços entre dois pontos."
+				"Carries spells between two points."
 			]
 			tasks: [
 				{
@@ -1700,7 +1700,7 @@
 			]
 		}
 		{
-			title: "Altar de Sacrifício"
+			title: "Sacrificial Altar"
 			dependencies: [
 				"2000000000880017"
 				"2000000000013047"
@@ -1734,7 +1734,7 @@
 			x: 0.0d
 			y: 21.1d
 			description: [
-				"Altar do Ars Ocultas, usado em rituais que ligam o Ars Nouveau ao Occultism."
+				"An Ars Ocultas altar, used in rituals that link Ars Nouveau to Occultism."
 			]
 			tasks: [
 				{
@@ -1748,7 +1748,7 @@
 			]
 		}
 		{
-			title: "Essência de Cinza"
+			title: "Ash Essence"
 			dependencies: [
 				"2000000000013032"
 			]
@@ -1778,7 +1778,7 @@
 			x: 4.6d
 			y: 23.4d
 			description: [
-				"Mistura de fogo e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+				"A mix of fire and air. Made in the imbuement chamber. It is the base of everything in this element."
 			]
 			tasks: [
 				{
@@ -1792,7 +1792,7 @@
 			]
 		}
 		{
-			title: "Foco de Cinza"
+			title: "Ash Focus"
 			dependencies: [
 				"20000000730035"
 			]
@@ -1822,7 +1822,7 @@
 			x: 9.8d
 			y: 21.1d
 			description: [
-				"Foco que fortalece feitiços do elemento cinza."
+				"A focus that strengthens ash element spells."
 			]
 			tasks: [
 				{
@@ -1836,7 +1836,7 @@
 			]
 		}
 		{
-			title: "Vestes de Cinza"
+			title: "Ash Robes"
 			dependencies: [
 				"20000000730035"
 			]
@@ -1866,7 +1866,7 @@
 			x: 9.8d
 			y: 23.4d
 			description: [
-				"Vestes de mago do elemento cinza. Evolui de duas vestes do Ars Elemental."
+				"Ash element mage robes. Evolves from two Ars Elemental robes."
 			]
 			tasks: [
 				{
@@ -1880,7 +1880,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Cinza"
+			title: "Ash Chestplate"
 			dependencies: [
 				"20000000730035"
 			]
@@ -1910,7 +1910,7 @@
 			x: 9.8d
 			y: 25.7d
 			description: [
-				"Armadura pesada do elemento cinza. Evolui de duas armaduras do Ars Elemental."
+				"Heavy armor of the ash element. Evolves from two Ars Elemental armors."
 			]
 			tasks: [
 				{
@@ -1924,7 +1924,7 @@
 			]
 		}
 		{
-			title: "Bracelete de Cinza"
+			title: "Ash Bracelet"
 			dependencies: [
 				"20000000730035"
 			]
@@ -1954,7 +1954,7 @@
 			x: 9.8d
 			y: 28.0d
 			description: [
-				"Bracelete do elemento cinza."
+				"A bracelet of the ash element."
 			]
 			tasks: [
 				{
@@ -1968,7 +1968,7 @@
 			]
 		}
 		{
-			title: "Essência de Tempestade"
+			title: "Storm Essence"
 			dependencies: [
 				"2000000000013032"
 			]
@@ -1998,7 +1998,7 @@
 			x: 4.6d
 			y: 25.7d
 			description: [
-				"Mistura de água e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+				"A mix of water and air. Made in the imbuement chamber. It is the base of everything in this element."
 			]
 			tasks: [
 				{
@@ -2012,7 +2012,7 @@
 			]
 		}
 		{
-			title: "Foco de Tempestade"
+			title: "Storm Focus"
 			dependencies: [
 				"20000000730040"
 			]
@@ -2042,7 +2042,7 @@
 			x: 12.4d
 			y: 28.0d
 			description: [
-				"Foco que fortalece feitiços do elemento tempestade."
+				"A focus that strengthens storm element spells."
 			]
 			tasks: [
 				{
@@ -2056,7 +2056,7 @@
 			]
 		}
 		{
-			title: "Vestes de Tempestade"
+			title: "Storm Robes"
 			dependencies: [
 				"20000000730040"
 			]
@@ -2086,7 +2086,7 @@
 			x: 12.4d
 			y: 30.3d
 			description: [
-				"Vestes de mago do elemento tempestade. Evolui de duas vestes do Ars Elemental."
+				"Storm element mage robes. Evolves from two Ars Elemental robes."
 			]
 			tasks: [
 				{
@@ -2100,7 +2100,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Tempestade"
+			title: "Storm Chestplate"
 			dependencies: [
 				"20000000730040"
 			]
@@ -2130,7 +2130,7 @@
 			x: 15.0d
 			y: 21.1d
 			description: [
-				"Armadura pesada do elemento tempestade. Evolui de duas armaduras do Ars Elemental."
+				"Heavy armor of the storm element. Evolves from two Ars Elemental armors."
 			]
 			tasks: [
 				{
@@ -2144,7 +2144,7 @@
 			]
 		}
 		{
-			title: "Bracelete de Tempestade"
+			title: "Storm Bracelet"
 			dependencies: [
 				"20000000730040"
 			]
@@ -2174,7 +2174,7 @@
 			x: 15.0d
 			y: 23.4d
 			description: [
-				"Bracelete do elemento tempestade."
+				"A bracelet of the storm element."
 			]
 			tasks: [
 				{
@@ -2188,7 +2188,7 @@
 			]
 		}
 		{
-			title: "Essência de Vapor"
+			title: "Steam Essence"
 			dependencies: [
 				"2000000000013032"
 			]
@@ -2218,7 +2218,7 @@
 			x: 4.6d
 			y: 28.0d
 			description: [
-				"Mistura de água e fogo. Feita na câmara de imbuição. É a base de tudo deste elemento."
+				"A mix of water and fire. Made in the imbuement chamber. It is the base of everything in this element."
 			]
 			tasks: [
 				{
@@ -2232,7 +2232,7 @@
 			]
 		}
 		{
-			title: "Foco de Vapor"
+			title: "Steam Focus"
 			dependencies: [
 				"20000000730045"
 			]
@@ -2262,7 +2262,7 @@
 			x: 17.6d
 			y: 23.4d
 			description: [
-				"Foco que fortalece feitiços do elemento vapor."
+				"A focus that strengthens steam element spells."
 			]
 			tasks: [
 				{
@@ -2276,7 +2276,7 @@
 			]
 		}
 		{
-			title: "Vestes de Vapor"
+			title: "Steam Robes"
 			dependencies: [
 				"20000000730045"
 			]
@@ -2306,7 +2306,7 @@
 			x: 17.6d
 			y: 25.7d
 			description: [
-				"Vestes de mago do elemento vapor. Evolui de duas vestes do Ars Elemental."
+				"Steam element mage robes. Evolves from two Ars Elemental robes."
 			]
 			tasks: [
 				{
@@ -2320,7 +2320,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Vapor"
+			title: "Steam Chestplate"
 			dependencies: [
 				"20000000730045"
 			]
@@ -2350,7 +2350,7 @@
 			x: 17.6d
 			y: 28.0d
 			description: [
-				"Armadura pesada do elemento vapor. Evolui de duas armaduras do Ars Elemental."
+				"Heavy armor of the steam element. Evolves from two Ars Elemental armors."
 			]
 			tasks: [
 				{
@@ -2364,7 +2364,7 @@
 			]
 		}
 		{
-			title: "Bracelete de Vapor"
+			title: "Steam Bracelet"
 			dependencies: [
 				"20000000730045"
 			]
@@ -2394,7 +2394,7 @@
 			x: 17.6d
 			y: 30.3d
 			description: [
-				"Bracelete do elemento vapor."
+				"A bracelet of the steam element."
 			]
 			tasks: [
 				{
@@ -2408,7 +2408,7 @@
 			]
 		}
 		{
-			title: "Essência de Pântano"
+			title: "Swamp Essence"
 			dependencies: [
 				"2000000000013032"
 			]
@@ -2438,7 +2438,7 @@
 			x: 7.2d
 			y: 23.4d
 			description: [
-				"Mistura de água e terra. Feita na câmara de imbuição. É a base de tudo deste elemento."
+				"A mix of water and earth. Made in the imbuement chamber. It is the base of everything in this element."
 			]
 			tasks: [
 				{
@@ -2452,7 +2452,7 @@
 			]
 		}
 		{
-			title: "Foco de Pântano"
+			title: "Swamp Focus"
 			dependencies: [
 				"20000000730050"
 			]
@@ -2482,7 +2482,7 @@
 			x: 9.8d
 			y: 30.3d
 			description: [
-				"Foco que fortalece feitiços do elemento pântano."
+				"A focus that strengthens swamp element spells."
 			]
 			tasks: [
 				{
@@ -2496,7 +2496,7 @@
 			]
 		}
 		{
-			title: "Vestes de Pântano"
+			title: "Swamp Robes"
 			dependencies: [
 				"20000000730050"
 			]
@@ -2526,7 +2526,7 @@
 			x: 12.4d
 			y: 21.1d
 			description: [
-				"Vestes de mago do elemento pântano. Evolui de duas vestes do Ars Elemental."
+				"Swamp element mage robes. Evolves from two Ars Elemental robes."
 			]
 			tasks: [
 				{
@@ -2540,7 +2540,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Pântano"
+			title: "Swamp Chestplate"
 			dependencies: [
 				"20000000730050"
 			]
@@ -2570,7 +2570,7 @@
 			x: 12.4d
 			y: 23.4d
 			description: [
-				"Armadura pesada do elemento pântano. Evolui de duas armaduras do Ars Elemental."
+				"Heavy armor of the swamp element. Evolves from two Ars Elemental armors."
 			]
 			tasks: [
 				{
@@ -2584,7 +2584,7 @@
 			]
 		}
 		{
-			title: "Bracelete de Pântano"
+			title: "Swamp Bracelet"
 			dependencies: [
 				"20000000730050"
 			]
@@ -2614,7 +2614,7 @@
 			x: 12.4d
 			y: 25.7d
 			description: [
-				"Bracelete do elemento pântano."
+				"A bracelet of the swamp element."
 			]
 			tasks: [
 				{
@@ -2628,7 +2628,7 @@
 			]
 		}
 		{
-			title: "Essência de Lava"
+			title: "Lava Essence"
 			dependencies: [
 				"2000000000013032"
 			]
@@ -2658,7 +2658,7 @@
 			x: 7.2d
 			y: 25.7d
 			description: [
-				"Mistura de fogo e terra. Feita na câmara de imbuição. É a base de tudo deste elemento."
+				"A mix of fire and earth. Made in the imbuement chamber. It is the base of everything in this element."
 			]
 			tasks: [
 				{
@@ -2672,7 +2672,7 @@
 			]
 		}
 		{
-			title: "Foco de Lava"
+			title: "Lava Focus"
 			dependencies: [
 				"20000000730055"
 			]
@@ -2702,7 +2702,7 @@
 			x: 15.0d
 			y: 25.7d
 			description: [
-				"Foco que fortalece feitiços do elemento lava."
+				"A focus that strengthens lava element spells."
 			]
 			tasks: [
 				{
@@ -2716,7 +2716,7 @@
 			]
 		}
 		{
-			title: "Vestes de Lava"
+			title: "Lava Robes"
 			dependencies: [
 				"20000000730055"
 			]
@@ -2746,7 +2746,7 @@
 			x: 15.0d
 			y: 28.0d
 			description: [
-				"Vestes de mago do elemento lava. Evolui de duas vestes do Ars Elemental."
+				"Lava element mage robes. Evolves from two Ars Elemental robes."
 			]
 			tasks: [
 				{
@@ -2760,7 +2760,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Lava"
+			title: "Lava Chestplate"
 			dependencies: [
 				"20000000730055"
 			]
@@ -2790,7 +2790,7 @@
 			x: 15.0d
 			y: 30.3d
 			description: [
-				"Armadura pesada do elemento lava. Evolui de duas armaduras do Ars Elemental."
+				"Heavy armor of the lava element. Evolves from two Ars Elemental armors."
 			]
 			tasks: [
 				{
@@ -2804,7 +2804,7 @@
 			]
 		}
 		{
-			title: "Bracelete de Lava"
+			title: "Lava Bracelet"
 			dependencies: [
 				"20000000730055"
 			]
@@ -2834,7 +2834,7 @@
 			x: 17.6d
 			y: 21.1d
 			description: [
-				"Bracelete do elemento lava."
+				"A bracelet of the lava element."
 			]
 			tasks: [
 				{
@@ -2848,7 +2848,7 @@
 			]
 		}
 		{
-			title: "Essência de Areia"
+			title: "Sand Essence"
 			dependencies: [
 				"2000000000013032"
 			]
@@ -2878,7 +2878,7 @@
 			x: 7.2d
 			y: 28.0d
 			description: [
-				"Mistura de terra e ar. Feita na câmara de imbuição. É a base de tudo deste elemento."
+				"A mix of earth and air. Made in the imbuement chamber. It is the base of everything in this element."
 			]
 			tasks: [
 				{
@@ -2892,7 +2892,7 @@
 			]
 		}
 		{
-			title: "Foco de Areia"
+			title: "Sand Focus"
 			dependencies: [
 				"20000000730060"
 			]
@@ -2922,7 +2922,7 @@
 			x: 20.2d
 			y: 22.2d
 			description: [
-				"Foco que fortalece feitiços do elemento areia."
+				"A focus that strengthens sand element spells."
 			]
 			tasks: [
 				{
@@ -2936,7 +2936,7 @@
 			]
 		}
 		{
-			title: "Vestes de Areia"
+			title: "Sand Robes"
 			dependencies: [
 				"20000000730060"
 			]
@@ -2966,7 +2966,7 @@
 			x: 20.2d
 			y: 24.5d
 			description: [
-				"Vestes de mago do elemento areia. Evolui de duas vestes do Ars Elemental."
+				"Sand element mage robes. Evolves from two Ars Elemental robes."
 			]
 			tasks: [
 				{
@@ -2980,7 +2980,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Areia"
+			title: "Sand Chestplate"
 			dependencies: [
 				"20000000730060"
 			]
@@ -3010,7 +3010,7 @@
 			x: 20.2d
 			y: 26.8d
 			description: [
-				"Armadura pesada do elemento areia. Evolui de duas armaduras do Ars Elemental."
+				"Heavy armor of the sand element. Evolves from two Ars Elemental armors."
 			]
 			tasks: [
 				{
@@ -3024,7 +3024,7 @@
 			]
 		}
 		{
-			title: "Bracelete de Areia"
+			title: "Sand Bracelet"
 			dependencies: [
 				"20000000730060"
 			]
@@ -3054,7 +3054,7 @@
 			x: 20.2d
 			y: 29.1d
 			description: [
-				"Bracelete do elemento areia."
+				"A bracelet of the sand element."
 			]
 			tasks: [
 				{
@@ -3068,7 +3068,7 @@
 			]
 		}
 		{
-			title: "Fragmento de Elemancer"
+			title: "Elemancer Shard"
 			dependencies: [
 				"2000000000013032"
 			]
@@ -3098,7 +3098,7 @@
 			x: 0.0d
 			y: 38.5d
 			description: [
-				"Une os quatro elementos. Feito na câmara de imbuição."
+				"Unites the four elements. Made in the imbuement chamber."
 			]
 			tasks: [
 				{
@@ -3112,7 +3112,7 @@
 			]
 		}
 		{
-			title: "Foco do Elemancer"
+			title: "Elemancer Focus"
 			dependencies: [
 				"20000000730056"
 				"20000000730041"
@@ -3146,7 +3146,7 @@
 			x: 2.6d
 			y: 35.1d
 			description: [
-				"Evolução final: junta dois itens de elementos diferentes."
+				"Final evolution: combines two items of different elements."
 			]
 			tasks: [
 				{
@@ -3160,7 +3160,7 @@
 			]
 		}
 		{
-			title: "Vestes do Elemancer"
+			title: "Elemancer Robes"
 			dependencies: [
 				"20000000730065"
 				"20000000730057"
@@ -3194,7 +3194,7 @@
 			x: 2.6d
 			y: 37.4d
 			description: [
-				"Evolução final: junta dois itens de elementos diferentes."
+				"Final evolution: combines two items of different elements."
 			]
 			tasks: [
 				{
@@ -3208,7 +3208,7 @@
 			]
 		}
 		{
-			title: "Peitoral do Elemancer"
+			title: "Elemancer Chestplate"
 			dependencies: [
 				"20000000730065"
 				"20000000730058"
@@ -3242,7 +3242,7 @@
 			x: 2.6d
 			y: 39.7d
 			description: [
-				"Evolução final: junta dois itens de elementos diferentes."
+				"Final evolution: combines two items of different elements."
 			]
 			tasks: [
 				{
@@ -3256,7 +3256,7 @@
 			]
 		}
 		{
-			title: "Bracelete do Elemancer"
+			title: "Elemancer Bracelet"
 			dependencies: [
 				"20000000730065"
 				"20000000730059"
@@ -3290,7 +3290,7 @@
 			x: 2.6d
 			y: 42.0d
 			description: [
-				"Evolução final: junta dois itens de elementos diferentes."
+				"Final evolution: combines two items of different elements."
 			]
 			tasks: [
 				{

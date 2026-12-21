@@ -267,7 +267,7 @@
 	]
 	quests: [
 		{
-			title: "Freio"
+			title: "Brake"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003002"
@@ -299,7 +299,7 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"Trava um eixo quando recebe um sinal de redstone."
+				"Locks a shaft when it receives a redstone signal."
 			]
 			tasks: [
 				{
@@ -313,7 +313,7 @@
 			]
 		}
 		{
-			title: "Embreagem Centrífuga"
+			title: "Centrifugal Clutch"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003002"
@@ -346,7 +346,7 @@
 			x: 0.0d
 			y: 2.3d
 			description: [
-				"Liga ou desliga conforme a rotação."
+				"Switches on or off depending on rotation."
 			]
 			tasks: [
 				{
@@ -360,7 +360,7 @@
 			]
 		}
 		{
-			title: "Embreagem de Roda Livre"
+			title: "Freewheel Clutch"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003002"
@@ -393,7 +393,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Só transmite força em um sentido."
+				"Transmits power in one direction only."
 			]
 			tasks: [
 				{
@@ -407,7 +407,7 @@
 			]
 		}
 		{
-			title: "Embreagem Invertida"
+			title: "Inverted Clutch"
 			dependencies: [
 				"2000000000003005"
 			]
@@ -437,7 +437,7 @@
 			x: 0.0d
 			y: 6.9d
 			description: [
-				"Embreagem que liga quando não há sinal."
+				"A clutch that engages when there is no signal."
 			]
 			tasks: [
 				{
@@ -451,7 +451,7 @@
 			]
 		}
 		{
-			title: "Seletor de Marcha Invertido"
+			title: "Inverted Gearshift"
 			dependencies: [
 				"2000000000003006"
 			]
@@ -481,7 +481,7 @@
 			x: 0.0d
 			y: 9.2d
 			description: [
-				"Inverte o sentido do seletor."
+				"Reverses the direction of the gearshift."
 			]
 			tasks: [
 				{
@@ -495,7 +495,7 @@
 			]
 		}
 		{
-			title: "Embreagem de Sobrecarga"
+			title: "Overload Clutch"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003002"
@@ -527,7 +527,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Desliga sozinha para proteger a máquina."
+				"Disengages by itself to protect the machine."
 			]
 			tasks: [
 				{
@@ -541,7 +541,7 @@
 			]
 		}
 		{
-			title: "Pino de Cisalhamento"
+			title: "Shear Pin"
 			dependencies: [
 				"2000000000003002"
 			]
@@ -571,7 +571,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Quebra quando a carga passa do limite."
+				"Breaks when the load goes over the limit."
 			]
 			tasks: [
 				{
@@ -585,7 +585,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio de Latão"
+			title: "Brass Gearbox"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003088"
@@ -617,7 +617,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Caixa de câmbio de latão."
+				"A brass gearbox."
 			]
 			tasks: [
 				{
@@ -631,7 +631,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio de Latão Vertical"
+			title: "Vertical Brass Gearbox"
 			dependencies: [
 				"20000000910008"
 			]
@@ -661,7 +661,7 @@
 			x: 7.8d
 			y: 2.3d
 			description: [
-				"Versão vertical."
+				"Vertical version."
 			]
 			tasks: [
 				{
@@ -675,7 +675,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio Paralela"
+			title: "Parallel Gearbox"
 			dependencies: [
 				"2000000000003004"
 				"2000000000003043"
@@ -706,7 +706,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Duas saídas paralelas."
+				"Two parallel outputs."
 			]
 			tasks: [
 				{
@@ -720,7 +720,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio Paralela Vertical"
+			title: "Vertical Parallel Gearbox"
 			dependencies: [
 				"20000000910010"
 			]
@@ -750,7 +750,7 @@
 			x: 7.8d
 			y: 6.9d
 			description: [
-				"Versão vertical."
+				"Vertical version."
 			]
 			tasks: [
 				{
@@ -764,7 +764,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio de 6 Lados"
+			title: "6-Way Gearbox"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003044"
@@ -796,7 +796,7 @@
 			x: 7.8d
 			y: 4.6d
 			description: [
-				"Distribui força em seis lados."
+				"Distributes power to six sides."
 			]
 			tasks: [
 				{
@@ -810,7 +810,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio de 6 Lados Vertical"
+			title: "Vertical 6-Way Gearbox"
 			dependencies: [
 				"20000000910012"
 			]
@@ -840,7 +840,7 @@
 			x: 10.4d
 			y: 4.6d
 			description: [
-				"Versão vertical."
+				"Vertical version."
 			]
 			tasks: [
 				{
@@ -854,7 +854,7 @@
 			]
 		}
 		{
-			title: "Conector Cruzado"
+			title: "Cross Connector"
 			dependencies: [
 				"2000000000003004"
 				"2000000000003002"
@@ -885,7 +885,7 @@
 			x: 2.6d
 			y: 9.2d
 			description: [
-				"Cruza dois eixos."
+				"Crosses two shafts."
 			]
 			tasks: [
 				{
@@ -899,7 +899,7 @@
 			]
 		}
 		{
-			title: "Roda com Manivela"
+			title: "Crank Wheel"
 			dependencies: [
 				"2000000000003047"
 				"2000000000003043"
@@ -931,7 +931,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Gira à mão."
+				"Turns by hand."
 			]
 			tasks: [
 				{
@@ -945,7 +945,7 @@
 			]
 		}
 		{
-			title: "Roda com Manivela Grande"
+			title: "Large Crank Wheel"
 			dependencies: [
 				"2000000000003047"
 				"2000000000003043"
@@ -977,7 +977,7 @@
 			x: 7.8d
 			y: 0.0d
 			description: [
-				"Versão grande da roda."
+				"Large version of the wheel."
 			]
 			tasks: [
 				{
@@ -991,7 +991,7 @@
 			]
 		}
 		{
-			title: "Engrenagem de Corrente Encapsulada"
+			title: "Encased Chain Gear"
 			dependencies: [
 				"2000000000003007"
 				"2000000000003043"
@@ -1022,7 +1022,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Engrenagem encapsulada para acionamento por corrente."
+				"Encased gear for chain drives."
 			]
 			tasks: [
 				{
@@ -1036,7 +1036,7 @@
 			]
 		}
 		{
-			title: "Bateria Cinética"
+			title: "Kinetic Battery"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003062"
@@ -1068,7 +1068,7 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Guarda força de rotação para usar depois."
+				"Stores rotational force to use later."
 			]
 			tasks: [
 				{
@@ -1082,7 +1082,7 @@
 			]
 		}
 		{
-			title: "Ponte Cinética"
+			title: "Kinetic Bridge"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003005"
@@ -1115,7 +1115,7 @@
 			x: 7.8d
 			y: 9.2d
 			description: [
-				"Passa força entre dois pontos."
+				"Passes power between two points."
 			]
 			tasks: [
 				{
@@ -1129,7 +1129,7 @@
 			]
 		}
 		{
-			title: "Chip de Controle"
+			title: "Control Chip"
 			dependencies: [
 				"1000000000940003"
 				"2000000000003061"
@@ -1160,7 +1160,7 @@
 			x: 15.0d
 			y: 1.1d
 			description: [
-				"Peça para circuitos de controle."
+				"A part for control circuits."
 			]
 			tasks: [
 				{
@@ -1174,7 +1174,7 @@
 			]
 		}
 		{
-			title: "Gerador de Pulsos Sequenciado"
+			title: "Sequenced Pulse Generator"
 			dependencies: [
 				"20000000910020"
 			]
@@ -1204,7 +1204,7 @@
 			x: 20.2d
 			y: 0.0d
 			description: [
-				"Gera pulsos de redstone em sequência."
+				"Generates redstone pulses in sequence."
 			]
 			tasks: [
 				{
@@ -1218,7 +1218,7 @@
 			]
 		}
 		{
-			title: "Transmissor Ligado"
+			title: "Linked Transmitter"
 			dependencies: [
 				"1000000000001057"
 				"20000000910020"
@@ -1249,7 +1249,7 @@
 			x: 20.2d
 			y: 2.3d
 			description: [
-				"Transmite sinal sem fios."
+				"Transmits a signal wirelessly."
 			]
 			tasks: [
 				{
@@ -1263,7 +1263,7 @@
 			]
 		}
 		{
-			title: "Link de Redstone Curinga"
+			title: "Wildcard Redstone Link"
 			dependencies: [
 				"1000000000001057"
 			]
@@ -1293,7 +1293,7 @@
 			x: 15.0d
 			y: 3.4d
 			description: [
-				"Link que aceita qualquer frequência."
+				"A link that accepts any frequency."
 			]
 			tasks: [
 				{
@@ -1307,7 +1307,7 @@
 			]
 		}
 		{
-			title: "Painel de Controle"
+			title: "Control Panel"
 			dependencies: [
 				"2000000000003061"
 				"20000000910020"
@@ -1338,7 +1338,7 @@
 			x: 20.2d
 			y: 4.6d
 			description: [
-				"Painel com botões, para controlar máquinas."
+				"A panel with buttons for controlling machines."
 			]
 			tasks: [
 				{
@@ -1352,7 +1352,7 @@
 			]
 		}
 		{
-			title: "Porta de Acesso ao Inventário"
+			title: "Inventory Access Port"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003031"
@@ -1384,7 +1384,7 @@
 			x: 15.0d
 			y: 5.8d
 			description: [
-				"Dá acesso ao inventário de um bloco."
+				"Gives access to a block's inventory."
 			]
 			tasks: [
 				{
@@ -1398,7 +1398,7 @@
 			]
 		}
 		{
-			title: "Ponte de Inventário"
+			title: "Inventory Bridge"
 			dependencies: [
 				"20000000910025"
 			]
@@ -1428,7 +1428,7 @@
 			x: 20.2d
 			y: 6.9d
 			description: [
-				"Liga dois inventários."
+				"Links two inventories."
 			]
 			tasks: [
 				{
@@ -1442,7 +1442,7 @@
 			]
 		}
 		{
-			title: "Silo de Itens"
+			title: "Item Silo"
 			dependencies: [
 				"2000000000003086"
 			]
@@ -1472,7 +1472,7 @@
 			x: 17.6d
 			y: 1.1d
 			description: [
-				"Silo para muitos itens."
+				"A silo for lots of items."
 			]
 			tasks: [
 				{
@@ -1486,7 +1486,7 @@
 			]
 		}
 		{
-			title: "Vaso de Fluidos"
+			title: "Fluid Vessel"
 			dependencies: [
 				"2000000000003046"
 			]
@@ -1516,7 +1516,7 @@
 			x: 17.6d
 			y: 3.4d
 			description: [
-				"Tanque de fluidos de várias camadas."
+				"A multi-layer fluid tank."
 			]
 			tasks: [
 				{
@@ -1530,7 +1530,7 @@
 			]
 		}
 		{
-			title: "Calha de Latão"
+			title: "Brass Chute"
 			dependencies: [
 				"2000000000003031"
 			]
@@ -1560,7 +1560,7 @@
 			x: 17.6d
 			y: 5.8d
 			description: [
-				"Calha de latão."
+				"A brass chute."
 			]
 			tasks: [
 				{
@@ -1574,7 +1574,7 @@
 			]
 		}
 		{
-			title: "Catalisador Vazio"
+			title: "Empty Catalyst"
 			dependencies: [
 				"2000000000003003"
 			]
@@ -1604,7 +1604,7 @@
 			x: 0.0d
 			y: 17.4d
 			description: [
-				"Base de todos os catalisadores de ventilador."
+				"Base of all fan catalysts."
 			]
 			tasks: [
 				{
@@ -1618,7 +1618,7 @@
 			]
 		}
 		{
-			title: "Catalisador de Fundição"
+			title: "Smelting Catalyst"
 			dependencies: [
 				"20000000910030"
 			]
@@ -1648,7 +1648,7 @@
 			x: 2.6d
 			y: 14.0d
 			description: [
-				"Funde itens passando pelo ventilador."
+				"Smelts items passing through the fan."
 			]
 			tasks: [
 				{
@@ -1662,7 +1662,7 @@
 			]
 		}
 		{
-			title: "Catalisador de Defumação"
+			title: "Smoking Catalyst"
 			dependencies: [
 				"20000000910030"
 			]
@@ -1692,7 +1692,7 @@
 			x: 2.6d
 			y: 16.3d
 			description: [
-				"Defuma itens."
+				"Smokes items."
 			]
 			tasks: [
 				{
@@ -1706,7 +1706,7 @@
 			]
 		}
 		{
-			title: "Catalisador de Lavagem"
+			title: "Washing Catalyst"
 			dependencies: [
 				"20000000910030"
 			]
@@ -1736,7 +1736,7 @@
 			x: 2.6d
 			y: 18.6d
 			description: [
-				"Lava itens."
+				"Washes items."
 			]
 			tasks: [
 				{
@@ -1750,7 +1750,7 @@
 			]
 		}
 		{
-			title: "Catalisador de Assombração"
+			title: "Haunting Catalyst"
 			dependencies: [
 				"20000000910030"
 			]
@@ -1780,7 +1780,7 @@
 			x: 2.6d
 			y: 20.9d
 			description: [
-				"Assombra itens."
+				"Haunts items."
 			]
 			tasks: [
 				{
@@ -1794,7 +1794,7 @@
 			]
 		}
 		{
-			title: "Catalisador de Congelamento"
+			title: "Freezing Catalyst"
 			dependencies: [
 				"20000000910030"
 			]
@@ -1824,7 +1824,7 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Congela itens."
+				"Freezes items."
 			]
 			tasks: [
 				{
@@ -1838,7 +1838,7 @@
 			]
 		}
 		{
-			title: "Catalisador de Lixamento"
+			title: "Sanding Catalyst"
 			dependencies: [
 				"20000000910030"
 			]
@@ -1868,7 +1868,7 @@
 			x: 5.2d
 			y: 16.3d
 			description: [
-				"Lixa itens."
+				"Sands items."
 			]
 			tasks: [
 				{
@@ -1882,7 +1882,7 @@
 			]
 		}
 		{
-			title: "Catalisador de Murchamento"
+			title: "Withering Catalyst"
 			dependencies: [
 				"20000000910030"
 			]
@@ -1912,7 +1912,7 @@
 			x: 5.2d
 			y: 20.9d
 			description: [
-				"Murcha itens."
+				"Withers items."
 			]
 			tasks: [
 				{
@@ -1926,7 +1926,7 @@
 			]
 		}
 		{
-			title: "Bloco Copycat"
+			title: "Copycat Block"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1956,7 +1956,7 @@
 			x: 9.8d
 			y: 17.4d
 			description: [
-				"Copia o visual de outro bloco."
+				"Copies the look of another block."
 			]
 			tasks: [
 				{
@@ -1970,7 +1970,7 @@
 			]
 		}
 		{
-			title: "Rampa Copycat"
+			title: "Copycat Ramp"
 			dependencies: [
 				"20000000910039"
 			]
@@ -2000,7 +2000,7 @@
 			x: 12.4d
 			y: 14.0d
 			description: [
-				"Rampa que copia outro bloco."
+				"A ramp that copies another block."
 			]
 			tasks: [
 				{
@@ -2014,7 +2014,7 @@
 			]
 		}
 		{
-			title: "Camada Copycat"
+			title: "Copycat Layer"
 			dependencies: [
 				"20000000910039"
 			]
@@ -2044,7 +2044,7 @@
 			x: 12.4d
 			y: 16.3d
 			description: [
-				"Camada fina."
+				"A thin layer."
 			]
 			tasks: [
 				{
@@ -2058,7 +2058,7 @@
 			]
 		}
 		{
-			title: "Fatia Copycat"
+			title: "Copycat Slice"
 			dependencies: [
 				"20000000910039"
 			]
@@ -2088,7 +2088,7 @@
 			x: 12.4d
 			y: 18.6d
 			description: [
-				"Fatia fina."
+				"A thin slice."
 			]
 			tasks: [
 				{
@@ -2102,7 +2102,7 @@
 			]
 		}
 		{
-			title: "Engrenagem Copycat"
+			title: "Copycat Cogwheel"
 			dependencies: [
 				"2000000000003043"
 				"20000000910039"
@@ -2133,7 +2133,7 @@
 			x: 12.4d
 			y: 20.9d
 			description: [
-				"Engrenagem que copia outro bloco."
+				"A cogwheel that copies another block."
 			]
 			tasks: [
 				{
@@ -2147,7 +2147,7 @@
 			]
 		}
 		{
-			title: "Eixo Copycat"
+			title: "Copycat Shaft"
 			dependencies: [
 				"20000000910039"
 			]
@@ -2177,7 +2177,7 @@
 			x: 15.0d
 			y: 15.2d
 			description: [
-				"Eixo que copia outro bloco."
+				"A shaft that copies another block."
 			]
 			tasks: [
 				{
@@ -2191,7 +2191,7 @@
 			]
 		}
 		{
-			title: "Cano Copycat"
+			title: "Copycat Pipe"
 			dependencies: [
 				"2000000000003050"
 				"20000000910039"
@@ -2222,7 +2222,7 @@
 			x: 15.0d
 			y: 17.4d
 			description: [
-				"Cano de fluidos que copia outro bloco."
+				"A fluid pipe that copies another block."
 			]
 			tasks: [
 				{
@@ -2236,7 +2236,7 @@
 			]
 		}
 		{
-			title: "Escada de Mão Copycat"
+			title: "Copycat Ladder"
 			dependencies: [
 				"20000000910039"
 			]
@@ -2266,7 +2266,7 @@
 			x: 15.0d
 			y: 19.8d
 			description: [
-				"Escada de mão."
+				"A ladder."
 			]
 			tasks: [
 				{
@@ -2280,7 +2280,7 @@
 			]
 		}
 		{
-			title: "Picareta de Latão"
+			title: "Brass Pickaxe"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -2310,7 +2310,7 @@
 			x: 0.0d
 			y: 25.7d
 			description: [
-				"Ferramenta de latão do Stuff Additions."
+				"A brass tool from Stuff Additions."
 			]
 			tasks: [
 				{
@@ -2324,7 +2324,7 @@
 			]
 		}
 		{
-			title: "Espada de Latão"
+			title: "Brass Sword"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -2354,7 +2354,7 @@
 			x: 0.0d
 			y: 28.0d
 			description: [
-				"Espada de latão."
+				"A brass sword."
 			]
 			tasks: [
 				{
@@ -2368,7 +2368,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Latão"
+			title: "Brass Chestplate"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -2398,7 +2398,7 @@
 			x: 0.0d
 			y: 30.3d
 			description: [
-				"Armadura de latão."
+				"Brass armor."
 			]
 			tasks: [
 				{
@@ -2412,7 +2412,7 @@
 			]
 		}
 		{
-			title: "Picareta de Zinco"
+			title: "Zinc Pickaxe"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -2442,7 +2442,7 @@
 			x: 0.0d
 			y: 32.6d
 			description: [
-				"Ferramenta de zinco."
+				"A zinc tool."
 			]
 			tasks: [
 				{
@@ -2456,7 +2456,7 @@
 			]
 		}
 		{
-			title: "Peitoral de Zinco"
+			title: "Zinc Chestplate"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -2486,7 +2486,7 @@
 			x: 2.6d
 			y: 25.7d
 			description: [
-				"Armadura de zinco."
+				"Zinc armor."
 			]
 			tasks: [
 				{
@@ -2500,7 +2500,7 @@
 			]
 		}
 		{
-			title: "Picareta de Cobre"
+			title: "Copper Pickaxe"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -2530,7 +2530,7 @@
 			x: 2.6d
 			y: 28.0d
 			description: [
-				"Ferramenta de cobre."
+				"A copper tool."
 			]
 			tasks: [
 				{
@@ -2544,7 +2544,7 @@
 			]
 		}
 		{
-			title: "Jetpack de Andesito"
+			title: "Andesite Jetpack"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003041"
@@ -2577,7 +2577,7 @@
 			x: 2.6d
 			y: 30.3d
 			description: [
-				"Jetpack básico."
+				"A basic jetpack."
 			]
 			tasks: [
 				{
@@ -2591,7 +2591,7 @@
 			]
 		}
 		{
-			title: "Jetpack de Cobre"
+			title: "Copper Jetpack"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003046"
@@ -2624,7 +2624,7 @@
 			x: 5.2d
 			y: 28.0d
 			description: [
-				"Jetpack de cobre."
+				"A copper jetpack."
 			]
 			tasks: [
 				{
@@ -2638,7 +2638,7 @@
 			]
 		}
 		{
-			title: "Jetpack de Latão"
+			title: "Brass Jetpack"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003003"
@@ -2671,7 +2671,7 @@
 			x: 7.8d
 			y: 26.8d
 			description: [
-				"Jetpack de latão."
+				"A brass jetpack."
 			]
 			tasks: [
 				{
@@ -2685,7 +2685,7 @@
 			]
 		}
 		{
-			title: "Jetpack de Netherita"
+			title: "Netherite Jetpack"
 			dependencies: [
 				"2000000000003046"
 				"20000000910055"
@@ -2716,7 +2716,7 @@
 			x: 10.4d
 			y: 29.1d
 			description: [
-				"Jetpack mais forte."
+				"A stronger jetpack."
 			]
 			tasks: [
 				{
@@ -2730,7 +2730,7 @@
 			]
 		}
 		{
-			title: "Exoesqueleto de Latão"
+			title: "Brass Exoskeleton"
 			dependencies: [
 				"2000000000003001"
 				"20000000910049"
@@ -2761,7 +2761,7 @@
 			x: 5.2d
 			y: 30.3d
 			description: [
-				"Dá força extra ao usuário."
+				"Gives the wearer extra strength."
 			]
 			tasks: [
 				{
@@ -2775,7 +2775,7 @@
 			]
 		}
 		{
-			title: "Exoesqueleto de Netherita"
+			title: "Netherite Exoskeleton"
 			dependencies: [
 				"2000000000003046"
 				"20000000910057"
@@ -2806,7 +2806,7 @@
 			x: 7.8d
 			y: 29.1d
 			description: [
-				"Exoesqueleto mais forte."
+				"A stronger exoskeleton."
 			]
 			tasks: [
 				{
@@ -2820,7 +2820,7 @@
 			]
 		}
 		{
-			title: "Broca Portátil"
+			title: "Portable Drill"
 			dependencies: [
 				"2000000000003043"
 				"20000000910047"
@@ -2851,7 +2851,7 @@
 			x: 5.2d
 			y: 25.7d
 			description: [
-				"Broca que mina rápido."
+				"A drill that mines fast."
 			]
 			tasks: [
 				{
@@ -2865,7 +2865,7 @@
 			]
 		}
 		{
-			title: "Tanque de Combustível Pequeno"
+			title: "Small Fuel Tank"
 			dependencies: [
 				"2000000000003046"
 			]
@@ -2895,7 +2895,7 @@
 			x: 2.6d
 			y: 32.6d
 			description: [
-				"Tanque para jetpacks."
+				"A tank for jetpacks."
 			]
 			tasks: [
 				{
@@ -2909,7 +2909,7 @@
 			]
 		}
 		{
-			title: "Drone de Latão"
+			title: "Brass Drone"
 			dependencies: [
 				"1000000000001057"
 				"2000000000003001"
@@ -2942,7 +2942,7 @@
 			x: 5.2d
 			y: 32.6d
 			description: [
-				"Drone que trabalha para você."
+				"A drone that works for you."
 			]
 			tasks: [
 				{
@@ -2956,7 +2956,7 @@
 			]
 		}
 		{
-			title: "Controle de Drone"
+			title: "Drone Controller"
 			dependencies: [
 				"1000000000001057"
 				"20000000910061"
@@ -2987,7 +2987,7 @@
 			x: 7.8d
 			y: 31.4d
 			description: [
-				"Controle do drone."
+				"The drone's controller."
 			]
 			tasks: [
 				{
@@ -3001,7 +3001,7 @@
 			]
 		}
 		{
-			title: "Abelha Mecânica"
+			title: "Mechanical Bee"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -3031,7 +3031,7 @@
 			x: 15.0d
 			y: 28.0d
 			description: [
-				"Abelha de máquina, que colhe mel e leva itens."
+				"A machine bee that collects honey and carries items."
 			]
 			tasks: [
 				{
@@ -3045,7 +3045,7 @@
 			]
 		}
 		{
-			title: "Colmeia Mecânica"
+			title: "Mechanical Beehive"
 			dependencies: [
 				"2000000000003062"
 				"2000000000003043"
@@ -3077,7 +3077,7 @@
 			x: 17.6d
 			y: 25.7d
 			description: [
-				"Colmeia para abelhas mecânicas."
+				"A hive for mechanical bees."
 			]
 			tasks: [
 				{
@@ -3091,7 +3091,7 @@
 			]
 		}
 		{
-			title: "Apiário Mecânico"
+			title: "Mechanical Apiary"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003044"
@@ -3124,7 +3124,7 @@
 			x: 20.2d
 			y: 25.7d
 			description: [
-				"Apiário automático."
+				"An automatic apiary."
 			]
 			tasks: [
 				{
@@ -3138,7 +3138,7 @@
 			]
 		}
 		{
-			title: "Tanque de Mel"
+			title: "Honey Tank"
 			dependencies: [
 				"20000000910064"
 			]
@@ -3168,7 +3168,7 @@
 			x: 20.2d
 			y: 28.0d
 			description: [
-				"Guarda mel."
+				"Stores honey."
 			]
 			tasks: [
 				{
@@ -3182,7 +3182,7 @@
 			]
 		}
 		{
-			title: "Colmeia Portátil"
+			title: "Portable Beehive"
 			dependencies: [
 				"2000000000003061"
 				"20000000910064"
@@ -3213,7 +3213,7 @@
 			x: 20.2d
 			y: 30.3d
 			description: [
-				"Colmeia que se carrega."
+				"A hive you can carry."
 			]
 			tasks: [
 				{
@@ -3227,7 +3227,7 @@
 			]
 		}
 		{
-			title: "Porta de Carga"
+			title: "Cargo Port"
 			dependencies: [
 				"2000000000003025"
 				"2000000000003086"
@@ -3259,7 +3259,7 @@
 			x: 17.6d
 			y: 28.0d
 			description: [
-				"Porta de carga das abelhas."
+				"The bees' cargo port."
 			]
 			tasks: [
 				{
@@ -3273,7 +3273,7 @@
 			]
 		}
 		{
-			title: "Zapper de Esquemas"
+			title: "Schematic Zapper"
 			dependencies: [
 				"2000000000003062"
 				"20000000910063"
@@ -3304,7 +3304,7 @@
 			x: 17.6d
 			y: 30.3d
 			description: [
-				"Constrói esquemas com abelhas."
+				"Builds schematics with bees."
 			]
 			tasks: [
 				{

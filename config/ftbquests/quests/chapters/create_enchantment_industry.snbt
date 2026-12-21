@@ -117,7 +117,7 @@
 	]
 	quests: [
 		{
-			title: "Rebolo Mecânico"
+			title: "Mechanical Grindstone"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003002"
@@ -149,7 +149,7 @@
 			x: 0.0d
 			y: 1.1d
 			description: [
-				"Gira com força cinética e tritura itens com experiência, transformando-os em experiência líquida."
+				"Spins on kinetic force and grinds items that carry experience, turning them into liquid experience."
 			]
 			tasks: [
 				{
@@ -163,7 +163,7 @@
 			]
 		}
 		{
-			title: "Bloco de Experiência"
+			title: "Experience Block"
 			dependencies: [
 				"2000000000810001"
 				"2000000000003011"
@@ -195,7 +195,7 @@
 			x: 7.8d
 			y: 0.0d
 			description: [
-				"Comprima experiência líquida numa bacia com a prensa para obter o bloco sólido."
+				"Compress liquid experience in a basin with the press to get the solid block."
 			]
 			tasks: [
 				{
@@ -209,7 +209,7 @@
 			]
 		}
 		{
-			title: "Base de Bolo de Experiência"
+			title: "Experience Cake Base"
 			dependencies: [
 				"2000000000003011"
 			]
@@ -239,7 +239,7 @@
 			x: 0.0d
 			y: 3.4d
 			description: [
-				"Ovos, açúcar e lápis-lazúli compactados na bacia."
+				"Eggs, sugar and lapis lazuli compacted in the basin."
 			]
 			tasks: [
 				{
@@ -253,7 +253,7 @@
 			]
 		}
 		{
-			title: "Bolo de Experiência"
+			title: "Experience Cake"
 			dependencies: [
 				"2000000000810003"
 				"2000000000003037"
@@ -285,7 +285,7 @@
 			x: 7.8d
 			y: 6.9d
 			description: [
-				"Encha a base com experiência líquida usando o bico dosador."
+				"Fill the base with liquid experience using the spout."
 			]
 			tasks: [
 				{
@@ -299,7 +299,7 @@
 			]
 		}
 		{
-			title: "Fatia de Bolo de Experiência"
+			title: "Experience Cake Slice"
 			dependencies: [
 				"2000000000810004"
 			]
@@ -329,7 +329,7 @@
 			x: 10.4d
 			y: 9.2d
 			description: [
-				"Corte o bolo em fatias. Cada uma devolve experiência ao ser comida."
+				"Cut the cake into slices. Each one returns experience when eaten."
 			]
 			tasks: [
 				{
@@ -343,7 +343,7 @@
 			]
 		}
 		{
-			title: "Impressora"
+			title: "Printer"
 			dependencies: [
 				"2000000000003037"
 			]
@@ -373,7 +373,7 @@
 			x: 0.0d
 			y: 5.8d
 			description: [
-				"Copia o encantamento de um livro para outro item. Precisa de um bico dosador."
+				"Copies the enchantment from a book onto another item. Needs a spout."
 			]
 			tasks: [
 				{
@@ -387,7 +387,7 @@
 			]
 		}
 		{
-			title: "Encantador de Blaze"
+			title: "Blaze Enchanter"
 			dependencies: [
 				"2000000000093004"
 				"2000000000003012"
@@ -419,7 +419,7 @@
 			x: 7.8d
 			y: 2.3d
 			description: [
-				"Um queimador de blaze com mesa de encantamento: encanta itens com experiência líquida."
+				"A blaze burner with an enchanting table: enchants items using liquid experience."
 			]
 			tasks: [
 				{
@@ -433,7 +433,7 @@
 			]
 		}
 		{
-			title: "Forjador de Blaze"
+			title: "Blaze Forger"
 			dependencies: [
 				"2000000000003012"
 				"2000000000810001"
@@ -464,7 +464,7 @@
 			x: 7.8d
 			y: 4.6d
 			description: [
-				"Um queimador de blaze com bigorna: conserta e combina itens com experiência líquida."
+				"A blaze burner with an anvil: repairs and combines items using liquid experience."
 			]
 			tasks: [
 				{
@@ -478,7 +478,7 @@
 			]
 		}
 		{
-			title: "Lanterna de Experiência"
+			title: "Experience Lantern"
 			dependencies: [
 				"2000000000810002"
 				"2000000000003025"
@@ -509,7 +509,7 @@
 			x: 10.4d
 			y: 0.0d
 			description: [
-				"Uma lanterna que guarda experiência líquida."
+				"A lantern that stores liquid experience."
 			]
 			tasks: [
 				{
@@ -523,7 +523,7 @@
 			]
 		}
 		{
-			title: "Escotilha de Experiência"
+			title: "Experience Hatch"
 			dependencies: [
 				"2000000000810002"
 			]
@@ -553,7 +553,7 @@
 			x: 10.4d
 			y: 2.3d
 			description: [
-				"Escotilha de fluido usada para ligar a experiência às máquinas."
+				"A fluid hatch used to connect experience to the machines."
 			]
 			tasks: [
 				{
@@ -567,7 +567,7 @@
 			]
 		}
 		{
-			title: "Molde de Encantamento"
+			title: "Enchantment Mold"
 			dependencies: [
 				"2000000000810002"
 			]
@@ -597,7 +597,7 @@
 			x: 10.4d
 			y: 4.6d
 			description: [
-				"Prense um bloco de experiência para obter o molde usado na impressora."
+				"Press an experience block to get the mold used in the printer."
 			]
 			tasks: [
 				{
@@ -611,7 +611,7 @@
 			]
 		}
 		{
-			title: "Bloco de Super Experiência"
+			title: "Hyper Experience Block"
 			dependencies: [
 				"2000000000810002"
 			]
@@ -641,7 +641,7 @@
 			x: 10.4d
 			y: 6.9d
 			description: [
-				"Bloco raro de experiência concentrada, usado em moldes avançados."
+				"A rare block of concentrated experience, used in advanced molds."
 			]
 			tasks: [
 				{
@@ -655,7 +655,7 @@
 			]
 		}
 		{
-			title: "Pepita de Super Experiência"
+			title: "Hyper Experience Nugget"
 			dependencies: [
 				"2000000000810012"
 			]
@@ -685,7 +685,7 @@
 			x: 13.0d
 			y: 3.4d
 			description: [
-				"Cada bloco de super experiência vira 9 pepitas."
+				"Each hyper experience block turns into 9 nuggets."
 			]
 			tasks: [
 				{
@@ -699,7 +699,7 @@
 			]
 		}
 		{
-			title: "Molde de Super Encantamento"
+			title: "Hyper Enchantment Mold"
 			dependencies: [
 				"2000000000810012"
 				"2000000000003009"
@@ -730,7 +730,7 @@
 			x: 13.0d
 			y: 5.8d
 			description: [
-				"Prense um bloco de super experiência para obter o molde."
+				"Press a hyper experience block to get the mold."
 			]
 			tasks: [
 				{
@@ -744,7 +744,7 @@
 			]
 		}
 		{
-			title: "Infusor"
+			title: "Infuser"
 			dependencies: [
 				"2000000000003037"
 			]
@@ -774,7 +774,7 @@
 			x: 0.0d
 			y: 8.0d
 			description: [
-				"Infunde fluidos nos itens do Apothic Enchanting."
+				"Infuses fluids into Apothic Enchanting items."
 			]
 			tasks: [
 				{
@@ -788,7 +788,7 @@
 			]
 		}
 		{
-			title: "Estante de Latão"
+			title: "Brass Bookshelf"
 			dependencies: [
 				"2000000000090034"
 				"2000000000003062"
@@ -820,7 +820,7 @@
 			x: 2.6d
 			y: 1.1d
 			description: [
-				"Montagem sequencial a partir da estante do Fim com pérola."
+				"Sequenced assembly starting from the pearl End shelf."
 			]
 			tasks: [
 				{
@@ -834,7 +834,7 @@
 			]
 		}
 		{
-			title: "Bolsa Tecida do Ender"
+			title: "Ender Woven Bag"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003062"
@@ -866,7 +866,7 @@
 			x: 2.6d
 			y: 3.4d
 			description: [
-				"Bolsa que guarda itens e se liga ao Apothic Enchanting."
+				"A bag that stores items and ties into Apothic Enchanting."
 			]
 			tasks: [
 				{
@@ -880,7 +880,7 @@
 			]
 		}
 		{
-			title: "Aumentador de Afixos"
+			title: "Affix Amplifier"
 			dependencies: [
 				"1000000000001102"
 			]
@@ -910,7 +910,7 @@
 			x: 2.6d
 			y: 5.8d
 			description: [
-				"Peça central das máquinas de afixos do Apotheosis."
+				"Central piece of the Apotheosis affix machines."
 			]
 			tasks: [
 				{
@@ -924,7 +924,7 @@
 			]
 		}
 		{
-			title: "Compositor de Blaze"
+			title: "Blaze Composer"
 			dependencies: [
 				"2000000000810018"
 				"2000000000003012"
@@ -955,7 +955,7 @@
 			x: 7.8d
 			y: 9.2d
 			description: [
-				"Melhoria do queimador de blaze para trabalhar afixos do Apotheosis."
+				"Blaze burner upgrade for working Apotheosis affixes."
 			]
 			tasks: [
 				{
@@ -969,7 +969,7 @@
 			]
 		}
 		{
-			title: "Lapidador de Gemas"
+			title: "Gem Cutter"
 			dependencies: [
 				"1000000000001091"
 			]
@@ -999,7 +999,7 @@
 			x: 2.6d
 			y: 8.0d
 			description: [
-				"Corta gemas do Apotheosis usando poeira cristalina."
+				"Cuts Apotheosis gems using crystalline dust."
 			]
 			tasks: [
 				{
@@ -1013,7 +1013,7 @@
 			]
 		}
 		{
-			title: "Molde de Afixo de Latão"
+			title: "Brass Affix Mold"
 			dependencies: [
 				"1000000000001094"
 				"2000000000003022"
@@ -1044,7 +1044,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Montagem sequencial para o primeiro nível de afixos."
+				"Sequenced assembly for the first affix tier."
 			]
 			tasks: [
 				{
@@ -1058,7 +1058,7 @@
 			]
 		}
 		{
-			title: "Molde de Afixo de Cristal"
+			title: "Crystal Affix Mold"
 			dependencies: [
 				"2000000000003022"
 			]
@@ -1088,7 +1088,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Montagem sequencial para o nível intermediário de afixos."
+				"Sequenced assembly for the middle affix tier."
 			]
 			tasks: [
 				{
@@ -1102,7 +1102,7 @@
 			]
 		}
 		{
-			title: "Molde de Afixo Apoteótico"
+			title: "Apotheotic Affix Mold"
 			dependencies: [
 				"1000000000001102"
 				"2000000000003022"
@@ -1133,7 +1133,7 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Montagem sequencial para o nível mais alto de afixos."
+				"Sequenced assembly for the highest affix tier."
 			]
 			tasks: [
 				{

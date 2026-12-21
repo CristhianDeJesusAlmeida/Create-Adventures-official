@@ -33,7 +33,7 @@
 	]
 	quests: [
 		{
-			title: "Dicionário dos Espíritos"
+			title: "Dictionary of Spirits"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -63,7 +63,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"O livro-guia do Occultism. Ele ensina os rituais e os espíritos."
+				"Occultism's guide book. It teaches the rituals and the spirits."
 			]
 			tasks: [
 				{
@@ -77,7 +77,7 @@
 			]
 		}
 		{
-			title: "Giz Branco"
+			title: "White Chalk"
 			dependencies: [
 				"2000000000880001"
 			]
@@ -107,7 +107,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Desenha os círculos mágicos no chão."
+				"Draws magic circles on the ground."
 			]
 			tasks: [
 				{
@@ -121,7 +121,7 @@
 			]
 		}
 		{
-			title: "Giz Dourado"
+			title: "Golden Chalk"
 			dependencies: [
 				"2000000000880001"
 			]
@@ -151,7 +151,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Giz dourado para glifos avançados."
+				"Golden chalk for advanced glyphs."
 			]
 			tasks: [
 				{
@@ -165,7 +165,7 @@
 			]
 		}
 		{
-			title: "Giz Roxo"
+			title: "Purple Chalk"
 			dependencies: [
 				"2000000000880001"
 			]
@@ -195,7 +195,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Giz roxo para glifos de espíritos."
+				"Purple chalk for spirit glyphs."
 			]
 			tasks: [
 				{
@@ -209,7 +209,7 @@
 			]
 		}
 		{
-			title: "Giz Vermelho"
+			title: "Red Chalk"
 			dependencies: [
 				"2000000000880001"
 			]
@@ -239,7 +239,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Giz vermelho para glifos de poder."
+				"Red chalk for power glyphs."
 			]
 			tasks: [
 				{
@@ -253,7 +253,7 @@
 			]
 		}
 		{
-			title: "Pincel de Giz"
+			title: "Chalk Brush"
 			dependencies: [
 				"2000000000880002"
 			]
@@ -283,7 +283,7 @@
 			x: 7.8d
 			y: 0.0d
 			description: [
-				"Apaga e redesenha glifos."
+				"Erases and redraws glyphs."
 			]
 			tasks: [
 				{
@@ -297,7 +297,7 @@
 			]
 		}
 		{
-			title: "Tigela de Sacrifício"
+			title: "Sacrificial Bowl"
 			dependencies: [
 				"2000000000880001"
 			]
@@ -327,7 +327,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Tigela que recebe os itens do ritual."
+				"A bowl that receives the ritual's items."
 			]
 			tasks: [
 				{
@@ -341,7 +341,7 @@
 			]
 		}
 		{
-			title: "Tigela de Ritual Dourada"
+			title: "Golden Ritual Bowl"
 			dependencies: [
 				"2000000000880007"
 				"1000000000000007"
@@ -372,7 +372,7 @@
 			x: 7.8d
 			y: 2.3d
 			description: [
-				"Tigela mais forte para rituais maiores."
+				"A stronger bowl for bigger rituals."
 			]
 			tasks: [
 				{
@@ -386,7 +386,7 @@
 			]
 		}
 		{
-			title: "Tigela de Sacrifício de Prata"
+			title: "Silver Sacrificial Bowl"
 			dependencies: [
 				"2000000000880007"
 				"2000000000880017"
@@ -417,7 +417,7 @@
 			x: 7.8d
 			y: 4.6d
 			description: [
-				"Tigela de prata."
+				"A silver bowl."
 			]
 			tasks: [
 				{
@@ -431,7 +431,7 @@
 			]
 		}
 		{
-			title: "Vela Grande"
+			title: "Large Candle"
 			dependencies: [
 				"2000000000880011"
 			]
@@ -461,7 +461,7 @@
 			x: 7.8d
 			y: 6.9d
 			description: [
-				"Alimenta os glifos com a luz do ritual."
+				"Feeds the glyphs with the ritual's light."
 			]
 			tasks: [
 				{
@@ -475,7 +475,7 @@
 			]
 		}
 		{
-			title: "Sebo"
+			title: "Tallow"
 			dependencies: [
 				"2000000000880001"
 			]
@@ -505,7 +505,7 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Gordura usada em velas e tochas."
+				"Fat used in candles and torches."
 			]
 			tasks: [
 				{
@@ -519,7 +519,7 @@
 			]
 		}
 		{
-			title: "Tocha Espiritual"
+			title: "Spirit Torch"
 			dependencies: [
 				"2000000000880011"
 			]
@@ -549,7 +549,7 @@
 			x: 7.8d
 			y: 9.2d
 			description: [
-				"Tocha que repele espíritos."
+				"A torch that repels spirits."
 			]
 			tasks: [
 				{
@@ -563,7 +563,7 @@
 			]
 		}
 		{
-			title: "Lanterna Espiritual"
+			title: "Spirit Lantern"
 			dependencies: [
 				"2000000000880012"
 			]
@@ -593,7 +593,7 @@
 			x: 10.4d
 			y: 4.6d
 			description: [
-				"Lanterna espiritual."
+				"A spirit lantern."
 			]
 			tasks: [
 				{
@@ -607,7 +607,7 @@
 			]
 		}
 		{
-			title: "Fogueira Espiritual"
+			title: "Spirit Campfire"
 			dependencies: [
 				"2000000000880015"
 			]
@@ -637,7 +637,7 @@
 			x: 13.0d
 			y: 4.6d
 			description: [
-				"Fogueira que atrai espíritos."
+				"A campfire that attracts spirits."
 			]
 			tasks: [
 				{
@@ -651,7 +651,7 @@
 			]
 		}
 		{
-			title: "Cinzas do Outro Mundo"
+			title: "Otherworld Ashes"
 			dependencies: [
 				"2000000000880002"
 				"2000000000880008"
@@ -682,7 +682,7 @@
 			x: 20.2d
 			y: 0.0d
 			description: [
-				"Cinzas feitas no fogo espiritual."
+				"Ashes made in the spirit fire."
 			]
 			tasks: [
 				{
@@ -696,7 +696,7 @@
 			]
 		}
 		{
-			title: "Gema Sintonizada com Espíritos"
+			title: "Spirit-Attuned Gem"
 			dependencies: [
 				"2000000000880015"
 			]
@@ -726,7 +726,7 @@
 			x: 25.4d
 			y: 2.3d
 			description: [
-				"Gema que cria o elo com os espíritos."
+				"A gem that creates the link with spirits."
 			]
 			tasks: [
 				{
@@ -740,7 +740,7 @@
 			]
 		}
 		{
-			title: "Barra de Prata"
+			title: "Silver Ingot"
 			dependencies: [
 				"2000000000880001"
 			]
@@ -770,7 +770,7 @@
 			x: 17.6d
 			y: 2.3d
 			description: [
-				"Prata do Occultism, usada em ferramentas e tigelas."
+				"Occultism silver, used in tools and bowls."
 			]
 			tasks: [
 				{
@@ -784,7 +784,7 @@
 			]
 		}
 		{
-			title: "Barra de Iesnium"
+			title: "Iesnium Ingot"
 			dependencies: [
 				"2000000000880008"
 				"2000000000880017"
@@ -815,7 +815,7 @@
 			x: 20.2d
 			y: 2.3d
 			description: [
-				"Metal do Outro Mundo, base das ferramentas avançadas."
+				"Otherworld metal, the base of advanced tools."
 			]
 			tasks: [
 				{
@@ -829,7 +829,7 @@
 			]
 		}
 		{
-			title: "Gema da Alma"
+			title: "Soul Gem"
 			dependencies: [
 				"2000000000880016"
 			]
@@ -859,7 +859,7 @@
 			x: 28.0d
 			y: 1.1d
 			description: [
-				"Guarda a alma de uma criatura."
+				"Holds a creature's soul."
 			]
 			tasks: [
 				{
@@ -873,7 +873,7 @@
 			]
 		}
 		{
-			title: "Gema Trindade"
+			title: "Trinity Gem"
 			dependencies: [
 				"2000000000880019"
 				"2000000000880005"
@@ -904,7 +904,7 @@
 			x: 30.6d
 			y: 1.1d
 			description: [
-				"Gema de alto nível, feita por ritual."
+				"A high-tier gem, made by ritual."
 			]
 			tasks: [
 				{
@@ -918,7 +918,7 @@
 			]
 		}
 		{
-			title: "Pó de Witherite"
+			title: "Witherite Dust"
 			dependencies: [
 				"2000000000880005"
 				"2000000000880008"
@@ -949,7 +949,7 @@
 			x: 20.2d
 			y: 4.6d
 			description: [
-				"Pó raro, feito por ritual."
+				"A rare dust, made by ritual."
 			]
 			tasks: [
 				{
@@ -963,7 +963,7 @@
 			]
 		}
 		{
-			title: "Mel Amaldiçoado"
+			title: "Cursed Honey"
 			dependencies: [
 				"2000000000880008"
 			]
@@ -993,7 +993,7 @@
 			x: 22.8d
 			y: 0.0d
 			description: [
-				"Mel usado em rituais."
+				"Honey used in rituals."
 			]
 			tasks: [
 				{
@@ -1007,7 +1007,7 @@
 			]
 		}
 		{
-			title: "Pedra do Outro Mundo"
+			title: "Otherstone"
 			dependencies: [
 				"2000000000880008"
 			]
@@ -1037,7 +1037,7 @@
 			x: 22.8d
 			y: 2.3d
 			description: [
-				"Pedra do mundo espiritual."
+				"Stone from the spirit world."
 			]
 			tasks: [
 				{
@@ -1051,7 +1051,7 @@
 			]
 		}
 		{
-			title: "Tábuas do Outro Mundo"
+			title: "Otherplanks"
 			dependencies: [
 				"2000000000880008"
 			]
@@ -1081,7 +1081,7 @@
 			x: 22.8d
 			y: 4.6d
 			description: [
-				"Tábuas da madeira do outro mundo."
+				"Planks of otherworld wood."
 			]
 			tasks: [
 				{
@@ -1095,7 +1095,7 @@
 			]
 		}
 		{
-			title: "Óculos do Outro Mundo"
+			title: "Otherworld Goggles"
 			dependencies: [
 				"2000000000880027"
 				"2000000000880028"
@@ -1126,7 +1126,7 @@
 			x: 35.8d
 			y: 2.3d
 			description: [
-				"Mostram o que é invisível aos olhos."
+				"Show what is invisible to the eye."
 			]
 			tasks: [
 				{
@@ -1140,7 +1140,7 @@
 			]
 		}
 		{
-			title: "Lentes de Vidro"
+			title: "Glass Lenses"
 			dependencies: [
 				"2000000000880016"
 				"2000000000880001"
@@ -1171,7 +1171,7 @@
 			x: 28.0d
 			y: 3.4d
 			description: [
-				"Lentes simples."
+				"Simple lenses."
 			]
 			tasks: [
 				{
@@ -1185,7 +1185,7 @@
 			]
 		}
 		{
-			title: "Moldura de Lente"
+			title: "Lens Frame"
 			dependencies: [
 				"2000000000880026"
 			]
@@ -1215,7 +1215,7 @@
 			x: 30.6d
 			y: 3.4d
 			description: [
-				"Moldura para as lentes."
+				"A frame for the lenses."
 			]
 			tasks: [
 				{
@@ -1229,7 +1229,7 @@
 			]
 		}
 		{
-			title: "Lentes Infundidas"
+			title: "Infused Lenses"
 			dependencies: [
 				"2000000000880026"
 				"2000000000880027"
@@ -1261,7 +1261,7 @@
 			x: 33.2d
 			y: 2.3d
 			description: [
-				"Lentes carregadas de energia espiritual."
+				"Lenses charged with spirit energy."
 			]
 			tasks: [
 				{
@@ -1275,7 +1275,7 @@
 			]
 		}
 		{
-			title: "Faca de Açougueiro"
+			title: "Butcher Knife"
 			dependencies: [
 				"2000000000880001"
 				"1000000000000007"
@@ -1306,7 +1306,7 @@
 			x: 0.0d
 			y: 17.4d
 			description: [
-				"Colhe itens de criaturas."
+				"Harvests items from creatures."
 			]
 			tasks: [
 				{
@@ -1320,7 +1320,7 @@
 			]
 		}
 		{
-			title: "Faca de Açougueiro de Iesnium"
+			title: "Iesnium Butcher Knife"
 			dependencies: [
 				"2000000000880029"
 				"2000000000880018"
@@ -1351,7 +1351,7 @@
 			x: 2.6d
 			y: 15.2d
 			description: [
-				"Versão de Iesnium da faca."
+				"The Iesnium version of the knife."
 			]
 			tasks: [
 				{
@@ -1365,7 +1365,7 @@
 			]
 		}
 		{
-			title: "Picareta de Iesnium"
+			title: "Iesnium Pickaxe"
 			dependencies: [
 				"2000000000880018"
 			]
@@ -1395,7 +1395,7 @@
 			x: 2.6d
 			y: 17.4d
 			description: [
-				"Picareta forte, boa para minério."
+				"A strong pickaxe, good for ore."
 			]
 			tasks: [
 				{
@@ -1409,7 +1409,7 @@
 			]
 		}
 		{
-			title: "Bigorna de Iesnium"
+			title: "Iesnium Anvil"
 			dependencies: [
 				"2000000000880018"
 			]
@@ -1439,7 +1439,7 @@
 			x: 2.6d
 			y: 19.8d
 			description: [
-				"Bigorna para consertos mais fortes."
+				"An anvil for stronger repairs."
 			]
 			tasks: [
 				{
@@ -1453,7 +1453,7 @@
 			]
 		}
 		{
-			title: "Picareta Infundida"
+			title: "Infused Pickaxe"
 			dependencies: [
 				"2000000000880031"
 				"2000000000880016"
@@ -1484,7 +1484,7 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Picareta que minera um raio maior."
+				"A pickaxe that mines a larger radius."
 			]
 			tasks: [
 				{
@@ -1498,7 +1498,7 @@
 			]
 		}
 		{
-			title: "Varinha de Adivinhação"
+			title: "Divination Rod"
 			dependencies: [
 				"2000000000880016"
 			]
@@ -1528,7 +1528,7 @@
 			x: 5.2d
 			y: 16.3d
 			description: [
-				"Aponta onde há minério."
+				"Points to where there is ore."
 			]
 			tasks: [
 				{
@@ -1542,7 +1542,7 @@
 			]
 		}
 		{
-			title: "Livro de Ligação Vazio"
+			title: "Empty Book of Binding"
 			dependencies: [
 				"2000000000880048"
 				"2000000000880001"
@@ -1573,7 +1573,7 @@
 			x: 7.8d
 			y: 15.2d
 			description: [
-				"Livro usado para ligar espíritos."
+				"A book used to bind spirits."
 			]
 			tasks: [
 				{
@@ -1587,7 +1587,7 @@
 			]
 		}
 		{
-			title: "Livro de Ligação: Foliot"
+			title: "Book of Binding: Foliot"
 			dependencies: [
 				"2000000000880048"
 				"2000000000880035"
@@ -1619,7 +1619,7 @@
 			x: 10.4d
 			y: 17.4d
 			description: [
-				"Liga um foliot, o espírito mais simples."
+				"Binds a foliot, the simplest spirit."
 			]
 			tasks: [
 				{
@@ -1633,7 +1633,7 @@
 			]
 		}
 		{
-			title: "Livro de Ligação: Djinn"
+			title: "Book of Binding: Djinni"
 			dependencies: [
 				"2000000000880035"
 				"2000000000880036"
@@ -1664,7 +1664,7 @@
 			x: 13.0d
 			y: 16.3d
 			description: [
-				"Liga um djinn."
+				"Binds a djinni."
 			]
 			tasks: [
 				{
@@ -1678,7 +1678,7 @@
 			]
 		}
 		{
-			title: "Livro de Ligação: Afrit"
+			title: "Book of Binding: Afrit"
 			dependencies: [
 				"2000000000880048"
 				"2000000000880037"
@@ -1710,7 +1710,7 @@
 			x: 15.6d
 			y: 19.8d
 			description: [
-				"Liga um afrit."
+				"Binds an afrit."
 			]
 			tasks: [
 				{
@@ -1724,7 +1724,7 @@
 			]
 		}
 		{
-			title: "Livro de Ligação: Marid"
+			title: "Book of Binding: Marid"
 			dependencies: [
 				"2000000000880048"
 				"2000000000880038"
@@ -1755,7 +1755,7 @@
 			x: 18.2d
 			y: 18.6d
 			description: [
-				"Liga um marid."
+				"Binds a marid."
 			]
 			tasks: [
 				{
@@ -1769,7 +1769,7 @@
 			]
 		}
 		{
-			title: "Minerador Foliot"
+			title: "Foliot Miner"
 			dependencies: [
 				"2000000000880049"
 				"2000000000880031"
@@ -1801,7 +1801,7 @@
 			x: 13.0d
 			y: 18.6d
 			description: [
-				"Minerador espiritual simples."
+				"A simple spirit miner."
 			]
 			tasks: [
 				{
@@ -1815,7 +1815,7 @@
 			]
 		}
 		{
-			title: "Minerador Djinn de Minérios"
+			title: "Djinni Ore Miner"
 			dependencies: [
 				"2000000000880040"
 				"2000000000880031"
@@ -1847,7 +1847,7 @@
 			x: 15.6d
 			y: 15.2d
 			description: [
-				"Minerador espiritual de minérios."
+				"A spirit ore miner."
 			]
 			tasks: [
 				{
@@ -1861,7 +1861,7 @@
 			]
 		}
 		{
-			title: "Minerador Afrit de Profundezas"
+			title: "Afrit Deep Miner"
 			dependencies: [
 				"2000000000880041"
 				"2000000000880031"
@@ -1893,7 +1893,7 @@
 			x: 18.2d
 			y: 16.3d
 			description: [
-				"Minera as profundezas."
+				"Mines the depths."
 			]
 			tasks: [
 				{
@@ -1907,7 +1907,7 @@
 			]
 		}
 		{
-			title: "Minerador Marid Mestre"
+			title: "Master Marid Miner"
 			dependencies: [
 				"2000000000880042"
 				"2000000000880031"
@@ -1939,7 +1939,7 @@
 			x: 20.8d
 			y: 17.4d
 			description: [
-				"Minerador de alto nível."
+				"A high-tier miner."
 			]
 			tasks: [
 				{
@@ -1953,7 +1953,7 @@
 			]
 		}
 		{
-			title: "Minerador Antigo Eldritch"
+			title: "Ancient Eldritch Miner"
 			dependencies: [
 				"2000000000880043"
 				"2000000000880020"
@@ -1984,7 +1984,7 @@
 			x: 23.4d
 			y: 17.4d
 			description: [
-				"O minerador mais forte."
+				"The strongest miner."
 			]
 			tasks: [
 				{
@@ -1998,7 +1998,7 @@
 			]
 		}
 		{
-			title: "Cajado da Visão Verdadeira"
+			title: "Staff of True Sight"
 			dependencies: [
 				"2000000000880031"
 				"2000000000880034"
@@ -2031,7 +2031,7 @@
 			x: 15.6d
 			y: 17.4d
 			description: [
-				"Revela o que está oculto."
+				"Reveals what is hidden."
 			]
 			tasks: [
 				{
@@ -2045,7 +2045,7 @@
 			]
 		}
 		{
-			title: "Bússola da Vitalidade"
+			title: "Compass of Vitality"
 			dependencies: [
 				"2000000000880016"
 				"2000000000880019"
@@ -2076,7 +2076,7 @@
 			x: 7.8d
 			y: 17.4d
 			description: [
-				"Mostra a vida por perto."
+				"Shows life nearby."
 			]
 			tasks: [
 				{
@@ -2090,7 +2090,7 @@
 			]
 		}
 		{
-			title: "Tábua do Conhecimento"
+			title: "Tablet of Knowledge"
 			dependencies: [
 				"2000000000880016"
 				"2000000000880001"
@@ -2121,7 +2121,7 @@
 			x: 5.2d
 			y: 18.6d
 			description: [
-				"Guarda conhecimento de rituais."
+				"Holds knowledge of rituals."
 			]
 			tasks: [
 				{
@@ -2135,7 +2135,7 @@
 			]
 		}
 		{
-			title: "Livro Tabu"
+			title: "Forbidden Book"
 			dependencies: [
 				"2000000000880014"
 			]
@@ -2165,7 +2165,7 @@
 			x: 5.2d
 			y: 20.9d
 			description: [
-				"Livro proibido, feito no fogo espiritual."
+				"A forbidden book, made in the spirit fire."
 			]
 			tasks: [
 				{
@@ -2179,7 +2179,7 @@
 			]
 		}
 		{
-			title: "Lâmpada Mágica Vazia"
+			title: "Empty Magic Lamp"
 			dependencies: [
 				"2000000000880016"
 				"2000000000880019"
@@ -2210,7 +2210,7 @@
 			x: 7.8d
 			y: 19.8d
 			description: [
-				"Lâmpada que guarda um gênio."
+				"A lamp that holds a genie."
 			]
 			tasks: [
 				{
@@ -2224,7 +2224,7 @@
 			]
 		}
 		{
-			title: "Bolsa Surpreendentemente Substancial"
+			title: "Surprisingly Substantial Satchel"
 			dependencies: [
 				"2000000000880011"
 			]
@@ -2254,7 +2254,7 @@
 			x: 28.0d
 			y: 16.3d
 			description: [
-				"Bolsa grande para o dia a dia."
+				"A large bag for everyday use."
 			]
 			tasks: [
 				{
@@ -2268,7 +2268,7 @@
 			]
 		}
 		{
-			title: "Bolsa de Ritual: Aprendiz"
+			title: "Ritual Satchel: Apprentice"
 			dependencies: [
 				"2000000000880050"
 				"2000000000880008"
@@ -2299,7 +2299,7 @@
 			x: 30.6d
 			y: 15.2d
 			description: [
-				"Guarda itens de ritual."
+				"Holds ritual items."
 			]
 			tasks: [
 				{
@@ -2313,7 +2313,7 @@
 			]
 		}
 		{
-			title: "Bolsa de Ritual: Artesão"
+			title: "Ritual Satchel: Artisan"
 			dependencies: [
 				"2000000000880051"
 				"2000000000880018"
@@ -2344,7 +2344,7 @@
 			x: 33.2d
 			y: 15.2d
 			description: [
-				"Guarda mais itens de ritual."
+				"Holds more ritual items."
 			]
 			tasks: [
 				{
@@ -2358,7 +2358,7 @@
 			]
 		}
 		{
-			title: "Bolsa do Ender"
+			title: "Ender Satchel"
 			dependencies: [
 				"2000000000880050"
 				"2000000000093002"
@@ -2389,7 +2389,7 @@
 			x: 30.6d
 			y: 17.4d
 			description: [
-				"Bolsa com acesso ao baú do Ender."
+				"A bag with access to the Ender chest."
 			]
 			tasks: [
 				{
@@ -2403,7 +2403,7 @@
 			]
 		}
 		{
-			title: "Base do Atuador de Armazenamento"
+			title: "Storage Actuator Base"
 			dependencies: [
 				"2000000000880008"
 				"2000000000880018"
@@ -2434,7 +2434,7 @@
 			x: 33.2d
 			y: 17.4d
 			description: [
-				"Base do atuador de armazenamento dimensional."
+				"The base of the dimensional storage actuator."
 			]
 			tasks: [
 				{
@@ -2448,7 +2448,7 @@
 			]
 		}
 		{
-			title: "Atuador de Armazenamento Dimensional"
+			title: "Dimensional Storage Actuator"
 			dependencies: [
 				"2000000000880054"
 			]
@@ -2478,7 +2478,7 @@
 			x: 35.8d
 			y: 16.3d
 			description: [
-				"Liga o armazenamento a outra dimensão."
+				"Links storage to another dimension."
 			]
 			tasks: [
 				{
@@ -2492,7 +2492,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Armazenamento Dimensional"
+			title: "Dimensional Storage Stabilizer"
 			dependencies: [
 				"2000000000880055"
 			]
@@ -2522,7 +2522,7 @@
 			x: 38.4d
 			y: 15.2d
 			description: [
-				"Estabilizador básico."
+				"A basic stabilizer."
 			]
 			tasks: [
 				{
@@ -2536,7 +2536,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Armazenamento, Nível 1"
+			title: "Storage Stabilizer, Tier 1"
 			dependencies: [
 				"2000000000880056"
 				"2000000000880016"
@@ -2567,7 +2567,7 @@
 			x: 41.0d
 			y: 14.0d
 			description: [
-				"Mais capacidade."
+				"More capacity."
 			]
 			tasks: [
 				{
@@ -2581,7 +2581,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Armazenamento, Nível 2"
+			title: "Storage Stabilizer, Tier 2"
 			dependencies: [
 				"2000000000880057"
 				"2000000000880016"
@@ -2612,7 +2612,7 @@
 			x: 43.6d
 			y: 15.2d
 			description: [
-				"Mais capacidade."
+				"More capacity."
 			]
 			tasks: [
 				{
@@ -2626,7 +2626,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Armazenamento, Nível 3"
+			title: "Storage Stabilizer, Tier 3"
 			dependencies: [
 				"2000000000880058"
 			]
@@ -2656,7 +2656,7 @@
 			x: 46.2d
 			y: 16.3d
 			description: [
-				"Mais capacidade."
+				"More capacity."
 			]
 			tasks: [
 				{
@@ -2670,7 +2670,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Armazenamento, Nível 4"
+			title: "Storage Stabilizer, Tier 4"
 			dependencies: [
 				"2000000000880059"
 			]
@@ -2700,7 +2700,7 @@
 			x: 48.8d
 			y: 16.3d
 			description: [
-				"Mais capacidade."
+				"More capacity."
 			]
 			tasks: [
 				{
@@ -2714,7 +2714,7 @@
 			]
 		}
 		{
-			title: "Estabilizador de Armazenamento, Nível 5"
+			title: "Storage Stabilizer, Tier 5"
 			dependencies: [
 				"2000000000880060"
 			]
@@ -2744,7 +2744,7 @@
 			x: 51.4d
 			y: 16.3d
 			description: [
-				"O maior estabilizador."
+				"The largest stabilizer."
 			]
 			tasks: [
 				{
@@ -2758,7 +2758,7 @@
 			]
 		}
 		{
-			title: "Acessador de Armazenamento Inerte"
+			title: "Inert Storage Accessor"
 			dependencies: [
 				"2000000000880016"
 				"2000000000880055"
@@ -2789,7 +2789,7 @@
 			x: 38.4d
 			y: 17.4d
 			description: [
-				"Controle remoto ainda sem energia."
+				"A remote control with no power yet."
 			]
 			tasks: [
 				{
@@ -2803,7 +2803,7 @@
 			]
 		}
 		{
-			title: "Acessador de Armazenamento"
+			title: "Storage Accessor"
 			dependencies: [
 				"2000000000880062"
 				"2000000000880020"
@@ -2834,7 +2834,7 @@
 			x: 41.0d
 			y: 16.3d
 			description: [
-				"Acessa o armazenamento à distância."
+				"Accesses storage from a distance."
 			]
 			tasks: [
 				{
@@ -2848,7 +2848,7 @@
 			]
 		}
 		{
-			title: "Buraco de Minhoca Estável"
+			title: "Stable Wormhole"
 			dependencies: [
 				"2000000000880020"
 			]
@@ -2878,7 +2878,7 @@
 			x: 41.0d
 			y: 18.6d
 			description: [
-				"Liga duas posições de forma estável."
+				"Links two positions stably."
 			]
 			tasks: [
 				{
@@ -2892,7 +2892,7 @@
 			]
 		}
 		{
-			title: "Buraco de Minhoca de Entidades"
+			title: "Entity Wormhole"
 			dependencies: [
 				"2000000000880064"
 			]
@@ -2922,7 +2922,7 @@
 			x: 43.6d
 			y: 17.4d
 			description: [
-				"Transporta entidades."
+				"Transports entities."
 			]
 			tasks: [
 				{

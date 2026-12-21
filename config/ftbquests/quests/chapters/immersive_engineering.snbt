@@ -21,7 +21,7 @@
 	]
 	quests: [
 		{
-			title: "Martelo do Engenheiro"
+			title: "Engineer's Hammer"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -47,7 +47,7 @@
 			shape: "gear"
 			size: 2.0d
 			description: [
-				"O martelo é a ferramenta central do Immersive Engineering: monta as estruturas multibloco e transforma lingotes em placas."
+				"The hammer is Immersive Engineering's central tool: it assembles multiblock structures and turns ingots into plates."
 			]
 			tasks: [
 				{
@@ -60,7 +60,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Manual do Engenheiro"
+			title: "Engineer's Manual"
 			dependencies: [
 				"2000000000095001"
 			]
@@ -84,7 +84,7 @@
 				}
 			]
 			description: [
-				"O manual explica cada máquina do mod, com receitas e esquemas das estruturas multibloco."
+				"The manual explains every machine in the mod, with recipes and diagrams of the multiblock structures."
 			]
 			tasks: [
 				{
@@ -103,7 +103,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095003"
 			description: [
-				"Ferramenta para cortar fios e conectores. Ela também ajuda em ligações com cabos."
+				"A tool for cutting wires and connectors. It also helps with cable connections."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -139,7 +139,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095004"
 			description: [
-				"Chave de fenda do engenheiro. Gira e configura blocos e máquinas."
+				"The engineer's screwdriver. Rotates and configures blocks and machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -175,7 +175,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095005"
 			description: [
-				"Multímetro do engenheiro. Mede a energia e a carga de uma rede."
+				"The engineer's multimeter. Measures the energy and load of a network."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -211,7 +211,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095006"
 			description: [
-				"Placa de ferro, feita no martelo ou na prensa."
+				"An iron plate, made with the hammer or the press."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -254,7 +254,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095007"
 			description: [
-				"Tijolo de coque, para a coqueria."
+				"Coke brick, for the coke oven."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -285,7 +285,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Forno de Coque"
+			title: "Coke Oven"
 			dependencies: [
 				"2000000000095007"
 			]
@@ -309,7 +309,7 @@
 				}
 			]
 			description: [
-				"Monte o Forno de Coque seguindo o esquema do manual e ative-o com o martelo. Clique na quest quando ele estiver funcionando."
+				"Build the Coke Oven following the manual's diagram and activate it with the hammer. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -327,7 +327,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095009"
 			description: [
-				"Coque, feito de carvão na coqueria. Serve de combustível e de matéria-prima do aço."
+				"Coke, made from coal in the coke oven. Works as fuel and as the raw material for steel."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -364,7 +364,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095010"
 			description: [
-				"Balde de creosoto. Usado em madeira tratada e em outros materiais."
+				"A bucket of creosote. Used on treated wood and other materials."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -400,7 +400,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095011"
 			description: [
-				"Madeira tratada com creosoto. Base de postes, estruturas e engenharia."
+				"Wood treated with creosote. The base of poles, structures and engineering."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -437,7 +437,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095012"
 			description: [
-				"Tijolo para o alto-forno."
+				"Brick for the blast furnace."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -468,7 +468,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Alto-Forno"
+			title: "Blast Furnace"
 			dependencies: [
 				"2000000000095012"
 			]
@@ -494,7 +494,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Monte o Alto-Forno com o esquema do manual. Clique na quest quando ele estiver pronto."
+				"Build the Blast Furnace using the manual's diagram. Click the quest once it is ready."
 			]
 			tasks: [
 				{
@@ -512,7 +512,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095014"
 			description: [
-				"Aço, feito no alto-forno com ferro e coque. É a base de equipamentos avançados."
+				"Steel, made in the blast furnace from iron and coke. It is the base of advanced equipment."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -551,7 +551,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095015"
 			description: [
-				"Pré-aquecedor do alto-forno, que acelera o processo."
+				"Blast furnace preheater, which speeds up the process."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -587,7 +587,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095016"
 			description: [
-				"Tijolo refratário do forno de ligas."
+				"Fireclay brick for the alloy furnace."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -618,7 +618,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Fornalha de Ligas"
+			title: "Alloy Smelter"
 			dependencies: [
 				"2000000000095016"
 			]
@@ -642,7 +642,7 @@
 				}
 			]
 			description: [
-				"Monte a Fornalha de Ligas, que combina dois metais em um. Clique na quest quando ela estiver funcionando."
+				"Build the Alloy Smelter, which combines two metals into one. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -661,7 +661,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095018"
 			description: [
-				"Constantan, liga de cobre e níquel. Entra em máquinas e em fios."
+				"Constantan, a copper and nickel alloy. Goes into machines and wires."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -702,7 +702,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095019"
 			description: [
-				"Bauxita, minério do alumínio."
+				"Bauxite, the ore of aluminum."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -763,7 +763,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095020"
 			description: [
-				"Alumínio, que é leve e entra em muitos blocos de estrutura."
+				"Aluminum, which is light and goes into many structure blocks."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -819,7 +819,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095021"
 			description: [
-				"Componente mecânico de ferro, usado em máquinas."
+				"An iron mechanical component, used in machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -856,7 +856,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095022"
 			description: [
-				"Tubo de vácuo, feito de vidro e cobre. Base da eletrônica do Immersive Engineering."
+				"A vacuum tube, made of glass and copper. The base of Immersive Engineering's electronics."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -893,7 +893,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095023"
 			description: [
-				"Placa de circuito, base dos componentes eletrônicos."
+				"A circuit board, the base of electronic components."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -929,7 +929,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095024"
 			description: [
-				"Componente eletrônico, usado em máquinas elétricas."
+				"An electronic component, used in electric machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -966,7 +966,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095025"
 			description: [
-				"Componente eletrônico avançado, para máquinas mais complexas."
+				"An advanced electronic component, for more complex machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1002,7 +1002,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095026"
 			description: [
-				"Componente mecânico de aço, usado em máquinas pesadas."
+				"A steel mechanical component, used in heavy machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1039,7 +1039,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095027"
 			description: [
-				"Bloco de engenharia leve, usado em máquinas como a fábrica de tijolos."
+				"A light engineering block, used in machines such as the brick factory."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1076,7 +1076,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095028"
 			description: [
-				"Chapa metálica de ferro, usada em construção e máquinas."
+				"An iron sheet metal, used in construction and machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1113,7 +1113,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095029"
 			description: [
-				"Bloco de engenharia de redstone, usado em máquinas elétricas."
+				"A redstone engineering block, used in electric machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1150,7 +1150,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095030"
 			description: [
-				"Andaime de aço, para subir e construir estruturas."
+				"Steel scaffolding, for climbing and building structures."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1187,7 +1187,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095031"
 			description: [
-				"Bloco de engenharia pesada, usado em máquinas grandes."
+				"A heavy engineering block, used in large machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1224,7 +1224,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095032"
 			description: [
-				"Chapa metálica de aço."
+				"A steel sheet metal."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1262,7 +1262,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095033"
 			description: [
-				"Bloco gerador, usado na construção do dínamo e de geradores."
+				"A generator block, used to build the dynamo and generators."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1304,7 +1304,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095034"
 			description: [
-				"Fio de cobre, usado em bobinas e conexões de baixa tensão."
+				"Copper wire, used in coils and low-voltage connections."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1341,7 +1341,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095035"
 			description: [
-				"Conector de baixa tensão, que liga máquinas por fios."
+				"A low-voltage connector, which links machines with wires."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1378,7 +1378,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095036"
 			description: [
-				"Bobina de fio de baixa tensão (LV)."
+				"A low-voltage (LV) wire coil."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1416,7 +1416,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095037"
 			description: [
-				"Dínamo cinético. Transforma força de rotação em energia."
+				"The kinetic dynamo. Turns rotational force into energy."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1452,7 +1452,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095038"
 			description: [
-				"Moinho de vento, que gira com o vento e gera força mecânica."
+				"A windmill, which turns with the wind and generates mechanical force."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1500,7 +1500,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095039"
 			description: [
-				"Roda d'água, que gira com a água e gera força mecânica."
+				"A water wheel, which turns with the water and generates mechanical force."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1543,7 +1543,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095040"
 			description: [
-				"Gerador termoelétrico, que usa calor e lava para gerar energia."
+				"A thermoelectric generator, which uses heat and lava to generate energy."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1579,7 +1579,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095041"
 			description: [
-				"Acumulador de baixa tensão (LV), que guarda energia."
+				"A low-voltage (LV) capacitor, which stores energy."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1616,7 +1616,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095042"
 			description: [
-				"Conector de média tensão (MV)."
+				"A medium-voltage (MV) connector."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1654,7 +1654,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095043"
 			description: [
-				"Acumulador de média tensão (MV)."
+				"A medium-voltage (MV) capacitor."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1690,7 +1690,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095044"
 			description: [
-				"Conector de alta tensão (HV)."
+				"A high-voltage (HV) connector."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1728,7 +1728,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095045"
 			description: [
-				"Acumulador de alta tensão (HV)."
+				"A high-voltage (HV) capacitor."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1765,7 +1765,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095046"
 			description: [
-				"Transformador, que liga redes de tensões diferentes."
+				"A transformer, which links networks of different voltages."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1803,7 +1803,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095047"
 			description: [
-				"Transformador de alta tensão (HV)."
+				"A high-voltage (HV) transformer."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1840,7 +1840,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095048"
 			description: [
-				"Bobina de fio de média tensão (MV)."
+				"A medium-voltage (MV) wire coil."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1877,7 +1877,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095049"
 			description: [
-				"Bobina de fio de alta tensão (HV)."
+				"A high-voltage (HV) wire coil."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1914,7 +1914,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095050"
 			description: [
-				"Estação de carga para itens elétricos do pack."
+				"A charging station for the pack's electric items."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1951,7 +1951,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095051"
 			description: [
-				"Eletroímã, usado em máquinas que movem materiais."
+				"An electromagnet, used in machines that move materials."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1981,7 +1981,7 @@
 			y: -8.0d
 		}
 		{
-			title: "Britador"
+			title: "Crusher"
 			dependencies: [
 				"2000000000095027"
 				"2000000000095014"
@@ -2006,7 +2006,7 @@
 				}
 			]
 			description: [
-				"Monte o Britador, que tritura minérios e dobra o rendimento deles. Clique na quest quando ele estiver funcionando."
+				"Build the Crusher, which grinds ores and doubles their yield. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2018,7 +2018,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Prensa de Metal"
+			title: "Metal Press"
 			dependencies: [
 				"2000000000095027"
 				"2000000000095014"
@@ -2043,7 +2043,7 @@
 				}
 			]
 			description: [
-				"Monte a Prensa de Metal, que molda lingotes em placas, hastes, fios e engrenagens. Clique na quest quando ela estiver funcionando."
+				"Build the Metal Press, which shapes ingots into plates, rods, wires and gears. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2062,7 +2062,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095054"
 			description: [
-				"Molde de placa para a prensa de metal."
+				"A plate mold for the metal press."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2107,7 +2107,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Serraria"
+			title: "Sawmill"
 			dependencies: [
 				"2000000000095027"
 				"2000000000095014"
@@ -2132,7 +2132,7 @@
 				}
 			]
 			description: [
-				"Monte a Serraria. Clique na quest quando ela estiver funcionando."
+				"Build the Sawmill. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2144,7 +2144,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Espremedor"
+			title: "Squeezer"
 			dependencies: [
 				"2000000000095031"
 			]
@@ -2168,7 +2168,7 @@
 				}
 			]
 			description: [
-				"Monte o Espremedor, que extrai óleo de sementes. Clique na quest quando ele estiver funcionando."
+				"Build the Squeezer, which extracts oil from seeds. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2180,7 +2180,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Fermentador"
+			title: "Fermenter"
 			dependencies: [
 				"2000000000095031"
 			]
@@ -2204,7 +2204,7 @@
 				}
 			]
 			description: [
-				"Monte o Fermentador, que transforma plantas em etanol. Clique na quest quando ele estiver funcionando."
+				"Build the Fermenter, which turns plants into ethanol. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2216,7 +2216,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Refinaria"
+			title: "Refinery"
 			dependencies: [
 				"2000000000095056"
 				"2000000000095057"
@@ -2243,7 +2243,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Monte a Refinaria, que mistura etanol e óleo para fazer biodiesel. Clique na quest quando ela estiver funcionando."
+				"Build the Refinery, which mixes ethanol and oil to make biodiesel. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2261,7 +2261,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095059"
 			description: [
-				"Balde de óleo vegetal, da prensa de sementes."
+				"A bucket of plant oil, from the seed press."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2297,7 +2297,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095060"
 			description: [
-				"Balde de etanol, que vem da fermentação."
+				"A bucket of ethanol, which comes from fermentation."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2335,7 +2335,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095061"
 			description: [
-				"Balde de biodiesel, que alimenta geradores."
+				"A bucket of biodiesel, which fuels generators."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2365,7 +2365,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Gerador a Diesel"
+			title: "Diesel Generator"
 			dependencies: [
 				"2000000000095061"
 			]
@@ -2389,7 +2389,7 @@
 				}
 			]
 			description: [
-				"Monte o Gerador a Diesel, que queima biodiesel para gerar energia de média tensão. Clique na quest quando ele estiver funcionando."
+				"Build the Diesel Generator, which burns biodiesel to generate medium-voltage energy. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2408,7 +2408,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095063"
 			description: [
-				"Eletrodo de grafite, usado no forno a arco elétrico."
+				"A graphite electrode, used in the electric arc furnace."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2439,7 +2439,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Forno a Arco"
+			title: "Arc Furnace"
 			dependencies: [
 				"2000000000095063"
 				"2000000000095031"
@@ -2464,7 +2464,7 @@
 				}
 			]
 			description: [
-				"Monte o Forno a Arco, que funde metais com eletrodos de grafite. Clique na quest quando ele estiver funcionando."
+				"Build the Arc Furnace, which smelts metals with graphite electrodes. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2476,7 +2476,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Montador"
+			title: "Assembler"
 			dependencies: [
 				"2000000000095031"
 				"2000000000095029"
@@ -2502,7 +2502,7 @@
 				}
 			]
 			description: [
-				"Monte o Montador, que fabrica itens a partir de receitas. Clique na quest quando ele estiver funcionando."
+				"Build the Assembler, which crafts items from recipes. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2514,7 +2514,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Engarrafadora"
+			title: "Bottling Machine"
 			dependencies: [
 				"2000000000095031"
 				"2000000000095029"
@@ -2539,7 +2539,7 @@
 				}
 			]
 			description: [
-				"Monte a Engarrafadora, que enche e esvazia recipientes com líquidos. Clique na quest quando ela estiver funcionando."
+				"Build the Bottling Machine, which fills and empties containers with liquids. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2558,7 +2558,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095067"
 			description: [
-				"Roda de caçambas, que extrai minérios do chão em grande escala."
+				"A bucket wheel, which extracts ores from the ground on a large scale."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2588,7 +2588,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Escavadeira"
+			title: "Excavator"
 			dependencies: [
 				"2000000000095067"
 			]
@@ -2614,7 +2614,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Monte a Escavadeira e a roda para minerar veios do subsolo. Clique na quest quando ela estiver funcionando."
+				"Build the Excavator and the wheel to mine underground veins. Click the quest once it is working."
 			]
 			tasks: [
 				{
@@ -2632,7 +2632,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095069"
 			description: [
-				"Cano de fluidos, que leva líquidos entre máquinas."
+				"A fluid pipe, which carries liquids between machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2669,7 +2669,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095070"
 			description: [
-				"Válvula de cano, que controla o fluxo de líquidos."
+				"A pipe valve, which controls the flow of liquids."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2706,7 +2706,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095071"
 			description: [
-				"Bomba de fluidos."
+				"A fluid pump."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2742,7 +2742,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095072"
 			description: [
-				"Roteador de fluidos, que separa líquidos por filtro."
+				"A fluid router, which sorts liquids by filter."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2778,7 +2778,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095073"
 			description: [
-				"Saída de fluidos, que solta líquidos no mundo."
+				"A fluid outlet, which releases liquids into the world."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2814,7 +2814,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095074"
 			description: [
-				"Calha de chapa de ferro para itens."
+				"An iron sheet metal chute for items."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2865,7 +2865,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095075"
 			description: [
-				"Esteira, que leva itens e entidades."
+				"A conveyor belt, which carries items and entities."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2917,7 +2917,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095076"
 			description: [
-				"Roteador de itens, que separa itens por filtro."
+				"An item router, which sorts items by filter."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2954,7 +2954,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095077"
 			description: [
-				"Agrupador de itens, que libera lotes."
+				"An item batcher, which releases batches."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2990,7 +2990,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095078"
 			description: [
-				"Revólver do engenheiro, uma arma de fogo."
+				"The engineer's revolver, a firearm."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3026,7 +3026,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095079"
 			description: [
-				"Melhoria do revólver que adiciona uma baioneta."
+				"A revolver upgrade that adds a bayonet."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3064,7 +3064,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095080"
 			description: [
-				"Melhoria do revólver que amplifica o disparo com eletricidade."
+				"A revolver upgrade that amplifies the shot with electricity."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3101,7 +3101,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095081"
 			description: [
-				"Melhoria do revólver para um carregador maior."
+				"A revolver upgrade for a larger magazine."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3138,7 +3138,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095082"
 			description: [
-				"Carregador rápido do revólver."
+				"A revolver speedloader."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3174,7 +3174,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095083"
 			description: [
-				"Canhão elétrico que usa energia para disparar projéteis."
+				"An electric cannon that uses energy to fire projectiles."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3210,7 +3210,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095084"
 			description: [
-				"Mira de precisão para o canhão elétrico."
+				"A precision scope for the electric cannon."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3246,7 +3246,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095085"
 			description: [
-				"Dissipadores avançados que resfriam o canhão."
+				"Advanced heat sinks that cool the cannon."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3285,7 +3285,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095086"
 			description: [
-				"Lança-químicos, que dispara fluidos como creosoto ou combustível."
+				"A chemical thrower, which fires fluids such as creosote or fuel."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3323,7 +3323,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095087"
 			description: [
-				"Bico focalizador para o lança-químicos."
+				"A focusing nozzle for the chemical thrower."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3362,7 +3362,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095088"
 			description: [
-				"Tanque múltiplo para o lança-químicos."
+				"A multi-tank for the chemical thrower."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3401,7 +3401,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095089"
 			description: [
-				"Broca de mineração, que usa combustível e é melhorada com peças."
+				"A mining drill, which uses fuel and is upgraded with parts."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3437,7 +3437,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095090"
 			description: [
-				"Cabeça de broca de ferro."
+				"An iron drill head."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3479,7 +3479,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095091"
 			description: [
-				"Sistema de lubrificação avançado para a broca."
+				"An advanced lubrication system for the drill."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3516,7 +3516,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095092"
 			description: [
-				"Tanque grande para a broca."
+				"A large tank for the drill."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3553,7 +3553,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095093"
 			description: [
-				"Tanque de ar pressurizado para usar a broca debaixo d'água."
+				"A pressurized air tank for using the drill underwater."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3590,7 +3590,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095094"
 			description: [
-				"Brocas adicionais que aumentam o dano."
+				"Extra drill bits that increase damage."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3627,7 +3627,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095095"
 			description: [
-				"Ácido que amolece a rocha e dá fortuna à broca."
+				"An acid that softens rock and gives the drill Fortune."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3665,7 +3665,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095096"
 			description: [
-				"Serra elétrica, ferramenta que corta madeira com eficiência."
+				"An electric saw, a tool that cuts wood efficiently."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3701,7 +3701,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095097"
 			description: [
-				"Aljava de lâminas reservas para a serra."
+				"A quiver of spare blades for the saw."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3738,7 +3738,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095098"
 			description: [
-				"Lâmina da serra elétrica."
+				"A chainsaw blade."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3785,7 +3785,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095099"
 			description: [
-				"Gancho aéreo, que desliza por fios elétricos e linhas."
+				"A grappling hook, which slides along electric wires and lines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3823,7 +3823,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095100"
 			description: [
-				"Motor de alto torque para o gancho aéreo."
+				"A high-torque motor for the grappling hook."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3859,7 +3859,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095101"
 			description: [
-				"Empunhadura isolada do gancho aéreo."
+				"An insulated grip for the grappling hook."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3895,7 +3895,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095102"
 			description: [
-				"Ganchos pesados que causam mais dano."
+				"Heavy hooks that deal more damage."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3931,7 +3931,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095103"
 			description: [
-				"Escudo pesado, com placas de metal."
+				"A heavy shield, with metal plates."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3967,7 +3967,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095104"
 			description: [
-				"Flash do escudo, que cega quem está perto."
+				"The shield's flash, which blinds whoever is nearby."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4004,7 +4004,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095105"
 			description: [
-				"Emissores de choque para o escudo."
+				"Shock emitters for the shield."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4040,7 +4040,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095106"
 			description: [
-				"Luva magnética do escudo, que recupera o que foi lançado."
+				"The shield's magnetic glove, which retrieves what was thrown."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4076,7 +4076,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095107"
 			description: [
-				"Mochila de acumuladores que carrega itens e armas elétricas."
+				"A capacitor backpack that carries items and electric weapons."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4112,7 +4112,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095108"
 			description: [
-				"Antena de carga da mochila de energia."
+				"A charging antenna for the powerpack."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4150,7 +4150,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095109"
 			description: [
-				"Carregador de indução da mochila de energia."
+				"An induction charger for the powerpack."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4188,7 +4188,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095110"
 			description: [
-				"Eletroímã portátil da mochila de energia."
+				"A portable electromagnet for the powerpack."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4226,7 +4226,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095111"
 			description: [
-				"Bobina de Tesla em miniatura para a mochila de energia."
+				"A miniature Tesla coil for the powerpack."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4262,7 +4262,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095112"
 			description: [
-				"Caixa de ferramentas do engenheiro, com espaço para ferramentas e componentes."
+				"The engineer's toolbox, with room for tools and components."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4298,7 +4298,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095113"
 			description: [
-				"Protetores de ouvido, que reduzem os sons do jogo."
+				"Earmuffs, which reduce the game's sounds."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4334,7 +4334,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095114"
 			description: [
-				"Galão de combustível, que carrega líquidos."
+				"A fuel canister, which carries liquids."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4370,7 +4370,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095115"
 			description: [
-				"Cartucho Casull, para o revólver."
+				"A Casull cartridge, for the revolver."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4421,7 +4421,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095116"
 			description: [
-				"Cartucho de alto explosivo."
+				"A high-explosive cartridge."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4472,7 +4472,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095117"
 			description: [
-				"Bobina de corda de cânhamo, para estruturas de ligação."
+				"A coil of hemp rope, for linking structures."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4513,7 +4513,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095118"
 			description: [
-				"Bobina de Tesla, que dá choques em criaturas por perto."
+				"A Tesla coil, which shocks nearby creatures."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4554,7 +4554,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095119"
 			description: [
-				"Torre de arma, que dispara em alvos hostis."
+				"A gun turret, which fires at hostile targets."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4594,7 +4594,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095120"
 			description: [
-				"Torre de lança-químicos, que dispara fluidos em alvos hostis."
+				"A chemical thrower turret, which fires fluids at hostile targets."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4630,7 +4630,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095121"
 			description: [
-				"Arame farpado, que fere quem toca."
+				"Barbed wire, which hurts whoever touches it."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4666,7 +4666,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095122"
 			description: [
-				"Capacete de aço, do Immersive Engineering."
+				"A steel helmet, from Immersive Engineering."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4717,7 +4717,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095123"
 			description: [
-				"Capacete Faraday, que protege contra choques elétricos."
+				"A Faraday helmet, which protects against electric shocks."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4770,7 +4770,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095124"
 			description: [
-				"Aquecedor externo, que esquenta fornos e máquinas ao lado dele."
+				"An external heater, which warms furnaces and machines next to it."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4808,7 +4808,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095125"
 			description: [
-				"Sino de cultivo, que acelera o crescimento de plantas com fertilizante."
+				"A cloche, which speeds up plant growth with fertilizer."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4847,7 +4847,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000095126"
 			description: [
-				"Mesa giratória, que vira blocos por redstone."
+				"A turntable, which turns blocks by redstone."
 			]
 			hide_dependency_lines: true
 			rewards: [

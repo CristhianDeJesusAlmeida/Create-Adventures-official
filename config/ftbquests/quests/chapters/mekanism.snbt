@@ -27,7 +27,7 @@
 	]
 	quests: [
 		{
-			title: "Minério de Ósmio"
+			title: "Osmium Ore"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -53,9 +53,9 @@
 			shape: "hexagon"
 			size: 1.5d
 			description: [
-				"§eO Metal da Era Industrial§r"
+				"§eThe Metal of the Industrial Age§r"
 				""
-				"O §aÓsmio§r é o metal base do Mekanism e aparece em abundância nas camadas subterrâneas. Colete o §aÓsmio Bruto§r com uma picareta."
+				"§aOsmium§r is Mekanism's base metal and is abundant in underground layers. Collect §aRaw Osmium§r with a pickaxe."
 			]
 			tasks: [
 				{
@@ -69,7 +69,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Lingote de Ósmio"
+			title: "Osmium Ingot"
 			dependencies: [
 				"2000000000097001"
 			]
@@ -93,9 +93,9 @@
 				}
 			]
 			description: [
-				"§ePronto para a Indústria§r"
+				"§eReady for Industry§r"
 				""
-				"Funda o Ósmio Bruto na fornalha. O lingote de ósmio aparece em quase todas as receitas iniciais do mod."
+				"Smelt Raw Osmium in the furnace. The osmium ingot shows up in almost every early recipe of the mod."
 			]
 			tasks: [
 				{
@@ -109,7 +109,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Infusor Metalúrgico"
+			title: "Metallurgic Infuser"
 			dependencies: [
 				"2000000000097002"
 			]
@@ -135,11 +135,11 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"§eO Coração do Começo§r"
+				"§eThe Heart of the Beginning§r"
 				""
-				"O §aInfusor Metalúrgico§r infunde materiais em metais para criar ligas, circuitos e aço. Quase toda a progressão inicial passa por ele."
+				"The §aMetallurgic Infuser§r infuses materials into metals to make alloys, circuits and steel. Almost all early progression goes through it."
 				""
-				"Receita: ferro, fornalha, lingote de ósmio e redstone."
+				"Recipe: iron, furnace, osmium ingot and redstone."
 			]
 			tasks: [
 				{
@@ -152,7 +152,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Gerador de Calor"
+			title: "Heat Generator"
 			dependencies: [
 				"2000000000097002"
 			]
@@ -176,9 +176,9 @@
 				}
 			]
 			description: [
-				"§ePrimeira Energia§r"
+				"§eFirst Power§r"
 				""
-				"O §aGerador de Calor§r (módulo Generators) produz energia com combustível ou com lava por perto. É a fonte de energia mais simples."
+				"The §aHeat Generator§r (Generators module) produces energy from fuel or from nearby lava. It is the simplest power source."
 			]
 			tasks: [
 				{
@@ -191,7 +191,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Ferro Enriquecido"
+			title: "Enriched Iron"
 			dependencies: [
 				"2000000000097003"
 			]
@@ -215,9 +215,9 @@
 				}
 			]
 			description: [
-				"§eO Primeiro Passo do Aço§r"
+				"§eThe First Step to Steel§r"
 				""
-				"No infusor, o ferro com carbono (carvão ou carvão vegetal) vira §aFerro Enriquecido§r."
+				"In the infuser, iron with carbon (coal or charcoal) becomes §aEnriched Iron§r."
 			]
 			tasks: [
 				{
@@ -231,7 +231,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Aço"
+			title: "Steel"
 			dependencies: [
 				"2000000000097005"
 				"2000000000097004"
@@ -256,9 +256,9 @@
 				}
 			]
 			description: [
-				"§eResistência Industrial§r"
+				"§eIndustrial Strength§r"
 				""
-				"Infunda mais carbono no ferro enriquecido e funda o resultado para obter o §aLingote de Aço§r."
+				"Infuse more carbon into enriched iron and smelt the result to get the §aSteel Ingot§r."
 			]
 			tasks: [
 				{
@@ -272,7 +272,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Circuito de Controle Básico"
+			title: "Basic Control Circuit"
 			dependencies: [
 				"2000000000097003"
 				"2000000000097002"
@@ -297,9 +297,9 @@
 				}
 			]
 			description: [
-				"§eInteligência Mecânica§r"
+				"§eMechanical Intelligence§r"
 				""
-				"Infunda redstone em um lingote de ósmio para obter o §aCircuito de Controle Básico§r. Os circuitos avançados exigem ligas melhores."
+				"Infuse redstone into an osmium ingot to get the §aBasic Control Circuit§r. Advanced circuits require better alloys."
 			]
 			tasks: [
 				{
@@ -312,7 +312,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Carcaça de Aço"
+			title: "Steel Casing"
 			dependencies: [
 				"2000000000097006"
 			]
@@ -338,9 +338,9 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"§eA Base das Máquinas§r"
+				"§eThe Base of Machines§r"
 				""
-				"A §aCarcaça de Aço§r é o coração da maioria das máquinas e blocos do Mekanism."
+				"The §aSteel Casing§r is the heart of most Mekanism machines and blocks."
 			]
 			tasks: [
 				{
@@ -353,7 +353,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Câmara de Enriquecimento"
+			title: "Enrichment Chamber"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097007"
@@ -378,9 +378,9 @@
 				}
 			]
 			description: [
-				"§eDobrando o Rendimento§r"
+				"§eDoubling the Yield§r"
 				""
-				"A §aCâmara de Enriquecimento§r transforma minérios em duas poeiras, dobrando o rendimento do processamento."
+				"The §aEnrichment Chamber§r turns ores into two dusts, doubling processing yield."
 			]
 			tasks: [
 				{
@@ -393,7 +393,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Carbono Enriquecido"
+			title: "Enriched Carbon"
 			dependencies: [
 				"2000000000097009"
 			]
@@ -417,7 +417,7 @@
 				}
 			]
 			description: [
-				"Opcional: o carvão passa pela Câmara de Enriquecimento e vira carbono enriquecido, uma fonte de carbono mais concentrada para o Infusor."
+				"Optional: coal goes through the Enrichment Chamber and becomes enriched carbon, a more concentrated carbon source for the Infuser."
 			]
 			tasks: [
 				{
@@ -431,7 +431,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Liga Infundida"
+			title: "Infused Alloy"
 			dependencies: [
 				"2000000000097003"
 			]
@@ -455,9 +455,9 @@
 				}
 			]
 			description: [
-				"§eCobre e Redstone§r"
+				"§eCopper and Redstone§r"
 				""
-				"No infusor, o cobre com redstone vira §aLiga Infundida§r, usada no Tablet de Energia, no Configurador e em muitas máquinas."
+				"In the infuser, copper with redstone becomes §aInfused Alloy§r, used in the Energy Tablet, the Configurator and many machines."
 			]
 			tasks: [
 				{
@@ -477,7 +477,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097012"
 			description: [
-				"Circuito de controle avançada. Ele entra nas máquinas e componentes do mesmo nível."
+				"Advanced control circuit. It goes into machines and components of the same tier."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -507,7 +507,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Liga Reforçada"
+			title: "Reinforced Alloy"
 			dependencies: [
 				"2000000000097011"
 			]
@@ -531,9 +531,9 @@
 				}
 			]
 			description: [
-				"§eMais Resistente§r"
+				"§eTougher§r"
 				""
-				"Infunda diamante em uma Liga Infundida para obter a §aLiga Reforçada§r, usada em máquinas de nível avançado."
+				"Infuse diamond into an Infused Alloy to get the §aReinforced Alloy§r, used in advanced-tier machines."
 			]
 			tasks: [
 				{
@@ -553,7 +553,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097014"
 			description: [
-				"Circuito de controle elite. Ele entra nas máquinas e componentes do mesmo nível."
+				"Elite control circuit. It goes into machines and components of the same tier."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -583,7 +583,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Liga Atômica"
+			title: "Atomic Alloy"
 			dependencies: [
 				"2000000000097013"
 			]
@@ -607,9 +607,9 @@
 				}
 			]
 			description: [
-				"§eO Topo das Ligas§r"
+				"§eThe Top of the Alloys§r"
 				""
-				"Infunda obsidiana refinada em uma Liga Reforçada para obter a §aLiga Atômica§r, usada em itens de alto nível."
+				"Infuse refined obsidian into a Reinforced Alloy to get the §aAtomic Alloy§r, used in high-tier items."
 			]
 			tasks: [
 				{
@@ -629,7 +629,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097016"
 			description: [
-				"Circuito de controle suprema. Ele entra nas máquinas e componentes do mesmo nível."
+				"Ultimate control circuit. It goes into machines and components of the same tier."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -667,7 +667,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097017"
 			description: [
-				"Minério bruto de estanho. Funda para obter lingotes ou processe na linha de minérios."
+				"Raw tin ore. Smelt it for ingots or run it through the ore line."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -704,7 +704,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097018"
 			description: [
-				"Lingote de estanho. Entra em circuitos, no bronze e em várias receitas do Mekanism."
+				"Tin ingot. Goes into circuits, bronze and several Mekanism recipes."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -742,7 +742,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097019"
 			description: [
-				"Liga de cobre e estanho (infusão de estanho). Usada em ferramentas e armaduras de bronze e em várias máquinas."
+				"Copper and tin alloy (tin infusion). Used in bronze tools and armor and in several machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -779,7 +779,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097020"
 			description: [
-				"Glowstone refinada, feita infundindo osmium com pó de glowstone. Dá ferramentas e armaduras."
+				"Refined glowstone, made by infusing osmium with glowstone dust. Used for tools and armor."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -816,7 +816,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097021"
 			description: [
-				"Obsidiana refinada, feita infundindo osmium com pó de obsidiana. A base das ferramentas mais fortes."
+				"Refined obsidian, made by infusing osmium with obsidian dust. The base of the strongest tools."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -853,7 +853,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097022"
 			description: [
-				"Minério bruto de chumbo. Funda ou processe para obter lingotes."
+				"Raw lead ore. Smelt or process it to get ingots."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -890,7 +890,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097023"
 			description: [
-				"Lingote de chumbo. Entra em receitas de energia e em proteção contra radiação."
+				"Lead ingot. Goes into energy recipes and radiation protection."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -927,7 +927,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097024"
 			description: [
-				"Minério bruto de urânio, que é radioativo. Mantenha distância ou use proteção."
+				"Raw uranium ore, which is radioactive. Keep your distance or use protection."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -964,7 +964,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097025"
 			description: [
-				"Lingote de urânio. É o combustível de reatores de fissão e base de materiais nucleares."
+				"Uranium ingot. It is the fission reactor's fuel and the base of nuclear materials."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -995,7 +995,7 @@
 			y: -6.0d
 		}
 		{
-			title: "Triturador"
+			title: "Crusher"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097007"
@@ -1020,9 +1020,9 @@
 				}
 			]
 			description: [
-				"§eReduzindo a Pó§r"
+				"§eReducing to Dust§r"
 				""
-				"O §aTriturador§r reduz itens a poeira (por exemplo, lingotes) e quebra blocos, como pedregulho em cascalho."
+				"The §aCrusher§r reduces items to dust (for example, ingots) and breaks blocks, such as cobblestone into gravel."
 			]
 			tasks: [
 				{
@@ -1035,7 +1035,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Câmara de Purificação"
+			title: "Purification Chamber"
 			dependencies: [
 				"2000000000097009"
 				"2000000000097008"
@@ -1061,9 +1061,9 @@
 				}
 			]
 			description: [
-				"§eRendimento 3x§r"
+				"§e3x Yield§r"
 				""
-				"Com oxigênio, a §aCâmara de Purificação§r eleva o rendimento do minério para 3x."
+				"With oxygen, the §aPurification Chamber§r raises ore yield to 3x."
 			]
 			tasks: [
 				{
@@ -1083,7 +1083,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097028"
 			description: [
-				"Máquina que comprime osmium em materiais refinados, como a glowstone refinada."
+				"Machine that compresses osmium into refined materials, such as refined glowstone."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1121,7 +1121,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097029"
 			description: [
-				"Combina um pó com pedra para recriar minério."
+				"Combines a dust with stone to recreate ore."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1151,7 +1151,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Fornalha Energizada"
+			title: "Energized Smelter"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097007"
@@ -1176,9 +1176,9 @@
 				}
 			]
 			description: [
-				"§eFundindo com Energia§r"
+				"§eSmelting with Energy§r"
 				""
-				"A §aFornalha Energizada§r derrete itens usando energia, sem combustível."
+				"The §aEnergized Smelter§r melts items using energy, with no fuel."
 			]
 			tasks: [
 				{
@@ -1191,7 +1191,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Serra de Precisão"
+			title: "Precision Sawmill"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097007"
@@ -1216,9 +1216,9 @@
 				}
 			]
 			description: [
-				"§eCortes Precisos§r"
+				"§ePrecise Cuts§r"
 				""
-				"A §aSerra de Precisão§r corta madeira com eficiência e ainda rende subprodutos, como serragem."
+				"The §aPrecision Sawmill§r cuts wood efficiently and also yields byproducts, such as sawdust."
 			]
 			tasks: [
 				{
@@ -1231,7 +1231,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Upgrade de Velocidade"
+			title: "Speed Upgrade"
 			dependencies: [
 				"2000000000097009"
 				"2000000000097011"
@@ -1256,9 +1256,9 @@
 				}
 			]
 			description: [
-				"§eMais Rápido§r"
+				"§eFaster§r"
 				""
-				"O §aUpgrade de Velocidade§r é instalado em máquinas para que trabalhem mais rápido, ao custo de mais energia."
+				"The §aSpeed Upgrade§r is installed in machines so they work faster, at the cost of more energy."
 			]
 			tasks: [
 				{
@@ -1271,7 +1271,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Upgrade de Energia"
+			title: "Energy Upgrade"
 			dependencies: [
 				"2000000000097009"
 				"2000000000097011"
@@ -1296,9 +1296,9 @@
 				}
 			]
 			description: [
-				"§eMais Eficiente§r"
+				"§eMore Efficient§r"
 				""
-				"O §aUpgrade de Energia§r reduz o consumo de energia das máquinas e aumenta a capacidade delas."
+				"The §aEnergy Upgrade§r reduces machines' energy use and increases their capacity."
 			]
 			tasks: [
 				{
@@ -1318,7 +1318,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097034"
 			description: [
-				"Melhoria que faz a máquina filtrar itens indesejados."
+				"Upgrade that makes the machine filter out unwanted items."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1355,7 +1355,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097035"
 			description: [
-				"Melhoria que deixa a máquina silenciosa."
+				"Upgrade that makes the machine silent."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1392,7 +1392,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097036"
 			description: [
-				"Melhoria química para as máquinas que a aceitam."
+				"Chemical upgrade for the machines that accept it."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1429,7 +1429,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097037"
 			description: [
-				"Melhoria que faz a máquina gerar pedra."
+				"Upgrade that makes the machine generate stone."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1459,7 +1459,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Gerador Solar"
+			title: "Solar Generator"
 			dependencies: [
 				"2000000000097043"
 				"2000000000097008"
@@ -1485,9 +1485,9 @@
 				}
 			]
 			description: [
-				"§eEnergia do Sol§r"
+				"§ePower from the Sun§r"
 				""
-				"O §aGerador Solar§r produz energia durante o dia, sem precisar de combustível."
+				"The §aSolar Generator§r produces energy during the day, with no fuel needed."
 			]
 			tasks: [
 				{
@@ -1507,7 +1507,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097039"
 			description: [
-				"Gerador que queima combustível biológico, como bio-combustível, para gerar energia."
+				"Generator that burns biological fuel, such as bio-fuel, to generate energy."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1542,7 +1542,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097040"
 			description: [
-				"Combustível feito com sementes e plantas. Alimenta o gerador biológico."
+				"Fuel made from seeds and plants. Powers the bio generator."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1573,7 +1573,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Gerador Eólico"
+			title: "Wind Generator"
 			dependencies: [
 				"2000000000097043"
 				"2000000000097008"
@@ -1600,9 +1600,9 @@
 				}
 			]
 			description: [
-				"§eEnergia dos Ventos§r"
+				"§ePower from the Winds§r"
 				""
-				"O §aGerador Eólico§r produz mais energia quanto mais alto ele estiver. Ótimo para montanhas e torres."
+				"The §aWind Generator§r produces more energy the higher it is. Great for mountains and towers."
 			]
 			tasks: [
 				{
@@ -1622,7 +1622,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097042"
 			description: [
-				"Gerador solar mais forte e com melhor eficiência que o solar normal."
+				"Solar generator that is stronger and more efficient than the normal solar one."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1651,7 +1651,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Tablet de Energia"
+			title: "Energy Tablet"
 			dependencies: [
 				"2000000000097011"
 			]
@@ -1675,9 +1675,9 @@
 				}
 			]
 			description: [
-				"§eBateria de Bolso§r"
+				"§ePocket Battery§r"
 				""
-				"O §aTablet de Energia§r é uma bateria portátil que também é ingrediente de várias receitas."
+				"The §aEnergy Tablet§r is a portable battery that is also an ingredient in several recipes."
 			]
 			tasks: [
 				{
@@ -1690,7 +1690,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Configurador"
+			title: "Configurator"
 			dependencies: [
 				"2000000000097011"
 			]
@@ -1714,9 +1714,9 @@
 				}
 			]
 			description: [
-				"§eA Chave das Máquinas§r"
+				"§eThe Machines' Key§r"
 				""
-				"O §aConfigurador§r ajusta de que lado cada máquina recebe e entrega itens, fluidos e energia, e também gira blocos."
+				"The §aConfigurator§r adjusts which side each machine receives and delivers items, fluids and energy on, and also rotates blocks."
 			]
 			tasks: [
 				{
@@ -1729,7 +1729,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Separador Eletrolítico"
+			title: "Electrolytic Separator"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097012"
@@ -1754,9 +1754,9 @@
 				}
 			]
 			description: [
-				"§eÁgua em Gases§r"
+				"§eWater into Gases§r"
 				""
-				"O §aSeparador Eletrolítico§r divide água em hidrogênio e oxigênio. Esses gases são a base da química do Mekanism."
+				"The §aElectrolytic Separator§r splits water into hydrogen and oxygen. These gases are the base of Mekanism chemistry."
 			]
 			tasks: [
 				{
@@ -1779,7 +1779,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097046"
 			description: [
-				"Converte gases em líquidos e líquidos em gases, num só bloco. Muito usado em linhas químicas."
+				"Converts gases into liquids and liquids into gases, in a single block. Widely used in chemical lines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1816,7 +1816,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097047"
 			description: [
-				"Bombeia líquidos de fontes no mundo ou de tanques para encanamentos."
+				"Pumps liquids from sources in the world or from tanks into pipes."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -1846,7 +1846,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Câmara de Reação Pressurizada"
+			title: "Pressurized Reaction Chamber"
 			dependencies: [
 				"2000000000097180"
 				"2000000000097009"
@@ -1874,9 +1874,9 @@
 				}
 			]
 			description: [
-				"§eQuímica de Alto Nível§r"
+				"§eHigh-Level Chemistry§r"
 				""
-				"A §aCâmara de Reação Pressurizada§r combina item, fluido e gás para criar novos itens e gases, como o plástico (HDPE)."
+				"The §aPressurized Reaction Chamber§r combines item, fluid and gas to create new items and gases, such as plastic (HDPE)."
 			]
 			tasks: [
 				{
@@ -1889,7 +1889,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Infusor Químico"
+			title: "Chemical Infuser"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097012"
@@ -1914,9 +1914,9 @@
 				}
 			]
 			description: [
-				"§eCombinando Gases§r"
+				"§eCombining Gases§r"
 				""
-				"O §aInfusor Químico§r combina dois gases para criar outro, como hidrogênio e cloro para formar ácido clorídrico."
+				"The §aChemical Infuser§r combines two gases to create another, such as hydrogen and chlorine to form hydrochloric acid."
 			]
 			tasks: [
 				{
@@ -1929,7 +1929,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Câmara de Injeção Química"
+			title: "Chemical Injection Chamber"
 			dependencies: [
 				"2000000000097027"
 				"2000000000097008"
@@ -1955,9 +1955,9 @@
 				}
 			]
 			description: [
-				"§eRendimento 4x§r"
+				"§e4x Yield§r"
 				""
-				"Com ácido clorídrico, a §aCâmara de Injeção Química§r eleva o rendimento do minério para 4x."
+				"With hydrochloric acid, the §aChemical Injection Chamber§r raises ore yield to 4x."
 			]
 			tasks: [
 				{
@@ -1970,7 +1970,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Câmara de Dissolução Química"
+			title: "Chemical Dissolution Chamber"
 			dependencies: [
 				"2000000000097180"
 				"2000000000097008"
@@ -1996,9 +1996,9 @@
 				}
 			]
 			description: [
-				"§eRendimento 5x: Dissolver§r"
+				"§e5x Yield: Dissolve§r"
 				""
-				"Com ácido sulfúrico, a §aCâmara de Dissolução Química§r transforma o minério em lama, o primeiro passo do rendimento 5x."
+				"With sulfuric acid, the §aChemical Dissolution Chamber§r turns ore into slurry, the first step of 5x yield."
 			]
 			tasks: [
 				{
@@ -2011,7 +2011,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Lavador Químico"
+			title: "Chemical Washer"
 			dependencies: [
 				"2000000000097180"
 				"2000000000097176"
@@ -2038,9 +2038,9 @@
 				}
 			]
 			description: [
-				"§eRendimento 5x: Lavar§r"
+				"§e5x Yield: Wash§r"
 				""
-				"O §aLavador Químico§r limpa a lama com água, removendo impurezas."
+				"The §aChemical Washer§r cleans the slurry with water, removing impurities."
 			]
 			tasks: [
 				{
@@ -2053,7 +2053,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Cristalizador Químico"
+			title: "Chemical Crystallizer"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097012"
@@ -2078,9 +2078,9 @@
 				}
 			]
 			description: [
-				"§eRendimento 5x: Cristalizar§r"
+				"§e5x Yield: Crystallize§r"
 				""
-				"O §aCristalizador Químico§r transforma a lama limpa em cristais. É o último passo do processamento 5x."
+				"The §aChemical Crystallizer§r turns the clean slurry into crystals. It is the last step of 5x processing."
 			]
 			tasks: [
 				{
@@ -2093,7 +2093,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Oxidante Químico"
+			title: "Chemical Oxidizer"
 			dependencies: [
 				"2000000000097180"
 				"2000000000097058"
@@ -2120,9 +2120,9 @@
 				}
 			]
 			description: [
-				"§eDe Sólido para Gás§r"
+				"§eFrom Solid to Gas§r"
 				""
-				"O §aOxidante Químico§r converte itens sólidos em gases. Um exemplo é o enxofre, que vira dióxido de enxofre."
+				"The §aChemical Oxidizer§r converts solid items into gases. One example is sulfur, which becomes sulfur dioxide."
 			]
 			tasks: [
 				{
@@ -2135,7 +2135,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Evaporação Térmica"
+			title: "Thermal Evaporation"
 			dependencies: [
 				"2000000000097008"
 			]
@@ -2159,9 +2159,9 @@
 				}
 			]
 			description: [
-				"§eEvaporando Fluidos§r"
+				"§eEvaporating Fluids§r"
 				""
-				"A §aPlanta de Evaporação Térmica§r é um multibloco que evapora fluidos, como transformar água em salmoura."
+				"The §aThermal Evaporation Plant§r is a multiblock that evaporates fluids, such as turning water into brine."
 			]
 			tasks: [
 				{
@@ -2181,7 +2181,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097056"
 			description: [
-				"Controlador da usina de evaporação térmica. Usa calor do sol para evaporar líquidos e fazer sal, salmoura e outros."
+				"Thermal evaporation plant controller. Uses heat from the sun to evaporate liquids and make salt, brine and others."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2217,7 +2217,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097057"
 			description: [
-				"Válvula de entrada e saída da usina de evaporação térmica."
+				"Input and output valve of the thermal evaporation plant."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2253,7 +2253,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097058"
 			description: [
-				"Tanque dinâmico de várias camadas, que guarda grandes quantidades de líquido ou gás em uma estrutura multibloco."
+				"Multi-layer dynamic tank, which stores large amounts of liquid or gas in a multiblock structure."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2290,7 +2290,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097059"
 			description: [
-				"Válvula para ligar tubulações ao tanque dinâmico."
+				"Valve to connect pipes to the dynamic tank."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2326,7 +2326,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097060"
 			description: [
-				"Bloco de casco da caldeira, parte das estruturas de turbina e caldeira."
+				"Boiler casing block, part of the turbine and boiler structures."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2363,7 +2363,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097061"
 			description: [
-				"Válvula da caldeira, para entrada de água e saída de vapor."
+				"Boiler valve, for water input and steam output."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2400,7 +2400,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097062"
 			description: [
-				"Elemento de aquecimento da caldeira, que ferve a água para produzir vapor."
+				"Boiler heating element, which boils water to produce steam."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2430,7 +2430,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Matriz de Indução"
+			title: "Induction Matrix"
 			dependencies: [
 				"2000000000097043"
 				"2000000000097012"
@@ -2455,9 +2455,9 @@
 				}
 			]
 			description: [
-				"§eEnergia em Massa§r"
+				"§eEnergy in Bulk§r"
 				""
-				"A §aMatriz de Indução§r é um multibloco que armazena quantidades enormes de energia."
+				"The §aInduction Matrix§r is a multiblock that stores enormous amounts of energy."
 			]
 			tasks: [
 				{
@@ -2477,7 +2477,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097064"
 			description: [
-				"Porta de acesso à matriz de indução, que guarda e distribui energia."
+				"Access port of the induction matrix, which stores and distributes energy."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2507,7 +2507,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Processador de Antimatéria"
+			title: "Antimatter Processor"
 			dependencies: [
 				"2000000000097088"
 				"2000000000097016"
@@ -2532,9 +2532,9 @@
 				}
 			]
 			description: [
-				"§eO Fim da Estrada§r"
+				"§eThe End of the Road§r"
 				""
-				"O §aSPS§r (Supercritical Phase Shifter) converte polônio em antimatéria."
+				"The §aSPS§r (Supercritical Phase Shifter) converts polonium into antimatter."
 			]
 			tasks: [
 				{
@@ -2554,7 +2554,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097066"
 			description: [
-				"Porta de acesso ao processador de potência supercrítica, que sintetiza antimatéria."
+				"Access port of the supercritical phase shifter, which synthesizes antimatter."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2591,7 +2591,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097067"
 			description: [
-				"Máquina avançada que cria matéria exótica usando antimatéria e energia."
+				"Advanced machine that creates exotic matter using antimatter and energy."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2629,7 +2629,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097068"
 			description: [
-				"Converte gás de neutrons em materiais ao usar a luz solar."
+				"Converts neutron gas into materials using sunlight."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2666,7 +2666,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097069"
 			description: [
-				"Separa isótopos, e é usado no combustível nuclear."
+				"Separates isotopes, and is used in nuclear fuel."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2696,7 +2696,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Turbina Industrial"
+			title: "Industrial Turbine"
 			dependencies: [
 				"2000000000097063"
 			]
@@ -2720,9 +2720,9 @@
 				}
 			]
 			description: [
-				"§eVapor em Eletricidade§r"
+				"§eSteam into Electricity§r"
 				""
-				"A §aTurbina Industrial§r gera grandes quantidades de energia a partir de vapor."
+				"The §aIndustrial Turbine§r generates large amounts of energy from steam."
 			]
 			tasks: [
 				{
@@ -2747,7 +2747,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Reator de Fissão"
+			title: "Fission Reactor"
 			dependencies: [
 				"2000000000097180"
 				"2000000000097008"
@@ -2773,9 +2773,9 @@
 				}
 			]
 			description: [
-				"§eEnergia Nuclear§r"
+				"§eNuclear Power§r"
 				""
-				"O §aReator de Fissão§r gera muita energia e calor com combustível nuclear. Cuidado: ele pode explodir se o resfriamento falhar."
+				"The §aFission Reactor§r generates lots of energy and heat from nuclear fuel. Careful: it can explode if cooling fails."
 			]
 			tasks: [
 				{
@@ -2799,7 +2799,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Reator de Fusão"
+			title: "Fusion Reactor"
 			dependencies: [
 				"2000000000097180"
 				"2000000000097008"
@@ -2825,9 +2825,9 @@
 				}
 			]
 			description: [
-				"§eA Energia das Estrelas§r"
+				"§eThe Power of the Stars§r"
 				""
-				"O §aReator de Fusão§r é a fonte de energia mais avançada do Mekanism, alimentada por deutério e trítio com lasers."
+				"The §aFusion Reactor§r is Mekanism's most advanced power source, fueled by deuterium and tritium with lasers."
 			]
 			tasks: [
 				{
@@ -2857,7 +2857,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097073"
 			description: [
-				"Livro de consulta que mostra as tags de um item, útil para filtros."
+				"Reference book that shows an item's tags, useful for filters."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2893,7 +2893,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097074"
 			description: [
-				"Ferramenta para guardar e transferir líquidos e gases."
+				"Tool for storing and transferring liquids and gases."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2929,7 +2929,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097075"
 			description: [
-				"Caixa de papelão que transporta blocos com seus dados, como baús e máquinas, de um lugar a outro."
+				"Cardboard box that carries blocks with their data, such as chests and machines, from one place to another."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -2965,7 +2965,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097076"
 			description: [
-				"Baú pessoal, que só o dono abre."
+				"Personal chest, which only the owner can open."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3001,7 +3001,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097077"
 			description: [
-				"Barril pessoal, que só o dono abre."
+				"Personal barrel, which only the owner can open."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3039,7 +3039,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097078"
 			description: [
-				"Mesa de segurança que define quem pode usar blocos protegidos."
+				"Security desk that defines who can use protected blocks."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3076,7 +3076,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097079"
 			description: [
-				"Placa no chão que carrega os itens de quem pisa nela."
+				"Pad on the floor that charges the items of whoever steps on it."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3113,7 +3113,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097080"
 			description: [
-				"Lê e mostra o estado de uma rede de cabos e tubos."
+				"Reads and shows the state of a network of cables and pipes."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3149,7 +3149,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097081"
 			description: [
-				"Salva e copia a configuração de uma máquina para outras do mesmo tipo."
+				"Saves and copies a machine's configuration to others of the same type."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3186,7 +3186,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097082"
 			description: [
-				"Montador de receitas: guarda uma receita e a fabrica automaticamente."
+				"Recipe assembler: stores a recipe and crafts it automatically."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3222,7 +3222,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097083"
 			description: [
-				"Mantém chunks carregados e estabiliza a área em volta."
+				"Keeps chunks loaded and stabilizes the surrounding area."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3252,7 +3252,7 @@
 			y: 22.0d
 		}
 		{
-			title: "Organizador Logístico"
+			title: "Logistical Sorter"
 			dependencies: [
 				"2000000000097008"
 			]
@@ -3276,9 +3276,9 @@
 				}
 			]
 			description: [
-				"§eCada Item no Seu Lugar§r"
+				"§eEvery Item in Its Place§r"
 				""
-				"O §aOrganizador Logístico§r filtra itens e entrega cada um no lugar certo."
+				"The §aLogistical Sorter§r filters items and delivers each one to the right place."
 			]
 			tasks: [
 				{
@@ -3297,7 +3297,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097085"
 			description: [
-				"Transportador que só entrega o item ao destino que o aceita."
+				"Transporter that only delivers the item to the destination that accepts it."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3333,7 +3333,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097086"
 			description: [
-				"Transportador que envia itens conforme o sinal de redstone."
+				"Transporter that sends items according to the redstone signal."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3369,7 +3369,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097087"
 			description: [
-				"Pelotas de polietileno, feitas a partir de óleo. Servem de base para plásticos."
+				"Polyethylene pellets, made from oil. They are the base for plastics."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3406,7 +3406,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097088"
 			description: [
-				"Folha de plástico HDPE. Entra em plásticos e em receitas avançadas."
+				"HDPE plastic sheet. Goes into plastics and advanced recipes."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3443,7 +3443,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097089"
 			description: [
-				"Barra de HDPE, usada em plásticos mais avançados."
+				"HDPE rod, used in more advanced plastics."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3480,7 +3480,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097090"
 			description: [
-				"Moldura do teletransportador, que forma a estrutura em volta do portal."
+				"Teleporter frame, which forms the structure around the portal."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3511,7 +3511,7 @@
 			y: 24.0d
 		}
 		{
-			title: "Núcleo de Teletransporte"
+			title: "Teleportation Core"
 			dependencies: [
 				"2000000000097015"
 			]
@@ -3535,9 +3535,9 @@
 				}
 			]
 			description: [
-				"§ePeça-Chave§r"
+				"§eKey Part§r"
 				""
-				"O §aNúcleo de Teletransporte§r é o componente-chave de todo o teletransporte do Mekanism."
+				"The §aTeleportation Core§r is the key component of all Mekanism teleportation."
 			]
 			tasks: [
 				{
@@ -3550,7 +3550,7 @@
 			y: 24.0d
 		}
 		{
-			title: "Teletransportador"
+			title: "Teleporter"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097090"
@@ -3576,9 +3576,9 @@
 				}
 			]
 			description: [
-				"§eDe Base em Base§r"
+				"§eFrom Base to Base§r"
 				""
-				"Monte dois §aTeletransportadores§r com o mesmo código para viajar instantaneamente entre bases."
+				"Build two §aTeleporters§r with the same code to travel instantly between bases."
 			]
 			tasks: [
 				{
@@ -3591,7 +3591,7 @@
 			y: 24.0d
 		}
 		{
-			title: "Teletransportador Portátil"
+			title: "Portable Teleporter"
 			dependencies: [
 				"2000000000097043"
 				"2000000000097092"
@@ -3616,9 +3616,9 @@
 				}
 			]
 			description: [
-				"§eViagem de Bolso§r"
+				"§ePocket Travel§r"
 				""
-				"O §aTeletransportador Portátil§r leva você a um teletransportador configurado, de qualquer lugar."
+				"The §aPortable Teleporter§r takes you to a configured teleporter, from anywhere."
 			]
 			tasks: [
 				{
@@ -3638,7 +3638,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097094"
 			description: [
-				"Bloco quântico que transmite itens, líquidos e energia sem cabos."
+				"Quantum block that transmits items, liquids and energy without cables."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3668,7 +3668,7 @@
 			y: 24.0d
 		}
 		{
-			title: "Minerador Digital"
+			title: "Digital Miner"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097091"
@@ -3696,9 +3696,9 @@
 				}
 			]
 			description: [
-				"§eMineração Automática§r"
+				"§eAutomatic Mining§r"
 				""
-				"O §aMinerador Digital§r minera uma área inteira sozinho. Configure filtros para escolher o que coletar."
+				"The §aDigital Miner§r mines an entire area by itself. Set filters to choose what to collect."
 			]
 			tasks: [
 				{
@@ -3736,9 +3736,9 @@
 				}
 			]
 			description: [
-				"§eO Ajudante Robótico§r"
+				"§eThe Robotic Helper§r"
 				""
-				"O §aRobit§r é um robô auxiliar com inventário próprio que acompanha você."
+				"The §aRobit§r is a helper robot with its own inventory that follows you around."
 			]
 			tasks: [
 				{
@@ -3759,7 +3759,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097097"
 			description: [
-				"Dispara um raio de laser que carrega e derrete o que atinge."
+				"Fires a laser beam that charges and melts whatever it hits."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3796,7 +3796,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097098"
 			description: [
-				"Amplifica o laser e controla o seu foco."
+				"Amplifies the laser and controls its focus."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3833,7 +3833,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097099"
 			description: [
-				"Puxa itens que tocam no laser até um ponto de coleta."
+				"Pulls items touching the laser to a collection point."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3870,7 +3870,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097100"
 			description: [
-				"Detecta minérios e blocos abaixo do solo com ondas de vibração."
+				"Detects ores and blocks underground with vibration waves."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3907,7 +3907,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097101"
 			description: [
-				"Gera as vibrações que o leitor sísmico usa para encontrar minérios."
+				"Generates the vibrations the seismic reader uses to find ores."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -3937,7 +3937,7 @@
 			y: 26.0d
 		}
 		{
-			title: "Drive QIO"
+			title: "QIO Drive"
 			dependencies: [
 				"2000000000097016"
 				"2000000000097014"
@@ -3962,9 +3962,9 @@
 				}
 			]
 			description: [
-				"§eArmazenamento em Rede§r"
+				"§eNetworked Storage§r"
 				""
-				"O §aDrive QIO§r armazena itens no QIO, o sistema de armazenamento em rede do Mekanism."
+				"The §aQIO Drive§r stores items in the QIO, Mekanism's networked storage system."
 			]
 			tasks: [
 				{
@@ -3977,7 +3977,7 @@
 			y: 28.0d
 		}
 		{
-			title: "Painel QIO"
+			title: "QIO Dashboard"
 			dependencies: [
 				"2000000000097091"
 				"2000000000097102"
@@ -4002,9 +4002,9 @@
 				}
 			]
 			description: [
-				"§eTudo ao Alcance§r"
+				"§eEverything Within Reach§r"
 				""
-				"O §aPainel QIO§r permite ver, buscar e retirar tudo o que está guardado nos drives."
+				"The §aQIO Dashboard§r lets you see, search and take out everything stored in the drives."
 			]
 			tasks: [
 				{
@@ -4024,7 +4024,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097104"
 			description: [
-				"Importa itens para a rede QIO."
+				"Imports items into the QIO network."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4061,7 +4061,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097105"
 			description: [
-				"Exporta itens da rede QIO para inventários e máquinas."
+				"Exports items from the QIO network to inventories and machines."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4098,7 +4098,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097106"
 			description: [
-				"Gera sinais de redstone conforme o conteúdo da rede QIO."
+				"Generates redstone signals according to the QIO network's contents."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4135,7 +4135,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097107"
 			description: [
-				"Abriga vários drives QIO e forma o centro da rede."
+				"Houses several QIO drives and forms the center of the network."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4173,7 +4173,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097108"
 			description: [
-				"Drive QIO com muita capacidade, para a rede de armazenamento."
+				"High-capacity QIO drive for the storage network."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4209,7 +4209,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097109"
 			description: [
-				"Drive QIO com capacidade enorme."
+				"QIO drive with enormous capacity."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4245,7 +4245,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097110"
 			description: [
-				"Drive QIO com capacidade quase ilimitada. É o melhor drive da rede."
+				"QIO drive with near-unlimited capacity. It is the network's best drive."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4282,7 +4282,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097111"
 			description: [
-				"Painel QIO portátil, que acessa a rede de armazenamento em qualquer lugar."
+				"Portable QIO dashboard, which accesses the storage network from anywhere."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -4320,7 +4320,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097112"
 			description: [
-				"Fábrica básica de fundição. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic smelting factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4357,7 +4357,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097113"
 			description: [
-				"Fábrica avançada de fundição. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced smelting factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4394,7 +4394,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097114"
 			description: [
-				"Fábrica elite de fundição. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite smelting factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4431,7 +4431,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097115"
 			description: [
-				"Fábrica suprema de fundição. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate smelting factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4468,7 +4468,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097116"
 			description: [
-				"Fábrica básica de enriquecimento. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic enriching factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4505,7 +4505,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097117"
 			description: [
-				"Fábrica avançada de enriquecimento. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced enriching factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4542,7 +4542,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097118"
 			description: [
-				"Fábrica elite de enriquecimento. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite enriching factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4579,7 +4579,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097119"
 			description: [
-				"Fábrica suprema de enriquecimento. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate enriching factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4616,7 +4616,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097120"
 			description: [
-				"Fábrica básica de trituração. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic crushing factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4653,7 +4653,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097121"
 			description: [
-				"Fábrica avançada de trituração. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced crushing factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4690,7 +4690,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097122"
 			description: [
-				"Fábrica elite de trituração. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite crushing factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4727,7 +4727,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097123"
 			description: [
-				"Fábrica suprema de trituração. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate crushing factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4764,7 +4764,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097124"
 			description: [
-				"Fábrica básica de purificação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic purifying factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4801,7 +4801,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097125"
 			description: [
-				"Fábrica avançada de purificação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced purifying factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4838,7 +4838,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097126"
 			description: [
-				"Fábrica elite de purificação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite purifying factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4875,7 +4875,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097127"
 			description: [
-				"Fábrica suprema de purificação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate purifying factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4912,7 +4912,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097128"
 			description: [
-				"Fábrica básica de compressão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic compressing factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4949,7 +4949,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097129"
 			description: [
-				"Fábrica avançada de compressão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced compressing factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -4986,7 +4986,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097130"
 			description: [
-				"Fábrica elite de compressão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite compressing factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5023,7 +5023,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097131"
 			description: [
-				"Fábrica suprema de compressão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate compressing factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5060,7 +5060,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097132"
 			description: [
-				"Fábrica básica de combinação. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic combining factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5097,7 +5097,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097133"
 			description: [
-				"Fábrica avançada de combinação. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced combining factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5134,7 +5134,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097134"
 			description: [
-				"Fábrica elite de combinação. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite combining factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5171,7 +5171,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097135"
 			description: [
-				"Fábrica suprema de combinação. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate combining factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5208,7 +5208,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097136"
 			description: [
-				"Fábrica básica de infusão. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic infusing factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5245,7 +5245,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097137"
 			description: [
-				"Fábrica avançada de infusão. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced infusing factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5282,7 +5282,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097138"
 			description: [
-				"Fábrica elite de infusão. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite infusing factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5319,7 +5319,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097139"
 			description: [
-				"Fábrica suprema de infusão. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate infusing factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5356,7 +5356,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097140"
 			description: [
-				"Fábrica básica de injeção. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic injecting factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5393,7 +5393,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097141"
 			description: [
-				"Fábrica avançada de injeção. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced injecting factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5430,7 +5430,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097142"
 			description: [
-				"Fábrica elite de injeção. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite injecting factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5467,7 +5467,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097143"
 			description: [
-				"Fábrica suprema de injeção. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate injecting factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5504,7 +5504,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097144"
 			description: [
-				"Fábrica básica de serragem. Processa 3 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Basic sawing factory. Processes 3 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5541,7 +5541,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097145"
 			description: [
-				"Fábrica avançada de serragem. Processa 5 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Advanced sawing factory. Processes 5 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5578,7 +5578,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097146"
 			description: [
-				"Fábrica elite de serragem. Processa 7 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Elite sawing factory. Processes 7 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5615,7 +5615,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097147"
 			description: [
-				"Fábrica suprema de serragem. Processa 9 itens ao mesmo tempo e pode ser melhorada com melhorias."
+				"Ultimate sawing factory. Processes 9 items at the same time and can be improved with upgrades."
 			]
 			rewards: [
 				{
@@ -5644,7 +5644,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Cabos Universais"
+			title: "Universal Cables"
 			dependencies: [
 				"2000000000097006"
 			]
@@ -5668,9 +5668,9 @@
 				}
 			]
 			description: [
-				"§eLevando Energia§r"
+				"§eCarrying Energy§r"
 				""
-				"Os §aCabos Universais§r levam energia entre geradores, cubos de energia e máquinas."
+				"§aUniversal Cables§r carry energy between generators, energy cubes and machines."
 			]
 			tasks: [
 				{
@@ -5691,7 +5691,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097149"
 			description: [
-				"Cabo universal avançada, que carrega mais energia por tick."
+				"Advanced universal cable, which carries more energy per tick."
 			]
 			rewards: [
 				{
@@ -5728,7 +5728,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097150"
 			description: [
-				"Cabo universal elite, que carrega mais energia por tick."
+				"Elite universal cable, which carries more energy per tick."
 			]
 			rewards: [
 				{
@@ -5765,7 +5765,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097151"
 			description: [
-				"Cabo universal suprema, que carrega mais energia por tick."
+				"Ultimate universal cable, which carries more energy per tick."
 			]
 			rewards: [
 				{
@@ -5794,7 +5794,7 @@
 			y: 17.0d
 		}
 		{
-			title: "Canos Mecânicos"
+			title: "Mechanical Pipes"
 			dependencies: [
 				"2000000000097008"
 			]
@@ -5818,9 +5818,9 @@
 				}
 			]
 			description: [
-				"§eLevando Fluidos§r"
+				"§eCarrying Fluids§r"
 				""
-				"Os §aCanos Mecânicos§r transportam fluidos, como água e lava."
+				"§aMechanical Pipes§r carry fluids, such as water and lava."
 			]
 			tasks: [
 				{
@@ -5841,7 +5841,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097153"
 			description: [
-				"Cano mecânico avançada, que leva mais líquido por tick."
+				"Advanced mechanical pipe, which carries more liquid per tick."
 			]
 			rewards: [
 				{
@@ -5878,7 +5878,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097154"
 			description: [
-				"Cano mecânico elite, que leva mais líquido por tick."
+				"Elite mechanical pipe, which carries more liquid per tick."
 			]
 			rewards: [
 				{
@@ -5915,7 +5915,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097155"
 			description: [
-				"Cano mecânico suprema, que leva mais líquido por tick."
+				"Ultimate mechanical pipe, which carries more liquid per tick."
 			]
 			rewards: [
 				{
@@ -5944,7 +5944,7 @@
 			y: 19.0d
 		}
 		{
-			title: "Tubos Pressurizados"
+			title: "Pressurized Tubes"
 			dependencies: [
 				"2000000000097008"
 			]
@@ -5968,9 +5968,9 @@
 				}
 			]
 			description: [
-				"§eTransportando Gases§r"
+				"§eCarrying Gases§r"
 				""
-				"Os §aTubos Pressurizados§r transportam gases e outros químicos entre máquinas."
+				"§aPressurized Tubes§r carry gases and other chemicals between machines."
 			]
 			tasks: [
 				{
@@ -5991,7 +5991,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097157"
 			description: [
-				"Tubo pressurizado avançada, que leva mais gás e químicos por tick."
+				"Advanced pressurized tube, which carries more gas and chemicals per tick."
 			]
 			rewards: [
 				{
@@ -6028,7 +6028,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097158"
 			description: [
-				"Tubo pressurizado elite, que leva mais gás e químicos por tick."
+				"Elite pressurized tube, which carries more gas and chemicals per tick."
 			]
 			rewards: [
 				{
@@ -6065,7 +6065,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097159"
 			description: [
-				"Tubo pressurizado suprema, que leva mais gás e químicos por tick."
+				"Ultimate pressurized tube, which carries more gas and chemicals per tick."
 			]
 			rewards: [
 				{
@@ -6094,7 +6094,7 @@
 			y: 21.0d
 		}
 		{
-			title: "Transportador Logístico"
+			title: "Logistical Transporter"
 			dependencies: [
 				"2000000000097008"
 			]
@@ -6118,9 +6118,9 @@
 				}
 			]
 			description: [
-				"§eItens em Movimento§r"
+				"§eItems on the Move§r"
 				""
-				"O §aTransportador Logístico§r move itens por uma rede. As cores controlam as rotas."
+				"The §aLogistical Transporter§r moves items through a network. Colors control the routes."
 			]
 			tasks: [
 				{
@@ -6141,7 +6141,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097161"
 			description: [
-				"Transportador logístico avançada, mais rápido para mover itens."
+				"Advanced logistical transporter, faster at moving items."
 			]
 			rewards: [
 				{
@@ -6178,7 +6178,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097162"
 			description: [
-				"Transportador logístico elite, mais rápido para mover itens."
+				"Elite logistical transporter, faster at moving items."
 			]
 			rewards: [
 				{
@@ -6215,7 +6215,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097163"
 			description: [
-				"Transportador logístico suprema, mais rápido para mover itens."
+				"Ultimate logistical transporter, faster at moving items."
 			]
 			rewards: [
 				{
@@ -6251,7 +6251,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097164"
 			description: [
-				"Condutor termodinâmico básica, que leva calor entre máquinas e geradores."
+				"Basic thermodynamic conductor, which carries heat between machines and generators."
 			]
 			rewards: [
 				{
@@ -6288,7 +6288,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097165"
 			description: [
-				"Condutor termodinâmico avançada, que leva calor entre máquinas e geradores."
+				"Advanced thermodynamic conductor, which carries heat between machines and generators."
 			]
 			rewards: [
 				{
@@ -6325,7 +6325,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097166"
 			description: [
-				"Condutor termodinâmico elite, que leva calor entre máquinas e geradores."
+				"Elite thermodynamic conductor, which carries heat between machines and generators."
 			]
 			rewards: [
 				{
@@ -6362,7 +6362,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097167"
 			description: [
-				"Condutor termodinâmico suprema, que leva calor entre máquinas e geradores."
+				"Ultimate thermodynamic conductor, which carries heat between machines and generators."
 			]
 			rewards: [
 				{
@@ -6391,7 +6391,7 @@
 			y: 25.0d
 		}
 		{
-			title: "Cubo de Energia"
+			title: "Energy Cube"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097043"
@@ -6416,9 +6416,9 @@
 				}
 			]
 			description: [
-				"§eArmazenamento de Energia§r"
+				"§eEnergy Storage§r"
 				""
-				"O §aCubo de Energia§r armazena energia e a distribui para as máquinas ao redor."
+				"The §aEnergy Cube§r stores energy and distributes it to the machines around it."
 			]
 			tasks: [
 				{
@@ -6439,7 +6439,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097169"
 			description: [
-				"Cubo de energia avançada, que guarda mais energia e transfere mais rápido."
+				"Advanced energy cube, which stores more energy and transfers faster."
 			]
 			rewards: [
 				{
@@ -6476,7 +6476,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097170"
 			description: [
-				"Cubo de energia elite, que guarda mais energia e transfere mais rápido."
+				"Elite energy cube, which stores more energy and transfers faster."
 			]
 			rewards: [
 				{
@@ -6513,7 +6513,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097171"
 			description: [
-				"Cubo de energia suprema, que guarda mais energia e transfere mais rápido."
+				"Ultimate energy cube, which stores more energy and transfers faster."
 			]
 			rewards: [
 				{
@@ -6542,7 +6542,7 @@
 			y: 28.0d
 		}
 		{
-			title: "Caixa de Armazenamento"
+			title: "Bin"
 			dependencies: [
 				"2000000000097008"
 			]
@@ -6566,9 +6566,9 @@
 				}
 			]
 			description: [
-				"§eUm Item, Muitas Unidades§r"
+				"§eOne Item, Many Units§r"
 				""
-				"A §aCaixa de Armazenamento§r guarda uma enorme quantidade de um único tipo de item."
+				"The §aBin§r stores an enormous amount of a single item type."
 			]
 			tasks: [
 				{
@@ -6589,7 +6589,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097173"
 			description: [
-				"Barril avançada, que guarda um único tipo de item em grande quantidade."
+				"Advanced bin, which stores a single item type in large quantity."
 			]
 			rewards: [
 				{
@@ -6626,7 +6626,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097174"
 			description: [
-				"Barril elite, que guarda um único tipo de item em grande quantidade."
+				"Elite bin, which stores a single item type in large quantity."
 			]
 			rewards: [
 				{
@@ -6663,7 +6663,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097175"
 			description: [
-				"Barril suprema, que guarda um único tipo de item em grande quantidade."
+				"Ultimate bin, which stores a single item type in large quantity."
 			]
 			rewards: [
 				{
@@ -6692,7 +6692,7 @@
 			y: 30.0d
 		}
 		{
-			title: "Tanque de Fluidos"
+			title: "Fluid Tank"
 			dependencies: [
 				"2000000000097008"
 			]
@@ -6716,9 +6716,9 @@
 				}
 			]
 			description: [
-				"§eReservatório§r"
+				"§eReservoir§r"
 				""
-				"O §aTanque de Fluidos§r armazena grandes volumes de fluido."
+				"The §aFluid Tank§r stores large volumes of fluid."
 			]
 			tasks: [
 				{
@@ -6739,7 +6739,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097177"
 			description: [
-				"Tanque de fluidos avançada, com muito mais capacidade de líquido."
+				"Advanced fluid tank, with far more liquid capacity."
 			]
 			rewards: [
 				{
@@ -6776,7 +6776,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097178"
 			description: [
-				"Tanque de fluidos elite, com muito mais capacidade de líquido."
+				"Elite fluid tank, with far more liquid capacity."
 			]
 			rewards: [
 				{
@@ -6813,7 +6813,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097179"
 			description: [
-				"Tanque de fluidos suprema, com muito mais capacidade de líquido."
+				"Ultimate fluid tank, with far more liquid capacity."
 			]
 			rewards: [
 				{
@@ -6842,7 +6842,7 @@
 			y: 32.0d
 		}
 		{
-			title: "Tanque Químico"
+			title: "Chemical Tank"
 			dependencies: [
 				"2000000000097008"
 				"2000000000097049"
@@ -6867,9 +6867,9 @@
 				}
 			]
 			description: [
-				"§eEstoque de Gases§r"
+				"§eGas Stockpile§r"
 				""
-				"O §aTanque Químico§r armazena químicos, como gases, e ajuda a manter as linhas de produção estáveis."
+				"The §aChemical Tank§r stores chemicals, such as gases, and helps keep production lines stable."
 			]
 			tasks: [
 				{
@@ -6890,7 +6890,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097181"
 			description: [
-				"Tanque químico avançada, com mais capacidade de gás e químicos."
+				"Advanced chemical tank, with more gas and chemical capacity."
 			]
 			rewards: [
 				{
@@ -6927,7 +6927,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097182"
 			description: [
-				"Tanque químico elite, com mais capacidade de gás e químicos."
+				"Elite chemical tank, with more gas and chemical capacity."
 			]
 			rewards: [
 				{
@@ -6964,7 +6964,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097183"
 			description: [
-				"Tanque químico suprema, com mais capacidade de gás e químicos."
+				"Ultimate chemical tank, with more gas and chemical capacity."
 			]
 			rewards: [
 				{
@@ -7002,7 +7002,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097184"
 			description: [
-				"Célula de indução básica, que guarda energia na matriz de indução."
+				"Basic induction cell, which stores energy in the induction matrix."
 			]
 			rewards: [
 				{
@@ -7041,7 +7041,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097185"
 			description: [
-				"Célula de indução avançada, que guarda energia na matriz de indução."
+				"Advanced induction cell, which stores energy in the induction matrix."
 			]
 			rewards: [
 				{
@@ -7080,7 +7080,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097186"
 			description: [
-				"Célula de indução elite, que guarda energia na matriz de indução."
+				"Elite induction cell, which stores energy in the induction matrix."
 			]
 			rewards: [
 				{
@@ -7119,7 +7119,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097187"
 			description: [
-				"Célula de indução suprema, que guarda energia na matriz de indução."
+				"Ultimate induction cell, which stores energy in the induction matrix."
 			]
 			rewards: [
 				{
@@ -7156,7 +7156,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097188"
 			description: [
-				"Provedor de indução básica, que aumenta a taxa de saída da matriz de indução."
+				"Basic induction provider, which raises the induction matrix's output rate."
 			]
 			rewards: [
 				{
@@ -7194,7 +7194,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097189"
 			description: [
-				"Provedor de indução avançada, que aumenta a taxa de saída da matriz de indução."
+				"Advanced induction provider, which raises the induction matrix's output rate."
 			]
 			rewards: [
 				{
@@ -7232,7 +7232,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097190"
 			description: [
-				"Provedor de indução elite, que aumenta a taxa de saída da matriz de indução."
+				"Elite induction provider, which raises the induction matrix's output rate."
 			]
 			rewards: [
 				{
@@ -7270,7 +7270,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097191"
 			description: [
-				"Provedor de indução suprema, que aumenta a taxa de saída da matriz de indução."
+				"Ultimate induction provider, which raises the induction matrix's output rate."
 			]
 			rewards: [
 				{
@@ -7306,7 +7306,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097192"
 			description: [
-				"Instalador de nível básica. Melhora uma máquina, cubo ou cabo para o próximo nível."
+				"Basic tier installer. Upgrades a machine, cube or cable to the next tier."
 			]
 			rewards: [
 				{
@@ -7343,7 +7343,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097193"
 			description: [
-				"Instalador de nível avançada. Melhora uma máquina, cubo ou cabo para o próximo nível."
+				"Advanced tier installer. Upgrades a machine, cube or cable to the next tier."
 			]
 			rewards: [
 				{
@@ -7380,7 +7380,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097194"
 			description: [
-				"Instalador de nível elite. Melhora uma máquina, cubo ou cabo para o próximo nível."
+				"Elite tier installer. Upgrades a machine, cube or cable to the next tier."
 			]
 			rewards: [
 				{
@@ -7417,7 +7417,7 @@
 			hide_dependency_lines: true
 			id: "2000000000097195"
 			description: [
-				"Instalador de nível suprema. Melhora uma máquina, cubo ou cabo para o próximo nível."
+				"Ultimate tier installer. Upgrades a machine, cube or cable to the next tier."
 			]
 			rewards: [
 				{
@@ -7472,9 +7472,9 @@
 				}
 			]
 			description: [
-				"§eAos Céus§r"
+				"§eTo the Skies§r"
 				""
-				"O §aJetpack§r permite voar usando hidrogênio como combustível."
+				"The §aJetpack§r lets you fly using hydrogen as fuel."
 			]
 			tasks: [
 				{
@@ -7494,7 +7494,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097197"
 			description: [
-				"Tanque de oxigênio para respirar debaixo d'água."
+				"Oxygen tank for breathing underwater."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7554,9 +7554,9 @@
 				}
 			]
 			description: [
-				"§eCorrida Segura§r"
+				"§eSafe Running§r"
 				""
-				"As §aFree Runners§r são botas elétricas que protegem você de dano de queda."
+				"The §aFree Runners§r are electric boots that protect you from fall damage."
 			]
 			tasks: [
 				{
@@ -7576,7 +7576,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097199"
 			description: [
-				"Lança-chamas que usa gás para queimar tudo à frente."
+				"Flamethrower that uses gas to burn everything ahead."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7613,7 +7613,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097200"
 			description: [
-				"Arco elétrico, que usa energia para disparar flechas com mais força."
+				"Electric bow, which uses energy to fire arrows with more force."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7649,7 +7649,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097201"
 			description: [
-				"Máscara de proteção contra radiação, parte do traje Hazmat."
+				"Radiation protection mask, part of the Hazmat suit."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7700,7 +7700,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097202"
 			description: [
-				"Mede o nível de radiação da área."
+				"Measures the area's radiation level."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7741,7 +7741,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097203"
 			description: [
-				"Cantil para guardar e beber nutrientes."
+				"Canteen for storing and drinking nutrients."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7771,7 +7771,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Desmontador Atômico"
+			title: "Atomic Disassembler"
 			dependencies: [
 				"2000000000097043"
 				"2000000000097016"
@@ -7796,9 +7796,9 @@
 				}
 			]
 			description: [
-				"§eA Ferramenta Definitiva§r"
+				"§eThe Ultimate Tool§r"
 				""
-				"O §aDesmontador Atômico§r é uma ferramenta elétrica multiuso, com modos de mineração rápida e em veias."
+				"The §aAtomic Disassembler§r is a multipurpose electric tool, with fast mining and vein mining modes."
 			]
 			tasks: [
 				{
@@ -7839,9 +7839,9 @@
 				}
 			]
 			description: [
-				"§eA Ferramenta Suprema§r"
+				"§eThe Supreme Tool§r"
 				""
-				"A §aMeka-Tool§r é a ferramenta definitiva do Mekanism, com módulos configuráveis."
+				"The §aMeka-Tool§r is Mekanism's ultimate tool, with configurable modules."
 			]
 			tasks: [
 				{
@@ -7862,7 +7862,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097206"
 			description: [
-				"Bancada onde se instalam módulos na armadura MekaSuit e nas ferramentas MekaTool."
+				"Bench where modules are installed on MekaSuit armor and MekaTool tools."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7892,7 +7892,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Traje Meka"
+			title: "MekaSuit"
 			dependencies: [
 				"2000000000097088"
 				"2000000000097184"
@@ -7925,9 +7925,9 @@
 				}
 			]
 			description: [
-				"§eA Armadura Suprema§r"
+				"§eThe Supreme Armor§r"
 				""
-				"O §aTraje Meka§r é a armadura mais avançada do Mekanism, com módulos configuráveis."
+				"The §aMekaSuit§r is Mekanism's most advanced armor, with configurable modules."
 			]
 			tasks: [
 				{
@@ -7963,7 +7963,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097208"
 			description: [
-				"Módulo que aumenta a capacidade de energia da MekaSuit ou MekaTool."
+				"Module that increases the MekaSuit or MekaTool's energy capacity."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -7999,7 +7999,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097209"
 			description: [
-				"Módulo de jetpack para a MekaSuit."
+				"Jetpack module for the MekaSuit."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8034,7 +8034,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097210"
 			description: [
-				"Módulo que atrai itens próximos."
+				"Module that attracts nearby items."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8069,7 +8069,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097211"
 			description: [
-				"Módulo que aumenta a velocidade de movimento."
+				"Module that increases movement speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8105,7 +8105,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097212"
 			description: [
-				"Módulo que permite voar."
+				"Module that lets you fly."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8141,7 +8141,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097213"
 			description: [
-				"Módulo que fornece oxigênio para respirar debaixo d'água."
+				"Module that provides oxygen for breathing underwater."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8177,7 +8177,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097214"
 			description: [
-				"Módulo para a MekaTool que ara e colhe."
+				"MekaTool module that tills and harvests."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8212,7 +8212,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097215"
 			description: [
-				"Módulo que dá toque suave à MekaTool."
+				"Module that gives the MekaTool Silk Touch."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8247,7 +8247,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097216"
 			description: [
-				"Módulo que dá fortuna à MekaTool."
+				"Module that gives the MekaTool Fortune."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8282,7 +8282,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097217"
 			description: [
-				"Módulo que quebra veios inteiros de minério."
+				"Module that breaks entire ore veins."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8318,7 +8318,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097218"
 			description: [
-				"Módulo que teletransporta para onde você aponta."
+				"Module that teleports you where you point."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8355,7 +8355,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097219"
 			description: [
-				"Módulo que dá mais pulo e passos mais altos."
+				"Module that gives more jump and higher steps."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8391,7 +8391,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097220"
 			description: [
-				"Módulo que aumenta a velocidade de mineração."
+				"Module that increases mining speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8427,7 +8427,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097221"
 			description: [
-				"Módulo que aumenta o dano da MekaTool."
+				"Module that increases the MekaTool's damage."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8463,7 +8463,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097222"
 			description: [
-				"Picareta de bronze, do Mekanism Tools. Boa durabilidade e velocidade."
+				"Bronze pickaxe, from Mekanism Tools. Good durability and speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8524,7 +8524,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097223"
 			description: [
-				"Capacete de bronze, do Mekanism Tools. Faz parte do conjunto de armadura."
+				"Bronze helmet, from Mekanism Tools. Part of the armor set."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8581,7 +8581,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097224"
 			description: [
-				"Picareta de lápis-lazúli, do Mekanism Tools. Boa durabilidade e velocidade."
+				"Lapis lazuli pickaxe, from Mekanism Tools. Good durability and speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8642,7 +8642,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097225"
 			description: [
-				"Capacete de lápis-lazúli, do Mekanism Tools. Faz parte do conjunto de armadura."
+				"Lapis lazuli helmet, from Mekanism Tools. Part of the armor set."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8699,7 +8699,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097226"
 			description: [
-				"Picareta de osmium, do Mekanism Tools. Boa durabilidade e velocidade."
+				"Osmium pickaxe, from Mekanism Tools. Good durability and speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8760,7 +8760,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097227"
 			description: [
-				"Capacete de osmium, do Mekanism Tools. Faz parte do conjunto de armadura."
+				"Osmium helmet, from Mekanism Tools. Part of the armor set."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8817,7 +8817,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097228"
 			description: [
-				"Picareta de glowstone refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+				"Refined glowstone pickaxe, from Mekanism Tools. Good durability and speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8878,7 +8878,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097229"
 			description: [
-				"Capacete de glowstone refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+				"Refined glowstone helmet, from Mekanism Tools. Part of the armor set."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8935,7 +8935,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097230"
 			description: [
-				"Picareta de obsidiana refinada, do Mekanism Tools. Boa durabilidade e velocidade."
+				"Refined obsidian pickaxe, from Mekanism Tools. Good durability and speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -8996,7 +8996,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097231"
 			description: [
-				"Capacete de obsidiana refinada, do Mekanism Tools. Faz parte do conjunto de armadura."
+				"Refined obsidian helmet, from Mekanism Tools. Part of the armor set."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -9053,7 +9053,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097232"
 			description: [
-				"Picareta de aço, do Mekanism Tools. Boa durabilidade e velocidade."
+				"Steel pickaxe, from Mekanism Tools. Good durability and speed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -9114,7 +9114,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097233"
 			description: [
-				"Capacete de aço, do Mekanism Tools. Faz parte do conjunto de armadura."
+				"Steel helmet, from Mekanism Tools. Part of the armor set."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -9170,7 +9170,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097234"
 			description: [
-				"Plástico branco, bloco decorativo do Mekanism."
+				"White plastic, a Mekanism decorative block."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -9213,7 +9213,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097235"
 			description: [
-				"Painel de plástico luminoso para decoração."
+				"Glowing plastic panel for decoration."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -9250,7 +9250,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097236"
 			description: [
-				"Balão de decoração, que pode ser pintado."
+				"Decorative balloon, which can be dyed."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -9287,7 +9287,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097237"
 			description: [
-				"Rádio que fala com outros jogadores no mesmo canal."
+				"Radio that talks to other players on the same channel."
 			]
 			hide_dependency_lines: true
 			rewards: [
@@ -9323,7 +9323,7 @@
 			dependency_requirement: "all_completed"
 			id: "2000000000097238"
 			description: [
-				"TNT de obsidiana, muito mais forte que a TNT comum."
+				"Obsidian TNT, much stronger than regular TNT."
 			]
 			hide_dependency_lines: true
 			rewards: [

@@ -12,7 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "Pedra do Céu"
+			title: "Sky Stone"
 			dependencies: [
 				"1000000000007402"
 			]
@@ -39,9 +39,9 @@
 				}
 			]
 			description: [
-				"§eAchando o Meteorito§r"
+				"§eFinding the Meteorite§r"
 				""
-				"Siga a §aBússola do Céu§r até o meteorito mais próximo. A §aPedra do Céu§r forma a cratera, e no centro há um Cubo Misterioso com as Prensas de Inscrição, indispensáveis para o AE2."
+				"Follow the §aSky Compass§r to the nearest meteorite. §aSky Stone§r forms the crater, and at its center is a Mysterious Cube with the Inscriber Presses, essential for AE2."
 			]
 			tasks: [
 				{
@@ -58,7 +58,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Bússola do Céu"
+			title: "Sky Compass"
 			dependencies: [
 				"1000000000007414"
 			]
@@ -85,7 +85,7 @@
 				}
 			]
 			description: [
-				"Coloque uma bússola comum no §aCarregador§r e gire a Manivela para criar a §aBússola do Céu§r. Ela aponta para o Cubo Misterioso do meteorito mais próximo."
+				"Put an ordinary compass in the §aCharger§r and turn the Crank to make the §aSky Compass§r. It points to the Mysterious Cube of the nearest meteorite."
 			]
 			tasks: [
 				{
@@ -102,7 +102,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Quartzo Certus"
+			title: "Certus Quartz"
 			dependencies: [
 				"1000000000007401"
 			]
@@ -129,7 +129,7 @@
 				}
 			]
 			description: [
-				"O §aQuartzo Certus§r é o cristal base do AE2. Os meteoritos trazem aglomerados e blocos que crescem, e ele também aparece em minérios."
+				"§aCertus Quartz§r is AE2's base crystal. Meteorites bring clusters and growing blocks, and it also shows up as ore."
 			]
 			tasks: [
 				{
@@ -146,7 +146,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Carregador"
+			title: "Charger"
 			icon: {
 				id: "ae2:charger"
 			}
@@ -169,9 +169,9 @@
 				}
 			]
 			description: [
-				"§eO Início de Tudo§r"
+				"§eWhere Everything Starts§r"
 				""
-				"O §aCarregador§r é a primeira máquina do AE2. Ele carrega Quartzo Certus e outros itens usando energia, vinda de outros mods ou de uma Câmara de Vibração. Coloque uma bússola comum nele para criar a §aBússola do Céu§r."
+				"The §aCharger§r is AE2's first machine. It charges Certus Quartz and other items using energy, from other mods or from a Vibration Chamber. Put an ordinary compass in it to make the §aSky Compass§r."
 			]
 			tasks: [
 				{
@@ -188,7 +188,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Quartzo Certus Carregado"
+			title: "Charged Certus Quartz"
 			dependencies: [
 				"1000000000007403"
 			]
@@ -215,7 +215,7 @@
 				}
 			]
 			description: [
-				"O §aQuartzo Certus Carregado§r é ingrediente do Cristal de Fluix."
+				"§aCharged Certus Quartz§r is an ingredient of Fluix Crystal."
 			]
 			tasks: [
 				{
@@ -232,7 +232,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Cristal de Fluix"
+			title: "Fluix Crystal"
 			dependencies: [
 				"1000000000007405"
 			]
@@ -259,7 +259,7 @@
 				}
 			]
 			description: [
-				"O §aCristal de Fluix§r nasce quando Quartzo Certus Carregado, redstone e quartzo do Nether são jogados em água. Ele é a base dos cabos do AE2."
+				"§aFluix Crystal§r forms when Charged Certus Quartz, redstone and Nether quartz are thrown into water. It is the base of AE2's cables."
 			]
 			tasks: [
 				{
@@ -276,7 +276,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Prensas de Inscrição"
+			title: "Inscriber Presses"
 			dependencies: [
 				"1000000000007401"
 			]
@@ -303,9 +303,9 @@
 				}
 			]
 			description: [
-				"§eQuatro Moldes§r"
+				"§eFour Molds§r"
 				""
-				"Quebre o Cubo Misterioso no centro do meteorito: ele solta as quatro prensas (Silício, Lógica, Cálculo e Engenharia). Você precisa de uma de cada."
+				"Break the Mysterious Cube at the center of the meteorite: it drops the four presses (Silicon, Logic, Calculation and Engineering). You need one of each."
 			]
 			tasks: [
 				{
@@ -349,7 +349,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Inscritor"
+			title: "Inscriber"
 			dependencies: [
 				"1000000000007407"
 			]
@@ -376,7 +376,7 @@
 				}
 			]
 			description: [
-				"O §aInscritor§r usa as prensas para criar circuitos impressos e processadores. É a máquina mais importante do começo."
+				"The §aInscriber§r uses the presses to make printed circuits and processors. It is the most important early machine."
 			]
 			tasks: [
 				{
@@ -393,7 +393,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Silício"
+			title: "Silicon"
 			dependencies: [
 				"1000000000007408"
 			]
@@ -420,7 +420,7 @@
 				}
 			]
 			description: [
-				"O §aSilício§r é a base dos circuitos impressos. Veja a receita no JEI."
+				"§aSilicon§r is the base of printed circuits. See the recipe in JEI."
 			]
 			tasks: [
 				{
@@ -437,7 +437,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Silício Impresso"
+			title: "Printed Silicon"
 			dependencies: [
 				"1000000000007409"
 			]
@@ -464,7 +464,7 @@
 				}
 			]
 			description: [
-				"No Inscritor, o silício com a prensa de silício vira §aSilício Impresso§r, o circuito de base de todo processador."
+				"In the Inscriber, silicon with the silicon press becomes §aPrinted Silicon§r, the base circuit of every processor."
 			]
 			tasks: [
 				{
@@ -481,7 +481,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Processador de Lógica"
+			title: "Logic Processor"
 			dependencies: [
 				"1000000000007410"
 			]
@@ -508,7 +508,7 @@
 				}
 			]
 			description: [
-				"O §aProcessador de Lógica§r usa o circuito de lógica impresso (feito com ouro), o silício impresso e redstone."
+				"The §aLogic Processor§r uses the printed logic circuit (made with gold), printed silicon and redstone."
 			]
 			tasks: [
 				{
@@ -525,7 +525,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Processador de Cálculo"
+			title: "Calculation Processor"
 			dependencies: [
 				"1000000000007411"
 			]
@@ -552,7 +552,7 @@
 				}
 			]
 			description: [
-				"O §aProcessador de Cálculo§r usa o circuito de cálculo impresso (feito com Quartzo Certus), o silício impresso e redstone."
+				"The §aCalculation Processor§r uses the printed calculation circuit (made with Certus Quartz), printed silicon and redstone."
 			]
 			tasks: [
 				{
@@ -569,7 +569,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Processador de Engenharia"
+			title: "Engineering Processor"
 			dependencies: [
 				"1000000000007412"
 			]
@@ -596,7 +596,7 @@
 				}
 			]
 			description: [
-				"O §aProcessador de Engenharia§r usa o circuito de engenharia impresso (feito com diamante), o silício impresso e redstone."
+				"The §aEngineering Processor§r uses the printed engineering circuit (made with diamond), printed silicon and redstone."
 			]
 			tasks: [
 				{
@@ -613,7 +613,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Manivela"
+			title: "Crank"
 			dependencies: [
 				"1000000000007404"
 			]
@@ -640,7 +640,7 @@
 				}
 			]
 			description: [
-				"A §aManivela§r gera um pouco de energia à mão. Ligada ao Carregador, ela dá a energia necessária para carregar a bússola sem nenhuma outra fonte de energia."
+				"The §aCrank§r generates a little energy by hand. Attached to the Charger, it gives the energy needed to charge the compass with no other power source."
 			]
 			tasks: [
 				{
@@ -657,7 +657,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Câmara de Vibração"
+			title: "Vibration Chamber"
 			dependencies: [
 				"1000000000007416"
 				"1000000000007404"
@@ -685,7 +685,7 @@
 				}
 			]
 			description: [
-				"A §aCâmara de Vibração§r queima combustível para gerar energia do AE2."
+				"The §aVibration Chamber§r burns fuel to generate AE2 energy."
 			]
 			tasks: [
 				{
@@ -702,7 +702,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Aceitador de Energia"
+			title: "Energy Acceptor"
 			dependencies: [
 			]
 			dependency_requirement: "all_completed"
@@ -728,7 +728,7 @@
 				}
 			]
 			description: [
-				"O §aAceitador de Energia§r conecta fontes de energia externas, como FE, à sua rede ME."
+				"The §aEnergy Acceptor§r connects external energy sources, such as FE, to your ME network."
 			]
 			tasks: [
 				{
@@ -745,7 +745,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Célula de Energia"
+			title: "Energy Cell"
 			dependencies: [
 				"1000000000007416"
 			]
@@ -772,7 +772,7 @@
 				}
 			]
 			description: [
-				"A §aCélula de Energia§r guarda energia para a rede, evitando quedas de energia."
+				"The §aEnergy Cell§r stores energy for the network, preventing power dips."
 			]
 			tasks: [
 				{
@@ -789,7 +789,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Célula de Energia Densa"
+			title: "Dense Energy Cell"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007417"
@@ -817,7 +817,7 @@
 				}
 			]
 			description: [
-				"A §aCélula de Energia Densa§r guarda muito mais energia que a comum."
+				"The §aDense Energy Cell§r stores far more energy than the regular one."
 			]
 			tasks: [
 				{
@@ -834,7 +834,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Gerador de Ressonância Cristalina"
+			title: "Crystal Resonance Generator"
 			dependencies: [
 				"1000000000007405"
 				"1000000000007418"
@@ -862,7 +862,7 @@
 				}
 			]
 			description: [
-				"O §aGerador de Ressonância Cristalina§r é um gerador de energia do AE2. Veja o funcionamento no JEI."
+				"The §aCrystal Resonance Generator§r is an AE2 power generator. See how it works in JEI."
 			]
 			tasks: [
 				{
@@ -879,7 +879,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Cabo de Vidro de Fluix"
+			title: "Fluix Glass Cable"
 			dependencies: [
 				"1000000000007406"
 			]
@@ -906,9 +906,9 @@
 				}
 			]
 			description: [
-				"§eConectando Tudo§r"
+				"§eConnecting Everything§r"
 				""
-				"Os §aCabos§r conectam os dispositivos da rede ME. O de vidro é o mais simples."
+				"§aCables§r connect the ME network's devices. The glass one is the simplest."
 			]
 			tasks: [
 				{
@@ -925,7 +925,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Cabo Coberto"
+			title: "Covered Cable"
 			dependencies: [
 				"1000000000007420"
 			]
@@ -952,7 +952,7 @@
 				}
 			]
 			description: [
-				"O §aCabo Coberto§r tem mais proteção, para ser encostado em outros blocos sem confusão."
+				"The §aCovered Cable§r has more shielding, so it can sit against other blocks without mix-ups."
 			]
 			tasks: [
 				{
@@ -969,7 +969,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Cabo Inteligente"
+			title: "Smart Cable"
 			dependencies: [
 				"1000000000007421"
 			]
@@ -996,7 +996,7 @@
 				}
 			]
 			description: [
-				"O §aCabo Inteligente§r mostra os canais em uso e carrega mais canais que o cabo comum."
+				"The §aSmart Cable§r shows the channels in use and carries more channels than the regular cable."
 			]
 			tasks: [
 				{
@@ -1013,7 +1013,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Cabo Denso Coberto"
+			title: "Covered Dense Cable"
 			dependencies: [
 				"1000000000007422"
 			]
@@ -1040,7 +1040,7 @@
 				}
 			]
 			description: [
-				"Os §aCabos Densos§r carregam muito mais canais que os comuns."
+				"§aDense Cables§r carry far more channels than the regular ones."
 			]
 			tasks: [
 				{
@@ -1057,7 +1057,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Cabo Denso Inteligente"
+			title: "Smart Dense Cable"
 			dependencies: [
 				"1000000000007423"
 			]
@@ -1084,7 +1084,7 @@
 				}
 			]
 			description: [
-				"O §aCabo Denso Inteligente§r combina muitos canais com a leitura de uso."
+				"The §aSmart Dense Cable§r combines many channels with usage readout."
 			]
 			tasks: [
 				{
@@ -1101,7 +1101,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Controlador ME"
+			title: "ME Controller"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007422"
@@ -1129,7 +1129,7 @@
 				}
 			]
 			description: [
-				"O §aControlador ME§r é o coração de uma rede grande: sem ele, a rede fica limitada a 8 canais. Os controladores precisam encostar uns nos outros."
+				"The §aME Controller§r is the heart of a large network: without it, the network is limited to 8 channels. Controllers must touch each other."
 			]
 			tasks: [
 				{
@@ -1146,7 +1146,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Além do AE2: Complementos"
+			title: "Beyond AE2: Add-ons"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -1173,9 +1173,9 @@
 				}
 			]
 			description: [
-				"§eO Ecossistema ME§r"
+				"§eThe ME Ecosystem§r"
 				""
-				"O pack traz complementos do AE2: §6Applied Flux§r (células de energia FE), §6AE2 Things§r, o analisador de rede e melhorias de qualidade de vida."
+				"The pack brings AE2 add-ons: §6Applied Flux§r (FE energy cells), §6AE2 Things§r, the network analyzer and quality-of-life improvements."
 			]
 			tasks: [
 				{
@@ -1192,7 +1192,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Baú ME"
+			title: "ME Chest"
 			dependencies: [
 				"1000000000007420"
 				"1000000000007437"
@@ -1221,7 +1221,7 @@
 				}
 			]
 			description: [
-				"O §aBaú ME§r é uma versão compacta: guarda uma célula e já tem terminal."
+				"The §aME Chest§r is a compact version: it holds one cell and already has a terminal."
 			]
 			tasks: [
 				{
@@ -1238,7 +1238,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Drive ME"
+			title: "ME Drive"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007422"
@@ -1266,7 +1266,7 @@
 				}
 			]
 			description: [
-				"O §aDrive ME§r guarda as células de armazenamento da rede."
+				"The §aME Drive§r holds the network's storage cells."
 			]
 			tasks: [
 				{
@@ -1283,7 +1283,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Componente de Armazenamento 1k"
+			title: "1k Storage Component"
 			dependencies: [
 				"1000000000007411"
 			]
@@ -1310,7 +1310,7 @@
 				}
 			]
 			description: [
-				"O §aComponente de Armazenamento 1k§r é a base das células. Combine com uma carcaça de célula."
+				"The §a1k Storage Component§r is the base of cells. Combine it with a cell housing."
 			]
 			tasks: [
 				{
@@ -1327,7 +1327,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Carcaça de Célula de Itens"
+			title: "Item Cell Housing"
 			dependencies: [
 				"1000000000007429"
 			]
@@ -1354,7 +1354,7 @@
 				}
 			]
 			description: [
-				"A §aCarcaça de Célula de Itens§r recebe um componente e vira uma célula de armazenamento."
+				"The §aItem Cell Housing§r takes a component and becomes a storage cell."
 			]
 			tasks: [
 				{
@@ -1371,7 +1371,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Célula de Itens 1k"
+			title: "1k Item Cell"
 			dependencies: [
 				"1000000000007430"
 			]
@@ -1398,7 +1398,7 @@
 				}
 			]
 			description: [
-				"A §aCélula de Itens 1k§r é a sua primeira célula de armazenamento. Coloque no Drive."
+				"The §a1k Item Cell§r is your first storage cell. Put it in the Drive."
 			]
 			tasks: [
 				{
@@ -1415,7 +1415,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Componente 4k"
+			title: "4k Component"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007429"
@@ -1443,7 +1443,7 @@
 				}
 			]
 			description: [
-				"O §aComponente 4k§r exige processadores melhores e guarda mais itens."
+				"The §a4k Component§r requires better processors and stores more items."
 			]
 			tasks: [
 				{
@@ -1460,7 +1460,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Componente 16k"
+			title: "16k Component"
 			dependencies: [
 				"1000000000007432"
 			]
@@ -1487,7 +1487,7 @@
 				}
 			]
 			description: [
-				"O §aComponente 16k§r aumenta de novo a capacidade das células."
+				"The §a16k Component§r raises cell capacity again."
 			]
 			tasks: [
 				{
@@ -1504,7 +1504,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Componente 64k"
+			title: "64k Component"
 			dependencies: [
 				"1000000000007433"
 			]
@@ -1531,7 +1531,7 @@
 				}
 			]
 			description: [
-				"O §aComponente 64k§r é o passo seguinte da capacidade de armazenamento."
+				"The §a64k Component§r is the next step in storage capacity."
 			]
 			tasks: [
 				{
@@ -1548,7 +1548,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Componente 256k"
+			title: "256k Component"
 			dependencies: [
 				"1000000000007434"
 			]
@@ -1575,7 +1575,7 @@
 				}
 			]
 			description: [
-				"O §aComponente 256k§r é o maior componente de armazenamento comum do AE2."
+				"The §a256k Component§r is AE2's largest ordinary storage component."
 			]
 			tasks: [
 				{
@@ -1592,7 +1592,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Célula de Fluidos 1k"
+			title: "1k Fluid Cell"
 			dependencies: [
 				"1000000000007431"
 			]
@@ -1619,7 +1619,7 @@
 				}
 			]
 			description: [
-				"A §aCélula de Fluidos 1k§r armazena fluidos na rede ME."
+				"The §a1k Fluid Cell§r stores fluids on the ME network."
 			]
 			tasks: [
 				{
@@ -1636,7 +1636,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Terminal ME"
+			title: "ME Terminal"
 			dependencies: [
 				"1000000000007411"
 				"1000000000007422"
@@ -1664,9 +1664,9 @@
 				}
 			]
 			description: [
-				"§eAcesso à Rede§r"
+				"§eAccessing the Network§r"
 				""
-				"O §aTerminal ME§r mostra tudo o que está guardado na rede e tem busca rápida."
+				"The §aME Terminal§r shows everything stored on the network and has quick search."
 			]
 			tasks: [
 				{
@@ -1683,7 +1683,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Terminal de Fabricação"
+			title: "Crafting Terminal"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007437"
@@ -1711,7 +1711,7 @@
 				}
 			]
 			description: [
-				"O §aTerminal de Fabricação§r junta o terminal a uma grade de fabricação, com os itens vindos da rede."
+				"The §aCrafting Terminal§r joins the terminal to a crafting grid, with items coming from the network."
 			]
 			tasks: [
 				{
@@ -1728,7 +1728,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Terminal de Codificação de Padrões"
+			title: "Pattern Encoding Terminal"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007438"
@@ -1756,7 +1756,7 @@
 				}
 			]
 			description: [
-				"O §aTerminal de Codificação de Padrões§r cria os padrões usados no autocrafting."
+				"The §aPattern Encoding Terminal§r creates the patterns used in autocrafting."
 			]
 			tasks: [
 				{
@@ -1773,7 +1773,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Terminal de Acesso a Padrões"
+			title: "Pattern Access Terminal"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007439"
@@ -1801,7 +1801,7 @@
 				}
 			]
 			description: [
-				"O §aTerminal de Acesso a Padrões§r gerencia os padrões guardados em provedores da rede."
+				"The §aPattern Access Terminal§r manages the patterns stored in the network's providers."
 			]
 			tasks: [
 				{
@@ -1818,7 +1818,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Barramento de Armazenamento"
+			title: "Storage Bus"
 			dependencies: [
 				"1000000000007437"
 			]
@@ -1845,7 +1845,7 @@
 				}
 			]
 			description: [
-				"O §aBarramento de Armazenamento§r conecta a rede a um inventário externo, como um baú ou uma máquina."
+				"The §aStorage Bus§r connects the network to an external inventory, such as a chest or a machine."
 			]
 			tasks: [
 				{
@@ -1862,7 +1862,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Barramento de Importação"
+			title: "Import Bus"
 			dependencies: [
 				"1000000000007441"
 			]
@@ -1889,7 +1889,7 @@
 				}
 			]
 			description: [
-				"O §aBarramento de Importação§r puxa itens de um inventário para a rede."
+				"The §aImport Bus§r pulls items from an inventory into the network."
 			]
 			tasks: [
 				{
@@ -1906,7 +1906,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Barramento de Exportação"
+			title: "Export Bus"
 			dependencies: [
 				"1000000000007442"
 			]
@@ -1933,7 +1933,7 @@
 				}
 			]
 			description: [
-				"O §aBarramento de Exportação§r entrega itens da rede para um inventário ou máquina."
+				"The §aExport Bus§r delivers items from the network to an inventory or machine."
 			]
 			tasks: [
 				{
@@ -1950,7 +1950,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Emissor de Nível"
+			title: "Level Emitter"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007443"
@@ -1978,7 +1978,7 @@
 				}
 			]
 			description: [
-				"O §aEmissor de Nível§r emite redstone conforme a quantidade de um item na rede."
+				"The §aLevel Emitter§r emits redstone according to the amount of an item on the network."
 			]
 			tasks: [
 				{
@@ -1995,7 +1995,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Cartão de Capacidade"
+			title: "Capacity Card"
 			dependencies: [
 				"1000000000007412"
 			]
@@ -2022,9 +2022,9 @@
 				}
 			]
 			description: [
-				"§eMelhorando Dispositivos§r"
+				"§eUpgrading Devices§r"
 				""
-				"O §aCartão de Capacidade§r expande a capacidade de filtros de alguns dispositivos."
+				"The §aCapacity Card§r expands the filter capacity of some devices."
 			]
 			tasks: [
 				{
@@ -2041,7 +2041,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cartão de Velocidade"
+			title: "Speed Card"
 			dependencies: [
 				"1000000000007445"
 			]
@@ -2068,7 +2068,7 @@
 				}
 			]
 			description: [
-				"O §aCartão de Velocidade§r faz barramentos e outros dispositivos trabalharem mais rápido."
+				"The §aSpeed Card§r makes buses and other devices work faster."
 			]
 			tasks: [
 				{
@@ -2085,7 +2085,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cartão de Redstone"
+			title: "Redstone Card"
 			dependencies: [
 				"1000000000007446"
 			]
@@ -2112,7 +2112,7 @@
 				}
 			]
 			description: [
-				"O §aCartão de Redstone§r permite ligar e desligar o dispositivo com redstone."
+				"The §aRedstone Card§r lets you switch the device on and off with redstone."
 			]
 			tasks: [
 				{
@@ -2129,7 +2129,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cartão Fuzzy"
+			title: "Fuzzy Card"
 			dependencies: [
 				"1000000000007445"
 			]
@@ -2156,7 +2156,7 @@
 				}
 			]
 			description: [
-				"O §aCartão Fuzzy§r faz os filtros aceitarem variações do mesmo item, como durabilidade diferente."
+				"The §aFuzzy Card§r makes filters accept variations of the same item, such as different durability."
 			]
 			tasks: [
 				{
@@ -2173,7 +2173,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cartão Inversor"
+			title: "Inverter Card"
 			dependencies: [
 				"1000000000007448"
 			]
@@ -2200,7 +2200,7 @@
 				}
 			]
 			description: [
-				"O §aCartão Inversor§r transforma a lista de filtros em uma lista de bloqueio."
+				"The §aInverter Card§r turns the filter list into a blocklist."
 			]
 			tasks: [
 				{
@@ -2217,7 +2217,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cartão de Fabricação"
+			title: "Crafting Card"
 			dependencies: [
 				"1000000000007446"
 			]
@@ -2244,7 +2244,7 @@
 				}
 			]
 			description: [
-				"O §aCartão de Fabricação§r permite que um dispositivo peça itens ao autocrafting."
+				"The §aCrafting Card§r lets a device request items from autocrafting."
 			]
 			tasks: [
 				{
@@ -2261,7 +2261,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cartão de Energia"
+			title: "Energy Card"
 			dependencies: [
 				"1000000000007418"
 				"1000000000007449"
@@ -2289,7 +2289,7 @@
 				}
 			]
 			description: [
-				"O §aCartão de Energia§r aumenta a energia guardada por terminais e itens portáteis."
+				"The §aEnergy Card§r increases the energy stored by terminals and portable items."
 			]
 			tasks: [
 				{
@@ -2306,7 +2306,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Interface ME"
+			title: "ME Interface"
 			dependencies: [
 				"1000000000007437"
 			]
@@ -2335,7 +2335,7 @@
 			description: [
 				"§eAutocrafting§r"
 				""
-				"A §aInterface ME§r serve de ponte entre a rede e máquinas ou montadores vizinhos."
+				"The §aME Interface§r is a bridge between the network and neighboring machines or assemblers."
 			]
 			tasks: [
 				{
@@ -2352,7 +2352,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Provedor de Padrões ME"
+			title: "ME Pattern Provider"
 			dependencies: [
 				"1000000000007452"
 			]
@@ -2379,7 +2379,7 @@
 				}
 			]
 			description: [
-				"O §aProvedor de Padrões ME§r guarda padrões e envia os ingredientes para máquinas e Montadores Moleculares."
+				"The §aME Pattern Provider§r stores patterns and sends ingredients to machines and Molecular Assemblers."
 			]
 			tasks: [
 				{
@@ -2396,7 +2396,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Padrão em Branco"
+			title: "Blank Pattern"
 			dependencies: [
 				"1000000000007411"
 			]
@@ -2423,7 +2423,7 @@
 				}
 			]
 			description: [
-				"O §aPadrão em Branco§r vira um padrão de verdade no Terminal de Codificação."
+				"The §aBlank Pattern§r becomes a real pattern in the Encoding Terminal."
 			]
 			tasks: [
 				{
@@ -2440,7 +2440,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Padrão de Fabricação"
+			title: "Crafting Pattern"
 			dependencies: [
 				"1000000000007454"
 				"1000000000007439"
@@ -2468,7 +2468,7 @@
 				}
 			]
 			description: [
-				"O §aPadrão de Fabricação§r ensina a rede uma receita de fabricação 3x3."
+				"The §aCrafting Pattern§r teaches the network a 3x3 crafting recipe."
 			]
 			tasks: [
 				{
@@ -2485,7 +2485,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Padrão de Processamento"
+			title: "Processing Pattern"
 			dependencies: [
 				"1000000000007455"
 			]
@@ -2512,7 +2512,7 @@
 				}
 			]
 			description: [
-				"O §aPadrão de Processamento§r ensina a rede a usar uma máquina externa."
+				"The §aProcessing Pattern§r teaches the network to use an external machine."
 			]
 			tasks: [
 				{
@@ -2529,7 +2529,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Montador Molecular"
+			title: "Molecular Assembler"
 			dependencies: [
 				"1000000000007452"
 				"1000000000007412"
@@ -2557,7 +2557,7 @@
 				}
 			]
 			description: [
-				"O §aMontador Molecular§r executa receitas de fabricação ao lado de uma Interface ou de um Provedor de Padrões. Ele não gasta canais."
+				"The §aMolecular Assembler§r runs crafting recipes next to an Interface or Pattern Provider. It uses no channels."
 			]
 			tasks: [
 				{
@@ -2574,7 +2574,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Unidade de Fabricação"
+			title: "Crafting Unit"
 			dependencies: [
 				"1000000000007420"
 				"1000000000007412"
@@ -2602,7 +2602,7 @@
 				}
 			]
 			description: [
-				"A §aUnidade de Fabricação§r é a base da CPU de autocrafting, um multibloco."
+				"The §aCrafting Unit§r is the base of the autocrafting CPU, a multiblock."
 			]
 			tasks: [
 				{
@@ -2619,7 +2619,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Armazenamento de Fabricação 1k"
+			title: "1k Crafting Storage"
 			dependencies: [
 				"1000000000007429"
 				"1000000000007458"
@@ -2647,7 +2647,7 @@
 				}
 			]
 			description: [
-				"O §aArmazenamento de Fabricação§r define o tamanho do que a CPU consegue fabricar de uma vez."
+				"The §aCrafting Storage§r sets the size of what the CPU can craft at once."
 			]
 			tasks: [
 				{
@@ -2664,7 +2664,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Coprocessador de Fabricação"
+			title: "Crafting Co-Processing Unit"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007458"
@@ -2692,7 +2692,7 @@
 				}
 			]
 			description: [
-				"O §aCoprocessador de Fabricação§r acelera a CPU de autocrafting."
+				"The §aCrafting Co-Processing Unit§r speeds up the autocrafting CPU."
 			]
 			tasks: [
 				{
@@ -2709,7 +2709,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Monitor de Fabricação"
+			title: "Crafting Monitor"
 			dependencies: [
 				"1000000000007458"
 			]
@@ -2736,7 +2736,7 @@
 				}
 			]
 			description: [
-				"O §aMonitor de Fabricação§r mostra o andamento dos trabalhos de autocrafting."
+				"The §aCrafting Monitor§r shows the progress of autocrafting jobs."
 			]
 			tasks: [
 				{
@@ -2753,7 +2753,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Ponto de Acesso Sem Fio"
+			title: "Wireless Access Point"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007437"
@@ -2781,9 +2781,9 @@
 				}
 			]
 			description: [
-				"§eSem Fios§r"
+				"§eWireless§r"
 				""
-				"O §aPonto de Acesso Sem Fio§r permite acessar a rede à distância com terminais sem fio."
+				"The §aWireless Access Point§r lets you access the network remotely with wireless terminals."
 			]
 			tasks: [
 				{
@@ -2800,7 +2800,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Terminal Sem Fio"
+			title: "Wireless Terminal"
 			dependencies: [
 				"1000000000007418"
 				"1000000000007462"
@@ -2828,7 +2828,7 @@
 				}
 			]
 			description: [
-				"O §aTerminal Sem Fio§r é o terminal portátil para usar a rede de qualquer lugar ao alcance."
+				"The §aWireless Terminal§r is the portable terminal for using the network from anywhere in range."
 			]
 			tasks: [
 				{
@@ -2845,7 +2845,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Reforçador Sem Fio"
+			title: "Wireless Booster"
 			dependencies: [
 				"1000000000007462"
 			]
@@ -2872,7 +2872,7 @@
 				}
 			]
 			description: [
-				"O §aReforçador Sem Fio§r aumenta o alcance do Ponto de Acesso."
+				"The §aWireless Booster§r increases the Access Point's range."
 			]
 			tasks: [
 				{
@@ -2889,7 +2889,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Túnel P2P"
+			title: "P2P Tunnel"
 			dependencies: [
 				"1000000000007413"
 			]
@@ -2916,7 +2916,7 @@
 				}
 			]
 			description: [
-				"O §aTúnel P2P§r leva sinais (itens, fluidos, energia ou redstone) entre dois pontos distantes."
+				"The §aP2P Tunnel§r carries signals (items, fluids, energy or redstone) between two distant points."
 			]
 			tasks: [
 				{
@@ -2933,7 +2933,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Plano de Aniquilação"
+			title: "Annihilation Plane"
 			dependencies: [
 				"1000000000007413"
 			]
@@ -2960,7 +2960,7 @@
 				}
 			]
 			description: [
-				"O §aPlano de Aniquilação§r quebra blocos à frente dele e coleta o resultado para a rede."
+				"The §aAnnihilation Plane§r breaks blocks in front of it and collects the result into the network."
 			]
 			tasks: [
 				{
@@ -2977,7 +2977,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Plano de Formação"
+			title: "Formation Plane"
 			dependencies: [
 				"1000000000007413"
 			]
@@ -3004,7 +3004,7 @@
 				}
 			]
 			description: [
-				"O §aPlano de Formação§r coloca blocos e itens da rede no mundo."
+				"The §aFormation Plane§r places blocks and items from the network into the world."
 			]
 			tasks: [
 				{
@@ -3021,7 +3021,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Ferramenta de Rede"
+			title: "Network Tool"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007420"
@@ -3049,7 +3049,7 @@
 				}
 			]
 			description: [
-				"A §aFerramenta de Rede§r inspeciona a rede, mostrando canais e dispositivos."
+				"The §aNetwork Tool§r inspects the network, showing channels and devices."
 			]
 			tasks: [
 				{
@@ -3066,7 +3066,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Cartão de Memória"
+			title: "Memory Card"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007441"
@@ -3094,7 +3094,7 @@
 				}
 			]
 			description: [
-				"O §aCartão de Memória§r copia configurações de um dispositivo para outro."
+				"The §aMemory Card§r copies settings from one device to another."
 			]
 			tasks: [
 				{
@@ -3111,7 +3111,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Componente Espacial 2³"
+			title: "2³ Spatial Component"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -3138,9 +3138,9 @@
 				}
 			]
 			description: [
-				"§eDobrando o Espaço§r"
+				"§eBending Space§r"
 				""
-				"O §aComponente Espacial 2³§r é o componente da menor célula de armazenamento espacial."
+				"The §a2³ Spatial Component§r is the component of the smallest spatial storage cell."
 			]
 			tasks: [
 				{
@@ -3157,7 +3157,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Célula de Armazenamento Espacial 2³"
+			title: "2³ Spatial Storage Cell"
 			dependencies: [
 				"1000000000007471"
 			]
@@ -3184,7 +3184,7 @@
 				}
 			]
 			description: [
-				"A §aCélula de Armazenamento Espacial§r guarda um pedaço do mundo, que pode ser colado de volta em outro lugar."
+				"The §aSpatial Storage Cell§r holds a piece of the world, which can be pasted back somewhere else."
 			]
 			tasks: [
 				{
@@ -3201,7 +3201,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Porta de E/S Espacial"
+			title: "Spatial I/O Port"
 			dependencies: [
 				"1000000000007511"
 				"1000000000007471"
@@ -3229,7 +3229,7 @@
 				}
 			]
 			description: [
-				"A §aPorta de E/S Espacial§r usa as células espaciais para capturar e restaurar uma região do mundo."
+				"The §aSpatial I/O Port§r uses the spatial cells to capture and restore a region of the world."
 			]
 			tasks: [
 				{
@@ -3246,7 +3246,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Pilar Espacial"
+			title: "Spatial Pylon"
 			dependencies: [
 				"1000000000007473"
 			]
@@ -3273,7 +3273,7 @@
 				}
 			]
 			description: [
-				"O §aPilar Espacial§r forma, com outros pilares, a estrutura que define a região espacial."
+				"The §aSpatial Pylon§r forms, together with other pylons, the structure that defines the spatial region."
 			]
 			tasks: [
 				{
@@ -3290,7 +3290,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Singularidade"
+			title: "Singularity"
 			dependencies: [
 				"1000000000007514"
 				"1000000000007513"
@@ -3318,7 +3318,7 @@
 				}
 			]
 			description: [
-				"A §aSingularidade§r é um material avançado do AE2, usado em itens de topo."
+				"The §aSingularity§r is an advanced AE2 material, used in top-tier items."
 			]
 			tasks: [
 				{
@@ -3335,7 +3335,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Anel Quântico"
+			title: "Quantum Ring"
 			dependencies: [
 				"1000000000007417"
 				"1000000000007475"
@@ -3363,7 +3363,7 @@
 				}
 			]
 			description: [
-				"O §aAnel Quântico§r faz parte do Elo Quântico."
+				"The §aQuantum Ring§r is part of the Quantum Link."
 			]
 			tasks: [
 				{
@@ -3380,7 +3380,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Elo Quântico"
+			title: "Quantum Link"
 			dependencies: [
 				"1000000000007476"
 				"1000000000007516"
@@ -3408,7 +3408,7 @@
 				}
 			]
 			description: [
-				"O §aElo Quântico§r conecta duas redes distantes, mesmo entre dimensões."
+				"The §aQuantum Link§r connects two distant networks, even across dimensions."
 			]
 			tasks: [
 				{
@@ -3425,7 +3425,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Fibra de Quartzo"
+			title: "Quartz Fiber"
 			dependencies: [
 				"1000000000007420"
 			]
@@ -3452,7 +3452,7 @@
 				}
 			]
 			description: [
-				"A §aFibra de Quartzo§r leva energia pela rede sem ocupar canais."
+				"The §aQuartz Fiber§r carries energy across the network without using channels."
 			]
 			tasks: [
 				{
@@ -3469,7 +3469,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Barramento de Alternância"
+			title: "Toggle Bus"
 			dependencies: [
 				"1000000000007422"
 			]
@@ -3496,7 +3496,7 @@
 				}
 			]
 			description: [
-				"O §aBarramento de Alternância§r liga e desliga a conexão entre duas partes da rede, controlado por redstone."
+				"The §aToggle Bus§r connects and disconnects two parts of the network, controlled by redstone."
 			]
 			tasks: [
 				{
@@ -3513,7 +3513,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Aplicador de Cores"
+			title: "Color Applicator"
 			dependencies: [
 				"1000000000007417"
 				"1000000000007432"
@@ -3542,7 +3542,7 @@
 				}
 			]
 			description: [
-				"O §aAplicador de Cores§r pinta cabos e dispositivos, útil para organizar redes grandes."
+				"The §aColor Applicator§r paints cables and devices, useful for organizing large networks."
 			]
 			tasks: [
 				{
@@ -3559,7 +3559,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Acelerador de Crescimento"
+			title: "Growth Accelerator"
 			dependencies: [
 				"1000000000007420"
 				"1000000000007403"
@@ -3587,7 +3587,7 @@
 				}
 			]
 			description: [
-				"O §aAcelerador de Crescimento§r acelera o crescimento de cristais de quartzo ao lado dele."
+				"The §aGrowth Accelerator§r speeds up the growth of quartz crystals next to it."
 			]
 			tasks: [
 				{
@@ -3604,7 +3604,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Cajado Carregado"
+			title: "Charged Staff"
 			dependencies: [
 				"1000000000007405"
 			]
@@ -3631,7 +3631,7 @@
 				}
 			]
 			description: [
-				"O §aCajado Carregado§r é uma arma elétrica que pode ser recarregada no Carregador."
+				"The §aCharged Staff§r is an electric weapon that can be recharged in the Charger."
 			]
 			tasks: [
 				{
@@ -3648,7 +3648,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Manipulador de Entropia"
+			title: "Entropy Manipulator"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007417"
@@ -3677,7 +3677,7 @@
 				}
 			]
 			description: [
-				"O §aManipulador de Entropia§r esquenta e esfria blocos, transformando-os."
+				"The §aEntropy Manipulator§r heats and cools blocks, transforming them."
 			]
 			tasks: [
 				{
@@ -3694,7 +3694,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Terminal de Fabricação Sem Fio"
+			title: "Wireless Crafting Terminal"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007463"
@@ -3722,7 +3722,7 @@
 				}
 			]
 			description: [
-				"O §aTerminal de Fabricação Sem Fio§r junta o terminal sem fio à grade de fabricação."
+				"The §aWireless Crafting Terminal§r joins the wireless terminal to the crafting grid."
 			]
 			tasks: [
 				{
@@ -3739,7 +3739,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Cartão de Anulação"
+			title: "Void Card"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007431"
@@ -3767,7 +3767,7 @@
 				}
 			]
 			description: [
-				"O §aCartão de Anulação§r destrói o excesso de itens de uma célula cheia."
+				"The §aVoid Card§r destroys excess items from a full cell."
 			]
 			tasks: [
 				{
@@ -3784,7 +3784,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Cartão de Distribuição Igualitária"
+			title: "Equal Distribution Card"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007443"
@@ -3812,7 +3812,7 @@
 				}
 			]
 			description: [
-				"O §aCartão de Distribuição Igualitária§r reparte os itens igualmente entre os destinos."
+				"The §aEqual Distribution Card§r splits items evenly between destinations."
 			]
 			tasks: [
 				{
@@ -3829,7 +3829,7 @@
 			y: -4.0d
 		}
 		{
-			title: "Bancada de Células"
+			title: "Cell Workbench"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007431"
@@ -3857,9 +3857,9 @@
 				}
 			]
 			description: [
-				"§eFiltrando o que Entra§r"
+				"§eFiltering What Goes In§r"
 				""
-				"A §aBancada de Células§r configura as células com filtros, para que cada uma aceite só o que você quer."
+				"The §aCell Workbench§r configures cells with filters, so each one accepts only what you want."
 			]
 			tasks: [
 				{
@@ -3876,7 +3876,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Porta de E/S ME"
+			title: "ME I/O Port"
 			dependencies: [
 				"1000000000007411"
 				"1000000000007428"
@@ -3904,7 +3904,7 @@
 				}
 			]
 			description: [
-				"A §aPorta de E/S ME§r move itens entre células e a rede, para encher ou esvaziar células automaticamente."
+				"The §aME I/O Port§r moves items between cells and the network, to fill or empty cells automatically."
 			]
 			tasks: [
 				{
@@ -3921,7 +3921,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Célula Portátil de Itens"
+			title: "Portable Item Cell"
 			dependencies: [
 				"1000000000007417"
 				"1000000000007427"
@@ -3950,7 +3950,7 @@
 				}
 			]
 			description: [
-				"A §aCélula Portátil§r é uma célula com bateria e interface próprias, para carregar itens por aí."
+				"The §aPortable Cell§r is a cell with its own battery and interface, for carrying items around."
 			]
 			tasks: [
 				{
@@ -3967,7 +3967,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Condensador"
+			title: "Condenser"
 			dependencies: [
 				"1000000000007413"
 			]
@@ -3994,9 +3994,9 @@
 				}
 			]
 			description: [
-				"§eMatéria Comprimida§r"
+				"§eCompressed Matter§r"
 				""
-				"O §aCondensador§r comprime materiais em Bolas de Matéria ou Singularidades."
+				"The §aCondenser§r compresses materials into Matter Balls or Singularities."
 			]
 			tasks: [
 				{
@@ -4013,7 +4013,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Bola de Matéria"
+			title: "Matter Ball"
 			dependencies: [
 				"1000000000007513"
 			]
@@ -4040,7 +4040,7 @@
 				}
 			]
 			description: [
-				"A §aBola de Matéria§r serve de munição do Canhão de Matéria e de ingrediente em receitas avançadas."
+				"The §aMatter Ball§r is the Matter Cannon's ammunition and an ingredient in advanced recipes."
 			]
 			tasks: [
 				{
@@ -4057,7 +4057,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Canhão de Matéria"
+			title: "Matter Cannon"
 			dependencies: [
 				"1000000000007417"
 				"1000000000007432"
@@ -4086,7 +4086,7 @@
 				}
 			]
 			description: [
-				"O §aCanhão de Matéria§r dispara munição direto da rede ME, usando energia."
+				"The §aMatter Cannon§r fires ammunition straight from the ME network, using energy."
 			]
 			tasks: [
 				{
@@ -4103,7 +4103,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Singularidade Quântica Emaranhada"
+			title: "Quantum Entangled Singularity"
 			dependencies: [
 				"1000000000007475"
 			]
@@ -4130,7 +4130,7 @@
 				}
 			]
 			description: [
-				"A §aSingularidade Quântica Emaranhada§r é sempre feita em pares e é a base do Elo Quântico."
+				"The §aQuantum Entangled Singularity§r is always made in pairs and is the base of the Quantum Link."
 			]
 			tasks: [
 				{
@@ -4147,7 +4147,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Célula Espacial 16³"
+			title: "16³ Spatial Cell"
 			dependencies: [
 				"1000000000007472"
 			]
@@ -4174,7 +4174,7 @@
 				}
 			]
 			description: [
-				"A §aCélula Espacial 16³§r guarda uma região bem maior do mundo."
+				"The §a16³ Spatial Cell§r holds a much larger region of the world."
 			]
 			tasks: [
 				{
@@ -4191,7 +4191,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Célula Espacial 128³"
+			title: "128³ Spatial Cell"
 			dependencies: [
 				"1000000000007517"
 			]
@@ -4218,7 +4218,7 @@
 				}
 			]
 			description: [
-				"A §aCélula Espacial 128³§r é a maior célula espacial do AE2."
+				"The §a128³ Spatial Cell§r is AE2's largest spatial cell."
 			]
 			tasks: [
 				{
@@ -4235,7 +4235,7 @@
 			y: 18.0d
 		}
 		{
-			title: "Âncora Espacial"
+			title: "Spatial Anchor"
 			dependencies: [
 				"1000000000007474"
 			]
@@ -4262,7 +4262,7 @@
 				}
 			]
 			description: [
-				"A §aÂncora Espacial§r mantém os chunks ao redor carregados."
+				"The §aSpatial Anchor§r keeps the surrounding chunks loaded."
 			]
 			tasks: [
 				{

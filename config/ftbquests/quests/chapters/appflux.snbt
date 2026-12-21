@@ -75,7 +75,7 @@
 	]
 	quests: [
 		{
-			title: "Cristal de Redstone"
+			title: "Redstone Crystal"
 			dependencies: [
 				"1000000000007403"
 			]
@@ -105,7 +105,7 @@
 			x: 0.0d
 			y: 3.4d
 			description: [
-				"Cristal feito de redstone, base do AppFlux."
+				"A crystal made from redstone, the base of AppFlux."
 			]
 			tasks: [
 				{
@@ -119,7 +119,7 @@
 			]
 		}
 		{
-			title: "Cristal de Redstone Carregado"
+			title: "Charged Redstone Crystal"
 			dependencies: [
 				"20000000980001"
 			]
@@ -149,7 +149,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Cristal de redstone com carga."
+				"A redstone crystal holding a charge."
 			]
 			tasks: [
 				{
@@ -163,7 +163,7 @@
 			]
 		}
 		{
-			title: "Bloco de Cristal de Redstone Carregado"
+			title: "Charged Redstone Crystal Block"
 			dependencies: [
 				"20000000980002"
 			]
@@ -193,7 +193,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Bloco do cristal carregado."
+				"A block of the charged crystal."
 			]
 			tasks: [
 				{
@@ -207,7 +207,7 @@
 			]
 		}
 		{
-			title: "Resina Isolante"
+			title: "Insulating Resin"
 			dependencies: [
 				"20000000980001"
 			]
@@ -237,7 +237,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Resina que isola os circuitos de energia."
+				"Resin that insulates the power circuits."
 			]
 			tasks: [
 				{
@@ -251,7 +251,7 @@
 			]
 		}
 		{
-			title: "Resina Isolante Endurecida"
+			title: "Hardened Insulating Resin"
 			dependencies: [
 				"20000000980004"
 			]
@@ -281,7 +281,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Resina endurecida."
+				"Hardened resin."
 			]
 			tasks: [
 				{
@@ -295,7 +295,7 @@
 			]
 		}
 		{
-			title: "Pó de Diamante"
+			title: "Diamond Dust"
 			dependencies: [
 				"20000000980001"
 			]
@@ -325,7 +325,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Pó de diamante, feito na prensa."
+				"Diamond dust, made in the press."
 			]
 			tasks: [
 				{
@@ -339,7 +339,7 @@
 			]
 		}
 		{
-			title: "Pó de Esmeralda"
+			title: "Emerald Dust"
 			dependencies: [
 				"20000000980001"
 			]
@@ -369,7 +369,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Pó de esmeralda."
+				"Emerald dust."
 			]
 			tasks: [
 				{
@@ -383,7 +383,7 @@
 			]
 		}
 		{
-			title: "Circuito de Energia Impresso"
+			title: "Printed Energy Circuit"
 			dependencies: [
 				"20000000980002"
 				"20000000980004"
@@ -414,7 +414,7 @@
 			x: 9.8d
 			y: 1.1d
 			description: [
-				"Circuito impresso, usado no processador de energia."
+				"A printed circuit, used in the energy processor."
 			]
 			tasks: [
 				{
@@ -428,7 +428,7 @@
 			]
 		}
 		{
-			title: "Prensa de Processador de Energia"
+			title: "Energy Processor Press"
 			dependencies: [
 				"20000000980008"
 			]
@@ -458,7 +458,7 @@
 			x: 12.4d
 			y: 0.0d
 			description: [
-				"Prensa que imprime o circuito."
+				"The press that prints the circuit."
 			]
 			tasks: [
 				{
@@ -472,7 +472,7 @@
 			]
 		}
 		{
-			title: "Processador de Energia"
+			title: "Energy Processor"
 			dependencies: [
 				"1000000000007410"
 				"1000000000940003"
@@ -504,7 +504,7 @@
 			x: 12.4d
 			y: 2.3d
 			description: [
-				"Processador que gerencia FE na rede ME."
+				"A processor that manages FE on the ME network."
 			]
 			tasks: [
 				{
@@ -518,7 +518,7 @@
 			]
 		}
 		{
-			title: "Caixa de Célula FE"
+			title: "FE Cell Housing"
 			dependencies: [
 				"20000000980010"
 			]
@@ -548,7 +548,7 @@
 			x: 0.0d
 			y: 11.7d
 			description: [
-				"Caixa para células de FE."
+				"A housing for FE cells."
 			]
 			tasks: [
 				{
@@ -562,7 +562,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 1k"
+			title: "1k Storage Component"
 			dependencies: [
 				"20000000980001"
 				"1000000000007411"
@@ -594,7 +594,7 @@
 			x: 0.0d
 			y: 14.0d
 			description: [
-				"Menor componente de energia."
+				"The smallest energy component."
 			]
 			tasks: [
 				{
@@ -608,7 +608,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 4k"
+			title: "4k Storage Component"
 			dependencies: [
 				"20000000980012"
 				"20000000980010"
@@ -639,7 +639,7 @@
 			x: 2.6d
 			y: 12.8d
 			description: [
-				"Componente de energia 4k."
+				"A 4k energy component."
 			]
 			tasks: [
 				{
@@ -653,7 +653,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 16k"
+			title: "16k Storage Component"
 			dependencies: [
 				"20000000980013"
 				"20000000980010"
@@ -684,7 +684,7 @@
 			x: 5.2d
 			y: 12.8d
 			description: [
-				"Componente de energia 16k."
+				"A 16k energy component."
 			]
 			tasks: [
 				{
@@ -698,7 +698,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 64k"
+			title: "64k Storage Component"
 			dependencies: [
 				"20000000980014"
 				"20000000980010"
@@ -729,7 +729,7 @@
 			x: 7.8d
 			y: 12.8d
 			description: [
-				"Componente de energia 64k."
+				"A 64k energy component."
 			]
 			tasks: [
 				{
@@ -743,7 +743,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 256k"
+			title: "256k Storage Component"
 			dependencies: [
 				"20000000980015"
 				"20000000980010"
@@ -774,7 +774,7 @@
 			x: 10.4d
 			y: 12.8d
 			description: [
-				"Componente de energia 256k."
+				"A 256k energy component."
 			]
 			tasks: [
 				{
@@ -788,7 +788,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 1M"
+			title: "1M Storage Component"
 			dependencies: [
 				"20000000980016"
 				"1000000000007413"
@@ -819,7 +819,7 @@
 			x: 13.0d
 			y: 12.8d
 			description: [
-				"Componente de energia 1M."
+				"A 1M energy component."
 			]
 			tasks: [
 				{
@@ -833,7 +833,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 4M"
+			title: "4M Storage Component"
 			dependencies: [
 				"20000000980017"
 				"1000000000007413"
@@ -864,7 +864,7 @@
 			x: 15.6d
 			y: 12.8d
 			description: [
-				"Componente de energia 4M."
+				"A 4M energy component."
 			]
 			tasks: [
 				{
@@ -878,7 +878,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 16M"
+			title: "16M Storage Component"
 			dependencies: [
 				"20000000980018"
 				"1000000000007413"
@@ -909,7 +909,7 @@
 			x: 18.2d
 			y: 12.8d
 			description: [
-				"Componente de energia 16M."
+				"A 16M energy component."
 			]
 			tasks: [
 				{
@@ -923,7 +923,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 64M"
+			title: "64M Storage Component"
 			dependencies: [
 				"20000000980019"
 				"1000000000007413"
@@ -954,7 +954,7 @@
 			x: 20.8d
 			y: 12.8d
 			description: [
-				"Componente de energia 64M."
+				"A 64M energy component."
 			]
 			tasks: [
 				{
@@ -968,7 +968,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento 256M"
+			title: "256M Storage Component"
 			dependencies: [
 				"20000000980020"
 				"1000000000007413"
@@ -999,7 +999,7 @@
 			x: 23.4d
 			y: 12.8d
 			description: [
-				"O maior componente de energia."
+				"The largest energy component."
 			]
 			tasks: [
 				{
@@ -1013,7 +1013,7 @@
 			]
 		}
 		{
-			title: "Célula FE 1k"
+			title: "1k FE Cell"
 			dependencies: [
 				"20000000980012"
 				"20000000980011"
@@ -1044,7 +1044,7 @@
 			x: 28.0d
 			y: 11.7d
 			description: [
-				"Guarda FE na rede ME."
+				"Stores FE on the ME network."
 			]
 			tasks: [
 				{
@@ -1058,7 +1058,7 @@
 			]
 		}
 		{
-			title: "Célula FE 4k"
+			title: "4k FE Cell"
 			dependencies: [
 				"20000000980013"
 				"20000000980022"
@@ -1089,7 +1089,7 @@
 			x: 30.6d
 			y: 11.7d
 			description: [
-				"Célula de FE 4k."
+				"A 4k FE cell."
 			]
 			tasks: [
 				{
@@ -1103,7 +1103,7 @@
 			]
 		}
 		{
-			title: "Célula FE 16k"
+			title: "16k FE Cell"
 			dependencies: [
 				"20000000980014"
 				"20000000980023"
@@ -1134,7 +1134,7 @@
 			x: 33.2d
 			y: 11.7d
 			description: [
-				"Célula de FE 16k."
+				"A 16k FE cell."
 			]
 			tasks: [
 				{
@@ -1148,7 +1148,7 @@
 			]
 		}
 		{
-			title: "Célula FE 64k"
+			title: "64k FE Cell"
 			dependencies: [
 				"20000000980015"
 				"20000000980024"
@@ -1179,7 +1179,7 @@
 			x: 35.8d
 			y: 11.7d
 			description: [
-				"Célula de FE 64k."
+				"A 64k FE cell."
 			]
 			tasks: [
 				{
@@ -1193,7 +1193,7 @@
 			]
 		}
 		{
-			title: "Célula FE 256k"
+			title: "256k FE Cell"
 			dependencies: [
 				"20000000980016"
 				"20000000980025"
@@ -1224,7 +1224,7 @@
 			x: 38.4d
 			y: 11.7d
 			description: [
-				"Célula de FE 256k."
+				"A 256k FE cell."
 			]
 			tasks: [
 				{
@@ -1238,7 +1238,7 @@
 			]
 		}
 		{
-			title: "Célula FE 1M"
+			title: "1M FE Cell"
 			dependencies: [
 				"20000000980017"
 				"20000000980026"
@@ -1269,7 +1269,7 @@
 			x: 41.0d
 			y: 11.7d
 			description: [
-				"Célula de FE 1M."
+				"A 1M FE cell."
 			]
 			tasks: [
 				{
@@ -1283,7 +1283,7 @@
 			]
 		}
 		{
-			title: "Célula FE 4M"
+			title: "4M FE Cell"
 			dependencies: [
 				"20000000980018"
 				"20000000980027"
@@ -1314,7 +1314,7 @@
 			x: 43.6d
 			y: 11.7d
 			description: [
-				"Célula de FE 4M."
+				"A 4M FE cell."
 			]
 			tasks: [
 				{
@@ -1328,7 +1328,7 @@
 			]
 		}
 		{
-			title: "Célula FE 16M"
+			title: "16M FE Cell"
 			dependencies: [
 				"20000000980019"
 				"20000000980028"
@@ -1359,7 +1359,7 @@
 			x: 46.2d
 			y: 11.7d
 			description: [
-				"Célula de FE 16M."
+				"A 16M FE cell."
 			]
 			tasks: [
 				{
@@ -1373,7 +1373,7 @@
 			]
 		}
 		{
-			title: "Célula FE 64M"
+			title: "64M FE Cell"
 			dependencies: [
 				"20000000980020"
 				"20000000980029"
@@ -1404,7 +1404,7 @@
 			x: 48.8d
 			y: 11.7d
 			description: [
-				"Célula de FE 64M."
+				"A 64M FE cell."
 			]
 			tasks: [
 				{
@@ -1418,7 +1418,7 @@
 			]
 		}
 		{
-			title: "Célula FE 256M"
+			title: "256M FE Cell"
 			dependencies: [
 				"20000000980021"
 				"20000000980030"
@@ -1449,7 +1449,7 @@
 			x: 51.4d
 			y: 11.7d
 			description: [
-				"A maior célula de FE."
+				"The largest FE cell."
 			]
 			tasks: [
 				{
@@ -1463,7 +1463,7 @@
 			]
 		}
 		{
-			title: "Célula Portátil FE 1k"
+			title: "1k Portable FE Cell"
 			dependencies: [
 				"1000000000007427"
 				"20000000980012"
@@ -1497,7 +1497,7 @@
 			x: 5.2d
 			y: 18.8d
 			description: [
-				"Célula FE portátil."
+				"A portable FE cell."
 			]
 			tasks: [
 				{
@@ -1511,7 +1511,7 @@
 			]
 		}
 		{
-			title: "Célula Portátil FE 64k"
+			title: "64k Portable FE Cell"
 			dependencies: [
 				"1000000000007427"
 				"20000000980015"
@@ -1545,7 +1545,7 @@
 			x: 7.8d
 			y: 18.8d
 			description: [
-				"Célula FE portátil 64k."
+				"A portable 64k FE cell."
 			]
 			tasks: [
 				{
@@ -1559,7 +1559,7 @@
 			]
 		}
 		{
-			title: "Célula Portátil FE 1M"
+			title: "1M Portable FE Cell"
 			dependencies: [
 				"1000000000007427"
 				"20000000980017"
@@ -1593,7 +1593,7 @@
 			x: 10.4d
 			y: 18.8d
 			description: [
-				"Célula FE portátil 1M."
+				"A portable 1M FE cell."
 			]
 			tasks: [
 				{
@@ -1607,7 +1607,7 @@
 			]
 		}
 		{
-			title: "Acessor de Fluxo"
+			title: "Flux Accessor"
 			dependencies: [
 				"1000000000007416"
 				"20000000980010"
@@ -1638,7 +1638,7 @@
 			x: 0.0d
 			y: 18.8d
 			description: [
-				"Liga a rede ME à energia de máquinas ao lado."
+				"Links the ME network to the power of adjacent machines."
 			]
 			tasks: [
 				{
@@ -1652,7 +1652,7 @@
 			]
 		}
 		{
-			title: "Cartão de Indução"
+			title: "Induction Card"
 			dependencies: [
 				"20000000980035"
 				"20000000980010"
@@ -1683,7 +1683,7 @@
 			x: 2.6d
 			y: 18.8d
 			description: [
-				"Cartão que carrega energia nas máquinas."
+				"A card that charges machines with energy."
 			]
 			tasks: [
 				{

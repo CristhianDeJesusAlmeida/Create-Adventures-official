@@ -14,7 +14,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "A Nova Mesa"
+			title: "The New Table"
 			icon: {
 				id: "apothic_enchanting:apothic_enchanting_table"
 			}
@@ -39,7 +39,7 @@
 			shape: "gear"
 			size: 2.0d
 			description: [
-				"O Apothic Enchanting reformula a mesa de encantamento: o resultado passa a depender das estantes ao redor dela. Comece fabricando a sua mesa."
+				"Apothic Enchanting reworks the enchanting table: the result now depends on the shelves around it. Start by crafting your table."
 			]
 			tasks: [
 				{
@@ -52,7 +52,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Estantes ao Redor"
+			title: "Shelves Around It"
 			dependencies: [
 				"2000000000090001"
 			]
@@ -77,7 +77,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Cerque a mesa com estantes de livros. Reúna o suficiente antes de partir para as estantes especiais."
+				"Surround the table with bookshelves. Gather enough before moving on to the special shelves."
 			]
 			tasks: [
 				{
@@ -91,7 +91,7 @@
 			y: 3.0d
 		}
 		{
-			title: "Combustível Azul"
+			title: "Blue Fuel"
 			dependencies: [
 				"2000000000090001"
 			]
@@ -111,7 +111,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Encantar consome lápis-lazúli. Mantenha um bom estoque para não ficar na mão no meio do processo."
+				"Enchanting consumes lapis lazuli. Keep a good stock so you are not caught short in the middle of the process."
 			]
 			tasks: [
 				{
@@ -125,7 +125,7 @@
 			y: 0.0d
 		}
 		{
-			title: "A Biblioteca"
+			title: "The Library"
 			dependencies: [
 				"2000000000090002"
 			]
@@ -151,7 +151,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"A biblioteca guarda livros encantados e deixa a sua coleção de encantamentos sempre à mão."
+				"The library stores enchanted books and keeps your enchantment collection always at hand."
 			]
 			tasks: [
 				{
@@ -164,7 +164,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Biblioteca do Fim"
+			title: "End Library"
 			dependencies: [
 				"2000000000090004"
 			]
@@ -190,7 +190,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Uma biblioteca mais avançada, com capacidade maior para a sua coleção."
+				"A more advanced library, with greater capacity for your collection."
 			]
 			tasks: [
 				{
@@ -203,7 +203,7 @@
 			y: 9.0d
 		}
 		{
-			title: "Tomo Rasgado"
+			title: "Scrap Tome"
 			dependencies: [
 				"2000000000090001"
 			]
@@ -228,7 +228,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Os tomos são ferramentas para trabalhar com encantamentos. O tomo rasgado é o mais simples da família."
+				"Tomes are tools for working with enchantments. The scrap tome is the simplest of the family."
 			]
 			tasks: [
 				{
@@ -241,7 +241,7 @@
 			y: 3.0d
 		}
 		{
-			title: "Tomo Rasgado Aprimorado"
+			title: "Improved Scrap Tome"
 			dependencies: [
 				"2000000000090006"
 			]
@@ -266,7 +266,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Uma versão melhorada do tomo rasgado."
+				"An upgraded version of the scrap tome."
 			]
 			tasks: [
 				{
@@ -279,7 +279,7 @@
 			y: 3.0d
 		}
 		{
-			title: "Tomo de Extração"
+			title: "Extraction Tome"
 			dependencies: [
 				"2000000000090007"
 			]
@@ -303,7 +303,7 @@
 			]
 			size: 1.2d
 			description: [
-				"O tomo de extração trabalha com os encantamentos que já estão em um equipamento."
+				"The extraction tome works with the enchantments already on a piece of gear."
 			]
 			tasks: [
 				{
@@ -316,7 +316,7 @@
 			y: 3.0d
 		}
 		{
-			title: "Tomos de Armadura"
+			title: "Armor Tomes"
 			dependencies: [
 				"2000000000090007"
 			]
@@ -341,7 +341,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Tomos feitos sob medida para as peças de armadura."
+				"Tomes made to measure for armor pieces."
 			]
 			tasks: [
 				{
@@ -364,7 +364,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Tomos de Combate e Ferramentas"
+			title: "Combat and Tool Tomes"
 			dependencies: [
 				"2000000000090007"
 			]
@@ -389,7 +389,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Tomos para armas, arcos, picaretas e varas de pescar."
+				"Tomes for weapons, bows, pickaxes and fishing rods."
 			]
 			tasks: [
 				{
@@ -417,7 +417,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Tomo Universal"
+			title: "Universal Tome"
 			dependencies: [
 				"2000000000090006"
 			]
@@ -437,7 +437,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Para tudo o que não cabe nos tomos específicos."
+				"For everything that does not fit the specific tomes."
 			]
 			tasks: [
 				{
@@ -450,7 +450,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Coleira Frágil"
+			title: "Fragile Leash"
 			dependencies: [
 				"2000000000090004"
 			]
@@ -470,7 +470,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Uma família de coleiras especiais. A mais simples é frágil, e serve de ponto de partida."
+				"A family of special leashes. The simplest is fragile, and serves as the starting point."
 			]
 			tasks: [
 				{
@@ -483,7 +483,7 @@
 			y: 9.0d
 		}
 		{
-			title: "Coleira do Fim"
+			title: "End Leash"
 			dependencies: [
 				"2000000000090012"
 			]
@@ -503,7 +503,7 @@
 			]
 			size: 1.2d
 			description: [
-				"O passo seguinte da família de coleiras."
+				"The next step in the leash family."
 			]
 			tasks: [
 				{
@@ -516,7 +516,7 @@
 			y: 9.0d
 		}
 		{
-			title: "Coleira Oculta"
+			title: "Hidden Leash"
 			dependencies: [
 				"2000000000090013"
 			]
@@ -540,7 +540,7 @@
 			]
 			size: 1.2d
 			description: [
-				"A coleira mais refinada da linha."
+				"The most refined leash in the line."
 			]
 			tasks: [
 				{
@@ -553,7 +553,7 @@
 			y: 9.0d
 		}
 		{
-			title: "Estojo de Gemas"
+			title: "Gem Case"
 			dependencies: [
 				"2000000000090001"
 			]
@@ -573,7 +573,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Aqui o Apothic Enchanting encontra o sistema de gemas do Apotheosis."
+				"Here Apothic Enchanting meets Apotheosis's gem system."
 			]
 			tasks: [
 				{
@@ -586,7 +586,7 @@
 			y: -3.0d
 		}
 		{
-			title: "Estojo de Gemas do Fim"
+			title: "End Gem Case"
 			dependencies: [
 				"2000000000090015"
 				"2000000000090005"
@@ -612,7 +612,7 @@
 			]
 			size: 1.2d
 			description: [
-				"A versão do Fim do estojo, para quem já chegou longe."
+				"The End version of the case, for those who have come far."
 			]
 			tasks: [
 				{
@@ -625,7 +625,7 @@
 			y: -3.0d
 		}
 		{
-			title: "Estantes Curiosas"
+			title: "Curious Shelves"
 			dependencies: [
 				"2000000000090002"
 			]
@@ -650,7 +650,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Algumas estantes simples fogem do padrão: de colmeia, de pedra e de melancia."
+				"A few simple shelves break the pattern: beehive, stone and melon."
 			]
 			tasks: [
 				{
@@ -673,7 +673,7 @@
 			y: 1.0d
 		}
 		{
-			title: "Estante Infernal"
+			title: "Infernal Shelf"
 			dependencies: [
 				"2000000000090002"
 			]
@@ -698,7 +698,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Feitas com materiais do Nether, as estantes infernais abrem o ramo mais quente da sua mesa."
+				"Made from Nether materials, infernal shelves open the hottest branch of your table."
 			]
 			tasks: [
 				{
@@ -712,7 +712,7 @@
 			y: 4.5d
 		}
 		{
-			title: "Estante Infernal Infundida"
+			title: "Infused Infernal Shelf"
 			dependencies: [
 				"2000000000090018"
 			]
@@ -732,7 +732,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Uma versão infundida da estante infernal."
+				"An infused version of the infernal shelf."
 			]
 			tasks: [
 				{
@@ -746,7 +746,7 @@
 			y: 3.0d
 		}
 		{
-			title: "Estante Infernal Flamejante"
+			title: "Blazing Infernal Shelf"
 			dependencies: [
 				"2000000000090018"
 			]
@@ -766,7 +766,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Mais uma variação do ramo infernal."
+				"Another variation of the infernal branch."
 			]
 			tasks: [
 				{
@@ -779,7 +779,7 @@
 			y: 4.5d
 		}
 		{
-			title: "Estante Infernal Brilhante"
+			title: "Glowing Infernal Shelf"
 			dependencies: [
 				"2000000000090018"
 			]
@@ -799,7 +799,7 @@
 			]
 			size: 1.2d
 			description: [
-				"A variação brilhante do ramo infernal."
+				"The glowing variation of the infernal branch."
 			]
 			tasks: [
 				{
@@ -813,7 +813,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Estante da Visão"
+			title: "Sight Shelf"
 			dependencies: [
 				"2000000000090018"
 			]
@@ -838,7 +838,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Estantes especiais com um papel próprio na sua mesa."
+				"Special shelves with a role of their own on your table."
 			]
 			tasks: [
 				{
@@ -856,7 +856,7 @@
 			y: 4.5d
 		}
 		{
-			title: "Estante Marinha"
+			title: "Sea Shelf"
 			dependencies: [
 				"2000000000090002"
 			]
@@ -881,7 +881,7 @@
 			]
 			size: 1.2d
 			description: [
-				"O ramo do mar começa com a estante marinha."
+				"The sea branch starts with the sea shelf."
 			]
 			tasks: [
 				{
@@ -895,7 +895,7 @@
 			y: 9.0d
 		}
 		{
-			title: "Estante Marinha Infundida"
+			title: "Infused Sea Shelf"
 			dependencies: [
 				"2000000000090023"
 			]
@@ -914,7 +914,7 @@
 			]
 			size: 1.2d
 			description: [
-				"A versão infundida da estante marinha."
+				"The infused version of the sea shelf."
 			]
 			tasks: [
 				{
@@ -928,7 +928,7 @@
 			y: 7.5d
 		}
 		{
-			title: "Estante de Filtragem"
+			title: "Filtering Shelf"
 			dependencies: [
 				"2000000000090023"
 			]
@@ -948,7 +948,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Uma estante especial do ramo marinho."
+				"A special shelf of the sea branch."
 			]
 			tasks: [
 				{
@@ -961,7 +961,7 @@
 			y: 9.0d
 		}
 		{
-			title: "Estante Marinha do Coração"
+			title: "Heart Sea Shelf"
 			dependencies: [
 				"2000000000090023"
 			]
@@ -980,7 +980,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Mais uma variação do mar."
+				"Another variation of the sea."
 			]
 			tasks: [
 				{
@@ -993,7 +993,7 @@
 			y: 10.5d
 		}
 		{
-			title: "Estante Marinha de Cristal"
+			title: "Crystal Sea Shelf"
 			dependencies: [
 				"2000000000090023"
 			]
@@ -1018,7 +1018,7 @@
 			]
 			size: 1.2d
 			description: [
-				"A variação de cristal do ramo marinho."
+				"The crystal variation of the sea branch."
 			]
 			tasks: [
 				{
@@ -1032,7 +1032,7 @@
 			y: 9.0d
 		}
 		{
-			title: "Estante das Profundezas"
+			title: "Deep Shelf"
 			dependencies: [
 				"2000000000090018"
 				"2000000000090023"
@@ -1059,7 +1059,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"O ramo mais sombrio só se abre para quem já domina o Nether e o mar."
+				"The darkest branch only opens for those who already master the Nether and the sea."
 			]
 			tasks: [
 				{
@@ -1072,7 +1072,7 @@
 			y: 6.5d
 		}
 		{
-			title: "Profundezas Tocadas pela Alma"
+			title: "Soul-Touched Deep"
 			dependencies: [
 				"2000000000090028"
 			]
@@ -1092,7 +1092,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Uma variação do ramo das profundezas."
+				"A variation of the deep branch."
 			]
 			tasks: [
 				{
@@ -1105,7 +1105,7 @@
 			y: 5.0d
 		}
 		{
-			title: "Profundezas Ecoantes"
+			title: "Echoing Deep"
 			dependencies: [
 				"2000000000090028"
 			]
@@ -1125,7 +1125,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Outra variação do ramo das profundezas."
+				"Another variation of the deep branch."
 			]
 			tasks: [
 				{
@@ -1138,7 +1138,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Estante de Sculk Tocada pela Alma"
+			title: "Soul-Touched Sculk Shelf"
 			dependencies: [
 				"2000000000090029"
 			]
@@ -1162,7 +1162,7 @@
 			]
 			size: 1.2d
 			description: [
-				"O passo seguinte da linha tocada pela alma."
+				"The next step in the soul-touched line."
 			]
 			tasks: [
 				{
@@ -1175,7 +1175,7 @@
 			y: 5.0d
 		}
 		{
-			title: "Estante de Sculk Ecoante"
+			title: "Echoing Sculk Shelf"
 			dependencies: [
 				"2000000000090030"
 			]
@@ -1199,7 +1199,7 @@
 			]
 			size: 1.2d
 			description: [
-				"O passo seguinte da linha ecoante."
+				"The next step in the echoing line."
 			]
 			tasks: [
 				{
@@ -1212,7 +1212,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Estante do Fim"
+			title: "End Shelf"
 			dependencies: [
 				"2000000000090028"
 			]
@@ -1238,7 +1238,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"No Fim, as estantes mudam de patamar mais uma vez."
+				"In the End, the shelves move up to another level once more."
 			]
 			tasks: [
 				{
@@ -1251,7 +1251,7 @@
 			y: 6.5d
 		}
 		{
-			title: "Estante do Fim com Pérola"
+			title: "Pearl End Shelf"
 			dependencies: [
 				"2000000000090033"
 			]
@@ -1271,7 +1271,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Uma variação do ramo do Fim."
+				"A variation of the End branch."
 			]
 			tasks: [
 				{
@@ -1284,7 +1284,7 @@
 			y: 5.0d
 		}
 		{
-			title: "Estante Dracônica do Fim"
+			title: "Draconic End Shelf"
 			dependencies: [
 				"2000000000090033"
 			]
@@ -1304,7 +1304,7 @@
 			]
 			size: 1.2d
 			description: [
-				"A variação dracônica do ramo do Fim."
+				"The draconic variation of the End branch."
 			]
 			tasks: [
 				{
@@ -1317,7 +1317,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Sopro Infundido"
+			title: "Infused Breath"
 			dependencies: [
 				"2000000000090033"
 			]
@@ -1337,7 +1337,7 @@
 			]
 			size: 1.2d
 			description: [
-				"Um material valioso para quem chegou até aqui."
+				"A valuable material for those who have made it this far."
 			]
 			tasks: [
 				{
@@ -1350,7 +1350,7 @@
 			y: 9.5d
 		}
 		{
-			title: "Estante do Tesouro"
+			title: "Treasure Shelf"
 			dependencies: [
 				"2000000000090031"
 				"2000000000090032"
@@ -1378,7 +1378,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Reúna as estantes mais raras para fabricar a estante do tesouro."
+				"Gather the rarest shelves to craft the treasure shelf."
 			]
 			tasks: [
 				{
@@ -1391,7 +1391,7 @@
 			y: 6.5d
 		}
 		{
-			title: "Pérola Divina"
+			title: "Divine Pearl"
 			dependencies: [
 				"2000000000090037"
 			]
@@ -1417,7 +1417,7 @@
 			shape: "diamond"
 			size: 1.5d
 			description: [
-				"Um item do Apotheosis que marca o auge da jornada."
+				"An Apotheosis item that marks the peak of the journey."
 			]
 			tasks: [
 				{
@@ -1430,7 +1430,7 @@
 			y: 6.5d
 		}
 		{
-			title: "A Mesa do Corvo"
+			title: "The Raven's Table"
 			dependencies: [
 				"2000000000090038"
 			]
@@ -1455,7 +1455,7 @@
 			shape: "gear"
 			size: 2.0d
 			description: [
-				"A mesa final desta linha de progresso."
+				"The final table of this progression line."
 			]
 			tasks: [
 				{

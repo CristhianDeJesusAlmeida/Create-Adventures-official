@@ -12,7 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "Bem-vindo ao Iron's Spells"
+			title: "Welcome to Iron's Spells"
 			icon: {
 				id: "irons_spellbooks:arcane_essence"
 			}
@@ -35,11 +35,11 @@
 				}
 			]
 			description: [
-				"§eMagia em Nove Escolas§r"
+				"§eMagic in Nine Schools§r"
 				""
-				"O §aIron's Spells 'n Spellbooks§r traz magias de nove escolas: Fogo, Gelo, Raio, Sagrado, Ender, Sangue, Evocação, Natureza e Eldritch."
+				"§aIron's Spells 'n Spellbooks§r brings spells from nine schools: Fire, Ice, Lightning, Holy, Ender, Blood, Evocation, Nature and Eldritch."
 				""
-				"Você junta livros de feitiços, aprende magias por pergaminhos e administra a §bmana§r. Cada feitiço gasta mana, e livros, anéis e armaduras podem aumentá-la."
+				"You collect spell books, learn spells from scrolls and manage your §bmana§r. Every spell costs mana, and books, rings and armor can increase it."
 			]
 			tasks: [
 				{
@@ -51,7 +51,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Diário Frágil"
+			title: "Fragile Diary"
 			dependencies: [
 				"2000000000014001"
 			]
@@ -78,9 +78,9 @@
 				}
 			]
 			description: [
-				"§eSeu Primeiro Livro§r"
+				"§eYour First Book§r"
 				""
-				"O §aDiário Frágil§r (livro de cobre) é o primeiro livro de feitiços, com 5 espaços para magias."
+				"The §aFragile Diary§r (copper book) is the first spell book, with 5 spell slots."
 			]
 			tasks: [
 				{
@@ -97,7 +97,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Mesa de Inscrição"
+			title: "Inscription Table"
 			dependencies: [
 				"2000000000014002"
 			]
@@ -124,9 +124,9 @@
 				}
 			]
 			description: [
-				"A §aMesa de Inscrição§r escreve pergaminhos em um livro de feitiços: cada pergaminho ocupa um espaço, e a magia pode ser lançada quantas vezes a mana permitir. Você também pode retirar a magia de volta como pergaminho, sem perder o nível."
+				"The §aInscription Table§r writes scrolls into a spell book: each scroll takes one slot, and the spell can be cast as many times as your mana allows. You can also take the spell back out as a scroll, without losing its level."
 				""
-				"Receita: um livro, três lajes de madeira e duas cercas."
+				"Recipe: a book, three wooden slabs and two fences."
 			]
 			tasks: [
 				{
@@ -143,7 +143,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Forja de Pergaminhos"
+			title: "Scroll Forge"
 			dependencies: [
 				"2000000000014003"
 			]
@@ -170,7 +170,7 @@
 				}
 			]
 			description: [
-				"A §aForja de Pergaminhos§r faz um pergaminho de qualquer magia que você escolher. Ela gasta um frasco de tinta, um papel e o item de foco da escola, como uma vara de blaze para Fogo. A tinta define o nível."
+				"The §aScroll Forge§r makes a scroll of any spell you choose. It uses an ink vial, a piece of paper and the school's focus item, such as a blaze rod for Fire. The ink sets the level."
 			]
 			tasks: [
 				{
@@ -187,7 +187,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Bigorna Arcana"
+			title: "Arcane Anvil"
 			dependencies: [
 				"2000000000014004"
 			]
@@ -214,7 +214,7 @@
 				}
 			]
 			description: [
-				"A §aBigorna Arcana§r é a estação de melhorias: sobe o nível de pergaminhos com tinta, imbui espadas com magias, adiciona Orbes de Melhoria e mais espaços em livros. Nada ali custa experiência, e ela não se desgasta."
+				"The §aArcane Anvil§r is the upgrade station: it raises scroll levels with ink, imbues swords with spells, adds Upgrade Orbs and extra book slots. Nothing there costs experience, and it never wears out."
 			]
 			tasks: [
 				{
@@ -231,7 +231,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Caldeirão do Alquimista"
+			title: "Alchemist Cauldron"
 			dependencies: [
 				"2000000000014004"
 			]
@@ -258,7 +258,7 @@
 				}
 			]
 			description: [
-				"O §aCaldeirão do Alquimista§r prepara as tintas, quatro frascos por vez. Os níveis mais altos de magia exigem tintas mais raras."
+				"The §aAlchemist Cauldron§r brews the inks, four vials at a time. The higher spell levels require rarer inks."
 			]
 			tasks: [
 				{
@@ -275,7 +275,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Tintas"
+			title: "Inks"
 			dependencies: [
 				"2000000000014006"
 			]
@@ -302,9 +302,9 @@
 				}
 			]
 			description: [
-				"§eOs Cinco Raridades§r"
+				"§eThe Five Rarities§r"
 				""
-				"As tintas vão de §aComum§r a §6Lendária§r. Para subir um pergaminho, a tinta deve combinar com a raridade do nível seguinte. Em uma magia de 10 níveis: Comum nos níveis 2 e 3, Incomum no 4 e 5, Rara no 6 e 7, Épica no 8 e 9 e Lendária no 10."
+				"Inks range from §aCommon§r to §6Legendary§r. To raise a scroll, the ink must match the rarity of the next level. For a 10-level spell: Common at levels 2 and 3, Uncommon at 4 and 5, Rare at 6 and 7, Epic at 8 and 9, and Legendary at 10."
 			]
 			tasks: [
 				{
@@ -357,7 +357,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Tomo Ferrenho"
+			title: "Iron Tome"
 			dependencies: [
 				"2000000000014002"
 			]
@@ -384,7 +384,7 @@
 				}
 			]
 			description: [
-				"O §aTomo Ferrenho§r (livro de ferro) tem 6 espaços para magias."
+				"The §aIron Tome§r (iron book) has 6 spell slots."
 			]
 			tasks: [
 				{
@@ -401,7 +401,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Livro do Aprendiz"
+			title: "Apprentice's Book"
 			dependencies: [
 				"2000000000014024"
 				"2000000000014008"
@@ -429,7 +429,7 @@
 				}
 			]
 			description: [
-				"O §aLivro do Aprendiz§r (livro de ouro) tem 8 espaços, reduz o tempo de lançamento em 15% e dá +50 de mana máxima."
+				"The §aApprentice's Book§r (gold book) has 8 slots, reduces cast time by 15% and gives +50 maximum mana."
 			]
 			tasks: [
 				{
@@ -446,7 +446,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Pergaminho"
+			title: "Scroll"
 			dependencies: [
 				"2000000000014004"
 			]
@@ -472,7 +472,7 @@
 				}
 			]
 			description: [
-				"O §aPergaminho§r guarda uma magia. Você pode lançá-la direto (o pergaminho é consumido), escrevê-la em um livro na Mesa de Inscrição ou fundi-la na Bigorna Arcana para subir o nível."
+				"The §aScroll§r holds a spell. You can cast it directly (the scroll is consumed), write it into a book at the Inscription Table or fuse it at the Arcane Anvil to raise its level."
 			]
 			tasks: [
 				{
@@ -489,7 +489,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Tecido Arcano"
+			title: "Arcane Cloth"
 			dependencies: [
 				"2000000000014024"
 				"2000000000014005"
@@ -517,7 +517,7 @@
 				}
 			]
 			description: [
-				"O §aTecido Arcano§r é um material usado na melhoria de espaços dos livros."
+				"§aArcane Cloth§r is a material used to upgrade book slots."
 			]
 			tasks: [
 				{
@@ -534,7 +534,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Melhoria de Espaço Menor"
+			title: "Lesser Slot Upgrade"
 			dependencies: [
 				"2000000000014011"
 			]
@@ -561,7 +561,7 @@
 				}
 			]
 			description: [
-				"A §aMelhoria de Espaço Menor§r, feita com Couro de Porco e Tecido Arcano, adiciona um espaço a qualquer livro na Bigorna Arcana, até o limite de 12."
+				"The §aLesser Slot Upgrade§r, made with Pig Leather and Arcane Cloth, adds one slot to any book at the Arcane Anvil, up to a limit of 12."
 			]
 			tasks: [
 				{
@@ -578,7 +578,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Códice Ancestral"
+			title: "Ancient Codex"
 			dependencies: [
 				"2000000000014011"
 				"2000000000014009"
@@ -606,7 +606,7 @@
 				}
 			]
 			description: [
-				"O §aCódice Ancestral§r (livro de netherite) é o maior livro de feitiços comum, com 12 espaços."
+				"The §aAncient Codex§r (netherite book) is the largest ordinary spell book, with 12 slots."
 			]
 			tasks: [
 				{
@@ -623,7 +623,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Livros Únicos: Grimórios"
+			title: "Unique Books: Grimoires"
 			dependencies: [
 				"2000000000014011"
 				"2000000000014005"
@@ -651,7 +651,7 @@
 				}
 			]
 			description: [
-				"Os livros únicos já vêm com magias fixas, que não podem ser retiradas, mas podem ser melhoradas: coloque o livro na Bigorna Arcana com um pergaminho da mesma magia em nível maior."
+				"Unique books come with fixed spells, which cannot be removed but can be upgraded: put the book in the Arcane Anvil with a scroll of the same spell at a higher level."
 			]
 			tasks: [
 				{
@@ -695,7 +695,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Livros Únicos: Tomos"
+			title: "Unique Books: Tomes"
 			dependencies: [
 				"2000000000014011"
 				"2000000000014025"
@@ -724,7 +724,7 @@
 				}
 			]
 			description: [
-				"Estes livros únicos seguem a mesma regra: as magias fixas sobem de nível na Bigorna Arcana, mas não dá para escrever outras no livro."
+				"These unique books follow the same rule: the fixed spells level up at the Arcane Anvil, but you cannot write other spells into the book."
 			]
 			tasks: [
 				{
@@ -768,7 +768,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Orbe de Melhoria Vazio"
+			title: "Empty Upgrade Orb"
 			dependencies: [
 				"2000000000014025"
 				"2000000000014049"
@@ -796,9 +796,9 @@
 				}
 			]
 			description: [
-				"§eMelhorias§r"
+				"§eUpgrades§r"
 				""
-				"Os §aOrbes de Melhoria§r são aplicados na Bigorna Arcana em armaduras, livros e cajados. Cada item aceita até 3 orbes, que podem ser misturados."
+				"§aUpgrade Orbs§r are applied at the Arcane Anvil to armor, books and staves. Each item accepts up to 3 orbs, which can be mixed."
 			]
 			tasks: [
 				{
@@ -815,7 +815,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Orbe de Mana"
+			title: "Mana Orb"
 			dependencies: [
 				"2000000000014016"
 			]
@@ -842,7 +842,7 @@
 				}
 			]
 			description: [
-				"O §aOrbe de Mana§r aumenta a mana máxima do item em 50."
+				"The §aMana Orb§r increases the item's maximum mana by 50."
 			]
 			tasks: [
 				{
@@ -859,7 +859,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Orbes de Escola"
+			title: "School Orbs"
 			dependencies: [
 				"2000000000014021"
 				"2000000000014021"
@@ -889,7 +889,7 @@
 				}
 			]
 			description: [
-				"Cada §aOrbe de Escola§r aumenta em 5% o poder dos feitiços de uma escola. Há um para cada escola, como Fogo, Gelo e Raio."
+				"Each §aSchool Orb§r increases the power of a school's spells by 5%. There is one for each school, such as Fire, Ice and Lightning."
 			]
 			tasks: [
 				{
@@ -924,7 +924,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Pedra de Absolvição"
+			title: "Stone of Absolution"
 			dependencies: [
 				"2000000000014005"
 			]
@@ -951,7 +951,7 @@
 				}
 			]
 			description: [
-				"A §aPedra de Absolvição§r (ferro e fragmento de ametista) remove todos os orbes e a magia imbuída de um item na Bigorna Arcana. Os orbes voltam para você, mas a magia imbuída é perdida."
+				"The §aStone of Absolution§r (iron and amethyst shard) removes all orbs and imbued spells from an item at the Arcane Anvil. The orbs come back to you, but the imbued spell is lost."
 			]
 			tasks: [
 				{
@@ -968,7 +968,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Runa em Branco"
+			title: "Blank Rune"
 			dependencies: [
 				"2000000000014019"
 				"2000000000014003"
@@ -996,9 +996,9 @@
 				}
 			]
 			description: [
-				"§eRunas das Escolas§r"
+				"§eSchool Runes§r"
 				""
-				"A §aRuna em Branco§r é a base das runas de cada escola de magia."
+				"The §aBlank Rune§r is the base of each school of magic's runes."
 			]
 			tasks: [
 				{
@@ -1015,7 +1015,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Runas: Fogo, Gelo, Raio e Sagrado"
+			title: "Runes: Fire, Ice, Lightning and Holy"
 			dependencies: [
 				"2000000000014020"
 			]
@@ -1042,7 +1042,7 @@
 				}
 			]
 			description: [
-				"As runas representam as escolas de magia e aparecem em receitas e itens do mod."
+				"Runes represent the schools of magic and appear in the mod's recipes and items."
 			]
 			tasks: [
 				{
@@ -1086,7 +1086,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Runas: Ender, Sangue, Evocação e Natureza"
+			title: "Runes: Ender, Blood, Evocation and Nature"
 			dependencies: [
 				"2000000000014021"
 			]
@@ -1112,7 +1112,7 @@
 				}
 			]
 			description: [
-				"As outras quatro escolas também têm a sua runa."
+				"The other four schools also have their own rune."
 			]
 			tasks: [
 				{
@@ -1156,7 +1156,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Manuscrito Eldritch"
+			title: "Eldritch Manuscript"
 			dependencies: [
 				"2000000000014022"
 				"2000000000014004"
@@ -1184,7 +1184,7 @@
 				}
 			]
 			description: [
-				"O §aManuscrito Eldritch§r ensina uma magia da escola Eldritch. Essas magias só aparecem na Forja de Pergaminhos depois de aprendidas assim."
+				"The §aEldritch Manuscript§r teaches a spell of the Eldritch school. These spells only show up in the Scroll Forge once learned this way."
 			]
 			tasks: [
 				{
@@ -1201,7 +1201,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Essência Arcana"
+			title: "Arcane Essence"
 			dependencies: [
 				"2000000000014006"
 			]
@@ -1228,9 +1228,9 @@
 				}
 			]
 			description: [
-				"§eMateriais§r"
+				"§eMaterials§r"
 				""
-				"A §aEssência Arcana§r é um material base do mod, ligado às receitas arcanas."
+				"§aArcane Essence§r is a base material of the mod, tied to the arcane recipes."
 			]
 			tasks: [
 				{
@@ -1247,7 +1247,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Barra Arcana"
+			title: "Arcane Ingot"
 			dependencies: [
 				"2000000000014024"
 			]
@@ -1274,7 +1274,7 @@
 				}
 			]
 			description: [
-				"A §aBarra Arcana§r é um metal usado em equipamentos e itens do mod."
+				"The §aArcane Ingot§r is a metal used in the mod's gear and items."
 			]
 			tasks: [
 				{
@@ -1318,7 +1318,7 @@
 				}
 			]
 			description: [
-				"A §aBarra de Mithril§r é um metal raro usado em equipamento mágico."
+				"The §aMithril Ingot§r is a rare metal used in magical gear."
 			]
 			tasks: [
 				{
@@ -1362,7 +1362,7 @@
 				}
 			]
 			description: [
-				"A §aBarra de Pyrium§r é um metal ligado ao fogo, usado nas armas de Pyrium."
+				"The §aPyrium Ingot§r is a fire-linked metal, used in Pyrium weapons."
 			]
 			tasks: [
 				{
@@ -1379,7 +1379,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Núcleo Energizado"
+			title: "Energized Core"
 			dependencies: [
 				"2000000000014025"
 			]
@@ -1405,7 +1405,7 @@
 				}
 			]
 			description: [
-				"O §aNúcleo Energizado§r é um componente avançado de itens mágicos."
+				"The §aEnergized Core§r is an advanced component of magic items."
 			]
 			tasks: [
 				{
@@ -1422,7 +1422,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Armaduras Iniciais"
+			title: "Starter Armor"
 			dependencies: [
 				"2000000000014011"
 				"2000000000014024"
@@ -1452,9 +1452,9 @@
 				}
 			]
 			description: [
-				"§eArmaduras de Mago§r"
+				"§eMage Armor§r"
 				""
-				"Os peitorais de mago podem ser imbuídos com uma magia na Bigorna Arcana, que dá um espaço de feitiço extra à armadura."
+				"Mage chestplates can be imbued with a spell at the Arcane Anvil, which gives the armor an extra spell slot."
 			]
 			tasks: [
 				{
@@ -1489,7 +1489,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Armaduras de Escola"
+			title: "School Armor"
 			dependencies: [
 				"2000000000014024"
 				"2000000000014021"
@@ -1522,7 +1522,7 @@
 				}
 			]
 			description: [
-				"Estas armaduras reforçam uma escola específica: Fogo, Raio e Gelo."
+				"These armors strengthen a specific school: Fire, Lightning and Ice."
 			]
 			tasks: [
 				{
@@ -1557,7 +1557,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Armaduras Avançadas"
+			title: "Advanced Armor"
 			dependencies: [
 				"2000000000014024"
 				"2000000000014021"
@@ -1590,7 +1590,7 @@
 				}
 			]
 			description: [
-				"Armaduras de Evocação, Ender e Sagrado, para magos de nível mais alto."
+				"Evocation, Ender and Holy armors, for higher-level mages."
 			]
 			tasks: [
 				{
@@ -1625,7 +1625,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Armaduras Sombrias"
+			title: "Dark Armor"
 			dependencies: [
 				"2000000000014050"
 				"2000000000014024"
@@ -1657,7 +1657,7 @@
 				}
 			]
 			description: [
-				"Armaduras de magia sombria e infernal."
+				"Dark and infernal magic armors."
 			]
 			tasks: [
 				{
@@ -1692,7 +1692,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Armaduras de Batalha"
+			title: "Battle Armor"
 			dependencies: [
 				"2000000000014050"
 				"2000000000014032"
@@ -1721,7 +1721,7 @@
 				}
 			]
 			description: [
-				"O Peitoral de Battlemage de Netherite e o Peitoral de Lightbringer são armaduras de batalha para quem mistura magia e combate corpo a corpo."
+				"The Netherite Battlemage Chestplate and the Lightbringer Chestplate are battle armors for those who mix magic with melee combat."
 			]
 			tasks: [
 				{
@@ -1747,7 +1747,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Cajados"
+			title: "Staves"
 			dependencies: [
 				"2000000000014024"
 				"2000000000014011"
@@ -1775,9 +1775,9 @@
 				}
 			]
 			description: [
-				"§eArmas Mágicas§r"
+				"§eMagic Weapons§r"
 				""
-				"Os cajados lançam magias e aceitam Orbes de Melhoria."
+				"Staves cast spells and accept Upgrade Orbs."
 			]
 			tasks: [
 				{
@@ -1839,7 +1839,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Espadas Encantadas"
+			title: "Enchanted Swords"
 			dependencies: [
 				"2000000000014048"
 				"2000000000014008"
@@ -1868,7 +1868,7 @@
 				}
 			]
 			description: [
-				"Uma espada com um pergaminho na Bigorna Arcana é imbuída com a magia no nível do pergaminho. Ela pode ser lançada com a espada em qualquer mão, com metade do tempo de recarga, mas ainda gasta mana."
+				"A sword with a scroll at the Arcane Anvil is imbued with the spell at the scroll's level. It can be cast with the sword in either hand, at half the cooldown, but still costs mana."
 			]
 			tasks: [
 				{
@@ -1921,7 +1921,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Armas de Chefes"
+			title: "Boss Weapons"
 			dependencies: [
 				"2000000000014048"
 				"2000000000014035"
@@ -1949,7 +1949,7 @@
 				}
 			]
 			description: [
-				"Armas raras, que aparecem como recompensa de estruturas e inimigos do mod."
+				"Rare weapons that show up as rewards from the mod's structures and enemies."
 			]
 			tasks: [
 				{
@@ -1993,7 +1993,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Varinha Cá-e-Lá"
+			title: "Hither-and-Thither Wand"
 			dependencies: [
 				"2000000000014034"
 			]
@@ -2020,7 +2020,7 @@
 				}
 			]
 			description: [
-				"A §aVarinha Cá-e-Lá§r é uma varinha mágica do mod. Veja os detalhes no JEI."
+				"The §aHither-and-Thither Wand§r is a magic wand from the mod. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -2037,7 +2037,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Besta Autocarregável"
+			title: "Self-Loading Crossbow"
 			dependencies: [
 				"2000000000014035"
 			]
@@ -2064,7 +2064,7 @@
 				}
 			]
 			description: [
-				"A §aBesta Autocarregável§r é uma besta que recarrega sozinha. Veja os detalhes no JEI."
+				"The §aSelf-Loading Crossbow§r is a crossbow that reloads itself. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -2081,7 +2081,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Evocador de Almas Cindéreo"
+			title: "Cindered Soulcaller"
 			dependencies: [
 				"2000000000014049"
 				"2000000000014036"
@@ -2109,7 +2109,7 @@
 				}
 			]
 			description: [
-				"O §aEvocador de Almas Cindéreo§r é uma arma ligada ao chefe Eco de Tyros, o Primeiro Portador da Chama."
+				"The §aCindered Soulcaller§r is a weapon tied to the boss Echo of Tyros, the First Flame Bearer."
 			]
 			tasks: [
 				{
@@ -2126,7 +2126,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Anéis de Mana e Recuperação"
+			title: "Mana and Recovery Rings"
 			dependencies: [
 				"2000000000014025"
 				"2000000000014009"
@@ -2153,9 +2153,9 @@
 				}
 			]
 			description: [
-				"§eJoias e Amuletos§r"
+				"§eJewelry and Amulets§r"
 				""
-				"Estes anéis melhoram a sua mana, o tempo de recarga e o tempo de lançamento dos feitiços."
+				"These rings improve your mana, cooldowns and spell cast time."
 			]
 			tasks: [
 				{
@@ -2190,7 +2190,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Anel de Afinidade"
+			title: "Affinity Ring"
 			dependencies: [
 				"2000000000014040"
 				"2000000000014005"
@@ -2218,7 +2218,7 @@
 				}
 			]
 			description: [
-				"O §aAnel de Afinidade§r é sintonizado na Bigorna Arcana com um pergaminho: ele então adiciona um nível àquela magia enquanto você o usa, de qualquer origem."
+				"The §aAffinity Ring§r is attuned at the Arcane Anvil with a scroll: it then adds one level to that spell while you wear it, from any source."
 			]
 			tasks: [
 				{
@@ -2235,7 +2235,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Amuletos"
+			title: "Amulets"
 			dependencies: [
 				"2000000000014026"
 				"2000000000014040"
@@ -2263,7 +2263,7 @@
 				}
 			]
 			description: [
-				"O §aAmuleto de Concentração§r e o §aAmuleto de Teletransporte§r são amuletos de apoio ao mago."
+				"The §aConcentration Amulet§r and the §aTeleportation Amulet§r are support amulets for the mage."
 			]
 			tasks: [
 				{
@@ -2289,7 +2289,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Talismãs e Selos"
+			title: "Talismans and Seals"
 			dependencies: [
 				"2000000000014042"
 			]
@@ -2316,7 +2316,7 @@
 				}
 			]
 			description: [
-				"O §aTalismã do Conjurador§r e o §aSigno do Traidor§r são joias especiais do mod."
+				"The §aCaster's Talisman§r and the §aTraitor's Sign§r are special jewelry from the mod."
 			]
 			tasks: [
 				{
@@ -2342,7 +2342,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Proteções"
+			title: "Protections"
 			dependencies: [
 				"2000000000014049"
 				"2000000000014040"
@@ -2370,7 +2370,7 @@
 				}
 			]
 			description: [
-				"O §aAnel de Proteção contra Fogo§r, o §aAnel de Invisibilidade§r e o §aAmuleto de Ressonância de Ametista§r protegem ou escondem o mago."
+				"The §aFire Protection Ring§r, the §aRing of Invisibility§r and the §aAmethyst Resonance Amulet§r protect or hide the mage."
 			]
 			tasks: [
 				{
@@ -2405,7 +2405,7 @@
 			y: 14.0d
 		}
 		{
-			title: "Bússola Errante"
+			title: "Wandering Compass"
 			dependencies: [
 				"2000000000014024"
 				"2000000000014009"
@@ -2433,9 +2433,9 @@
 				}
 			]
 			description: [
-				"§eExploração e Poções§r"
+				"§eExploration and Potions§r"
 				""
-				"A §aBússola Errante§r ajuda a encontrar estruturas do mod, como as catacumbas."
+				"The §aWandering Compass§r helps find the mod's structures, such as the catacombs."
 			]
 			tasks: [
 				{
@@ -2452,7 +2452,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Mapa Enrolado"
+			title: "Rolled Map"
 			dependencies: [
 				"2000000000014045"
 			]
@@ -2478,7 +2478,7 @@
 				}
 			]
 			description: [
-				"O §aMapa Enrolado§r leva a uma estrutura do mod, como o Forte do Invocador."
+				"The §aRolled Map§r leads to one of the mod's structures, such as the Citadel of the Summoner."
 			]
 			tasks: [
 				{
@@ -2495,7 +2495,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Elixires e Poções"
+			title: "Elixirs and Potions"
 			dependencies: [
 				"2000000000014006"
 			]
@@ -2522,7 +2522,7 @@
 				}
 			]
 			description: [
-				"Os elixires e poções do mod dão bônus temporários e ajudam em combate."
+				"The mod's elixirs and potions give temporary bonuses and help in combat."
 			]
 			tasks: [
 				{
@@ -2566,7 +2566,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Lama Atemporal"
+			title: "Timeless Slurry"
 			dependencies: [
 				"2000000000014047"
 			]
@@ -2593,7 +2593,7 @@
 				}
 			]
 			description: [
-				"A §aLama Atemporal§r é uma substância rara do mod. Veja os detalhes no JEI."
+				"§aTimeless Slurry§r is a rare substance in the mod. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -2610,7 +2610,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Essência de Cinzas"
+			title: "Ash Essence"
 			dependencies: [
 				"2000000000014047"
 			]
@@ -2637,7 +2637,7 @@
 				}
 			]
 			description: [
-				"A §aEssência de Cinzas§r é um material dropado por inimigos do mod."
+				"§aAsh Essence§r is a material dropped by the mod's enemies."
 			]
 			tasks: [
 				{
@@ -2654,7 +2654,7 @@
 			y: 16.0d
 		}
 		{
-			title: "Fragmento de Alma Divino"
+			title: "Divine Soul Shard"
 			dependencies: [
 				"2000000000014049"
 			]
@@ -2681,7 +2681,7 @@
 				}
 			]
 			description: [
-				"O §aFragmento de Alma Divino§r é um material raro, ligado à escola Sagrada."
+				"The §aDivine Soul Shard§r is a rare material, tied to the Holy school."
 			]
 			tasks: [
 				{

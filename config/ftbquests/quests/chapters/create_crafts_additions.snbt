@@ -87,7 +87,7 @@
 	]
 	quests: [
 		{
-			title: "Fio de Cobre"
+			title: "Copper Wire"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -117,7 +117,7 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"O fio de cobre é a base da eletricidade do Crafts & Additions. Faça no laminador ou no cortador."
+				"Copper wire is the base of Crafts & Additions electricity. Make it in the rolling mill or the cutter."
 			]
 			tasks: [
 				{
@@ -131,7 +131,7 @@
 			]
 		}
 		{
-			title: "Barra de Cobre"
+			title: "Copper Rod"
 			dependencies: [
 				"20000000900001"
 			]
@@ -161,7 +161,7 @@
 			x: 5.2d
 			y: 1.1d
 			description: [
-				"Barra fina de cobre para fabricar peças."
+				"A thin copper rod for making parts."
 			]
 			tasks: [
 				{
@@ -175,7 +175,7 @@
 			]
 		}
 		{
-			title: "Barra de Ferro"
+			title: "Iron Rod"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -205,7 +205,7 @@
 			x: 0.0d
 			y: 2.3d
 			description: [
-				"Barra de ferro, usada em peças elétricas."
+				"An iron rod, used in electrical parts."
 			]
 			tasks: [
 				{
@@ -219,7 +219,7 @@
 			]
 		}
 		{
-			title: "Barra de Latão"
+			title: "Brass Rod"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -249,7 +249,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Barra de latão, para peças mais resistentes."
+				"A brass rod, for sturdier parts."
 			]
 			tasks: [
 				{
@@ -263,7 +263,7 @@
 			]
 		}
 		{
-			title: "Barra de Ouro"
+			title: "Gold Rod"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -293,7 +293,7 @@
 			x: 0.0d
 			y: 6.9d
 			description: [
-				"Barra de ouro, para bobinas e peças."
+				"A gold rod, for coils and parts."
 			]
 			tasks: [
 				{
@@ -307,7 +307,7 @@
 			]
 		}
 		{
-			title: "Fio de Ferro"
+			title: "Iron Wire"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -337,7 +337,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Fio de ferro."
+				"Iron wire."
 			]
 			tasks: [
 				{
@@ -351,7 +351,7 @@
 			]
 		}
 		{
-			title: "Fio de Ouro"
+			title: "Gold Wire"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -381,7 +381,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Fio de ouro, que conduz melhor."
+				"Gold wire, which conducts better."
 			]
 			tasks: [
 				{
@@ -395,7 +395,7 @@
 			]
 		}
 		{
-			title: "Electro"
+			title: "Electrum"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -425,7 +425,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Liga de ouro e prata (eletro), que resiste a mais corrente."
+				"A gold and silver alloy (electrum) that withstands more current."
 			]
 			tasks: [
 				{
@@ -439,7 +439,7 @@
 			]
 		}
 		{
-			title: "Pepita de Electro"
+			title: "Electrum Nugget"
 			dependencies: [
 				"20000000900008"
 			]
@@ -469,7 +469,7 @@
 			x: 7.8d
 			y: 1.1d
 			description: [
-				"Pepita de electro."
+				"An electrum nugget."
 			]
 			tasks: [
 				{
@@ -483,7 +483,7 @@
 			]
 		}
 		{
-			title: "Chapa de Electro"
+			title: "Electrum Sheet"
 			dependencies: [
 				"20000000900008"
 			]
@@ -513,7 +513,7 @@
 			x: 7.8d
 			y: 3.4d
 			description: [
-				"Chapa de electro."
+				"An electrum sheet."
 			]
 			tasks: [
 				{
@@ -527,7 +527,7 @@
 			]
 		}
 		{
-			title: "Barra de Electro"
+			title: "Electrum Rod"
 			dependencies: [
 				"20000000900005"
 				"20000000900008"
@@ -558,7 +558,7 @@
 			x: 7.8d
 			y: 5.8d
 			description: [
-				"Barra de electro."
+				"An electrum rod."
 			]
 			tasks: [
 				{
@@ -572,7 +572,7 @@
 			]
 		}
 		{
-			title: "Fio de Electro"
+			title: "Electrum Wire"
 			dependencies: [
 				"20000000900007"
 				"20000000900008"
@@ -603,7 +603,7 @@
 			x: 5.2d
 			y: 5.8d
 			description: [
-				"Fio de electro, o mais eficiente."
+				"Electrum wire, the most efficient."
 			]
 			tasks: [
 				{
@@ -617,7 +617,7 @@
 			]
 		}
 		{
-			title: "Chapa de Zinco"
+			title: "Zinc Sheet"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -647,7 +647,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Chapa de zinco."
+				"A zinc sheet."
 			]
 			tasks: [
 				{
@@ -661,7 +661,7 @@
 			]
 		}
 		{
-			title: "Laminador"
+			title: "Rolling Mill"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003044"
@@ -694,7 +694,7 @@
 			x: 5.2d
 			y: 3.4d
 			description: [
-				"Máquina que transforma lingotes em fios e barras."
+				"A machine that turns ingots into wires and rods."
 			]
 			tasks: [
 				{
@@ -708,7 +708,7 @@
 			]
 		}
 		{
-			title: "Bobina Vazia"
+			title: "Empty Spool"
 			dependencies: [
 				"20000000900001"
 			]
@@ -738,7 +738,7 @@
 			x: 12.4d
 			y: 2.3d
 			description: [
-				"Suporte para enrolar fio."
+				"A holder for winding wire."
 			]
 			tasks: [
 				{
@@ -752,7 +752,7 @@
 			]
 		}
 		{
-			title: "Bobina de Cobre"
+			title: "Copper Spool"
 			dependencies: [
 				"20000000900015"
 				"20000000900001"
@@ -783,7 +783,7 @@
 			x: 15.0d
 			y: 0.0d
 			description: [
-				"Bobina com fio de cobre, usada em motores."
+				"A spool of copper wire, used in motors."
 			]
 			tasks: [
 				{
@@ -797,7 +797,7 @@
 			]
 		}
 		{
-			title: "Bobina de Ouro"
+			title: "Gold Spool"
 			dependencies: [
 				"20000000900015"
 				"20000000900007"
@@ -828,7 +828,7 @@
 			x: 15.0d
 			y: 2.3d
 			description: [
-				"Bobina com fio de ouro."
+				"A spool of gold wire."
 			]
 			tasks: [
 				{
@@ -842,7 +842,7 @@
 			]
 		}
 		{
-			title: "Bobina de Electro"
+			title: "Electrum Spool"
 			dependencies: [
 				"20000000900015"
 				"20000000900012"
@@ -873,7 +873,7 @@
 			x: 15.0d
 			y: 4.6d
 			description: [
-				"Bobina com fio de electro."
+				"A spool of electrum wire."
 			]
 			tasks: [
 				{
@@ -887,7 +887,7 @@
 			]
 		}
 		{
-			title: "Motor Elétrico"
+			title: "Electric Motor"
 			dependencies: [
 				"2000000000003001"
 				"20000000900022"
@@ -919,7 +919,7 @@
 			x: 5.2d
 			y: 11.7d
 			description: [
-				"Gira usando eletricidade. Substitui o motor de manivela em várias máquinas."
+				"Spins using electricity. Replaces the hand crank in many machines."
 			]
 			tasks: [
 				{
@@ -933,7 +933,7 @@
 			]
 		}
 		{
-			title: "Alternador"
+			title: "Alternator"
 			dependencies: [
 				"2000000000003001"
 				"20000000900016"
@@ -964,7 +964,7 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Gera eletricidade a partir da rotação do Create."
+				"Generates electricity from Create's rotation."
 			]
 			tasks: [
 				{
@@ -978,7 +978,7 @@
 			]
 		}
 		{
-			title: "Servomotor"
+			title: "Servo Motor"
 			dependencies: [
 				"2000000000003068"
 				"20000000900019"
@@ -1009,7 +1009,7 @@
 			x: 7.8d
 			y: 12.8d
 			description: [
-				"Motor de precisão, que controla a velocidade e o sentido."
+				"A precision motor that controls speed and direction."
 			]
 			tasks: [
 				{
@@ -1053,7 +1053,7 @@
 			x: 0.0d
 			y: 12.8d
 			description: [
-				"Guarda um pouco de energia."
+				"Stores a little energy."
 			]
 			tasks: [
 				{
@@ -1067,7 +1067,7 @@
 			]
 		}
 		{
-			title: "Acumulador"
+			title: "Accumulator"
 			dependencies: [
 				"2000000000003061"
 				"20000000900022"
@@ -1098,7 +1098,7 @@
 			x: 2.6d
 			y: 12.8d
 			description: [
-				"Banco de energia em várias camadas."
+				"A multi-layer energy bank."
 			]
 			tasks: [
 				{
@@ -1112,7 +1112,7 @@
 			]
 		}
 		{
-			title: "Conector Pequeno"
+			title: "Small Connector"
 			dependencies: [
 				"2000000000003001"
 				"20000000900001"
@@ -1143,7 +1143,7 @@
 			x: 12.4d
 			y: 15.1d
 			description: [
-				"Liga os blocos elétricos com cabos."
+				"Links electrical blocks with cables."
 			]
 			tasks: [
 				{
@@ -1157,7 +1157,7 @@
 			]
 		}
 		{
-			title: "Conector Grande"
+			title: "Large Connector"
 			dependencies: [
 				"2000000000003001"
 				"20000000900024"
@@ -1188,7 +1188,7 @@
 			x: 15.0d
 			y: 11.7d
 			description: [
-				"Conector para correntes maiores."
+				"A connector for higher currents."
 			]
 			tasks: [
 				{
@@ -1202,7 +1202,7 @@
 			]
 		}
 		{
-			title: "Conector Pequeno com Luz"
+			title: "Small Light Connector"
 			dependencies: [
 				"20000000900024"
 			]
@@ -1232,7 +1232,7 @@
 			x: 15.0d
 			y: 14.0d
 			description: [
-				"Conector com luz."
+				"A connector with a light."
 			]
 			tasks: [
 				{
@@ -1246,7 +1246,7 @@
 			]
 		}
 		{
-			title: "Relé de Redstone"
+			title: "Redstone Relay"
 			dependencies: [
 				"20000000900024"
 			]
@@ -1276,7 +1276,7 @@
 			x: 15.0d
 			y: 16.3d
 			description: [
-				"Liga ou desliga a energia com um sinal."
+				"Switches power on or off with a signal."
 			]
 			tasks: [
 				{
@@ -1290,7 +1290,7 @@
 			]
 		}
 		{
-			title: "Interface de Energia Portátil"
+			title: "Portable Energy Interface"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003031"
@@ -1323,7 +1323,7 @@
 			x: 17.6d
 			y: 14.0d
 			description: [
-				"Carrega itens em vagões e engenhocas."
+				"Charges items on carts and contraptions."
 			]
 			tasks: [
 				{
@@ -1337,7 +1337,7 @@
 			]
 		}
 		{
-			title: "Bobina de Tesla"
+			title: "Tesla Coil"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003061"
@@ -1370,7 +1370,7 @@
 			x: 17.6d
 			y: 16.3d
 			description: [
-				"Dá choque em criaturas e carrega itens."
+				"Shocks creatures and charges items."
 			]
 			tasks: [
 				{
@@ -1384,7 +1384,7 @@
 			]
 		}
 		{
-			title: "Bomba Elétrica"
+			title: "Electric Pump"
 			dependencies: [
 				"20000000900022"
 				"2000000000003054"
@@ -1417,7 +1417,7 @@
 			x: 20.2d
 			y: 15.1d
 			description: [
-				"Bomba que usa eletricidade."
+				"A pump that runs on electricity."
 			]
 			tasks: [
 				{
@@ -1431,7 +1431,7 @@
 			]
 		}
 		{
-			title: "Pó de Diamante"
+			title: "Diamond Dust"
 			dependencies: [
 				"2000000000093002"
 			]
@@ -1461,7 +1461,7 @@
 			x: 0.0d
 			y: 23.4d
 			description: [
-				"Pó para lixar e polir."
+				"Dust for sanding and polishing."
 			]
 			tasks: [
 				{
@@ -1475,7 +1475,7 @@
 			]
 		}
 		{
-			title: "Lixa de Diamante"
+			title: "Diamond Grit Sandpaper"
 			dependencies: [
 				"20000000900032"
 			]
@@ -1505,7 +1505,7 @@
 			x: 2.6d
 			y: 25.7d
 			description: [
-				"Lixa que acelera o polimento."
+				"Sandpaper that speeds up polishing."
 			]
 			tasks: [
 				{
@@ -1519,7 +1519,7 @@
 			]
 		}
 		{
-			title: "Arame Farpado"
+			title: "Barbed Wire"
 			dependencies: [
 				"20000000900006"
 			]
@@ -1549,7 +1549,7 @@
 			x: 2.6d
 			y: 28.0d
 			description: [
-				"Fere quem encosta."
+				"Hurts anyone who touches it."
 			]
 			tasks: [
 				{
@@ -1563,7 +1563,7 @@
 			]
 		}
 		{
-			title: "Biomassa"
+			title: "Biomass"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1593,7 +1593,7 @@
 			x: 0.0d
 			y: 25.7d
 			description: [
-				"Resto de plantas, prensado pela máquina. Serve de combustível."
+				"Plant leftovers, pressed by the machine. Works as fuel."
 			]
 			tasks: [
 				{
@@ -1607,7 +1607,7 @@
 			]
 		}
 		{
-			title: "Pelota de Biomassa"
+			title: "Biomass Pellet"
 			dependencies: [
 				"20000000900035"
 			]
@@ -1637,7 +1637,7 @@
 			x: 2.6d
 			y: 30.3d
 			description: [
-				"Biomassa prensada."
+				"Pressed biomass."
 			]
 			tasks: [
 				{
@@ -1651,7 +1651,7 @@
 			]
 		}
 		{
-			title: "Bloco de Biomassa"
+			title: "Biomass Block"
 			dependencies: [
 				"20000000900036"
 			]
@@ -1681,7 +1681,7 @@
 			x: 7.8d
 			y: 30.3d
 			description: [
-				"Combustível compacto."
+				"Compact fuel."
 			]
 			tasks: [
 				{
@@ -1695,7 +1695,7 @@
 			]
 		}
 		{
-			title: "Bioetanol"
+			title: "Bioethanol"
 			dependencies: [
 				"20000000900035"
 			]
@@ -1725,7 +1725,7 @@
 			x: 5.2d
 			y: 25.7d
 			description: [
-				"Combustível líquido feito de plantas."
+				"Liquid fuel made from plants."
 			]
 			tasks: [
 				{
@@ -1739,7 +1739,7 @@
 			]
 		}
 		{
-			title: "Óleo de Semente"
+			title: "Seed Oil"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1769,7 +1769,7 @@
 			x: 0.0d
 			y: 28.0d
 			description: [
-				"Óleo extraído de sementes."
+				"Oil extracted from seeds."
 			]
 			tasks: [
 				{
@@ -1783,7 +1783,7 @@
 			]
 		}
 		{
-			title: "Canudo"
+			title: "Straw"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1813,7 +1813,7 @@
 			x: 0.0d
 			y: 30.3d
 			description: [
-				"Canudo para beber."
+				"A drinking straw."
 			]
 			tasks: [
 				{
@@ -1827,7 +1827,7 @@
 			]
 		}
 		{
-			title: "Base de Bolo"
+			title: "Cake Base"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1857,7 +1857,7 @@
 			x: 0.0d
 			y: 32.6d
 			description: [
-				"Massa de bolo, para a receita da máquina."
+				"Cake batter, for the machine recipe."
 			]
 			tasks: [
 				{
@@ -1871,7 +1871,7 @@
 			]
 		}
 		{
-			title: "Base de Bolo Assada"
+			title: "Baked Cake Base"
 			dependencies: [
 				"20000000900041"
 			]
@@ -1901,7 +1901,7 @@
 			x: 5.2d
 			y: 28.0d
 			description: [
-				"Base de bolo pronta."
+				"A finished cake base."
 			]
 			tasks: [
 				{
@@ -1915,7 +1915,7 @@
 			]
 		}
 		{
-			title: "Bolo de Chocolate"
+			title: "Chocolate Cake"
 			dependencies: [
 				"20000000900042"
 			]
@@ -1945,7 +1945,7 @@
 			x: 7.8d
 			y: 25.7d
 			description: [
-				"Bolo de chocolate, feito no esquema de bolos."
+				"A chocolate cake, made in the cake setup."
 			]
 			tasks: [
 				{
@@ -1959,7 +1959,7 @@
 			]
 		}
 		{
-			title: "Bolo de Mel"
+			title: "Honey Cake"
 			dependencies: [
 				"20000000900042"
 			]
@@ -1989,7 +1989,7 @@
 			x: 7.8d
 			y: 28.0d
 			description: [
-				"Bolo de mel."
+				"A honey cake."
 			]
 			tasks: [
 				{
@@ -2003,7 +2003,7 @@
 			]
 		}
 		{
-			title: "Amuleto de Ouro Pálido"
+			title: "Pale Gold Amulet"
 			dependencies: [
 				"20000000900008"
 			]
@@ -2033,7 +2033,7 @@
 			x: 5.2d
 			y: 30.3d
 			description: [
-				"Amuleto de electro."
+				"An electrum amulet."
 			]
 			tasks: [
 				{

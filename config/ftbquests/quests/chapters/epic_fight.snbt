@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "epic_fight"
-	title: "Epic Fight e Cavaleiros"
+	title: "Epic Fight and Knights"
 	group: "21C0000000000005"
 	icon: {
 		id: "epicfight:uchigatana"
@@ -87,7 +87,7 @@
 	]
 	quests: [
 		{
-			title: "Luva de Combate"
+			title: "Combat Glove"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -117,7 +117,7 @@
 			x: 0.0d
 			y: 1.1d
 			description: [
-				"Luva que muda o jeito de lutar: soca e golpeia com as mãos."
+				"A glove that changes how you fight: punch and strike with your hands."
 			]
 			tasks: [
 				{
@@ -161,7 +161,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Espada de treino de madeira."
+				"A wooden training sword."
 			]
 			tasks: [
 				{
@@ -205,7 +205,7 @@
 			x: 5.2d
 			y: 1.1d
 			description: [
-				"Espada japonesa lendária, que dá combos rápidos."
+				"A legendary Japanese sword that gives fast combos."
 			]
 			tasks: [
 				{
@@ -219,7 +219,7 @@
 			]
 		}
 		{
-			title: "Livro de Habilidades"
+			title: "Skill Book"
 			dependencies: [
 				"20000000750001"
 			]
@@ -249,7 +249,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Ensina uma habilidade nova de combate. Abra o painel de habilidades para usar."
+				"Teaches a new combat skill. Open the skills panel to use it."
 			]
 			tasks: [
 				{
@@ -263,7 +263,7 @@
 			]
 		}
 		{
-			title: "Tachi de Ferro"
+			title: "Iron Tachi"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -293,7 +293,7 @@
 			x: 9.8d
 			y: 0.0d
 			description: [
-				"Espada japonesa longa e curva, rápida e precisa."
+				"A long, curved Japanese sword, fast and precise."
 			]
 			tasks: [
 				{
@@ -307,7 +307,7 @@
 			]
 		}
 		{
-			title: "Tachi de Diamante"
+			title: "Diamond Tachi"
 			dependencies: [
 				"2000000000093002"
 				"20000000750005"
@@ -338,7 +338,7 @@
 			x: 12.4d
 			y: 0.0d
 			description: [
-				"Espada japonesa longa e curva, rápida e precisa."
+				"A long, curved Japanese sword, fast and precise."
 			]
 			tasks: [
 				{
@@ -352,7 +352,7 @@
 			]
 		}
 		{
-			title: "Tachi de Netherita"
+			title: "Netherite Tachi"
 			dependencies: [
 				"20000000750006"
 				"2000000000091011"
@@ -383,7 +383,7 @@
 			x: 15.0d
 			y: 0.0d
 			description: [
-				"Espada japonesa longa e curva, rápida e precisa."
+				"A long, curved Japanese sword, fast and precise."
 			]
 			tasks: [
 				{
@@ -397,7 +397,7 @@
 			]
 		}
 		{
-			title: "Espada Longa de Ferro"
+			title: "Iron Longsword"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -427,7 +427,7 @@
 			x: 0.0d
 			y: 7.1d
 			description: [
-				"Espada longa de duas mãos, com golpes amplos."
+				"A two-handed longsword with wide swings."
 			]
 			tasks: [
 				{
@@ -441,7 +441,7 @@
 			]
 		}
 		{
-			title: "Espada Longa de Diamante"
+			title: "Diamond Longsword"
 			dependencies: [
 				"2000000000093002"
 				"20000000750008"
@@ -472,7 +472,7 @@
 			x: 2.6d
 			y: 7.1d
 			description: [
-				"Espada longa de duas mãos, com golpes amplos."
+				"A two-handed longsword with wide swings."
 			]
 			tasks: [
 				{
@@ -486,7 +486,7 @@
 			]
 		}
 		{
-			title: "Espada Longa de Netherita"
+			title: "Netherite Longsword"
 			dependencies: [
 				"20000000750009"
 				"2000000000091011"
@@ -517,7 +517,7 @@
 			x: 5.2d
 			y: 7.1d
 			description: [
-				"Espada longa de duas mãos, com golpes amplos."
+				"A two-handed longsword with wide swings."
 			]
 			tasks: [
 				{
@@ -531,7 +531,7 @@
 			]
 		}
 		{
-			title: "Lança de Ferro"
+			title: "Iron Spear"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -561,7 +561,7 @@
 			x: 9.8d
 			y: 7.1d
 			description: [
-				"Lança que acerta de longe e perfura."
+				"A spear that hits from afar and pierces."
 			]
 			tasks: [
 				{
@@ -575,7 +575,7 @@
 			]
 		}
 		{
-			title: "Lança de Diamante"
+			title: "Diamond Spear"
 			dependencies: [
 				"20000000750011"
 				"2000000000093002"
@@ -606,7 +606,7 @@
 			x: 12.4d
 			y: 7.1d
 			description: [
-				"Lança que acerta de longe e perfura."
+				"A spear that hits from afar and pierces."
 			]
 			tasks: [
 				{
@@ -620,7 +620,7 @@
 			]
 		}
 		{
-			title: "Lança de Netherita"
+			title: "Netherite Spear"
 			dependencies: [
 				"20000000750012"
 				"2000000000091011"
@@ -651,7 +651,7 @@
 			x: 15.0d
 			y: 7.1d
 			description: [
-				"Lança que acerta de longe e perfura."
+				"A spear that hits from afar and pierces."
 			]
 			tasks: [
 				{
@@ -665,7 +665,7 @@
 			]
 		}
 		{
-			title: "Montante de Ferro"
+			title: "Iron Greatsword"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -695,7 +695,7 @@
 			x: 0.0d
 			y: 11.9d
 			description: [
-				"Espada enorme: devagar, mas muito forte."
+				"A huge sword: slow, but very strong."
 			]
 			tasks: [
 				{
@@ -709,7 +709,7 @@
 			]
 		}
 		{
-			title: "Montante de Diamante"
+			title: "Diamond Greatsword"
 			dependencies: [
 				"2000000000093002"
 				"20000000750014"
@@ -740,7 +740,7 @@
 			x: 2.6d
 			y: 11.9d
 			description: [
-				"Espada enorme: devagar, mas muito forte."
+				"A huge sword: slow, but very strong."
 			]
 			tasks: [
 				{
@@ -754,7 +754,7 @@
 			]
 		}
 		{
-			title: "Montante de Netherita"
+			title: "Netherite Greatsword"
 			dependencies: [
 				"20000000750015"
 				"2000000000091011"
@@ -785,7 +785,7 @@
 			x: 5.2d
 			y: 11.9d
 			description: [
-				"Espada enorme: devagar, mas muito forte."
+				"A huge sword: slow, but very strong."
 			]
 			tasks: [
 				{
@@ -799,7 +799,7 @@
 			]
 		}
 		{
-			title: "Adaga de Ferro"
+			title: "Iron Dagger"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -829,7 +829,7 @@
 			x: 9.8d
 			y: 11.9d
 			description: [
-				"Arma curta e rápida, boa para combos."
+				"A short, fast weapon, good for combos."
 			]
 			tasks: [
 				{
@@ -843,7 +843,7 @@
 			]
 		}
 		{
-			title: "Adaga de Diamante"
+			title: "Diamond Dagger"
 			dependencies: [
 				"2000000000093002"
 				"20000000750017"
@@ -874,7 +874,7 @@
 			x: 12.4d
 			y: 11.9d
 			description: [
-				"Arma curta e rápida, boa para combos."
+				"A short, fast weapon, good for combos."
 			]
 			tasks: [
 				{
@@ -888,7 +888,7 @@
 			]
 		}
 		{
-			title: "Adaga de Netherita"
+			title: "Netherite Dagger"
 			dependencies: [
 				"20000000750018"
 				"2000000000091011"
@@ -919,7 +919,7 @@
 			x: 15.0d
 			y: 11.9d
 			description: [
-				"Arma curta e rápida, boa para combos."
+				"A short, fast weapon, good for combos."
 			]
 			tasks: [
 				{
@@ -933,7 +933,7 @@
 			]
 		}
 		{
-			title: "Tira de Couro"
+			title: "Leather Strip"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -963,7 +963,7 @@
 			x: 0.0d
 			y: 16.7d
 			description: [
-				"Material básico para cabos. Duas peças de couro viram seis tiras."
+				"Basic material for grips. Two pieces of leather make six strips."
 			]
 			tasks: [
 				{
@@ -977,7 +977,7 @@
 			]
 		}
 		{
-			title: "Cabo"
+			title: "Grip"
 			dependencies: [
 				"20000000750020"
 			]
@@ -1007,7 +1007,7 @@
 			x: 2.6d
 			y: 16.7d
 			description: [
-				"Cabo de armas medievais, feito de graveto e tira de couro."
+				"A medieval weapon grip, made from a stick and a leather strip."
 			]
 			tasks: [
 				{
@@ -1021,7 +1021,7 @@
 			]
 		}
 		{
-			title: "Haste"
+			title: "Shaft"
 			dependencies: [
 				"20000000750021"
 			]
@@ -1051,7 +1051,7 @@
 			x: 5.2d
 			y: 17.8d
 			description: [
-				"Haste longa para lanças e alabardas."
+				"A long shaft for spears and halberds."
 			]
 			tasks: [
 				{
@@ -1065,7 +1065,7 @@
 			]
 		}
 		{
-			title: "Barra de Aço"
+			title: "Steel Ingot"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -1095,7 +1095,7 @@
 			x: 0.0d
 			y: 19.0d
 			description: [
-				"Obtida fundindo barras de ferro em um alto-forno."
+				"Obtained by smelting iron ingots in a blast furnace."
 			]
 			tasks: [
 				{
@@ -1109,7 +1109,7 @@
 			]
 		}
 		{
-			title: "Placa Pequena de Aço"
+			title: "Small Steel Plate"
 			dependencies: [
 				"20000000750023"
 			]
@@ -1139,7 +1139,7 @@
 			x: 2.6d
 			y: 19.0d
 			description: [
-				"Placa pequena feita de pepitas de aço."
+				"A small plate made from steel nuggets."
 			]
 			tasks: [
 				{
@@ -1153,7 +1153,7 @@
 			]
 		}
 		{
-			title: "Espada Curta de Ferro"
+			title: "Iron Shortsword"
 			dependencies: [
 				"20000000750021"
 			]
@@ -1183,7 +1183,7 @@
 			x: 9.8d
 			y: 17.8d
 			description: [
-				"Espada medieval curta. Base para as espadas maiores."
+				"A short medieval sword. The base for the larger swords."
 			]
 			tasks: [
 				{
@@ -1197,7 +1197,7 @@
 			]
 		}
 		{
-			title: "Claymore de Ferro"
+			title: "Iron Claymore"
 			dependencies: [
 				"20000000750025"
 			]
@@ -1227,7 +1227,7 @@
 			x: 12.4d
 			y: 16.7d
 			description: [
-				"Espada grande de duas mãos."
+				"A large two-handed sword."
 			]
 			tasks: [
 				{
@@ -1241,7 +1241,7 @@
 			]
 		}
 		{
-			title: "Espada Bastarda de Ferro"
+			title: "Iron Bastard Sword"
 			dependencies: [
 				"20000000750025"
 			]
@@ -1271,7 +1271,7 @@
 			x: 12.4d
 			y: 19.0d
 			description: [
-				"Espada usada com uma ou duas mãos."
+				"A sword used with one hand or two."
 			]
 			tasks: [
 				{
@@ -1285,7 +1285,7 @@
 			]
 		}
 		{
-			title: "Zweihander de Aço"
+			title: "Steel Zweihander"
 			dependencies: [
 				"20000000750023"
 				"20000000750025"
@@ -1316,7 +1316,7 @@
 			x: 12.4d
 			y: 21.3d
 			description: [
-				"Espadão de aço, enorme e pesado."
+				"A steel greatsword, huge and heavy."
 			]
 			tasks: [
 				{
@@ -1330,7 +1330,7 @@
 			]
 		}
 		{
-			title: "Pique de Ferro"
+			title: "Iron Pike"
 			dependencies: [
 				"20000000750022"
 			]
@@ -1360,7 +1360,7 @@
 			x: 12.4d
 			y: 23.6d
 			description: [
-				"Lança longa, para manter inimigos à distância."
+				"A long spear, for keeping enemies at a distance."
 			]
 			tasks: [
 				{
@@ -1374,7 +1374,7 @@
 			]
 		}
 		{
-			title: "Maça Pesada de Ferro"
+			title: "Heavy Iron Mace"
 			dependencies: [
 				"20000000750021"
 			]
@@ -1404,7 +1404,7 @@
 			x: 9.8d
 			y: 20.1d
 			description: [
-				"Maça que quebra armaduras."
+				"A mace that breaks armor."
 			]
 			tasks: [
 				{
@@ -1418,7 +1418,7 @@
 			]
 		}
 		{
-			title: "Martelo de Ferreiro"
+			title: "Blacksmith's Hammer"
 			dependencies: [
 				"20000000750023"
 				"20000000750021"
@@ -1449,7 +1449,7 @@
 			x: 9.8d
 			y: 22.4d
 			description: [
-				"Martelo de aço, usado também como arma."
+				"A steel hammer, also used as a weapon."
 			]
 			tasks: [
 				{
@@ -1463,7 +1463,7 @@
 			]
 		}
 		{
-			title: "Arco Longo"
+			title: "Longbow"
 			dependencies: [
 				"20000000750021"
 			]
@@ -1493,7 +1493,7 @@
 			x: 9.8d
 			y: 24.8d
 			description: [
-				"Arco maior, com mais alcance."
+				"A larger bow, with more range."
 			]
 			tasks: [
 				{
@@ -1507,7 +1507,7 @@
 			]
 		}
 		{
-			title: "Besta Pesada"
+			title: "Heavy Crossbow"
 			dependencies: [
 				"20000000750023"
 				"20000000750022"
@@ -1538,7 +1538,7 @@
 			x: 12.4d
 			y: 25.9d
 			description: [
-				"Besta de aço, forte e lenta."
+				"A steel crossbow, strong and slow."
 			]
 			tasks: [
 				{
@@ -1552,7 +1552,7 @@
 			]
 		}
 		{
-			title: "Escudo Heater de Madeira"
+			title: "Wooden Heater Shield"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -1582,7 +1582,7 @@
 			x: 0.0d
 			y: 31.8d
 			description: [
-				"Escudo medieval de madeira. Base para os escudos de metal."
+				"A medieval wooden shield. The base for the metal shields."
 			]
 			tasks: [
 				{
@@ -1596,7 +1596,7 @@
 			]
 		}
 		{
-			title: "Escudo Heater de Ferro"
+			title: "Iron Heater Shield"
 			dependencies: [
 				"20000000750034"
 			]
@@ -1626,7 +1626,7 @@
 			x: 2.6d
 			y: 30.7d
 			description: [
-				"Escudo reforçado com ferro."
+				"A shield reinforced with iron."
 			]
 			tasks: [
 				{
@@ -1640,7 +1640,7 @@
 			]
 		}
 		{
-			title: "Escudo Heater de Diamante"
+			title: "Diamond Heater Shield"
 			dependencies: [
 				"20000000750034"
 				"20000000750035"
@@ -1672,7 +1672,7 @@
 			x: 5.2d
 			y: 31.8d
 			description: [
-				"Escudo reforçado com diamante."
+				"A shield reinforced with diamond."
 			]
 			tasks: [
 				{
@@ -1686,7 +1686,7 @@
 			]
 		}
 		{
-			title: "Escudo Heater de Netherita"
+			title: "Netherite Heater Shield"
 			dependencies: [
 				"20000000750036"
 				"2000000000091011"
@@ -1717,7 +1717,7 @@
 			x: 7.8d
 			y: 31.8d
 			description: [
-				"O escudo mais forte do mod."
+				"The strongest shield in the mod."
 			]
 			tasks: [
 				{
@@ -1731,7 +1731,7 @@
 			]
 		}
 		{
-			title: "Broquel de Aço"
+			title: "Steel Buckler"
 			dependencies: [
 				"20000000750023"
 			]
@@ -1761,7 +1761,7 @@
 			x: 2.6d
 			y: 33.0d
 			description: [
-				"Escudo pequeno e leve, de aço."
+				"A small, light steel shield."
 			]
 			tasks: [
 				{
@@ -1805,7 +1805,7 @@
 			x: 12.4d
 			y: 34.1d
 			description: [
-				"Armadura acolchoada, a primeira peça de proteção medieval."
+				"Padded armor, the first piece of medieval protection."
 			]
 			tasks: [
 				{
@@ -1819,7 +1819,7 @@
 			]
 		}
 		{
-			title: "Cota de Malha"
+			title: "Chainmail"
 			dependencies: [
 				"20000000750039"
 				"20000000750023"
@@ -1850,7 +1850,7 @@
 			x: 15.0d
 			y: 31.8d
 			description: [
-				"Armadura de malha de aço."
+				"Steel mail armor."
 			]
 			tasks: [
 				{
@@ -1864,7 +1864,7 @@
 			]
 		}
 		{
-			title: "Meia-Armadura"
+			title: "Half Armor"
 			dependencies: [
 				"20000000750023"
 				"20000000750024"
@@ -1895,7 +1895,7 @@
 			x: 15.0d
 			y: 34.1d
 			description: [
-				"Peitoral de aço com placas."
+				"A steel breastplate with plates."
 			]
 			tasks: [
 				{
@@ -1909,7 +1909,7 @@
 			]
 		}
 		{
-			title: "Armadura de Cavaleiro"
+			title: "Knight Armor"
 			dependencies: [
 				"20000000750041"
 			]
@@ -1939,7 +1939,7 @@
 			x: 17.6d
 			y: 35.3d
 			description: [
-				"Armadura completa de placas de aço. Evolui da meia-armadura."
+				"Full steel plate armor. Evolves from the half armor."
 			]
 			tasks: [
 				{
@@ -1953,7 +1953,7 @@
 			]
 		}
 		{
-			title: "Armadura de Cruzado"
+			title: "Crusader Armor"
 			dependencies: [
 				"20000000750040"
 			]
@@ -1983,7 +1983,7 @@
 			x: 17.6d
 			y: 30.7d
 			description: [
-				"Armadura de cruzado, com tecido por cima da malha reforçada."
+				"Crusader armor, with cloth over reinforced mail."
 			]
 			tasks: [
 				{
@@ -1997,7 +1997,7 @@
 			]
 		}
 		{
-			title: "Barbuta"
+			title: "Barbute"
 			dependencies: [
 				"20000000750023"
 				"20000000750024"
@@ -2028,7 +2028,7 @@
 			x: 15.0d
 			y: 36.5d
 			description: [
-				"Elmo medieval de aço."
+				"A medieval steel helm."
 			]
 			tasks: [
 				{
@@ -2042,7 +2042,7 @@
 			]
 		}
 		{
-			title: "Elmo Armet"
+			title: "Armet Helm"
 			dependencies: [
 				"20000000750044"
 			]
@@ -2072,7 +2072,7 @@
 			x: 17.6d
 			y: 37.6d
 			description: [
-				"Elmo fechado de cavaleiro, evolução da barbuta."
+				"A closed knight's helm, an evolution of the barbute."
 			]
 			tasks: [
 				{
@@ -2086,7 +2086,7 @@
 			]
 		}
 		{
-			title: "Grande Elmo"
+			title: "Great Helm"
 			dependencies: [
 				"20000000750040"
 			]
@@ -2116,7 +2116,7 @@
 			x: 17.6d
 			y: 33.0d
 			description: [
-				"Elmo grande e fechado, com malha por baixo."
+				"A large, closed helm, with mail underneath."
 			]
 			tasks: [
 				{

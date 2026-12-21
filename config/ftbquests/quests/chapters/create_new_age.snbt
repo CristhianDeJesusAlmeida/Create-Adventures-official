@@ -57,7 +57,7 @@
 	]
 	quests: [
 		{
-			title: "Tório"
+			title: "Thorium"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -87,7 +87,7 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"O tório é um minério radioativo. Ele é a base da energia nuclear do Create New Age."
+				"Thorium is a radioactive ore. It is the base of Create New Age's nuclear power."
 			]
 			tasks: [
 				{
@@ -101,7 +101,7 @@
 			]
 		}
 		{
-			title: "Bloco de Magnetita"
+			title: "Magnetite Block"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -131,7 +131,7 @@
 			x: 0.0d
 			y: 2.3d
 			description: [
-				"A magnetita é o ímã natural das máquinas elétricas. Procure o minério no subsolo."
+				"Magnetite is the natural magnet of the electric machines. Look for the ore underground."
 			]
 			tasks: [
 				{
@@ -145,7 +145,7 @@
 			]
 		}
 		{
-			title: "Fio de Cobre"
+			title: "Copper Wire"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -175,7 +175,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Corte uma placa de cobre na serra para fazer fios de cobre."
+				"Cut a copper sheet in the saw to make copper wire."
 			]
 			tasks: [
 				{
@@ -189,7 +189,7 @@
 			]
 		}
 		{
-			title: "Circuito em Branco"
+			title: "Blank Circuit"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -219,7 +219,7 @@
 			x: 0.0d
 			y: 6.9d
 			description: [
-				"Compactado com calor superaquecido, é a base de todos os circuitos."
+				"Compacted with superheated heat, it is the base of every circuit."
 			]
 			tasks: [
 				{
@@ -233,7 +233,7 @@
 			]
 		}
 		{
-			title: "Circuito de Cobre"
+			title: "Copper Circuit"
 			dependencies: [
 				"2000000000800004"
 				"2000000000800003"
@@ -264,7 +264,7 @@
 			x: 10.4d
 			y: 6.9d
 			description: [
-				"Use o implantador para colocar fios de cobre no circuito em branco."
+				"Use the deployer to put copper wire onto the blank circuit."
 			]
 			tasks: [
 				{
@@ -278,7 +278,7 @@
 			]
 		}
 		{
-			title: "Conector Elétrico"
+			title: "Electrical Connector"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -308,7 +308,7 @@
 			x: 0.0d
 			y: 9.2d
 			description: [
-				"Os conectores ligam a sua rede elétrica com fios."
+				"Connectors link your electric network with wires."
 			]
 			tasks: [
 				{
@@ -322,7 +322,7 @@
 			]
 		}
 		{
-			title: "Escovas de Carbono"
+			title: "Carbon Brushes"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003002"
@@ -353,7 +353,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Peça dos motores e geradores que conduz a corrente."
+				"A part of motors and generators that conducts the current."
 			]
 			tasks: [
 				{
@@ -367,7 +367,7 @@
 			]
 		}
 		{
-			title: "Bobina Geradora"
+			title: "Generator Coil"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -397,7 +397,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"A bobina transforma movimento em eletricidade."
+				"The coil turns motion into electricity."
 			]
 			tasks: [
 				{
@@ -411,7 +411,7 @@
 			]
 		}
 		{
-			title: "Energizador Básico"
+			title: "Basic Energizer"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -441,7 +441,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Carrega itens com energia. Precisa de um para-raios e de um casing de andesito."
+				"Charges items with energy. Needs a lightning rod and an andesite casing."
 			]
 			tasks: [
 				{
@@ -455,7 +455,7 @@
 			]
 		}
 		{
-			title: "Ferro Supercarregado"
+			title: "Overcharged Iron"
 			dependencies: [
 				"2000000000800009"
 			]
@@ -485,7 +485,7 @@
 			x: 10.4d
 			y: 0.0d
 			description: [
-				"Ferro energizado: o primeiro material avançado da cadeia."
+				"Energized iron: the first advanced material in the chain."
 			]
 			tasks: [
 				{
@@ -499,7 +499,7 @@
 			]
 		}
 		{
-			title: "Chapa de Ferro Supercarregado"
+			title: "Overcharged Iron Sheet"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -529,7 +529,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Prense o ferro supercarregado para obter a chapa."
+				"Press the overcharged iron to get the sheet."
 			]
 			tasks: [
 				{
@@ -543,7 +543,7 @@
 			]
 		}
 		{
-			title: "Fio de Ferro Supercarregado"
+			title: "Overcharged Iron Wire"
 			dependencies: [
 				"2000000000800011"
 			]
@@ -573,7 +573,7 @@
 			x: 13.0d
 			y: 0.0d
 			description: [
-				"Corte a chapa de ferro supercarregado em fios."
+				"Cut the overcharged iron sheet into wire."
 			]
 			tasks: [
 				{
@@ -587,7 +587,7 @@
 			]
 		}
 		{
-			title: "Ouro Supercarregado"
+			title: "Overcharged Gold"
 			dependencies: [
 				"2000000000800009"
 			]
@@ -617,7 +617,7 @@
 			x: 10.4d
 			y: 2.3d
 			description: [
-				"Ouro energizado, usado em ímãs e motores melhores."
+				"Energized gold, used in better magnets and motors."
 			]
 			tasks: [
 				{
@@ -631,7 +631,7 @@
 			]
 		}
 		{
-			title: "Chapa de Ouro Supercarregado"
+			title: "Overcharged Gold Sheet"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -661,7 +661,7 @@
 			x: 2.6d
 			y: 9.2d
 			description: [
-				"Prense o ouro supercarregado para obter a chapa."
+				"Press the overcharged gold to get the sheet."
 			]
 			tasks: [
 				{
@@ -675,7 +675,7 @@
 			]
 		}
 		{
-			title: "Fio de Ouro Supercarregado"
+			title: "Overcharged Gold Wire"
 			dependencies: [
 				"2000000000800014"
 			]
@@ -705,7 +705,7 @@
 			x: 13.0d
 			y: 6.9d
 			description: [
-				"Corte a chapa de ouro supercarregado em fios."
+				"Cut the overcharged gold sheet into wire."
 			]
 			tasks: [
 				{
@@ -719,7 +719,7 @@
 			]
 		}
 		{
-			title: "Energizador Avançado"
+			title: "Advanced Energizer"
 			dependencies: [
 				"2000000000800009"
 				"2000000000800013"
@@ -750,7 +750,7 @@
 			x: 18.2d
 			y: 5.8d
 			description: [
-				"Um energizador mais forte, que usa ouro supercarregado."
+				"A stronger energizer, using overcharged gold."
 			]
 			tasks: [
 				{
@@ -764,7 +764,7 @@
 			]
 		}
 		{
-			title: "Diamante Supercarregado"
+			title: "Overcharged Diamond"
 			dependencies: [
 				"2000000000800009"
 			]
@@ -794,7 +794,7 @@
 			x: 10.4d
 			y: 4.6d
 			description: [
-				"Diamante energizado, usado nos motores mais potentes."
+				"Energized diamond, used in the most powerful motors."
 			]
 			tasks: [
 				{
@@ -808,7 +808,7 @@
 			]
 		}
 		{
-			title: "Fio de Diamante Supercarregado"
+			title: "Overcharged Diamond Wire"
 			dependencies: [
 				"2000000000800017"
 			]
@@ -838,7 +838,7 @@
 			x: 20.8d
 			y: 2.3d
 			description: [
-				"Feito por montagem sequencial a partir do diamante supercarregado."
+				"Made by sequenced assembly from overcharged diamond."
 			]
 			tasks: [
 				{
@@ -852,7 +852,7 @@
 			]
 		}
 		{
-			title: "Energizador Reforçado"
+			title: "Reinforced Energizer"
 			dependencies: [
 				"2000000000800017"
 				"2000000000800016"
@@ -883,7 +883,7 @@
 			x: 23.4d
 			y: 4.6d
 			description: [
-				"O energizador mais forte, com diamante supercarregado."
+				"The strongest energizer, with overcharged diamond."
 			]
 			tasks: [
 				{
@@ -897,7 +897,7 @@
 			]
 		}
 		{
-			title: "Ímã de Redstone"
+			title: "Redstone Magnet"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -927,7 +927,7 @@
 			x: 5.2d
 			y: 1.1d
 			description: [
-				"Ímã simples feito com bloco de redstone e pepitas de ferro."
+				"A simple magnet made from a redstone block and iron nuggets."
 			]
 			tasks: [
 				{
@@ -941,7 +941,7 @@
 			]
 		}
 		{
-			title: "Ímã em Camadas"
+			title: "Layered Magnet"
 			dependencies: [
 				"2000000000800013"
 				"2000000000800010"
@@ -972,7 +972,7 @@
 			x: 15.6d
 			y: 5.8d
 			description: [
-				"Combina ferro e ouro supercarregados para um campo mais forte."
+				"Combines overcharged iron and gold for a stronger field."
 			]
 			tasks: [
 				{
@@ -986,7 +986,7 @@
 			]
 		}
 		{
-			title: "Ímã de Netherite"
+			title: "Netherite Magnet"
 			dependencies: [
 				"2000000000800017"
 			]
@@ -1016,7 +1016,7 @@
 			x: 20.8d
 			y: 4.6d
 			description: [
-				"Ímã de alto nível, feito de diamante supercarregado e restos de netherite."
+				"A top-tier magnet made of overcharged diamond and netherite scraps."
 			]
 			tasks: [
 				{
@@ -1030,7 +1030,7 @@
 			]
 		}
 		{
-			title: "Magnetita Fluxuada"
+			title: "Fluxed Magnetite"
 			dependencies: [
 				"2000000000800017"
 				"2000000000800013"
@@ -1062,7 +1062,7 @@
 			x: 18.2d
 			y: 3.4d
 			description: [
-				"Magnetita reforçada com ouro e diamante supercarregados."
+				"Magnetite reinforced with overcharged gold and diamond."
 			]
 			tasks: [
 				{
@@ -1076,7 +1076,7 @@
 			]
 		}
 		{
-			title: "Motor Básico"
+			title: "Basic Motor"
 			dependencies: [
 				"2000000000003044"
 				"2000000000800002"
@@ -1108,7 +1108,7 @@
 			x: 7.8d
 			y: 4.6d
 			description: [
-				"Gera força elétrica a partir de movimento. Ele é a base da energia do Create New Age."
+				"Generates electric power from motion. It is the base of Create New Age's energy."
 			]
 			tasks: [
 				{
@@ -1122,7 +1122,7 @@
 			]
 		}
 		{
-			title: "Extensão de Motor Básica"
+			title: "Basic Motor Extension"
 			dependencies: [
 				"2000000000800005"
 				"2000000000800010"
@@ -1154,7 +1154,7 @@
 			x: 18.2d
 			y: 8.0d
 			description: [
-				"Aumenta a potência do motor básico."
+				"Increases the basic motor's output."
 			]
 			tasks: [
 				{
@@ -1168,7 +1168,7 @@
 			]
 		}
 		{
-			title: "Motor Avançado"
+			title: "Advanced Motor"
 			dependencies: [
 				"2000000000003061"
 				"2000000000800010"
@@ -1200,7 +1200,7 @@
 			x: 15.6d
 			y: 1.1d
 			description: [
-				"Motor com mais saída de energia, em casing de latão."
+				"A motor with more power output, in a brass casing."
 			]
 			tasks: [
 				{
@@ -1214,7 +1214,7 @@
 			]
 		}
 		{
-			title: "Extensão de Motor Avançada"
+			title: "Advanced Motor Extension"
 			dependencies: [
 				"2000000000800005"
 				"2000000000800017"
@@ -1247,7 +1247,7 @@
 			x: 23.4d
 			y: 6.9d
 			description: [
-				"Aumenta a potência do motor avançado."
+				"Increases the advanced motor's output."
 			]
 			tasks: [
 				{
@@ -1261,7 +1261,7 @@
 			]
 		}
 		{
-			title: "Motor Reforçado"
+			title: "Reinforced Motor"
 			dependencies: [
 				"2000000000003061"
 				"2000000000800017"
@@ -1293,7 +1293,7 @@
 			x: 20.8d
 			y: 6.9d
 			description: [
-				"O motor mais potente, feito por crafting mecânico."
+				"The most powerful motor, made by mechanical crafting."
 			]
 			tasks: [
 				{
@@ -1307,7 +1307,7 @@
 			]
 		}
 		{
-			title: "Cano de Calor"
+			title: "Heat Pipe"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1337,7 +1337,7 @@
 			x: 5.2d
 			y: 3.4d
 			description: [
-				"Conduz calor entre os aquecedores e as máquinas."
+				"Carries heat between the heaters and the machines."
 			]
 			tasks: [
 				{
@@ -1351,7 +1351,7 @@
 			]
 		}
 		{
-			title: "Motor Stirling"
+			title: "Stirling Engine"
 			dependencies: [
 				"2000000000800029"
 				"2000000000003002"
@@ -1382,7 +1382,7 @@
 			x: 7.8d
 			y: 6.9d
 			description: [
-				"Converte calor em movimento, sem precisar de combustível elétrico."
+				"Converts heat into motion, with no need for electric fuel."
 			]
 			tasks: [
 				{
@@ -1396,7 +1396,7 @@
 			]
 		}
 		{
-			title: "Placa Solar de Aquecimento Básica"
+			title: "Basic Solar Heating Plate"
 			dependencies: [
 				"2000000000800029"
 			]
@@ -1426,7 +1426,7 @@
 			x: 7.8d
 			y: 9.2d
 			description: [
-				"Capta a luz do sol e a transforma em calor."
+				"Captures sunlight and turns it into heat."
 			]
 			tasks: [
 				{
@@ -1440,7 +1440,7 @@
 			]
 		}
 		{
-			title: "Placa Solar de Aquecimento Avançada"
+			title: "Advanced Solar Heating Plate"
 			dependencies: [
 				"2000000000800010"
 				"2000000000800029"
@@ -1471,7 +1471,7 @@
 			x: 15.6d
 			y: 8.0d
 			description: [
-				"Versão melhorada com ferro supercarregado."
+				"Improved version with overcharged iron."
 			]
 			tasks: [
 				{
@@ -1485,7 +1485,7 @@
 			]
 		}
 		{
-			title: "Aquecedor"
+			title: "Heater"
 			dependencies: [
 				"2000000000800010"
 				"2000000000800029"
@@ -1516,7 +1516,7 @@
 			x: 18.2d
 			y: 1.1d
 			description: [
-				"Gera calor a partir de um queimador de blaze vazio."
+				"Generates heat from an empty blaze burner."
 			]
 			tasks: [
 				{
@@ -1530,7 +1530,7 @@
 			]
 		}
 		{
-			title: "Bomba de Calor"
+			title: "Heat Pump"
 			dependencies: [
 				"2000000000800029"
 				"2000000000800001"
@@ -1561,7 +1561,7 @@
 			x: 7.8d
 			y: 2.3d
 			description: [
-				"Move calor entre canos e usa tório."
+				"Moves heat between pipes and uses thorium."
 			]
 			tasks: [
 				{
@@ -1575,7 +1575,7 @@
 			]
 		}
 		{
-			title: "Poste de Luz"
+			title: "Lamp Post"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1605,7 +1605,7 @@
 			x: 5.2d
 			y: 5.8d
 			description: [
-				"Poste decorativo para iluminar a sua base."
+				"A decorative post to light up your base."
 			]
 			tasks: [
 				{
@@ -1619,7 +1619,7 @@
 			]
 		}
 		{
-			title: "Luz de Rua"
+			title: "Street Light"
 			dependencies: [
 				"2000000000800006"
 			]
@@ -1649,7 +1649,7 @@
 			x: 13.0d
 			y: 9.2d
 			description: [
-				"Lâmpada ligada por conector elétrico."
+				"A lamp connected by electrical connector."
 			]
 			tasks: [
 				{
@@ -1663,7 +1663,7 @@
 			]
 		}
 		{
-			title: "Tório Radioativo"
+			title: "Radioactive Thorium"
 			dependencies: [
 				"2000000000800001"
 			]
@@ -1693,7 +1693,7 @@
 			x: 7.8d
 			y: 0.0d
 			description: [
-				"Obtido ao triturar o tório. Ele é o material do combustível nuclear."
+				"Obtained by crushing thorium. It is the material of nuclear fuel."
 			]
 			tasks: [
 				{
@@ -1707,7 +1707,7 @@
 			]
 		}
 		{
-			title: "Combustível Nuclear"
+			title: "Nuclear Fuel"
 			dependencies: [
 				"2000000000800037"
 			]
@@ -1737,7 +1737,7 @@
 			x: 15.6d
 			y: 3.4d
 			description: [
-				"Feito por montagem sequencial a partir do tório radioativo."
+				"Made by sequenced assembly from radioactive thorium."
 			]
 			tasks: [
 				{
@@ -1751,7 +1751,7 @@
 			]
 		}
 		{
-			title: "Carcaça do Reator"
+			title: "Reactor Casing"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -1781,7 +1781,7 @@
 			x: 5.2d
 			y: 8.0d
 			description: [
-				"Feita por montagem sequencial a partir de tijolos."
+				"Made by sequenced assembly from bricks."
 			]
 			tasks: [
 				{
@@ -1795,7 +1795,7 @@
 			]
 		}
 		{
-			title: "Vidro do Reator"
+			title: "Reactor Glass"
 			dependencies: [
 				"2000000000800039"
 			]
@@ -1825,7 +1825,7 @@
 			x: 13.0d
 			y: 2.3d
 			description: [
-				"Vidro reforçado para ver o núcleo do reator."
+				"Reinforced glass for viewing the reactor core."
 			]
 			tasks: [
 				{
@@ -1839,7 +1839,7 @@
 			]
 		}
 		{
-			title: "Aceitador de Combustível"
+			title: "Fuel Acceptor"
 			dependencies: [
 				"2000000000003027"
 				"2000000000003028"
@@ -1871,7 +1871,7 @@
 			x: 13.0d
 			y: 4.6d
 			description: [
-				"Recebe combustível nuclear por funis."
+				"Receives nuclear fuel through hoppers."
 			]
 			tasks: [
 				{
@@ -1885,7 +1885,7 @@
 			]
 		}
 		{
-			title: "Ventilação do Reator"
+			title: "Reactor Vent"
 			dependencies: [
 				"2000000000800039"
 				"2000000000800029"
@@ -1916,7 +1916,7 @@
 			x: 10.4d
 			y: 9.2d
 			description: [
-				"Libera o calor do reator para os canos."
+				"Releases the reactor's heat into the pipes."
 			]
 			tasks: [
 				{
@@ -1930,7 +1930,7 @@
 			]
 		}
 		{
-			title: "Haste do Reator"
+			title: "Reactor Rod"
 			dependencies: [
 				"2000000000800039"
 				"2000000000800038"
@@ -1962,7 +1962,7 @@
 			x: 23.4d
 			y: 2.3d
 			description: [
-				"A haste de combustível do reator, feita por crafting mecânico."
+				"The reactor's fuel rod, made by mechanical crafting."
 			]
 			tasks: [
 				{

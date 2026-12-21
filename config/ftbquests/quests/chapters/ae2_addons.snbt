@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "ae2_addons"
-	title: "Addons do AE2"
+	title: "AE2 Addons"
 	group: "21C0000000000003"
 	icon: {
 		id: "advanced_ae:quantum_core"
@@ -321,7 +321,7 @@
 	]
 	quests: [
 		{
-			title: "Liga Quântica"
+			title: "Quantum Alloy"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -351,7 +351,7 @@
 			x: 0.0d
 			y: 1.1d
 			description: [
-				"Material base do Advanced AE. Ele abre a computação quântica."
+				"Base material of Advanced AE. It opens up quantum computing."
 			]
 			tasks: [
 				{
@@ -365,7 +365,7 @@
 			]
 		}
 		{
-			title: "Pó Infundido Quântico"
+			title: "Quantum Infused Dust"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -395,7 +395,7 @@
 			x: 0.0d
 			y: 3.4d
 			description: [
-				"Pó feito no inscritor, usado nos processadores quânticos."
+				"Dust made in the inscriber, used in quantum processors."
 			]
 			tasks: [
 				{
@@ -409,7 +409,7 @@
 			]
 		}
 		{
-			title: "Prensa de Processador Quântico"
+			title: "Quantum Processor Press"
 			dependencies: [
 				"1000000000007407"
 			]
@@ -439,7 +439,7 @@
 			x: 0.0d
 			y: 5.8d
 			description: [
-				"Molde do inscritor para o processador quântico."
+				"Inscriber mold for the quantum processor."
 			]
 			tasks: [
 				{
@@ -453,7 +453,7 @@
 			]
 		}
 		{
-			title: "Circuito Quântico Impresso"
+			title: "Printed Quantum Circuit"
 			dependencies: [
 				"2000000000830001"
 				"2000000000830003"
@@ -484,7 +484,7 @@
 			x: 7.8d
 			y: 3.4d
 			description: [
-				"Impresso no inscritor com a prensa quântica."
+				"Printed in the inscriber with the quantum press."
 			]
 			tasks: [
 				{
@@ -498,7 +498,7 @@
 			]
 		}
 		{
-			title: "Processador Quântico"
+			title: "Quantum Processor"
 			dependencies: [
 				"1000000000007410"
 				"2000000000830004"
@@ -530,7 +530,7 @@
 			x: 10.4d
 			y: 2.3d
 			description: [
-				"O processador mais avançado, base das peças da rede quântica."
+				"The most advanced processor, the base of the quantum network parts."
 			]
 			tasks: [
 				{
@@ -544,7 +544,7 @@
 			]
 		}
 		{
-			title: "Câmara de Reação"
+			title: "Reaction Chamber"
 			dependencies: [
 				"2000000000093001"
 				"1000000000007513"
@@ -577,7 +577,7 @@
 			x: 0.0d
 			y: 8.0d
 			description: [
-				"Máquina do Advanced AE para reações que usam energia e fluidos."
+				"Advanced AE machine for reactions that use energy and fluids."
 			]
 			tasks: [
 				{
@@ -591,7 +591,7 @@
 			]
 		}
 		{
-			title: "Componente de Armazenamento Quântico"
+			title: "Quantum Storage Component"
 			dependencies: [
 				"1000000000007435"
 				"2000000000830005"
@@ -623,7 +623,7 @@
 			x: 13.0d
 			y: 1.1d
 			description: [
-				"Peça usada nos armazenamentos do computador quântico."
+				"Part used in the quantum computer's storage."
 			]
 			tasks: [
 				{
@@ -637,7 +637,7 @@
 			]
 		}
 		{
-			title: "Núcleo do Computador Quântico"
+			title: "Quantum Computer Core"
 			dependencies: [
 				"2000000000830011"
 				"1000000000007475"
@@ -670,7 +670,7 @@
 			x: 23.4d
 			y: 3.4d
 			description: [
-				"O núcleo do computador de crafting quântico."
+				"The core of the quantum crafting computer."
 			]
 			tasks: [
 				{
@@ -684,7 +684,7 @@
 			]
 		}
 		{
-			title: "Vidro Estrutural Quântico"
+			title: "Quantum Structural Glass"
 			dependencies: [
 				"1000000000007401"
 			]
@@ -714,7 +714,7 @@
 			x: 2.6d
 			y: 1.1d
 			description: [
-				"Parede do computador de crafting quântico."
+				"Wall of the quantum crafting computer."
 			]
 			tasks: [
 				{
@@ -728,7 +728,7 @@
 			]
 		}
 		{
-			title: "Unidade de Crafting Quântica"
+			title: "Quantum Crafting Unit"
 			dependencies: [
 				"1000000000007458"
 				"1000000000007475"
@@ -760,7 +760,7 @@
 			x: 10.4d
 			y: 4.6d
 			description: [
-				"Aumenta a capacidade do computador quântico."
+				"Increases the quantum computer's capacity."
 			]
 			tasks: [
 				{
@@ -774,7 +774,7 @@
 			]
 		}
 		{
-			title: "Acelerador do Computador Quântico"
+			title: "Quantum Computer Accelerator"
 			dependencies: [
 				"2000000000830042"
 				"2000000000830010"
@@ -805,7 +805,7 @@
 			x: 13.0d
 			y: 8.0d
 			description: [
-				"Acelera o crafting do computador quântico."
+				"Speeds up crafting in the quantum computer."
 			]
 			tasks: [
 				{
@@ -819,7 +819,7 @@
 			]
 		}
 		{
-			title: "Multi-Threader Quântico"
+			title: "Quantum Multi-Threader"
 			dependencies: [
 				"2000000000830011"
 				"2000000000830008"
@@ -851,7 +851,7 @@
 			x: 26.0d
 			y: 5.8d
 			description: [
-				"Permite vários crafts ao mesmo tempo."
+				"Allows several crafts at the same time."
 			]
 			tasks: [
 				{
@@ -865,7 +865,7 @@
 			]
 		}
 		{
-			title: "Armazenamento Quântico de 128M"
+			title: "128M Quantum Storage"
 			dependencies: [
 				"2000000000830007"
 				"2000000000830010"
@@ -896,7 +896,7 @@
 			x: 18.2d
 			y: 0.0d
 			description: [
-				"Armazenamento de crafting enorme."
+				"Enormous crafting storage."
 			]
 			tasks: [
 				{
@@ -910,7 +910,7 @@
 			]
 		}
 		{
-			title: "Armazenamento Quântico de 256M"
+			title: "256M Quantum Storage"
 			dependencies: [
 				"2000000000830013"
 				"2000000000830010"
@@ -941,7 +941,7 @@
 			x: 20.8d
 			y: 2.3d
 			description: [
-				"O maior armazenamento de crafting."
+				"The largest crafting storage."
 			]
 			tasks: [
 				{
@@ -955,7 +955,7 @@
 			]
 		}
 		{
-			title: "Emaranhador de Dados Quântico"
+			title: "Quantum Data Entangler"
 			dependencies: [
 				"2000000000830008"
 				"2000000000830014"
@@ -987,7 +987,7 @@
 			x: 26.0d
 			y: 3.4d
 			description: [
-				"Liga computadores quânticos em rede."
+				"Links quantum computers into a network."
 			]
 			tasks: [
 				{
@@ -1001,7 +1001,7 @@
 			]
 		}
 		{
-			title: "Crafter Quântico"
+			title: "Quantum Crafter"
 			dependencies: [
 				"2000000000830011"
 				"1000000000007434"
@@ -1033,7 +1033,7 @@
 			x: 18.2d
 			y: 9.2d
 			description: [
-				"Faz crafting direto na rede."
+				"Crafts directly on the network."
 			]
 			tasks: [
 				{
@@ -1047,7 +1047,7 @@
 			]
 		}
 		{
-			title: "Terminal do Crafter Quântico"
+			title: "Quantum Crafter Terminal"
 			dependencies: [
 				"1000000000007440"
 				"2000000000830005"
@@ -1079,7 +1079,7 @@
 			x: 20.8d
 			y: 6.9d
 			description: [
-				"Terminal para controlar o crafter quântico."
+				"Terminal for controlling the quantum crafter."
 			]
 			tasks: [
 				{
@@ -1093,7 +1093,7 @@
 			]
 		}
 		{
-			title: "Terminal Sem Fio do Crafter Quântico"
+			title: "Wireless Quantum Crafter Terminal"
 			dependencies: [
 				"1000000000007418"
 				"2000000000830017"
@@ -1124,7 +1124,7 @@
 			x: 23.4d
 			y: 5.8d
 			description: [
-				"Versão portátil do terminal."
+				"Portable version of the terminal."
 			]
 			tasks: [
 				{
@@ -1138,7 +1138,7 @@
 			]
 		}
 		{
-			title: "Provedor de Padrões Avançado Estendido"
+			title: "Extended Advanced Pattern Provider"
 			dependencies: [
 				"2000000000830020"
 			]
@@ -1168,7 +1168,7 @@
 			x: 7.8d
 			y: 5.8d
 			description: [
-				"Provedor com muito mais slots de padrão."
+				"Provider with many more pattern slots."
 			]
 			tasks: [
 				{
@@ -1182,7 +1182,7 @@
 			]
 		}
 		{
-			title: "Provedor de Padrões Avançado"
+			title: "Advanced Pattern Provider"
 			dependencies: [
 				"1000000000007411"
 				"1000000000007453"
@@ -1213,7 +1213,7 @@
 			x: 2.6d
 			y: 3.4d
 			description: [
-				"Versão compacta do provedor avançado."
+				"Compact version of the advanced provider."
 			]
 			tasks: [
 				{
@@ -1227,7 +1227,7 @@
 			]
 		}
 		{
-			title: "Melhoria do Provedor Avançado"
+			title: "Advanced Provider Upgrade"
 			dependencies: [
 				"1000000000007411"
 			]
@@ -1257,7 +1257,7 @@
 			x: 2.6d
 			y: 5.8d
 			description: [
-				"Melhora um provedor de padrões comum."
+				"Upgrades a regular pattern provider."
 			]
 			tasks: [
 				{
@@ -1271,7 +1271,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Capacidade do Provedor"
+			title: "Provider Capacity Upgrade"
 			dependencies: [
 				"1000000000007445"
 				"1000000000000004"
@@ -1303,7 +1303,7 @@
 			x: 10.4d
 			y: 6.9d
 			description: [
-				"Aumenta os slots do provedor avançado."
+				"Increases the advanced provider's slots."
 			]
 			tasks: [
 				{
@@ -1317,7 +1317,7 @@
 			]
 		}
 		{
-			title: "Codificador de Padrões Avançado"
+			title: "Advanced Pattern Encoder"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007405"
@@ -1348,7 +1348,7 @@
 			x: 2.6d
 			y: 8.0d
 			description: [
-				"Codifica padrões com mais opções."
+				"Encodes patterns with more options."
 			]
 			tasks: [
 				{
@@ -1362,7 +1362,7 @@
 			]
 		}
 		{
-			title: "Barramento de E/S Avançado ME"
+			title: "ME Advanced I/O Bus"
 			dependencies: [
 				"1000000000007446"
 				"2000000000830025"
@@ -1395,7 +1395,7 @@
 			x: 13.0d
 			y: 5.8d
 			description: [
-				"Barramento com mais velocidade e filtros."
+				"A bus with more speed and filters."
 			]
 			tasks: [
 				{
@@ -1409,7 +1409,7 @@
 			]
 		}
 		{
-			title: "Barramento de Importação e Exportação ME"
+			title: "ME Import and Export Bus"
 			dependencies: [
 				"1000000000007443"
 				"1000000000007442"
@@ -1441,7 +1441,7 @@
 			x: 5.2d
 			y: 1.1d
 			description: [
-				"Barramento duplo que importa e exporta."
+				"A dual bus that imports and exports."
 			]
 			tasks: [
 				{
@@ -1455,7 +1455,7 @@
 			]
 		}
 		{
-			title: "Barramento de Exportação de Estoque ME"
+			title: "ME Stock Export Bus"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007443"
@@ -1487,7 +1487,7 @@
 			x: 5.2d
 			y: 3.4d
 			description: [
-				"Exporta só até atingir uma quantidade."
+				"Exports only until a set amount is reached."
 			]
 			tasks: [
 				{
@@ -1501,7 +1501,7 @@
 			]
 		}
 		{
-			title: "Monitor de Vazão ME"
+			title: "ME Throughput Monitor"
 			dependencies: [
 				"1000000000007412"
 			]
@@ -1531,7 +1531,7 @@
 			x: 5.2d
 			y: 5.8d
 			description: [
-				"Mostra quantos itens passam por segundo."
+				"Shows how many items pass per second."
 			]
 			tasks: [
 				{
@@ -1545,7 +1545,7 @@
 			]
 		}
 		{
-			title: "Configurador do Monitor de Vazão"
+			title: "Throughput Monitor Configurator"
 			dependencies: [
 				"1000000000000007"
 				"1000000000007446"
@@ -1576,7 +1576,7 @@
 			x: 5.2d
 			y: 8.0d
 			description: [
-				"Ajusta o monitor de vazão."
+				"Adjusts the throughput monitor."
 			]
 			tasks: [
 				{
@@ -1590,7 +1590,7 @@
 			]
 		}
 		{
-			title: "Base de Melhoria Quântica"
+			title: "Quantum Upgrade Base"
 			dependencies: [
 				"2000000000830005"
 			]
@@ -1620,7 +1620,7 @@
 			x: 13.0d
 			y: 3.4d
 			description: [
-				"Base das placas que dão poderes às armas e armaduras quânticas."
+				"Base of the plates that give powers to quantum weapons and armor."
 			]
 			tasks: [
 				{
@@ -1634,7 +1634,7 @@
 			]
 		}
 		{
-			title: "Placa de Recarga ME"
+			title: "ME Recharge Plate"
 			dependencies: [
 				"2000000000830029"
 				"1000000000007418"
@@ -1669,7 +1669,7 @@
 			x: 18.2d
 			y: 2.3d
 			description: [
-				"Recarrega itens a partir da rede."
+				"Recharges items from the network."
 			]
 			tasks: [
 				{
@@ -1683,7 +1683,7 @@
 			]
 		}
 		{
-			title: "Capacete Quântico"
+			title: "Quantum Helmet"
 			dependencies: [
 				"2000000000830005"
 				"2000000000830007"
@@ -1716,7 +1716,7 @@
 			x: 15.6d
 			y: 0.0d
 			description: [
-				"Armadura que aceita placas de melhoria."
+				"Armor that accepts upgrade plates."
 			]
 			tasks: [
 				{
@@ -1730,7 +1730,7 @@
 			]
 		}
 		{
-			title: "Peitoral Quântico"
+			title: "Quantum Chestplate"
 			dependencies: [
 				"2000000000830005"
 				"2000000000830007"
@@ -1763,7 +1763,7 @@
 			x: 15.6d
 			y: 2.3d
 			description: [
-				"Armadura que aceita placas de melhoria."
+				"Armor that accepts upgrade plates."
 			]
 			tasks: [
 				{
@@ -1777,7 +1777,7 @@
 			]
 		}
 		{
-			title: "Calças Quânticas"
+			title: "Quantum Leggings"
 			dependencies: [
 				"2000000000830005"
 				"2000000000830007"
@@ -1810,7 +1810,7 @@
 			x: 15.6d
 			y: 4.6d
 			description: [
-				"Armadura que aceita placas de melhoria."
+				"Armor that accepts upgrade plates."
 			]
 			tasks: [
 				{
@@ -1824,7 +1824,7 @@
 			]
 		}
 		{
-			title: "Botas Quânticas"
+			title: "Quantum Boots"
 			dependencies: [
 				"2000000000830005"
 				"2000000000830007"
@@ -1857,7 +1857,7 @@
 			x: 15.6d
 			y: 6.9d
 			description: [
-				"Armadura que aceita placas de melhoria."
+				"Armor that accepts upgrade plates."
 			]
 			tasks: [
 				{
@@ -1871,7 +1871,7 @@
 			]
 		}
 		{
-			title: "Placa de Voo"
+			title: "Flight Plate"
 			dependencies: [
 				"2000000000830029"
 				"2000000000830032"
@@ -1902,7 +1902,7 @@
 			x: 20.8d
 			y: 4.6d
 			description: [
-				"Permite voar com a armadura quântica."
+				"Lets you fly in quantum armor."
 			]
 			tasks: [
 				{
@@ -1916,7 +1916,7 @@
 			]
 		}
 		{
-			title: "Placa de Ímã"
+			title: "Magnet Plate"
 			dependencies: [
 				"2000000000830001"
 				"2000000000830029"
@@ -1948,7 +1948,7 @@
 			x: 18.2d
 			y: 4.6d
 			description: [
-				"Atrai itens próximos."
+				"Attracts nearby items."
 			]
 			tasks: [
 				{
@@ -1962,7 +1962,7 @@
 			]
 		}
 		{
-			title: "Placa de Visão Noturna"
+			title: "Night Vision Plate"
 			dependencies: [
 				"2000000000830029"
 			]
@@ -1992,7 +1992,7 @@
 			x: 18.2d
 			y: 6.9d
 			description: [
-				"Enxerga no escuro."
+				"See in the dark."
 			]
 			tasks: [
 				{
@@ -2006,7 +2006,7 @@
 			]
 		}
 		{
-			title: "Placa de Bancada Portátil"
+			title: "Portable Workbench Plate"
 			dependencies: [
 				"2000000000830001"
 				"1000000000007510"
@@ -2040,7 +2040,7 @@
 			x: 15.6d
 			y: 9.2d
 			description: [
-				"Uma bancada na armadura."
+				"A crafting table in your armor."
 			]
 			tasks: [
 				{
@@ -2054,7 +2054,7 @@
 			]
 		}
 		{
-			title: "Estrutura de Máquina Estendida"
+			title: "Extended Machine Frame"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2084,7 +2084,7 @@
 			x: 30.6d
 			y: 0.0d
 			description: [
-				"Estrutura usada nas máquinas do ExtendedAE."
+				"Frame used in ExtendedAE machines."
 			]
 			tasks: [
 				{
@@ -2098,7 +2098,7 @@
 			]
 		}
 		{
-			title: "Bloco de Silício"
+			title: "Silicon Block"
 			dependencies: [
 				"1000000000007409"
 			]
@@ -2128,7 +2128,7 @@
 			x: 30.6d
 			y: 2.3d
 			description: [
-				"Bloco de silício para armazenar e fabricar."
+				"A silicon block for storage and crafting."
 			]
 			tasks: [
 				{
@@ -2142,7 +2142,7 @@
 			]
 		}
 		{
-			title: "Circuito Concorrente Impresso"
+			title: "Printed Concurrent Circuit"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2172,7 +2172,7 @@
 			x: 30.6d
 			y: 4.6d
 			description: [
-				"Impresso no inscritor."
+				"Printed in the inscriber."
 			]
 			tasks: [
 				{
@@ -2186,7 +2186,7 @@
 			]
 		}
 		{
-			title: "Processador Concorrente"
+			title: "Concurrent Processor"
 			dependencies: [
 				"1000000000007410"
 				"2000000000830041"
@@ -2218,7 +2218,7 @@
 			x: 48.8d
 			y: 4.6d
 			description: [
-				"Processador usado nas máquinas estendidas."
+				"Processor used in the extended machines."
 			]
 			tasks: [
 				{
@@ -2232,7 +2232,7 @@
 			]
 		}
 		{
-			title: "Montador de Cristal"
+			title: "Crystal Assembler"
 			dependencies: [
 				"1000000000007411"
 				"2000000000830039"
@@ -2264,7 +2264,7 @@
 			x: 46.2d
 			y: 2.3d
 			description: [
-				"Monta cristais e peças maiores na rede."
+				"Assembles crystals and larger parts on the network."
 			]
 			tasks: [
 				{
@@ -2278,7 +2278,7 @@
 			]
 		}
 		{
-			title: "Provedor de Padrões Estendido"
+			title: "Extended Pattern Provider"
 			dependencies: [
 				"1000000000007453"
 			]
@@ -2308,7 +2308,7 @@
 			x: 30.6d
 			y: 6.9d
 			description: [
-				"Provedor com mais slots de padrão."
+				"Provider with more pattern slots."
 			]
 			tasks: [
 				{
@@ -2322,7 +2322,7 @@
 			]
 		}
 		{
-			title: "Interface Estendida"
+			title: "Extended Interface"
 			dependencies: [
 				"1000000000007452"
 			]
@@ -2352,7 +2352,7 @@
 			x: 30.6d
 			y: 9.2d
 			description: [
-				"Interface com mais slots."
+				"Interface with more slots."
 			]
 			tasks: [
 				{
@@ -2366,7 +2366,7 @@
 			]
 		}
 		{
-			title: "Interface Gigante"
+			title: "Giant Interface"
 			dependencies: [
 				"2000000000830045"
 			]
@@ -2396,7 +2396,7 @@
 			x: 48.8d
 			y: 6.9d
 			description: [
-				"Interface com ainda mais slots."
+				"Interface with even more slots."
 			]
 			tasks: [
 				{
@@ -2410,7 +2410,7 @@
 			]
 		}
 		{
-			title: "Buffer de Ingredientes"
+			title: "Ingredient Buffer"
 			dependencies: [
 				"1000000000007429"
 			]
@@ -2440,7 +2440,7 @@
 			x: 33.2d
 			y: 0.0d
 			description: [
-				"Guarda ingredientes para o crafting."
+				"Stores ingredients for crafting."
 			]
 			tasks: [
 				{
@@ -2454,7 +2454,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Barramento de E/S"
+			title: "I/O Bus Upgrade"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2484,7 +2484,7 @@
 			x: 33.2d
 			y: 2.3d
 			description: [
-				"Melhora barramentos de importação e exportação."
+				"Upgrades import and export buses."
 			]
 			tasks: [
 				{
@@ -2498,7 +2498,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Drive"
+			title: "Drive Upgrade"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2528,7 +2528,7 @@
 			x: 33.2d
 			y: 4.6d
 			description: [
-				"Aumenta os slots do drive."
+				"Increases the drive's slots."
 			]
 			tasks: [
 				{
@@ -2542,7 +2542,7 @@
 			]
 		}
 		{
-			title: "Melhoria do Terminal de Padrões"
+			title: "Pattern Terminal Upgrade"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2572,7 +2572,7 @@
 			x: 33.2d
 			y: 6.9d
 			description: [
-				"Melhora o terminal de acesso a padrões."
+				"Upgrades the pattern access terminal."
 			]
 			tasks: [
 				{
@@ -2586,7 +2586,7 @@
 			]
 		}
 		{
-			title: "Terminal Sem Fio de Padrões Estendido"
+			title: "Extended Wireless Pattern Terminal"
 			dependencies: [
 				"1000000000007418"
 			]
@@ -2616,7 +2616,7 @@
 			x: 33.2d
 			y: 9.2d
 			description: [
-				"Acessa padrões à distância."
+				"Access patterns remotely."
 			]
 			tasks: [
 				{
@@ -2630,7 +2630,7 @@
 			]
 		}
 		{
-			title: "Melhoria de Conector Sem Fio"
+			title: "Wireless Connector Upgrade"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2660,7 +2660,7 @@
 			x: 35.8d
 			y: 0.0d
 			description: [
-				"Liga redes sem fio."
+				"Links wireless networks."
 			]
 			tasks: [
 				{
@@ -2674,7 +2674,7 @@
 			]
 		}
 		{
-			title: "Moldura da Matriz de Montagem"
+			title: "Assembler Matrix Frame"
 			dependencies: [
 				"2000000000830039"
 			]
@@ -2704,7 +2704,7 @@
 			x: 46.2d
 			y: 4.6d
 			description: [
-				"Estrutura da matriz de montagem."
+				"Structure of the assembler matrix."
 			]
 			tasks: [
 				{
@@ -2718,7 +2718,7 @@
 			]
 		}
 		{
-			title: "Vidro da Matriz de Montagem"
+			title: "Assembler Matrix Glass"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2748,7 +2748,7 @@
 			x: 35.8d
 			y: 2.3d
 			description: [
-				"Vidro da matriz."
+				"Glass of the matrix."
 			]
 			tasks: [
 				{
@@ -2762,7 +2762,7 @@
 			]
 		}
 		{
-			title: "Parede da Matriz de Montagem"
+			title: "Assembler Matrix Wall"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2792,7 +2792,7 @@
 			x: 35.8d
 			y: 4.6d
 			description: [
-				"Parede da matriz."
+				"Wall of the matrix."
 			]
 			tasks: [
 				{
@@ -2806,7 +2806,7 @@
 			]
 		}
 		{
-			title: "Pó de Entro"
+			title: "Entro Dust"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2836,7 +2836,7 @@
 			x: 35.8d
 			y: 6.9d
 			description: [
-				"Pó que alimenta a linha de cristais Entro."
+				"Dust that feeds the Entro crystal line."
 			]
 			tasks: [
 				{
@@ -2850,7 +2850,7 @@
 			]
 		}
 		{
-			title: "Semente de Entro"
+			title: "Entro Seed"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2880,7 +2880,7 @@
 			x: 35.8d
 			y: 9.2d
 			description: [
-				"Semente que cresce em cristal."
+				"A seed that grows into crystal."
 			]
 			tasks: [
 				{
@@ -2894,7 +2894,7 @@
 			]
 		}
 		{
-			title: "Cristal de Entro"
+			title: "Entro Crystal"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -2924,7 +2924,7 @@
 			x: 38.4d
 			y: 0.0d
 			description: [
-				"Cristal usado nas peças avançadas."
+				"Crystal used in the advanced parts."
 			]
 			tasks: [
 				{
@@ -2938,7 +2938,7 @@
 			]
 		}
 		{
-			title: "Barra Infundida de Entro"
+			title: "Entro Infused Ingot"
 			dependencies: [
 				"2000000000830058"
 			]
@@ -2968,7 +2968,7 @@
 			x: 46.2d
 			y: 6.9d
 			description: [
-				"Barra que sai do cristal de Entro."
+				"An ingot made from Entro crystal."
 			]
 			tasks: [
 				{
@@ -2982,7 +2982,7 @@
 			]
 		}
 		{
-			title: "Bloco de Entro"
+			title: "Entro Block"
 			dependencies: [
 				"2000000000830058"
 			]
@@ -3012,7 +3012,7 @@
 			x: 48.8d
 			y: 2.3d
 			description: [
-				"Bloco de cristal de Entro."
+				"A block of Entro crystal."
 			]
 			tasks: [
 				{
@@ -3026,7 +3026,7 @@
 			]
 		}
 		{
-			title: "Barramento de Exportação Preciso ME"
+			title: "ME Precise Export Bus"
 			dependencies: [
 				"1000000000007412"
 			]
@@ -3056,7 +3056,7 @@
 			x: 38.4d
 			y: 2.3d
 			description: [
-				"Exporta quantidades exatas."
+				"Exports exact amounts."
 			]
 			tasks: [
 				{
@@ -3070,7 +3070,7 @@
 			]
 		}
 		{
-			title: "Barramento de Armazenamento Preciso ME"
+			title: "ME Precise Storage Bus"
 			dependencies: [
 				"1000000000007441"
 				"1000000000007412"
@@ -3101,7 +3101,7 @@
 			x: 38.4d
 			y: 4.6d
 			description: [
-				"Armazenamento com filtro exato."
+				"Storage with exact filtering."
 			]
 			tasks: [
 				{
@@ -3115,7 +3115,7 @@
 			]
 		}
 		{
-			title: "Barramento de Exportação por Tag ME"
+			title: "ME Tag Export Bus"
 			dependencies: [
 				"1000000000007443"
 				"1000000000007411"
@@ -3146,7 +3146,7 @@
 			x: 38.4d
 			y: 6.9d
 			description: [
-				"Exporta itens por tag."
+				"Exports items by tag."
 			]
 			tasks: [
 				{
@@ -3160,7 +3160,7 @@
 			]
 		}
 		{
-			title: "Barramento de Armazenamento por Tag ME"
+			title: "ME Tag Storage Bus"
 			dependencies: [
 				"1000000000007441"
 				"1000000000007411"
@@ -3191,7 +3191,7 @@
 			x: 38.4d
 			y: 9.2d
 			description: [
-				"Filtra armazenamento por tag."
+				"Filters storage by tag."
 			]
 			tasks: [
 				{
@@ -3205,7 +3205,7 @@
 			]
 		}
 		{
-			title: "Barramento de Exportação por Limite ME"
+			title: "ME Threshold Export Bus"
 			dependencies: [
 				"1000000000007411"
 				"1000000000007443"
@@ -3237,7 +3237,7 @@
 			x: 41.0d
 			y: 0.0d
 			description: [
-				"Exporta quando atinge um limite."
+				"Exports once a threshold is reached."
 			]
 			tasks: [
 				{
@@ -3251,7 +3251,7 @@
 			]
 		}
 		{
-			title: "Emissor de Nível por Limite ME"
+			title: "ME Threshold Level Emitter"
 			dependencies: [
 				"1000000000007412"
 				"1000000000007444"
@@ -3282,7 +3282,7 @@
 			x: 41.0d
 			y: 2.3d
 			description: [
-				"Emite sinal por faixa de quantidade."
+				"Emits a signal across a range of amounts."
 			]
 			tasks: [
 				{
@@ -3296,7 +3296,7 @@
 			]
 		}
 		{
-			title: "Barramento de Armazenamento por Mod ME"
+			title: "ME Mod Storage Bus"
 			dependencies: [
 				"1000000000007441"
 				"1000000000007412"
@@ -3327,7 +3327,7 @@
 			x: 41.0d
 			y: 4.6d
 			description: [
-				"Filtra pelo mod de origem."
+				"Filters by source mod."
 			]
 			tasks: [
 				{
@@ -3341,7 +3341,7 @@
 			]
 		}
 		{
-			title: "Barramento de Exportação por Mod ME"
+			title: "ME Mod Export Bus"
 			dependencies: [
 				"1000000000007443"
 				"1000000000007412"
@@ -3372,7 +3372,7 @@
 			x: 41.0d
 			y: 6.9d
 			description: [
-				"Exporta tudo de um mod."
+				"Exports everything from one mod."
 			]
 			tasks: [
 				{
@@ -3386,7 +3386,7 @@
 			]
 		}
 		{
-			title: "Célula de Vazio ME"
+			title: "ME Void Cell"
 			dependencies: [
 				"1000000000007513"
 				"1000000000007508"
@@ -3418,7 +3418,7 @@
 			x: 41.0d
 			y: 9.2d
 			description: [
-				"Destrói o que entra nela."
+				"Destroys whatever goes into it."
 			]
 			tasks: [
 				{
@@ -3432,7 +3432,7 @@
 			]
 		}
 		{
-			title: "Modificador de Padrões"
+			title: "Pattern Modifier"
 			dependencies: [
 				"1000000000007411"
 				"1000000000007454"
@@ -3463,7 +3463,7 @@
 			x: 43.6d
 			y: 2.3d
 			description: [
-				"Altera padrões em lote."
+				"Edits patterns in bulk."
 			]
 			tasks: [
 				{
@@ -3477,7 +3477,7 @@
 			]
 		}
 		{
-			title: "Modificador de Configuração"
+			title: "Configuration Modifier"
 			dependencies: [
 				"1000000000007413"
 				"1000000000007454"
@@ -3508,7 +3508,7 @@
 			x: 43.6d
 			y: 4.6d
 			description: [
-				"Copia configurações entre peças."
+				"Copies settings between parts."
 			]
 			tasks: [
 				{
@@ -3522,7 +3522,7 @@
 			]
 		}
 		{
-			title: "Fita de Empacotamento ME"
+			title: "ME Packing Tape"
 			dependencies: [
 				"1000000000007425"
 			]
@@ -3552,7 +3552,7 @@
 			x: 43.6d
 			y: 6.9d
 			description: [
-				"Move peças da rede sem perder o conteúdo."
+				"Moves network parts without losing their contents."
 			]
 			tasks: [
 				{

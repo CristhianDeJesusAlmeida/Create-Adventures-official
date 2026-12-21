@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "circle"
 	filename: "introducao"
-	title: "Introdução"
+	title: "Introduction"
 	group: ""
 	id: "5DD9FFEEA4B643EC"
 	images: [ ]
@@ -10,7 +10,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "Bem-vindo ao Create-Adventures"
+			title: "Welcome to Create-Adventures"
 			icon: {
 				id: "ftbquests:book"
 			}
@@ -36,9 +36,9 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"Este mundo mistura §6indústria§r, §dmagia§r e §caventura§r. Máquinas gigantes, feitiços, dungeons e chefes lendários convivem aqui."
+				"This world mixes §6industry§r, §dmagic§r and §cadventure§r. Giant machines, spells, dungeons and legendary bosses live side by side here."
 				""
-				"Este capítulo é só informação: ele explica como o pack funciona. As primeiras tarefas de jogo estão no capítulo §aO Começo§r."
+				"This chapter is information only: it explains how the pack works. The first gameplay tasks are in the §aThe Beginning§r chapter."
 			]
 			tasks: [
 				{
@@ -48,7 +48,7 @@
 			]
 		}
 		{
-			title: "Como Usar o Livro de Quests"
+			title: "How to Use the Quest Book"
 			dependencies: [
 				"1000000000000001"
 			]
@@ -68,9 +68,9 @@
 			x: 2.0d
 			y: 0.0d
 			description: [
-				"Cada capítulo cobre um mod ou um tema, e as linhas ligam cada quest às que dependem dela. Algumas quests aparecem em mais de um capítulo por meio de links; completar uma conta nos dois lugares."
+				"Each chapter covers a mod or a theme, and the lines connect each quest to the ones that depend on it. Some quests appear in more than one chapter through links; completing one counts in both places."
 				""
-				"Use o §aJEI§r para ver receitas: aperte R sobre um item para ver como fazê-lo e U para ver onde ele é usado."
+				"Use §aJEI§r to see recipes: press R over an item to see how to make it and U to see where it is used."
 			]
 			tasks: [
 				{
@@ -80,7 +80,7 @@
 			]
 		}
 		{
-			title: "Quem é Você?"
+			title: "Who Are You?"
 			dependencies: [
 				"1000000000007801"
 			]
@@ -100,9 +100,9 @@
 			x: 4.0d
 			y: 0.0d
 			description: [
-				"O pack usa o sistema de §bOrigens§r (Neo Origins), com classes e backgrounds extras: cada origem concede habilidades únicas e também fraquezas."
+				"The pack uses the §bOrigins§r system (Neo Origins), with extra classes and backgrounds: each origin grants unique abilities and also weaknesses."
 				""
-				"Leia com atenção o que a sua origem faz bem e o que faz mal. Isso muda o jeito de jogar e o que você deve priorizar no começo."
+				"Read carefully what your origin does well and what it does poorly. It changes how you play and what you should prioritize early on."
 			]
 			tasks: [
 				{
@@ -112,7 +112,7 @@
 			]
 		}
 		{
-			title: "Sede, Frio e Calor"
+			title: "Thirst, Cold and Heat"
 			dependencies: [
 				"1000000000007802"
 			]
@@ -132,9 +132,9 @@
 			x: 6.0d
 			y: 0.0d
 			description: [
-				"O pack inclui o §3Legendary Survival Overhaul§r, que adiciona §bsede§r e §etemperatura§r ao jogo. Beber água e se agasalhar passam a fazer parte da rotina."
+				"The pack includes §3Legendary Survival Overhaul§r, which adds §bthirst§r and §etemperature§r to the game. Drinking water and bundling up become part of the routine."
 				""
-				"Cuidado com desertos, neves e cavernas: leve água, use roupas adequadas e fique de olho nos indicadores da tela."
+				"Be careful in deserts, snow and caves: bring water, wear suitable clothes and keep an eye on the indicators on screen."
 			]
 			tasks: [
 				{
@@ -144,7 +144,7 @@
 			]
 		}
 		{
-			title: "Território Seguro"
+			title: "Safe Territory"
 			dependencies: [
 				"1000000000007803"
 			]
@@ -164,9 +164,9 @@
 			x: 6.0d
 			y: 2.0d
 			description: [
-				"O pack tem o §aFTB Chunks§r para reivindicar chunks e proteger a sua base, e o §aJourneyMap§r para mapear o mundo e marcar locais importantes."
+				"The pack has §aFTB Chunks§r to claim chunks and protect your base, and §aJourneyMap§r to map the world and mark important places."
 				""
-				"Reivindique os chunks da base logo cedo, antes de construir máquinas grandes. Os atalhos de cada mod ficam em Opções > Controles."
+				"Claim your base chunks early, before building large machines. The shortcuts for each mod are in Options > Controls."
 			]
 			tasks: [
 				{
@@ -176,7 +176,7 @@
 			]
 		}
 		{
-			title: "Organização e Transporte"
+			title: "Organization and Transport"
 			dependencies: [
 				"1000000000007804"
 			]
@@ -196,7 +196,7 @@
 			x: 4.0d
 			y: 2.0d
 			description: [
-				"O §6Storage Drawers§r e o §6Functional Storage§r guardam muito mais itens em menos espaço. As mochilas do §6Sophisticated Backpacks§r levam muitos itens com você, e o §6Carry On§r deixa carregar blocos e criaturas nas mãos."
+				"§6Storage Drawers§r and §6Functional Storage§r hold far more items in less space. §6Sophisticated Backpacks§r carry lots of items with you, and §6Carry On§r lets you carry blocks and creatures in your hands."
 			]
 			tasks: [
 				{
@@ -206,7 +206,7 @@
 			]
 		}
 		{
-			title: "Para Onde Ir"
+			title: "Where to Go"
 			dependencies: [
 				"1000000000007805"
 			]
@@ -226,9 +226,9 @@
 			x: 0.0d
 			y: 2.0d
 			description: [
-				"Depois d'§aO Começo§r, escolha um caminho. Engenharia: §2Create§r (e os addons New Age, Enchantment Industry, Diesel Generators e Steam 'n' Rails), §eMekanism§r, §6Oritech§r, §6Immersive Engineering§r, §3Electrodynamics§r, §bApplied Energistics 2§r e §bNuclear Science§r. Céus: §2Aeronáutica§r."
+				"After §aThe Beginning§r, pick a path. Engineering: §2Create§r (and the New Age, Enchantment Industry, Diesel Generators and Steam 'n' Rails addons), §eMekanism§r, §6Oritech§r, §6Immersive Engineering§r, §3Electrodynamics§r, §bApplied Energistics 2§r and §bNuclear Science§r. Skies: §2Aeronautics§r."
 				""
-				"Cada um tem o seu próprio capítulo no livro de quests."
+				"Each one has its own chapter in the quest book."
 			]
 			tasks: [
 				{
@@ -238,7 +238,7 @@
 			]
 		}
 		{
-			title: "Desempenho e Shaders"
+			title: "Performance and Shaders"
 			dependencies: [
 				"1000000000007805"
 			]
@@ -258,9 +258,9 @@
 			x: 2.0d
 			y: 2.0d
 			description: [
-				"O pack usa o §aSodium§r, o §aIris§r e o §aImmediatelyFast§r para o jogo rodar bem."
+				"The pack uses §aSodium§r, §aIris§r and §aImmediatelyFast§r to make the game run well."
 				""
-				"Para usar shaders, abra Opções > Configurações de Vídeo > Shader Packs. Se a taxa de quadros cair, reduza a distância de renderização antes de mexer em outras opções."
+				"To use shaders, open Options > Video Settings > Shader Packs. If your frame rate drops, reduce the render distance before touching other options."
 			]
 			tasks: [
 				{
@@ -270,7 +270,7 @@
 			]
 		}
 		{
-			title: "Capítulos em Construção"
+			title: "Chapters Under Construction"
 			dependencies: [
 				"1000000000007806"
 			]
@@ -290,9 +290,9 @@
 			x: 0.0d
 			y: 4.0d
 			description: [
-				"O livro de quests ainda está sendo escrito. Os capítulos do §2Create§r e da §2Aeronáutica§r são os mais completos."
+				"The quest book is still being written. The §2Create§r and §2Aeronautics§r chapters are the most complete."
 				""
-				"Os outros capítulos dos mods foram montados a partir das receitas e ainda estão em teste. Se uma quest parecer fora de ordem, o jogo continua funcionando, e vale confiar no JEI."
+				"The other mod chapters were built from the recipes and are still being tested. If a quest looks out of order, the game still works, and it is worth trusting JEI."
 			]
 			tasks: [
 				{

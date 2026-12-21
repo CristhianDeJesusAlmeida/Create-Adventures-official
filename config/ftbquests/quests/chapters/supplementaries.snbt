@@ -99,7 +99,7 @@
 	]
 	quests: [
 		{
-			title: "Corda"
+			title: "Rope"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -129,7 +129,7 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"A corda é a base de várias engenhocas. Pode ser pendurada para subir e descer."
+				"Rope is the base of several contraptions. It can be hung so you can climb up and down."
 			]
 			tasks: [
 				{
@@ -143,7 +143,7 @@
 			]
 		}
 		{
-			title: "Flecha de Corda"
+			title: "Rope Arrow"
 			dependencies: [
 				"20000000930001"
 			]
@@ -173,7 +173,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Flecha que solta uma corda onde acerta."
+				"An arrow that drops a rope where it lands."
 			]
 			tasks: [
 				{
@@ -187,7 +187,7 @@
 			]
 		}
 		{
-			title: "Bloco de Polia"
+			title: "Pulley Block"
 			dependencies: [
 				"20000000930001"
 			]
@@ -217,7 +217,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Sobe e desce blocos presos a uma corda."
+				"Raises and lowers blocks attached to a rope."
 			]
 			tasks: [
 				{
@@ -231,7 +231,7 @@
 			]
 		}
 		{
-			title: "Saco"
+			title: "Sack"
 			dependencies: [
 				"20000000930001"
 			]
@@ -261,7 +261,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Saco que guarda itens e fica na mão."
+				"A sack that stores items and can be carried in hand."
 			]
 			tasks: [
 				{
@@ -275,7 +275,7 @@
 			]
 		}
 		{
-			title: "Cesta de Lanche"
+			title: "Lunch Basket"
 			dependencies: [
 				"20000000930004"
 			]
@@ -305,7 +305,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Cesta que guarda comida."
+				"A basket that stores food."
 			]
 			tasks: [
 				{
@@ -319,7 +319,7 @@
 			]
 		}
 		{
-			title: "Pote"
+			title: "Jar"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -349,7 +349,7 @@
 			x: 0.0d
 			y: 2.3d
 			description: [
-				"Pote de vidro que guarda líquidos, criaturas pequenas e itens."
+				"A glass jar that holds liquids, small creatures and items."
 			]
 			tasks: [
 				{
@@ -363,7 +363,7 @@
 			]
 		}
 		{
-			title: "Gaiola"
+			title: "Cage"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -393,7 +393,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Captura criaturas e as carrega."
+				"Captures creatures and lets you carry them."
 			]
 			tasks: [
 				{
@@ -407,7 +407,7 @@
 			]
 		}
 		{
-			title: "Chave"
+			title: "Key"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -437,7 +437,7 @@
 			x: 9.8d
 			y: 0.0d
 			description: [
-				"Chave para abrir portas e baús trancados."
+				"A key to open locked doors and chests."
 			]
 			tasks: [
 				{
@@ -451,7 +451,7 @@
 			]
 		}
 		{
-			title: "Bloco de Trava"
+			title: "Lock Block"
 			dependencies: [
 				"1000000000940003"
 				"20000000930008"
@@ -482,7 +482,7 @@
 			x: 12.4d
 			y: 2.3d
 			description: [
-				"Trava portas e baús para quem não tem a chave."
+				"Locks doors and chests for anyone without the key."
 			]
 			tasks: [
 				{
@@ -496,7 +496,7 @@
 			]
 		}
 		{
-			title: "Chave Inglesa"
+			title: "Wrench"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -526,7 +526,7 @@
 			x: 9.8d
 			y: 2.3d
 			description: [
-				"Gira blocos e configura peças."
+				"Rotates blocks and configures parts."
 			]
 			tasks: [
 				{
@@ -540,7 +540,7 @@
 			]
 		}
 		{
-			title: "Bloco de Engrenagem"
+			title: "Gear Block"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -570,7 +570,7 @@
 			x: 9.8d
 			y: 4.6d
 			description: [
-				"Engrenagem decorativa de metal."
+				"A decorative metal gear."
 			]
 			tasks: [
 				{
@@ -584,7 +584,7 @@
 			]
 		}
 		{
-			title: "Manivela"
+			title: "Crank"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -614,7 +614,7 @@
 			x: 0.0d
 			y: 9.4d
 			description: [
-				"Gera sinal de redstone ao girar."
+				"Generates a redstone signal when turned."
 			]
 			tasks: [
 				{
@@ -628,7 +628,7 @@
 			]
 		}
 		{
-			title: "Mesa Giratória"
+			title: "Turn Table"
 			dependencies: [
 				"1000000000940003"
 				"20000000930012"
@@ -659,7 +659,7 @@
 			x: 5.2d
 			y: 11.7d
 			description: [
-				"Gira blocos para os lados."
+				"Rotates blocks sideways."
 			]
 			tasks: [
 				{
@@ -673,7 +673,7 @@
 			]
 		}
 		{
-			title: "Relê"
+			title: "Relayer"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -703,7 +703,7 @@
 			x: 0.0d
 			y: 11.7d
 			description: [
-				"Repassa sinais de redstone."
+				"Relays redstone signals."
 			]
 			tasks: [
 				{
@@ -717,7 +717,7 @@
 			]
 		}
 		{
-			title: "Iluminador de Redstone"
+			title: "Redstone Illuminator"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -747,7 +747,7 @@
 			x: 0.0d
 			y: 14.0d
 			description: [
-				"Acende luz conforme a redstone."
+				"Lights up according to redstone."
 			]
 			tasks: [
 				{
@@ -761,7 +761,7 @@
 			]
 		}
 		{
-			title: "Bloco de Som"
+			title: "Speaker Block"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -791,7 +791,7 @@
 			x: 2.6d
 			y: 9.4d
 			description: [
-				"Toca mensagens e sons."
+				"Plays messages and sounds."
 			]
 			tasks: [
 				{
@@ -805,7 +805,7 @@
 			]
 		}
 		{
-			title: "Lançador de Mola"
+			title: "Spring Launcher"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -835,7 +835,7 @@
 			x: 2.6d
 			y: 11.7d
 			description: [
-				"Lança quem pisa nele para o alto."
+				"Launches anyone who steps on it into the air."
 			]
 			tasks: [
 				{
@@ -849,7 +849,7 @@
 			]
 		}
 		{
-			title: "Bloco Deslizante"
+			title: "Sliding Block"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -879,7 +879,7 @@
 			x: 2.6d
 			y: 14.0d
 			description: [
-				"Bloco que desliza por superfícies."
+				"A block that slides along surfaces."
 			]
 			tasks: [
 				{
@@ -893,7 +893,7 @@
 			]
 		}
 		{
-			title: "Canhão"
+			title: "Cannon"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -923,7 +923,7 @@
 			x: 9.8d
 			y: 9.4d
 			description: [
-				"Dispara balas de canhão e outros itens."
+				"Fires cannonballs and other items."
 			]
 			tasks: [
 				{
@@ -937,7 +937,7 @@
 			]
 		}
 		{
-			title: "Bala de Canhão"
+			title: "Cannonball"
 			dependencies: [
 				"20000000930019"
 			]
@@ -967,7 +967,7 @@
 			x: 12.4d
 			y: 9.4d
 			description: [
-				"Munição do canhão."
+				"Cannon ammunition."
 			]
 			tasks: [
 				{
@@ -981,7 +981,7 @@
 			]
 		}
 		{
-			title: "Bomba"
+			title: "Bomb"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -1011,7 +1011,7 @@
 			x: 9.8d
 			y: 11.7d
 			description: [
-				"Explosivo de arremesso."
+				"A throwable explosive."
 			]
 			tasks: [
 				{
@@ -1025,7 +1025,7 @@
 			]
 		}
 		{
-			title: "Estilingue"
+			title: "Slingshot"
 			dependencies: [
 				"20000000930001"
 			]
@@ -1055,7 +1055,7 @@
 			x: 12.4d
 			y: 11.7d
 			description: [
-				"Dispara blocos e itens."
+				"Fires blocks and items."
 			]
 			tasks: [
 				{
@@ -1069,7 +1069,7 @@
 			]
 		}
 		{
-			title: "Soprador de Bolhas"
+			title: "Bubble Blower"
 			dependencies: [
 				"20000000930024"
 			]
@@ -1099,7 +1099,7 @@
 			x: 12.4d
 			y: 14.0d
 			description: [
-				"Faz bolhas de sabão e dá poder a quem usa."
+				"Makes soap bubbles and empowers whoever uses it."
 			]
 			tasks: [
 				{
@@ -1113,7 +1113,7 @@
 			]
 		}
 		{
-			title: "Sabão"
+			title: "Soap"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -1143,7 +1143,7 @@
 			x: 9.8d
 			y: 14.0d
 			description: [
-				"Sabão, para limpar e para as bolhas."
+				"Soap, for cleaning and for bubbles."
 			]
 			tasks: [
 				{
@@ -1157,7 +1157,7 @@
 			]
 		}
 		{
-			title: "Arandela"
+			title: "Sconce"
 			dependencies: [
 				"1000000000940001"
 			]
@@ -1187,7 +1187,7 @@
 			x: 0.0d
 			y: 18.8d
 			description: [
-				"Arandela que ilumina."
+				"A sconce that gives light."
 			]
 			tasks: [
 				{
@@ -1201,7 +1201,7 @@
 			]
 		}
 		{
-			title: "Castiçal"
+			title: "Candle Holder"
 			dependencies: [
 				"1000000000940001"
 			]
@@ -1231,7 +1231,7 @@
 			x: 0.0d
 			y: 21.1d
 			description: [
-				"Suporte de vela."
+				"A candle holder."
 			]
 			tasks: [
 				{
@@ -1245,7 +1245,7 @@
 			]
 		}
 		{
-			title: "Arandela de Almas"
+			title: "Soul Sconce"
 			dependencies: [
 				"20000000930025"
 			]
@@ -1275,7 +1275,7 @@
 			x: 2.6d
 			y: 18.8d
 			description: [
-				"Arandela com tocha de almas, de luz azul."
+				"A sconce with a soul torch, giving blue light."
 			]
 			tasks: [
 				{
@@ -1289,7 +1289,7 @@
 			]
 		}
 		{
-			title: "Alavanca de Arandela"
+			title: "Sconce Lever"
 			dependencies: [
 				"20000000930025"
 				"1000000000940003"
@@ -1320,7 +1320,7 @@
 			x: 2.6d
 			y: 21.1d
 			description: [
-				"Alavanca que liga e desliga a arandela com redstone."
+				"A lever that turns the sconce on and off with redstone."
 			]
 			tasks: [
 				{
@@ -1334,7 +1334,7 @@
 			]
 		}
 		{
-			title: "Lâmpada de Pedra"
+			title: "Stone Lamp"
 			dependencies: [
 				"1000000000940001"
 			]
@@ -1364,7 +1364,7 @@
 			x: 0.0d
 			y: 23.4d
 			description: [
-				"Lâmpada de pedra."
+				"A stone lamp."
 			]
 			tasks: [
 				{
@@ -1378,7 +1378,7 @@
 			]
 		}
 		{
-			title: "Lâmpada de Blackstone"
+			title: "Blackstone Lamp"
 			dependencies: [
 				"20000000930029"
 			]
@@ -1408,7 +1408,7 @@
 			x: 2.6d
 			y: 23.4d
 			description: [
-				"Lâmpada de blackstone."
+				"A blackstone lamp."
 			]
 			tasks: [
 				{
@@ -1422,7 +1422,7 @@
 			]
 		}
 		{
-			title: "Lâmpada de End Stone"
+			title: "End Stone Lamp"
 			dependencies: [
 				"20000000930029"
 			]
@@ -1452,7 +1452,7 @@
 			x: 2.6d
 			y: 25.7d
 			description: [
-				"Lâmpada de pedra do Fim."
+				"An End stone lamp."
 			]
 			tasks: [
 				{
@@ -1466,7 +1466,7 @@
 			]
 		}
 		{
-			title: "Lanterna de Redstone"
+			title: "Redstone Lantern"
 			dependencies: [
 				"1000000000940003"
 			]
@@ -1496,7 +1496,7 @@
 			x: 0.0d
 			y: 25.7d
 			description: [
-				"Lanterna ligada à redstone."
+				"A lantern linked to redstone."
 			]
 			tasks: [
 				{
@@ -1510,7 +1510,7 @@
 			]
 		}
 		{
-			title: "Ampulheta"
+			title: "Hourglass"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -1540,7 +1540,7 @@
 			x: 7.2d
 			y: 18.8d
 			description: [
-				"Mede o tempo."
+				"Measures time."
 			]
 			tasks: [
 				{
@@ -1554,7 +1554,7 @@
 			]
 		}
 		{
-			title: "Altímetro"
+			title: "Altimeter"
 			dependencies: [
 				"1000000000940003"
 				"1000000000940005"
@@ -1585,7 +1585,7 @@
 			x: 7.2d
 			y: 21.1d
 			description: [
-				"Mostra a altitude."
+				"Shows your altitude."
 			]
 			tasks: [
 				{
@@ -1599,7 +1599,7 @@
 			]
 		}
 		{
-			title: "Globo"
+			title: "Globe"
 			dependencies: [
 				"20000000930024"
 				"1000000000000004"
@@ -1630,7 +1630,7 @@
 			x: 12.4d
 			y: 21.1d
 			description: [
-				"Mostra um mapa do mundo."
+				"Shows a map of the world."
 			]
 			tasks: [
 				{
@@ -1644,7 +1644,7 @@
 			]
 		}
 		{
-			title: "Relógio"
+			title: "Clock"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -1674,7 +1674,7 @@
 			x: 7.2d
 			y: 23.4d
 			description: [
-				"Relógio de parede."
+				"A wall clock."
 			]
 			tasks: [
 				{
@@ -1688,7 +1688,7 @@
 			]
 		}
 		{
-			title: "Cata-vento"
+			title: "Wind Vane"
 			dependencies: [
 				"1000000000940003"
 				"1000000000000007"
@@ -1719,7 +1719,7 @@
 			x: 7.2d
 			y: 25.7d
 			description: [
-				"Mostra a direção do vento."
+				"Shows the wind direction."
 			]
 			tasks: [
 				{
@@ -1733,7 +1733,7 @@
 			]
 		}
 		{
-			title: "Prateleira"
+			title: "Shelf"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -1763,7 +1763,7 @@
 			x: 7.2d
 			y: 28.0d
 			description: [
-				"Prateleira para itens."
+				"A shelf for items."
 			]
 			tasks: [
 				{
@@ -1777,7 +1777,7 @@
 			]
 		}
 		{
-			title: "Vaso de Plantas"
+			title: "Planter"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -1807,7 +1807,7 @@
 			x: 9.8d
 			y: 19.9d
 			description: [
-				"Vaso para plantas e cultivos."
+				"A pot for plants and crops."
 			]
 			tasks: [
 				{
@@ -1821,7 +1821,7 @@
 			]
 		}
 		{
-			title: "Jardineira"
+			title: "Flower Box"
 			dependencies: [
 				"20000000930039"
 			]
@@ -1851,7 +1851,7 @@
 			x: 12.4d
 			y: 23.4d
 			description: [
-				"Jardineira para flores."
+				"A box for flowers."
 			]
 			tasks: [
 				{
@@ -1865,7 +1865,7 @@
 			]
 		}
 		{
-			title: "Lousa"
+			title: "Blackboard"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -1895,7 +1895,7 @@
 			x: 9.8d
 			y: 22.2d
 			description: [
-				"Lousa para desenhar com giz."
+				"A board to draw on with chalk."
 			]
 			tasks: [
 				{
@@ -1909,7 +1909,7 @@
 			]
 		}
 		{
-			title: "Quadro de Avisos"
+			title: "Notice Board"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -1939,7 +1939,7 @@
 			x: 9.8d
 			y: 24.5d
 			description: [
-				"Quadro de avisos."
+				"A notice board."
 			]
 			tasks: [
 				{
@@ -1983,7 +1983,7 @@
 			x: 9.8d
 			y: 26.8d
 			description: [
-				"Mostra itens."
+				"Displays items."
 			]
 			tasks: [
 				{
@@ -1997,7 +1997,7 @@
 			]
 		}
 		{
-			title: "Estátua"
+			title: "Statue"
 			dependencies: [
 				"20000000930043"
 			]
@@ -2027,7 +2027,7 @@
 			x: 12.4d
 			y: 25.7d
 			description: [
-				"Estátua decorativa."
+				"A decorative statue."
 			]
 			tasks: [
 				{
@@ -2041,7 +2041,7 @@
 			]
 		}
 		{
-			title: "Flauta"
+			title: "Flute"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -2071,7 +2071,7 @@
 			x: 0.0d
 			y: 32.8d
 			description: [
-				"Instrumento que chama animais."
+				"An instrument that calls animals."
 			]
 			tasks: [
 				{
@@ -2085,7 +2085,7 @@
 			]
 		}
 		{
-			title: "Panqueca"
+			title: "Pancake"
 			dependencies: [
 				"1000000000000006"
 			]
@@ -2115,7 +2115,7 @@
 			x: 0.0d
 			y: 35.1d
 			description: [
-				"Comida feita na frigideira."
+				"Food made in the skillet."
 			]
 			tasks: [
 				{
@@ -2129,7 +2129,7 @@
 			]
 		}
 		{
-			title: "Doce"
+			title: "Candy"
 			dependencies: [
 				"1000000000000006"
 			]
@@ -2159,7 +2159,7 @@
 			x: 0.0d
 			y: 37.4d
 			description: [
-				"Doce simples."
+				"A simple sweet."
 			]
 			tasks: [
 				{
@@ -2173,7 +2173,7 @@
 			]
 		}
 		{
-			title: "Presente"
+			title: "Gift"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -2203,7 +2203,7 @@
 			x: 0.0d
 			y: 39.7d
 			description: [
-				"Presente embrulhado."
+				"A wrapped gift."
 			]
 			tasks: [
 				{
@@ -2217,7 +2217,7 @@
 			]
 		}
 		{
-			title: "Presente Armadilha"
+			title: "Trapped Gift"
 			dependencies: [
 				"20000000930048"
 			]
@@ -2247,7 +2247,7 @@
 			x: 2.6d
 			y: 36.3d
 			description: [
-				"Presente que explode."
+				"A gift that explodes."
 			]
 			tasks: [
 				{
@@ -2261,7 +2261,7 @@
 			]
 		}
 		{
-			title: "Estalo de Confete"
+			title: "Confetti Popper"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -2291,7 +2291,7 @@
 			x: 0.0d
 			y: 42.0d
 			description: [
-				"Solta confetes."
+				"Releases confetti."
 			]
 			tasks: [
 				{
@@ -2305,7 +2305,7 @@
 			]
 		}
 		{
-			title: "Torneira"
+			title: "Faucet"
 			dependencies: [
 				"20000000930006"
 			]
@@ -2335,7 +2335,7 @@
 			x: 2.6d
 			y: 38.5d
 			description: [
-				"Despeja líquidos em potes e caldeirões."
+				"Pours liquids into jars and cauldrons."
 			]
 			tasks: [
 				{

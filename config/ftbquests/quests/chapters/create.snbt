@@ -20,7 +20,7 @@
 	]
 	quests: [
 		{
-			title: "A Base de Tudo: Liga de Andesito"
+			title: "The Basis of Everything: Andesite Alloy"
 			dependencies: [
 				"1000000000000003"
 			]
@@ -50,9 +50,9 @@
 			x: -2.0d
 			y: 0.0d
 			description: [
-				"§aO Composto Estrutural§r"
+				"§aThe Structural Compound§r"
 				""
-				"Combinando andesito e minérios, você produz a §aLiga de Andesito§r, essencial para eixos, engrenagens e carcaças cinemáticas."
+				"By combining andesite and ores, you make §aAndesite Alloy§r, essential for shafts, cogwheels and kinetic casings."
 			]
 			tasks: [
 				{
@@ -66,7 +66,7 @@
 			]
 		}
 		{
-			title: "Transmitindo Movimento: Eixos"
+			title: "Transmitting Motion: Shafts"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -96,9 +96,9 @@
 			x: -1.0d
 			y: -2.0d
 			description: [
-				"§eO Fluxo Cinemático§r"
+				"§eThe Kinetic Flow§r"
 				""
-				"Os §aEixos (Shafts)§r transferem a força rotacional de uma máquina para outra sem perdas na rede."
+				"§aShafts§r transfer rotational force from one machine to another with no loss on the network."
 			]
 			tasks: [
 				{
@@ -112,7 +112,7 @@
 			]
 		}
 		{
-			title: "Ventilador Encapsulado"
+			title: "Encased Fan"
 			dependencies: [
 				"2000000000003002"
 				"2000000000003044"
@@ -143,9 +143,9 @@
 			x: 1.5d
 			y: 2.0d
 			description: [
-				"§eO Poder do Vento§r"
+				"§eThe Power of the Wind§r"
 				""
-				"O §aVentilador Encapsulado§r empurra itens e, com fogo, lava ou água no caminho do ar, processa o que passa por ele."
+				"The §aEncased Fan§r pushes items and, with fire, lava or water in the airflow, processes whatever passes through it."
 			]
 			tasks: [
 				{
@@ -159,7 +159,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio"
+			title: "Gearbox"
 			dependencies: [
 				"2000000000003065"
 				"2000000000003002"
@@ -190,9 +190,9 @@
 			x: -1.0d
 			y: -4.0d
 			description: [
-				"§eDividindo o Movimento§r"
+				"§eSplitting the Motion§r"
 				""
-				"A §aCaixa de Câmbio§r redireciona a rotação em ângulos retos e leva o movimento para vários lados ao mesmo tempo."
+				"The §aGearbox§r redirects rotation at right angles and carries motion to several sides at once."
 			]
 			tasks: [
 				{
@@ -206,7 +206,7 @@
 			]
 		}
 		{
-			title: "Embreagem"
+			title: "Clutch"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003002"
@@ -237,9 +237,9 @@
 			x: -1.0d
 			y: -6.0d
 			description: [
-				"§eControle por Redstone§r"
+				"§eRedstone Control§r"
 				""
-				"A §aEmbreagem§r corta ou liga a passagem do movimento quando recebe um sinal de redstone."
+				"The §aClutch§r cuts or restores the flow of motion when it receives a redstone signal."
 			]
 			tasks: [
 				{
@@ -253,7 +253,7 @@
 			]
 		}
 		{
-			title: "Seletor de Marcha"
+			title: "Gearshift"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003044"
@@ -285,9 +285,9 @@
 			x: -2.0d
 			y: -4.5d
 			description: [
-				"§eInvertendo o Sentido§r"
+				"§eReversing the Direction§r"
 				""
-				"O §aSeletor de Marcha§r inverte o sentido da rotação quando recebe um sinal de redstone."
+				"The §aGearshift§r reverses the direction of rotation when it receives a redstone signal."
 			]
 			tasks: [
 				{
@@ -301,7 +301,7 @@
 			]
 		}
 		{
-			title: "Acionamento por Corrente"
+			title: "Chain Drive"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003002"
@@ -332,7 +332,7 @@
 			x: 0.0d
 			y: -4.5d
 			description: [
-				"O §aAcionamento por Corrente§r transmite a rotação em linha entre blocos vizinhos, todos girando no mesmo sentido."
+				"The §aChain Drive§r transmits rotation in a line between neighboring blocks, all turning in the same direction."
 			]
 			tasks: [
 				{
@@ -346,7 +346,7 @@
 			]
 		}
 		{
-			title: "Câmbio de Corrente Ajustável"
+			title: "Adjustable Chain Gearshift"
 			dependencies: [
 				"2000000000003007"
 			]
@@ -376,7 +376,7 @@
 			x: 0.0d
 			y: -5.5d
 			description: [
-				"O §aCâmbio de Corrente Ajustável§r muda a velocidade das correntes conectadas, de acordo com um sinal de redstone."
+				"The §aAdjustable Chain Gearshift§r changes the speed of connected chains according to a redstone signal."
 			]
 			tasks: [
 				{
@@ -390,7 +390,7 @@
 			]
 		}
 		{
-			title: "A Prensa Mecânica"
+			title: "The Mechanical Press"
 			dependencies: [
 				"2000000000003002"
 				"2000000000003044"
@@ -421,9 +421,9 @@
 			x: 0.0d
 			y: 0.5d
 			description: [
-				"§cCompactando o Futuro§r"
+				"§cCompacting the Future§r"
 				""
-				"A §aPrensa Mecânica§r esmaga lingotes de metal transformando-os em chapas finas, essenciais para o restante da tecnologia."
+				"The §aMechanical Press§r crushes metal ingots into thin sheets, essential for the rest of the technology."
 			]
 			tasks: [
 				{
@@ -437,7 +437,7 @@
 			]
 		}
 		{
-			title: "O Misturador Mecânico"
+			title: "The Mechanical Mixer"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003044"
@@ -468,9 +468,9 @@
 			x: 1.0d
 			y: 3.0d
 			description: [
-				"§5Reações e Ligas§r"
+				"§5Reactions and Alloys§r"
 				""
-				"O §aMisturador Mecânico§r trabalha em conjunto com uma Bacia para processar compostos e criar ligas avançadas."
+				"The §aMechanical Mixer§r works together with a Basin to process compounds and create advanced alloys."
 			]
 			tasks: [
 				{
@@ -484,7 +484,7 @@
 			]
 		}
 		{
-			title: "Bacia"
+			title: "Basin"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003050"
@@ -515,9 +515,9 @@
 			x: -11.0d
 			y: -2.5d
 			description: [
-				"§eRecebendo Ingredientes§r"
+				"§eReceiving Ingredients§r"
 				""
-				"A §aBacia§r recebe itens e fluidos. Com um misturador ou uma prensa por cima, ela faz receitas de mistura e compactação."
+				"The §aBasin§r receives items and fluids. With a mixer or a press on top, it runs mixing and compacting recipes."
 			]
 			tasks: [
 				{
@@ -531,7 +531,7 @@
 			]
 		}
 		{
-			title: "O Queimador de Blaze"
+			title: "The Blaze Burner"
 			icon: {
 				id: "create:blaze_burner"
 			}
@@ -557,9 +557,9 @@
 			x: 0.0d
 			y: 3.5d
 			description: [
-				"§4Calor Controlado§r"
+				"§4Controlled Heat§r"
 				""
-				"Aprisione um Blaze para fornecer o calor intenso necessário nas bacias de mistura e fundição."
+				"Trap a Blaze to provide the intense heat needed in mixing and smelting basins."
 			]
 			tasks: [
 				{
@@ -573,7 +573,7 @@
 			]
 		}
 		{
-			title: "Pistão Mecânico"
+			title: "Mechanical Piston"
 			dependencies: [
 				"2000000000003039"
 				"2000000000003058"
@@ -603,9 +603,9 @@
 			x: -11.0d
 			y: 6.0d
 			description: [
-				"§eEstruturas que Deslizam§r"
+				"§eStructures That Slide§r"
 				""
-				"O §aPistão Mecânico§r move estruturas em linha reta, com hastes de extensão para aumentar o alcance."
+				"The §aMechanical Piston§r moves structures in a straight line, with extension poles to increase its reach."
 			]
 			tasks: [
 				{
@@ -622,7 +622,7 @@
 			]
 		}
 		{
-			title: "Velocímetro"
+			title: "Speedometer"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003044"
@@ -652,7 +652,7 @@
 			x: 2.5d
 			y: 0.0d
 			description: [
-				"O §aVelocímetro§r mostra a velocidade de rotação do eixo ao qual ele está ligado."
+				"The §aSpeedometer§r shows the rotation speed of the shaft it is attached to."
 			]
 			tasks: [
 				{
@@ -666,7 +666,7 @@
 			]
 		}
 		{
-			title: "Estressômetro"
+			title: "Stressometer"
 			dependencies: [
 				"2000000000003014"
 				"2000000000003043"
@@ -697,9 +697,9 @@
 			x: 3.5d
 			y: -1.0d
 			description: [
-				"§eMedindo o Esforço§r"
+				"§eMeasuring the Strain§r"
 				""
-				"O §aEstressômetro§r mostra quanta capacidade de estresse a sua rede tem e quanto já está em uso. Se a rede passar do limite, as máquinas param."
+				"The §aStressometer§r shows how much stress capacity your network has and how much is already in use. If the network goes over the limit, the machines stop."
 			]
 			tasks: [
 				{
@@ -713,7 +713,7 @@
 			]
 		}
 		{
-			title: "Montador de Vagonetes"
+			title: "Cart Assembler"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -742,7 +742,7 @@
 			x: -12.0d
 			y: 5.5d
 			description: [
-				"O §aMontador de Vagonetes§r prende uma estrutura a um vagonete e a faz andar sobre trilhos comuns."
+				"The §aCart Assembler§r attaches a structure to a minecart and makes it ride on ordinary rails."
 			]
 			tasks: [
 				{
@@ -756,7 +756,7 @@
 			]
 		}
 		{
-			title: "Chassi Linear"
+			title: "Linear Chassis"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -785,7 +785,7 @@
 			x: -12.0d
 			y: 4.5d
 			description: [
-				"O §aChassi Linear§r une blocos em linha em estruturas móveis."
+				"The §aLinear Chassis§r joins blocks in a line into moving structures."
 			]
 			tasks: [
 				{
@@ -799,7 +799,7 @@
 			]
 		}
 		{
-			title: "Chassi Radial"
+			title: "Radial Chassis"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -828,7 +828,7 @@
 			x: -11.0d
 			y: 4.0d
 			description: [
-				"O §aChassi Radial§r une os blocos ao redor dele em estruturas móveis."
+				"The §aRadial Chassis§r joins the blocks around it into moving structures."
 			]
 			tasks: [
 				{
@@ -842,7 +842,7 @@
 			]
 		}
 		{
-			title: "Moinho de Vento"
+			title: "Windmill"
 			dependencies: [
 				"2000000000003042"
 			]
@@ -872,9 +872,9 @@
 			x: 4.25d
 			y: -4.75d
 			description: [
-				"§eDomando o Vento§r"
+				"§eTaming the Wind§r"
 				""
-				"O §aRolamento de Moinho§r gira velas montadas nele e gera energia sem combustível. Quanto mais velas, mais força."
+				"The §aWindmill Bearing§r turns sails mounted on it and generates energy with no fuel. The more sails, the more power."
 			]
 			tasks: [
 				{
@@ -896,7 +896,7 @@
 			]
 		}
 		{
-			title: "Broca Mecânica"
+			title: "Mechanical Drill"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -926,9 +926,9 @@
 			x: -12.25d
 			y: 7.25d
 			description: [
-				"§eEscavando Sozinha§r"
+				"§eDigging by Itself§r"
 				""
-				"A §aBroca Mecânica§r quebra blocos quando recebe rotação. Montada em estruturas móveis, ela minera por você."
+				"The §aMechanical Drill§r breaks blocks when it receives rotation. Mounted on moving structures, it mines for you."
 			]
 			tasks: [
 				{
@@ -942,7 +942,7 @@
 			]
 		}
 		{
-			title: "Serra Mecânica"
+			title: "Mechanical Saw"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -972,9 +972,9 @@
 			x: -12.25d
 			y: 8.5d
 			description: [
-				"§eCortando Madeira§r"
+				"§eCutting Wood§r"
 				""
-				"A §aSerra Mecânica§r corta troncos e blocos, e acelera a produção de tábuas em linhas automáticas."
+				"The §aMechanical Saw§r cuts logs and blocks, and speeds up plank production in automated lines."
 			]
 			tasks: [
 				{
@@ -988,7 +988,7 @@
 			]
 		}
 		{
-			title: "Implantador"
+			title: "Deployer"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -1018,9 +1018,9 @@
 			x: -1.0d
 			y: 3.0d
 			description: [
-				"§eA Mão Mecânica§r"
+				"§eThe Mechanical Hand§r"
 				""
-				"O §aImplantador§r usa itens, coloca blocos e interage com o mundo como se fosse um jogador. Também aplica itens em outros itens nas linhas de montagem."
+				"The §aDeployer§r uses items, places blocks and interacts with the world as if it were a player. It also applies items to other items on assembly lines."
 			]
 			tasks: [
 				{
@@ -1034,7 +1034,7 @@
 			]
 		}
 		{
-			title: "Colheitadeira Mecânica"
+			title: "Mechanical Harvester"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -1064,9 +1064,9 @@
 			x: -13.5d
 			y: 8.5d
 			description: [
-				"§eColheita Automática§r"
+				"§eAutomatic Harvest§r"
 				""
-				"A §aColheitadeira Mecânica§r colhe plantações maduras. Monte-a em uma estrutura móvel e percorra o campo."
+				"The §aMechanical Harvester§r harvests mature crops. Mount it on a moving structure and sweep across the field."
 			]
 			tasks: [
 				{
@@ -1080,7 +1080,7 @@
 			]
 		}
 		{
-			title: "Arado Mecânico"
+			title: "Mechanical Plough"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -1110,9 +1110,9 @@
 			x: -13.5d
 			y: 7.25d
 			description: [
-				"§eMáquinas em Movimento§r"
+				"§eMachines in Motion§r"
 				""
-				"O §aArado Mecânico§r é usado em estruturas móveis para preparar a terra e limpar plantas pelo caminho."
+				"The §aMechanical Plough§r is used on moving structures to prepare the soil and clear plants in its path."
 			]
 			tasks: [
 				{
@@ -1126,7 +1126,7 @@
 			]
 		}
 		{
-			title: "Carcaça de Cobre"
+			title: "Copper Casing"
 			dependencies: [
 				"2000000000003051"
 			]
@@ -1156,9 +1156,9 @@
 			x: -12.0d
 			y: 1.5d
 			description: [
-				"§eMáquinas de Fluidos§r"
+				"§eFluid Machines§r"
 				""
-				"A §aCarcaça de Cobre§r é usada em várias máquinas de fluidos, como o Bico Dosador e o Ralo de Itens."
+				"The §aCopper Casing§r is used in several fluid machines, such as the Spout and the Item Drain."
 			]
 			tasks: [
 				{
@@ -1172,7 +1172,7 @@
 			]
 		}
 		{
-			title: "Braço Mecânico"
+			title: "Mechanical Arm"
 			dependencies: [
 				"2000000000003062"
 				"2000000000003061"
@@ -1203,9 +1203,9 @@
 			x: -1.0d
 			y: 5.5d
 			description: [
-				"§eLogística Robótica§r"
+				"§eRobotic Logistics§r"
 				""
-				"O §aBraço Mecânico§r move itens entre inventários, depósitos e máquinas, seguindo os pontos de entrada e saída que você define."
+				"The §aMechanical Arm§r moves items between inventories, depots and machines, following the input and output points you set."
 			]
 			tasks: [
 				{
@@ -1219,7 +1219,7 @@
 			]
 		}
 		{
-			title: "Funil de Andesito"
+			title: "Andesite Funnel"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003041"
@@ -1249,9 +1249,9 @@
 			x: -7.5d
 			y: -5.5d
 			description: [
-				"§eFunil Simples§r"
+				"§eSimple Funnel§r"
 				""
-				"O §aFunil de Andesito§r move itens entre inventários e correias. É a forma mais simples de automatizar o transporte."
+				"The §aAndesite Funnel§r moves items between inventories and belts. It is the simplest way to automate transport."
 			]
 			tasks: [
 				{
@@ -1265,7 +1265,7 @@
 			]
 		}
 		{
-			title: "Funil de Latão"
+			title: "Brass Funnel"
 			dependencies: [
 				"2000000000003041"
 			]
@@ -1294,9 +1294,9 @@
 			x: -4.5d
 			y: -5.5d
 			description: [
-				"§eEntregando Itens§r"
+				"§eDelivering Items§r"
 				""
-				"O §aFunil de Latão§r insere ou extrai itens de inventários e aceita filtro para escolher o que passa."
+				"The §aBrass Funnel§r inserts or extracts items from inventories and accepts a filter to choose what passes."
 			]
 			tasks: [
 				{
@@ -1310,7 +1310,7 @@
 			]
 		}
 		{
-			title: "Túnel de Andesito"
+			title: "Andesite Tunnel"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003041"
@@ -1340,9 +1340,9 @@
 			x: -8.0d
 			y: -6.5d
 			description: [
-				"§eItens em Movimento§r"
+				"§eItems on the Move§r"
 				""
-				"O §aTúnel de Andesito§r cobre a correia e protege os itens, com portinholas por onde eles passam."
+				"The §aAndesite Tunnel§r covers the belt and protects the items, with flaps they pass through."
 			]
 			tasks: [
 				{
@@ -1356,7 +1356,7 @@
 			]
 		}
 		{
-			title: "Túnel de Latão"
+			title: "Brass Tunnel"
 			dependencies: [
 				"2000000000003041"
 			]
@@ -1385,9 +1385,9 @@
 			x: -4.0d
 			y: -6.5d
 			description: [
-				"§eDistribuindo Itens§r"
+				"§eDistributing Items§r"
 				""
-				"O §aTúnel de Latão§r divide itens entre várias saídas de uma correia, com filtros e modos de distribuição."
+				"The §aBrass Tunnel§r splits items between several belt outputs, with filters and distribution modes."
 			]
 			tasks: [
 				{
@@ -1401,7 +1401,7 @@
 			]
 		}
 		{
-			title: "Calha"
+			title: "Chute"
 			dependencies: [
 				"2000000000003041"
 			]
@@ -1430,9 +1430,9 @@
 			x: -5.0d
 			y: -6.5d
 			description: [
-				"§eDescendo e Subindo§r"
+				"§eGoing Down and Up§r"
 				""
-				"A §aCalha§r transporta itens na vertical e liga máquinas em andares diferentes."
+				"The §aChute§r carries items vertically and links machines on different floors."
 			]
 			tasks: [
 				{
@@ -1446,7 +1446,7 @@
 			]
 		}
 		{
-			title: "Bolo de Blaze"
+			title: "Blaze Cake"
 			dependencies: [
 				"2000000000003037"
 			]
@@ -1477,7 +1477,7 @@
 			x: -14.5d
 			y: 1.5d
 			description: [
-				"O §aBolo de Blaze§r é um combustível especial do Queimador de Blaze, que o faz queimar mais forte."
+				"The §aBlaze Cake§r is a special fuel for the Blaze Burner, making it burn hotter."
 			]
 			tasks: [
 				{
@@ -1491,7 +1491,7 @@
 			]
 		}
 		{
-			title: "Fabricador Mecânico"
+			title: "Mechanical Crafter"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -1521,9 +1521,9 @@
 			x: 1.0d
 			y: 5.5d
 			description: [
-				"§eFabricação Automatizada§r"
+				"§eAutomated Crafting§r"
 				""
-				"O §aFabricador Mecânico§r monta receitas de fabricação com vários itens em grupo. Com ele dá para automatizar até receitas complexas."
+				"The §aMechanical Crafter§r assembles crafting recipes with several items as a group. With it you can automate even complex recipes."
 			]
 			tasks: [
 				{
@@ -1537,7 +1537,7 @@
 			]
 		}
 		{
-			title: "Carro de Pórtico"
+			title: "Gantry Carriage"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003058"
@@ -1567,7 +1567,7 @@
 			x: -10.0d
 			y: 6.0d
 			description: [
-				"O §aCarro de Pórtico§r desliza ao longo do eixo e leva estruturas inteiras consigo."
+				"The §aGantry Carriage§r slides along the shaft and carries entire structures with it."
 			]
 			tasks: [
 				{
@@ -1589,7 +1589,7 @@
 			]
 		}
 		{
-			title: "Calha Inteligente"
+			title: "Smart Chute"
 			dependencies: [
 				"2000000000003031"
 			]
@@ -1618,7 +1618,7 @@
 			x: -4.5d
 			y: -7.5d
 			description: [
-				"A §aCalha Inteligente§r tem um filtro e aceita redstone para controlar o fluxo de itens."
+				"The §aSmart Chute§r has a filter and accepts redstone to control the flow of items."
 			]
 			tasks: [
 				{
@@ -1632,7 +1632,7 @@
 			]
 		}
 		{
-			title: "Polia de Corda"
+			title: "Rope Pulley"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -1661,9 +1661,9 @@
 			x: -9.5d
 			y: 7.0d
 			description: [
-				"§eSubindo e Descendo§r"
+				"§eGoing Up and Down§r"
 				""
-				"A §aPolia de Corda§r move estruturas na vertical, como elevadores e guindastes."
+				"The §aRope Pulley§r moves structures vertically, like elevators and cranes."
 			]
 			tasks: [
 				{
@@ -1677,7 +1677,7 @@
 			]
 		}
 		{
-			title: "Bico Dosador"
+			title: "Spout"
 			dependencies: [
 				"2000000000003025"
 			]
@@ -1706,9 +1706,9 @@
 			x: -13.5d
 			y: 1.5d
 			description: [
-				"§eDosando Líquidos§r"
+				"§eDosing Liquids§r"
 				""
-				"O §aBico Dosador§r despeja fluido em itens que passam sob ele, como encher garrafas e baldes."
+				"The §aSpout§r pours fluid onto items passing under it, such as filling bottles and buckets."
 			]
 			tasks: [
 				{
@@ -1722,7 +1722,7 @@
 			]
 		}
 		{
-			title: "Polia de Mangueira"
+			title: "Hose Pulley"
 			dependencies: [
 				"2000000000003025"
 			]
@@ -1751,9 +1751,9 @@
 			x: -13.0d
 			y: 2.5d
 			description: [
-				"§eBombeando em Grande Escala§r"
+				"§ePumping on a Large Scale§r"
 				""
-				"A §aPolia de Mangueira§r suga ou despeja grandes volumes de fluido em uma área, como lagos de água ou lava."
+				"The §aHose Pulley§r sucks up or pours large volumes of fluid in an area, like lakes of water or lava."
 			]
 			tasks: [
 				{
@@ -1767,7 +1767,7 @@
 			]
 		}
 		{
-			title: "Haste de Extensão"
+			title: "Extension Pole"
 			dependencies: [
 				"2000000000003058"
 			]
@@ -1796,7 +1796,7 @@
 			x: -9.0d
 			y: 6.0d
 			description: [
-				"A §aHaste de Extensão§r aumenta o alcance do Pistão Mecânico."
+				"The §aExtension Pole§r increases the Mechanical Piston's reach."
 			]
 			tasks: [
 				{
@@ -1810,7 +1810,7 @@
 			]
 		}
 		{
-			title: "Interface de Fluidos Portátil"
+			title: "Portable Fluid Interface"
 			dependencies: [
 				"2000000000003031"
 				"2000000000003025"
@@ -1841,7 +1841,7 @@
 			x: -11.0d
 			y: 2.5d
 			description: [
-				"A §aInterface de Fluidos Portátil§r troca fluidos entre uma estrutura móvel e o mundo."
+				"The §aPortable Fluid Interface§r exchanges fluids between a moving structure and the world."
 			]
 			tasks: [
 				{
@@ -1855,7 +1855,7 @@
 			]
 		}
 		{
-			title: "Conectando Linhas: Correias"
+			title: "Linking Lines: Belts"
 			dependencies: [
 				"1000000000000003"
 			]
@@ -1885,9 +1885,9 @@
 			x: -6.0d
 			y: -4.0d
 			description: [
-				"§bTransporte Flexível§r"
+				"§bFlexible Transport§r"
 				""
-				"As §aCorreias§r conectam eixos distantes e transportam itens suavemente por cima delas."
+				"§aBelts§r connect distant shafts and carry items smoothly on top of them."
 			]
 			tasks: [
 				{
@@ -1901,7 +1901,7 @@
 			]
 		}
 		{
-			title: "Engrenagens"
+			title: "Cogwheels"
 			dependencies: [
 				"2000000000003002"
 			]
@@ -1930,9 +1930,9 @@
 			x: 1.5d
 			y: -2.0d
 			description: [
-				"§eGirando em Sincronia§r"
+				"§eTurning in Sync§r"
 				""
-				"As §aEngrenagens§r mudam a direção do movimento e ligam eixos lado a lado. Engrenagens de tamanhos diferentes também alteram a velocidade."
+				"§aCogwheels§r change the direction of motion and link shafts side by side. Cogwheels of different sizes also change speed."
 			]
 			tasks: [
 				{
@@ -1949,7 +1949,7 @@
 			]
 		}
 		{
-			title: "Engrenagem Grande"
+			title: "Large Cogwheel"
 			dependencies: [
 				"2000000000003042"
 			]
@@ -1979,9 +1979,9 @@
 			x: 2.5d
 			y: -1.0d
 			description: [
-				"§eMais Força, Menos Giro§r"
+				"§eMore Force, Less Spin§r"
 				""
-				"A §aEngrenagem Grande§r, ligada a uma pequena, troca velocidade por força (ou o contrário). Use essa relação para ajustar suas máquinas."
+				"The §aLarge Cogwheel§r, linked to a small one, trades speed for force (or the other way around). Use that ratio to tune your machines."
 			]
 			tasks: [
 				{
@@ -2003,7 +2003,7 @@
 			]
 		}
 		{
-			title: "Encapsulando Mecanismos: Carcaça de Andesito"
+			title: "Encasing Mechanisms: Andesite Casing"
 			dependencies: [
 				"2000000000003001"
 			]
@@ -2033,11 +2033,11 @@
 			x: 0.0d
 			y: 2.0d
 			description: [
-				"§6Proteção e Funcionalidade§r"
+				"§6Protection and Function§r"
 				""
-				"Aplicando a Liga de Andesito em cima de troncos de madeira descascados, você cria a §aCarcaça de Andesito§r."
+				"By applying Andesite Alloy on top of stripped logs, you create the §aAndesite Casing§r."
 				""
-				"Ela serve de base indispensável para montar componentes avançados como a Prensa e o Misturador."
+				"It is the indispensable base for building advanced components such as the Press and the Mixer."
 			]
 			tasks: [
 				{
@@ -2051,7 +2051,7 @@
 			]
 		}
 		{
-			title: "Rodas d'Água"
+			title: "Water Wheels"
 			dependencies: [
 				"2000000000003042"
 			]
@@ -2081,9 +2081,9 @@
 			x: 3.0d
 			y: -4.75d
 			description: [
-				"§eEnergia das Águas§r"
+				"§ePower from the Waters§r"
 				""
-				"A roda d'água pequena e a grande giram com a correnteza e são a fonte de energia mais simples do começo. A grande gera mais, mas ocupa mais espaço."
+				"The small and large water wheels turn with the current and are the simplest early power source. The large one generates more, but takes up more space."
 			]
 			tasks: [
 				{
@@ -2100,7 +2100,7 @@
 			]
 		}
 		{
-			title: "Motor a Vapor"
+			title: "Steam Engine"
 			dependencies: [
 				"2000000000003042"
 			]
@@ -2130,9 +2130,9 @@
 			x: 4.25d
 			y: -3.5d
 			description: [
-				"§eVapor em Movimento§r"
+				"§eSteam in Motion§r"
 				""
-				"O §aMotor a Vapor§r transforma o vapor de uma caldeira em rotação. Monte a caldeira com tanques de fluido, água e um queimador de blaze embaixo."
+				"The §aSteam Engine§r turns a boiler's steam into rotation. Build the boiler with fluid tanks, water and a blaze burner underneath."
 			]
 			tasks: [
 				{
@@ -2162,7 +2162,7 @@
 			]
 		}
 		{
-			title: "Manivela"
+			title: "Hand Crank"
 			dependencies: [
 				"2000000000003042"
 			]
@@ -2192,9 +2192,9 @@
 			x: 3.0d
 			y: -3.5d
 			description: [
-				"§eEnergia Manual§r"
+				"§eManual Power§r"
 				""
-				"A §aManivela§r gira o eixo na hora quando você segura o botão direito. É uma fonte de rotação manual, útil para testar e para dar partida."
+				"The §aHand Crank§r turns the shaft right away while you hold right-click. It is a manual source of rotation, useful for testing and for starting things up."
 			]
 			tasks: [
 				{
@@ -2208,7 +2208,7 @@
 			]
 		}
 		{
-			title: "Depósito"
+			title: "Depot"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003001"
@@ -2239,9 +2239,9 @@
 			x: -7.0d
 			y: -6.5d
 			description: [
-				"§eEstação de Trabalho§r"
+				"§eWorkstation§r"
 				""
-				"O §aDepósito§r segura um item sobre ele, e máquinas como a prensa e o implantador trabalham em cima dele."
+				"The §aDepot§r holds an item on top of it, and machines such as the press and the deployer work on it."
 			]
 			tasks: [
 				{
@@ -2255,7 +2255,7 @@
 			]
 		}
 		{
-			title: "Ejetor Ponderado"
+			title: "Weighted Ejector"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003048"
@@ -2285,7 +2285,7 @@
 			x: -7.5d
 			y: -7.5d
 			description: [
-				"O §aEjetor Ponderado§r lança itens a distância, na quantidade configurada."
+				"The §aWeighted Ejector§r throws items at a distance, in the configured amount."
 			]
 			tasks: [
 				{
@@ -2299,7 +2299,7 @@
 			]
 		}
 		{
-			title: "Fluidos: Tubos de Cobre"
+			title: "Fluids: Copper Pipes"
 			dependencies: [
 				"2000000000003051"
 			]
@@ -2329,9 +2329,9 @@
 			x: -12.0d
 			y: -1.5d
 			description: [
-				"§bCanalizando Líquidos§r"
+				"§bChanneling Liquids§r"
 				""
-				"Tubulações de cobre essenciais para transportar água, lava e fluidos industriais pela sua fábrica."
+				"Copper piping essential for carrying water, lava and industrial fluids through your factory."
 			]
 			tasks: [
 				{
@@ -2345,7 +2345,7 @@
 			]
 		}
 		{
-			title: "Lingote de Cobre"
+			title: "Copper Ingot"
 			dependencies: [
 				"1000000000000003"
 			]
@@ -2375,9 +2375,9 @@
 			x: -10.0d
 			y: 0.0d
 			description: [
-				"§eMetal de Base§r"
+				"§eBase Metal§r"
 				""
-				"O cobre é a base de canos, chapas e vários itens do Create. Derreta o minério na fornalha."
+				"Copper is the base of pipes, sheets and several Create items. Smelt the ore in the furnace."
 			]
 			tasks: [
 				{
@@ -2391,7 +2391,7 @@
 			]
 		}
 		{
-			title: "Rodas de Esmagamento"
+			title: "Crushing Wheels"
 			dependencies: [
 				"2000000000003044"
 			]
@@ -2421,9 +2421,9 @@
 			x: 1.0d
 			y: 1.0d
 			description: [
-				"§eEsmagamento Pesado§r"
+				"§eHeavy Crushing§r"
 				""
-				"As §aRodas de Esmagamento§r trituram minérios com mais eficiência que o moinho. Posicione duas rodas girando uma contra a outra e jogue itens entre elas."
+				"§aCrushing Wheels§r grind ores more efficiently than the millstone. Place two wheels turning against each other and drop items between them."
 			]
 			tasks: [
 				{
@@ -2438,7 +2438,7 @@
 			]
 		}
 		{
-			title: "Moinho de Pedra"
+			title: "Millstone"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003044"
@@ -2469,9 +2469,9 @@
 			x: -1.5d
 			y: 2.0d
 			description: [
-				"§eMoendo Matérias-Primas§r"
+				"§eGrinding Raw Materials§r"
 				""
-				"O §aMoinho de Pedra§r tritura itens usando rotação: trigo vira farinha e minérios viram minério triturado."
+				"The §aMillstone§r grinds items using rotation: wheat becomes flour and ores become crushed ore."
 			]
 			tasks: [
 				{
@@ -2485,7 +2485,7 @@
 			]
 		}
 		{
-			title: "Movimentação Forçada: Bomba Mecânica"
+			title: "Forced Movement: Mechanical Pump"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003050"
@@ -2515,9 +2515,9 @@
 			x: -12.0d
 			y: -3.0d
 			description: [
-				"§bPressão nos Canos§r"
+				"§bPressure in the Pipes§r"
 				""
-				"A §aBomba Mecânica§r acelera e direciona o fluxo de líquidos através das tubulações usando energia rotacional."
+				"The §aMechanical Pump§r speeds up and directs the flow of liquids through the pipes using rotational energy."
 			]
 			tasks: [
 				{
@@ -2531,7 +2531,7 @@
 			]
 		}
 		{
-			title: "Chave Inglesa"
+			title: "Wrench"
 			dependencies: [
 				"2000000000003043"
 				"1000000000000003"
@@ -2562,9 +2562,9 @@
 			x: -5.25d
 			y: 3.5d
 			description: [
-				"§eA Ferramenta Universal§r"
+				"§eThe Universal Tool§r"
 				""
-				"A §aChave Inglesa§r gira, ajusta e desmonta blocos do Create. Ao desmontar com ela, você recupera o bloco inteiro."
+				"The §aWrench§r rotates, adjusts and dismantles Create blocks. Dismantling with it gets you the whole block back."
 			]
 			tasks: [
 				{
@@ -2578,7 +2578,7 @@
 			]
 		}
 		{
-			title: "Super Cola"
+			title: "Super Glue"
 			dependencies: [
 				"1000000000000003"
 			]
@@ -2608,9 +2608,9 @@
 			x: -6.75d
 			y: 3.5d
 			description: [
-				"§eGrudando Estruturas§r"
+				"§eGluing Structures§r"
 				""
-				"A §aSuper Cola§r une blocos em uma só peça para que se movam juntos em estruturas móveis."
+				"§aSuper Glue§r joins blocks into a single piece so they move together in moving structures."
 			]
 			tasks: [
 				{
@@ -2624,7 +2624,7 @@
 			]
 		}
 		{
-			title: "Óculos de Engenheiro"
+			title: "Engineer's Goggles"
 			dependencies: [
 				"1000000000000003"
 			]
@@ -2654,9 +2654,9 @@
 			x: -6.0d
 			y: 4.5d
 			description: [
-				"§eOs Olhos do Engenheiro§r"
+				"§eThe Engineer's Eyes§r"
 				""
-				"Os §aÓculos de Engenheiro§r mostram a velocidade e o estresse das máquinas quando você olha para elas. Use-os sempre que algo não estiver girando como deveria."
+				"§aEngineer's Goggles§r show the speed and stress of machines when you look at them. Use them whenever something is not turning as it should."
 			]
 			tasks: [
 				{
@@ -2670,7 +2670,7 @@
 			]
 		}
 		{
-			title: "Estruturas Móveis"
+			title: "Moving Structures"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003056"
@@ -2702,9 +2702,9 @@
 			x: -9.0d
 			y: 4.0d
 			description: [
-				"§eMáquinas em Movimento§r"
+				"§eMachines in Motion§r"
 				""
-				"Com §aSuper Cola§r e §aCarcaça de Andesito§r você monta estruturas que se movem: rolamentos, pistões, polias, pórticos e chassis. Esta quest abre toda essa área da árvore."
+				"With §aSuper Glue§r and §aAndesite Casing§r you build structures that move: bearings, pistons, pulleys, gantries and chassis. This quest opens up that whole area of the tree."
 			]
 			tasks: [
 				{
@@ -2726,7 +2726,7 @@
 			]
 		}
 		{
-			title: "Cano de Fluido Inteligente"
+			title: "Smart Fluid Pipe"
 			dependencies: [
 				"2000000000003050"
 			]
@@ -2755,9 +2755,9 @@
 			x: -13.0d
 			y: -2.5d
 			description: [
-				"§eDetalhes Finais§r"
+				"§eFinishing Touches§r"
 				""
-				"O §aCano de Fluido Inteligente§r tem um filtro para escolher qual fluido pode passar."
+				"The §aSmart Fluid Pipe§r has a filter to choose which fluid can pass."
 			]
 			tasks: [
 				{
@@ -2771,7 +2771,7 @@
 			]
 		}
 		{
-			title: "Válvula de Fluido"
+			title: "Fluid Valve"
 			dependencies: [
 				"2000000000003050"
 			]
@@ -2800,9 +2800,9 @@
 			x: -13.5d
 			y: -1.5d
 			description: [
-				"§eControlando o Fluxo§r"
+				"§eControlling the Flow§r"
 				""
-				"A §aVálvula de Fluido§r libera ou bloqueia a passagem do líquido, de acordo com a rotação que recebe."
+				"The §aFluid Valve§r lets liquid through or blocks it, depending on the rotation it receives."
 			]
 			tasks: [
 				{
@@ -2816,7 +2816,7 @@
 			]
 		}
 		{
-			title: "Carcaça de Latão"
+			title: "Brass Casing"
 			dependencies: [
 				"2000000000003010"
 				"2000000000003012"
@@ -2847,9 +2847,9 @@
 			x: 1.5d
 			y: 4.5d
 			description: [
-				"§eA Carcaça Avançada§r"
+				"§eThe Advanced Casing§r"
 				""
-				"A §aCarcaça de Latão§r é a base das máquinas mais avançadas, como funis de latão e braços mecânicos."
+				"The §aBrass Casing§r is the base of the most advanced machines, such as brass funnels and mechanical arms."
 			]
 			tasks: [
 				{
@@ -2863,7 +2863,7 @@
 			]
 		}
 		{
-			title: "Mecanismo de Precisão"
+			title: "Precision Mechanism"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003043"
@@ -2895,9 +2895,9 @@
 			x: -1.5d
 			y: 4.5d
 			description: [
-				"§eO Coração das Máquinas§r"
+				"§eThe Heart of Machines§r"
 				""
-				"O §aMecanismo de Precisão§r é feito por montagem sequencial: uma chapa de ouro passa por implantadores e prensas, etapa por etapa."
+				"The §aPrecision Mechanism§r is made by sequenced assembly: a gold sheet goes through deployers and presses, step by step."
 			]
 			tasks: [
 				{
@@ -2911,7 +2911,7 @@
 			]
 		}
 		{
-			title: "Câmbio Sequencial"
+			title: "Sequenced Gearshift"
 			dependencies: [
 				"2000000000003043"
 				"2000000000003061"
@@ -2943,7 +2943,7 @@
 			x: -2.0d
 			y: -5.5d
 			description: [
-				"O §aCâmbio Sequencial§r executa uma sequência de rotações programada: ângulo, velocidade e pausas."
+				"The §aSequenced Gearshift§r runs a programmed sequence of rotations: angle, speed and pauses."
 			]
 			tasks: [
 				{
@@ -2957,7 +2957,7 @@
 			]
 		}
 		{
-			title: "Carcaça Ferroviária"
+			title: "Railway Casing"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -2987,7 +2987,7 @@
 			x: 0.0d
 			y: 6.5d
 			description: [
-				"A §aCarcaça Ferroviária§r é usada nos componentes de trens, como estações e sinais."
+				"The §aRailway Casing§r is used in train components, such as stations and signals."
 			]
 			tasks: [
 				{
@@ -3001,7 +3001,7 @@
 			]
 		}
 		{
-			title: "Caixa de Câmbio Vertical"
+			title: "Vertical Gearbox"
 			dependencies: [
 				"2000000000003002"
 			]
@@ -3031,7 +3031,7 @@
 			x: -1.0d
 			y: -5.0d
 			description: [
-				"A §aCaixa de Câmbio Vertical§r é a versão da caixa de câmbio para quando o movimento precisa mudar de direção na vertical."
+				"The §aVertical Gearbox§r is the version of the gearbox for when the motion needs to change direction vertically."
 			]
 			tasks: [
 				{
@@ -3045,7 +3045,7 @@
 			]
 		}
 		{
-			title: "Armazenamento de Líquidos: Tanques"
+			title: "Liquid Storage: Tanks"
 			dependencies: [
 				"2000000000003051"
 			]
@@ -3074,9 +3074,9 @@
 			x: -13.0d
 			y: 0.0d
 			description: [
-				"§9Reservatórios Industriais§r"
+				"§9Industrial Reservoirs§r"
 				""
-				"Construa tanques de fluidos modulares para armazenar grandes volumes de líquidos e alimentar caldeiras."
+				"Build modular fluid tanks to store large volumes of liquid and feed boilers."
 			]
 			tasks: [
 				{
@@ -3090,7 +3090,7 @@
 			]
 		}
 		{
-			title: "Ralo de Itens"
+			title: "Item Drain"
 			dependencies: [
 				"2000000000003025"
 			]
@@ -3119,9 +3119,9 @@
 			x: -12.0d
 			y: 3.0d
 			description: [
-				"§eEsvaziando Recipientes§r"
+				"§eEmptying Containers§r"
 				""
-				"O §aRalo de Itens§r extrai o fluido de itens que passam por ele, como baldes e garrafas."
+				"The §aItem Drain§r extracts the fluid from items passing through it, such as buckets and bottles."
 			]
 			tasks: [
 				{
@@ -3135,7 +3135,7 @@
 			]
 		}
 		{
-			title: "Rolamento Mecânico"
+			title: "Mechanical Bearing"
 			dependencies: [
 				"2000000000003002"
 				"2000000000003058"
@@ -3165,9 +3165,9 @@
 			x: -11.0d
 			y: 5.0d
 			description: [
-				"§eEstruturas Giratórias§r"
+				"§eRotating Structures§r"
 				""
-				"O §aRolamento Mecânico§r faz uma estrutura inteira girar, útil para moinhos de vento e máquinas móveis."
+				"The §aMechanical Bearing§r makes an entire structure rotate, useful for windmills and mobile machines."
 			]
 			tasks: [
 				{
@@ -3181,7 +3181,7 @@
 			]
 		}
 		{
-			title: "Rolamento de Relógio"
+			title: "Clockwork Bearing"
 			dependencies: [
 				"2000000000003061"
 				"2000000000003058"
@@ -3211,9 +3211,9 @@
 			x: -10.5d
 			y: 7.0d
 			description: [
-				"§eMarcando as Horas§r"
+				"§eTelling the Time§r"
 				""
-				"O §aRolamento de Relógio§r gira estruturas como ponteiros de hora e minuto, o que permite movimentos bem mais complexos."
+				"The §aClockwork Bearing§r turns structures like hour and minute hands, which allows far more complex movements."
 			]
 			tasks: [
 				{
@@ -3227,7 +3227,7 @@
 			]
 		}
 		{
-			title: "Logística Ferroviária: Trilhos"
+			title: "Railway Logistics: Tracks"
 			dependencies: [
 				"2000000000003022"
 			]
@@ -3256,9 +3256,9 @@
 			x: -1.0d
 			y: 7.0d
 			description: [
-				"§6Caminhos de Ferro§r"
+				"§6Iron Roads§r"
 				""
-				"Os §aTrilhos§r do Create permitem traçar caminhos complexos para conectar bases distantes e movimentar trens automáticos."
+				"Create's §aTracks§r let you lay out complex routes to connect distant bases and move automatic trains."
 			]
 			tasks: [
 				{
@@ -3272,7 +3272,7 @@
 			]
 		}
 		{
-			title: "Estação de Trem"
+			title: "Train Station"
 			dependencies: [
 				"2000000000003064"
 				"2000000000003070"
@@ -3302,9 +3302,9 @@
 			x: 1.0d
 			y: 7.0d
 			description: [
-				"§eControlando Partidas§r"
+				"§eControlling Departures§r"
 				""
-				"A §aEstação de Trem§r gerencia rotas, monta locomotivas e permite programar paradas automáticas para o transporte de cargas."
+				"The §aTrain Station§r manages routes, assembles locomotives and lets you schedule automatic stops for hauling cargo."
 			]
 			tasks: [
 				{
@@ -3318,7 +3318,7 @@
 			]
 		}
 		{
-			title: "O Primeiro Trem"
+			title: "The First Train"
 			dependencies: [
 				"2000000000003062"
 				"2000000000003070"
@@ -3350,9 +3350,9 @@
 			x: 0.0d
 			y: 9.0d
 			description: [
-				"§aDomando os Trilhos§r"
+				"§aTaming the Rails§r"
 				""
-				"Monte sua primeira locomotiva usando controles, carcaças ferroviárias e cola super para cruzar o mundo com toneladas de recursos!"
+				"Build your first locomotive using controls, railway casings and super glue to cross the world with tons of resources!"
 			]
 			tasks: [
 				{
@@ -3382,7 +3382,7 @@
 			]
 		}
 		{
-			title: "Sinal de Trilho"
+			title: "Train Signal"
 			dependencies: [
 				"2000000000003072"
 			]
@@ -3411,9 +3411,9 @@
 			x: 1.0d
 			y: 10.0d
 			description: [
-				"§eEvitando Colisões§r"
+				"§eAvoiding Collisions§r"
 				""
-				"O §aSinal de Trilho§r divide a ferrovia em blocos e impede que dois trens ocupem o mesmo trecho."
+				"The §aTrain Signal§r splits the railway into blocks and stops two trains from occupying the same stretch."
 			]
 			tasks: [
 				{
@@ -3427,7 +3427,7 @@
 			]
 		}
 		{
-			title: "Observador de Trilho"
+			title: "Train Observer"
 			dependencies: [
 				"2000000000003072"
 			]
@@ -3456,9 +3456,9 @@
 			x: -1.0d
 			y: 10.0d
 			description: [
-				"§eDe Olho nos Trilhos§r"
+				"§eKeeping an Eye on the Tracks§r"
 				""
-				"O §aObservador de Trilho§r emite um sinal de redstone quando um trem passa por ele."
+				"The §aTrain Observer§r emits a redstone signal when a train passes it."
 			]
 			tasks: [
 				{
@@ -3472,7 +3472,7 @@
 			]
 		}
 		{
-			title: "Horário de Trem"
+			title: "Train Schedule"
 			dependencies: [
 				"2000000000003072"
 			]
@@ -3501,7 +3501,7 @@
 			x: 0.0d
 			y: 10.5d
 			description: [
-				"O §aHorário de Trem§r diz a um trem para onde ir e o que fazer em cada parada."
+				"The §aTrain Schedule§r tells a train where to go and what to do at each stop."
 			]
 			tasks: [
 				{
@@ -3526,7 +3526,7 @@
 			]
 		}
 		{
-			title: "Controles do Trem"
+			title: "Train Controls"
 			dependencies: [
 				"2000000000003062"
 				"2000000000003072"
@@ -3556,7 +3556,7 @@
 			x: 1.5d
 			y: 9.0d
 			description: [
-				"Os §aControles do Trem§r ficam no banco do condutor e comandam o trem."
+				"The §aTrain Controls§r sit in the conductor's seat and command the train."
 			]
 			tasks: [
 				{
@@ -3570,7 +3570,7 @@
 			]
 		}
 		{
-			title: "Cola para Vagões"
+			title: "Glue for Cars"
 			dependencies: [
 				"2000000000003072"
 			]
@@ -3599,7 +3599,7 @@
 			x: -1.5d
 			y: 9.0d
 			description: [
-				"Use §aSuper Cola§r para prender as partes do vagão em uma só estrutura."
+				"Use §aSuper Glue§r to fix the parts of the car into a single structure."
 			]
 			tasks: [
 				{
@@ -3613,7 +3613,7 @@
 			]
 		}
 		{
-			title: "Papelão"
+			title: "Cardboard"
 			dependencies: [
 				"2000000000003041"
 			]
@@ -3643,7 +3643,7 @@
 			x: -6.0d
 			y: -9.0d
 			description: [
-				"O §aPapelão§r é o material do sistema de logística do Create: ele aparece nas receitas de pacotes e de máquinas de entrega."
+				"§aCardboard§r is the material of Create's logistics system: it appears in the recipes for packages and delivery machines."
 			]
 			tasks: [
 				{
@@ -3657,7 +3657,7 @@
 			]
 		}
 		{
-			title: "Transportador de Corrente"
+			title: "Chain Conveyor"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003043"
@@ -3688,7 +3688,7 @@
 			x: -5.0d
 			y: -11.5d
 			description: [
-				"O §aTransportador de Corrente§r leva itens e pacotes por longas distâncias, pendurados em correntes."
+				"The §aChain Conveyor§r carries items and packages over long distances, hanging from chains."
 			]
 			tasks: [
 				{
@@ -3702,7 +3702,7 @@
 			]
 		}
 		{
-			title: "Porto de Sapo"
+			title: "Frogport"
 			dependencies: [
 				"2000000000003001"
 				"2000000000003086"
@@ -3733,7 +3733,7 @@
 			x: -4.0d
 			y: -11.5d
 			description: [
-				"O §aPorto de Sapo§r envia e recebe pacotes à distância, dentro da rede de logística."
+				"The §aFrogport§r sends and receives packages at a distance, within the logistics network."
 			]
 			tasks: [
 				{
@@ -3747,7 +3747,7 @@
 			]
 		}
 		{
-			title: "Caixa Postal"
+			title: "Postbox"
 			dependencies: [
 				"2000000000003085"
 			]
@@ -3776,7 +3776,7 @@
 			x: -4.0d
 			y: -10.5d
 			description: [
-				"A §aCaixa Postal§r faz parte do sistema de logística do Create: ela recebe e envia pacotes. Veja os detalhes no JEI."
+				"The §aPostbox§r is part of Create's logistics system: it receives and sends packages. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -3793,7 +3793,7 @@
 			]
 		}
 		{
-			title: "Elo de Estoque"
+			title: "Stock Link"
 			dependencies: [
 				"2000000000003085"
 			]
@@ -3822,7 +3822,7 @@
 			x: -7.0d
 			y: -11.5d
 			description: [
-				"O §aElo de Estoque§r liga inventários e empacotadores à rede de estoque."
+				"The §aStock Link§r connects inventories and packagers to the stock network."
 			]
 			tasks: [
 				{
@@ -3836,7 +3836,7 @@
 			]
 		}
 		{
-			title: "Estoquista"
+			title: "Stock Ticker"
 			dependencies: [
 				"2000000000003082"
 			]
@@ -3865,7 +3865,7 @@
 			x: -8.0d
 			y: -11.5d
 			description: [
-				"O §aEstoquista§r (Stock Ticker) é o terminal de pedidos: você escolhe itens da rede e eles são entregues."
+				"The §aStock Ticker§r is the order terminal: you choose items from the network and they get delivered."
 			]
 			tasks: [
 				{
@@ -3879,7 +3879,7 @@
 			]
 		}
 		{
-			title: "Empacotador"
+			title: "Packager"
 			dependencies: [
 				"2000000000003078"
 			]
@@ -3908,9 +3908,9 @@
 			x: -6.0d
 			y: -11.0d
 			description: [
-				"§eEntregas e Estoque§r"
+				"§eDeliveries and Stock§r"
 				""
-				"O §aEmpacotador§r junta itens em pacotes, a base do sistema de logística do Create."
+				"The §aPackager§r gathers items into packages, the base of Create's logistics system."
 			]
 			tasks: [
 				{
@@ -3924,7 +3924,7 @@
 			]
 		}
 		{
-			title: "Pacotes"
+			title: "Packages"
 			dependencies: [
 				"2000000000003084"
 			]
@@ -3954,7 +3954,7 @@
 			x: -6.0d
 			y: -12.0d
 			description: [
-				"Os §aPacotes§r são o que o Empacotador produz. Eles viajam pela rede de logística até o destino."
+				"§aPackages§r are what the Packager produces. They travel through the logistics network to their destination."
 			]
 			tasks: [
 				{
@@ -3971,7 +3971,7 @@
 			]
 		}
 		{
-			title: "Cofre de Itens"
+			title: "Item Vault"
 			dependencies: [
 				"2000000000003041"
 			]
@@ -4000,7 +4000,7 @@
 			x: -6.0d
 			y: -6.5d
 			description: [
-				"O §aCofre de Itens§r é um armazenamento grande de itens, montado como multibloco."
+				"The §aItem Vault§r is a large item storage, built as a multiblock."
 			]
 			tasks: [
 				{
@@ -4014,7 +4014,7 @@
 			]
 		}
 		{
-			title: "Toalhas de Mesa"
+			title: "Table Cloths"
 			dependencies: [
 				"2000000000003082"
 				"2000000000003083"
@@ -4044,7 +4044,7 @@
 			x: -8.0d
 			y: -10.5d
 			description: [
-				"As §aToalhas de Mesa§r são usadas para montar lojas no sistema de estoque. Veja os detalhes no JEI."
+				"§aTable Cloths§r are used to set up shops in the stock system. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -4061,7 +4061,7 @@
 			]
 		}
 		{
-			title: "Controlador de Velocidade"
+			title: "Speed Controller"
 			dependencies: [
 				"2000000000003014"
 				"2000000000003062"
@@ -4092,7 +4092,7 @@
 			x: 3.5d
 			y: 0.0d
 			description: [
-				"O §aControlador de Velocidade de Rotação§r permite escolher a velocidade exata do eixo em que ele está."
+				"The §aRotation Speed Controller§r lets you choose the exact speed of the shaft it sits on."
 			]
 			tasks: [
 				{

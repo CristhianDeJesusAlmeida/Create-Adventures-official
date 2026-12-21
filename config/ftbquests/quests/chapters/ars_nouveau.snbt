@@ -12,7 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "Caderno Gasto"
+			title: "Worn Notebook"
 			icon: {
 				id: "ars_nouveau:worn_notebook"
 			}
@@ -43,11 +43,11 @@
 				}
 			]
 			description: [
-				"§eO Guia da Magia§r"
+				"§eThe Guide to Magic§r"
 				""
-				"O §aCaderno Gasto§r é o guia do Ars Nouveau: explica glifos, fontes de Source, rituais e familiares. Consulte-o sempre que tiver dúvidas."
+				"The §aWorn Notebook§r is the Ars Nouveau guide: it explains glyphs, Source sources, rituals and familiars. Consult it whenever you have questions."
 				""
-				"Neste pack o caderno não vem no início do jogo: clique na quest para recebê-lo como recompensa."
+				"In this pack the notebook does not come at the start of the game: click the quest to receive it as a reward."
 			]
 			tasks: [
 				{
@@ -59,7 +59,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Gema de Source"
+			title: "Source Gem"
 			dependencies: [
 				"2000000000013001"
 			]
@@ -86,7 +86,7 @@
 				}
 			]
 			description: [
-				"A §aGema de Source§r é o material básico do mod: ela paga glifos e várias construções. Veja a receita no JEI."
+				"The §aSource Gem§r is the mod's basic material: it pays for glyphs and several builds. See the recipe in JEI."
 			]
 			tasks: [
 				{
@@ -103,7 +103,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Livro de Feitiços Novato"
+			title: "Novice Spell Book"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -130,9 +130,9 @@
 				}
 			]
 			description: [
-				"§eSeu Primeiro Livro§r"
+				"§eYour First Book§r"
 				""
-				"O §aLivro de Feitiços Novato§r precisa de um livro e de ferramentas de ferro (machado, espada, pá e picareta). É com ele que você monta e lança feitiços."
+				"The §aNovice Spell Book§r needs a book and iron tools (axe, sword, shovel and pickaxe). It is what you use to build and cast spells."
 			]
 			tasks: [
 				{
@@ -149,7 +149,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Mesa do Escriba"
+			title: "Scribes Table"
 			dependencies: [
 				"2000000000013003"
 			]
@@ -176,7 +176,7 @@
 				}
 			]
 			description: [
-				"Na §aMesa do Escriba§r você aprende glifos gastando gemas de Source. Um glifo aprendido pode ser usado em qualquer feitiço."
+				"At the §aScribes Table§r you learn glyphs by spending Source gems. A learned glyph can be used in any spell."
 			]
 			tasks: [
 				{
@@ -193,7 +193,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Pergaminho de Feitiço"
+			title: "Spell Parchment"
 			dependencies: [
 				"2000000000013004"
 			]
@@ -220,7 +220,7 @@
 				}
 			]
 			description: [
-				"O §aPergaminho de Feitiço§r guarda um feitiço para você copiar em um livro."
+				"The §aSpell Parchment§r holds a spell for you to copy into a book."
 			]
 			tasks: [
 				{
@@ -237,7 +237,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Jarro de Source"
+			title: "Source Jar"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -264,9 +264,9 @@
 				}
 			]
 			description: [
-				"§eEnergia Mágica§r"
+				"§eMagical Energy§r"
 				""
-				"O §aJarro de Source§r armazena Source, a energia dos feitiços, e abastece construções e feitiços próximos."
+				"The §aSource Jar§r stores Source, the energy of spells, and supplies nearby builds and spells."
 			]
 			tasks: [
 				{
@@ -283,7 +283,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Relé de Source"
+			title: "Source Relay"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -310,7 +310,7 @@
 				}
 			]
 			description: [
-				"O §aRelé de Source§r transporta Source de um ponto a outro. Ligue-o com a Varinha de Domínio."
+				"The §aSource Relay§r carries Source from one point to another. Link it with the Dominion Wand."
 			]
 			tasks: [
 				{
@@ -327,7 +327,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Varinha de Domínio"
+			title: "Dominion Wand"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -354,7 +354,7 @@
 				}
 			]
 			description: [
-				"A §aVarinha de Domínio§r liga jarros e relés e também comanda familiares e criaturas aliadas."
+				"The §aDominion Wand§r links jars and relays and also commands familiars and allied creatures."
 			]
 			tasks: [
 				{
@@ -371,7 +371,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Elo de Source Agronômico"
+			title: "Agronomic Sourcelink"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -398,9 +398,9 @@
 				}
 			]
 			description: [
-				"§eFontes de Source§r"
+				"§eSources of Source§r"
 				""
-				"Os §aElos de Source§r transformam uma atividade em Source. O §aAgronômico§r produz Source a partir de plantações."
+				"§aSourcelinks§r turn an activity into Source. The §aAgronomic§r one produces Source from crops."
 			]
 			tasks: [
 				{
@@ -417,7 +417,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Elo de Source Vitálico"
+			title: "Vitalic Sourcelink"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -444,7 +444,7 @@
 				}
 			]
 			description: [
-				"O §aElo Vitálico§r produz Source a partir da vida ao redor. Veja os detalhes no Caderno."
+				"The §aVitalic Sourcelink§r produces Source from life around it. See the details in the Notebook."
 			]
 			tasks: [
 				{
@@ -461,7 +461,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Elo de Source Vulcânico"
+			title: "Volcanic Sourcelink"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -488,7 +488,7 @@
 				}
 			]
 			description: [
-				"O §aElo Vulcânico§r produz Source a partir de calor e de itens queimados. Veja os detalhes no Caderno."
+				"The §aVolcanic Sourcelink§r produces Source from heat and burned items. See the details in the Notebook."
 			]
 			tasks: [
 				{
@@ -505,7 +505,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Elo de Source Alquímico"
+			title: "Alchemical Sourcelink"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -532,7 +532,7 @@
 				}
 			]
 			description: [
-				"O §aElo Alquímico§r produz Source a partir de poções. Veja os detalhes no Caderno."
+				"The §aAlchemical Sourcelink§r produces Source from potions. See the details in the Notebook."
 			]
 			tasks: [
 				{
@@ -549,7 +549,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Elo de Source Micelial"
+			title: "Mycelial Sourcelink"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -576,7 +576,7 @@
 				}
 			]
 			description: [
-				"O §aElo Micelial§r produz Source a partir de comida. Veja os detalhes no Caderno."
+				"The §aMycelial Sourcelink§r produces Source from food. See the details in the Notebook."
 			]
 			tasks: [
 				{
@@ -593,7 +593,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Aparato de Encantamento"
+			title: "Enchanting Apparatus"
 			dependencies: [
 				"2000000000013031"
 			]
@@ -620,9 +620,9 @@
 				}
 			]
 			description: [
-				"§eMagia Avançada§r"
+				"§eAdvanced Magic§r"
 				""
-				"O §aAparato de Encantamento§r cria itens mágicos e melhora equipamentos. Ele funciona com itens colocados em §aPedestais Arcanos§r ao redor."
+				"The §aEnchanting Apparatus§r creates magic items and upgrades gear. It works with items placed on surrounding §aArcane Pedestals§r."
 			]
 			tasks: [
 				{
@@ -639,7 +639,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Pedestal Arcano"
+			title: "Arcane Pedestal"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -666,7 +666,7 @@
 				}
 			]
 			description: [
-				"Os §aPedestais Arcanos§r seguram os ingredientes do Aparato de Encantamento."
+				"§aArcane Pedestals§r hold the Enchanting Apparatus's ingredients."
 			]
 			tasks: [
 				{
@@ -683,7 +683,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Câmara de Imbuição"
+			title: "Imbuement Chamber"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -710,7 +710,7 @@
 				}
 			]
 			description: [
-				"A §aCâmara de Imbuição§r infunde Source em itens para criar materiais mágicos."
+				"The §aImbuement Chamber§r infuses items with Source to create magical materials."
 			]
 			tasks: [
 				{
@@ -727,7 +727,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Núcleo Arcano"
+			title: "Arcane Core"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -754,7 +754,7 @@
 				}
 			]
 			description: [
-				"O §aNúcleo Arcano§r é um ingrediente de várias construções e do Aparato de Encantamento."
+				"The §aArcane Core§r is an ingredient in several builds and in the Enchanting Apparatus."
 			]
 			tasks: [
 				{
@@ -771,7 +771,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Livro de Feitiços Aprendiz"
+			title: "Apprentice Spell Book"
 			dependencies: [
 				"2000000000013003"
 			]
@@ -798,7 +798,7 @@
 				}
 			]
 			description: [
-				"O §aLivro de Feitiços Aprendiz§r é o segundo nível: tem mais espaço e permite glifos de nível maior."
+				"The §aApprentice Spell Book§r is the second level: it has more room and allows higher-tier glyphs."
 			]
 			tasks: [
 				{
@@ -815,7 +815,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Livro de Feitiços Arquimago"
+			title: "Archmage Spell Book"
 			dependencies: [
 				"2000000000013034"
 			]
@@ -842,7 +842,7 @@
 				}
 			]
 			description: [
-				"O §aLivro de Feitiços Arquimago§r é o nível máximo, com glifos de tier mais alto e o maior espaço para feitiços."
+				"The §aArchmage Spell Book§r is the top level, with higher-tier glyphs and the most spell room."
 			]
 			tasks: [
 				{
@@ -859,7 +859,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Mesa de Alteração"
+			title: "Alteration Table"
 			dependencies: [
 				"2000000000013004"
 			]
@@ -886,7 +886,7 @@
 				}
 			]
 			description: [
-				"A §aMesa de Alteração§r aplica melhorias às armaduras mágicas."
+				"The §aAlteration Table§r applies upgrades to magic armor."
 			]
 			tasks: [
 				{
@@ -903,7 +903,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Coroa do Alquimista"
+			title: "Alchemist's Crown"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -930,7 +930,7 @@
 				}
 			]
 			description: [
-				"A §aCoroa do Alquimista§r é um item mágico que aparece nas receitas e no equipamento do mod."
+				"The §aAlchemist's Crown§r is a magic item that appears in the mod's recipes and gear."
 			]
 			tasks: [
 				{
@@ -947,7 +947,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Amuleto de Starbuncle"
+			title: "Starbuncle Charm"
 			dependencies: [
 				"2000000000013030"
 				"2000000000013024"
@@ -975,9 +975,9 @@
 				}
 			]
 			description: [
-				"§eFamiliares e Aliados§r"
+				"§eFamiliars and Allies§r"
 				""
-				"O §aStarbuncle§r é um ajudante que carrega itens. Use o amuleto para convocá-lo e a Varinha de Domínio para dar ordens."
+				"The §aStarbuncle§r is a helper that carries items. Use the charm to summon it and the Dominion Wand to give orders."
 			]
 			tasks: [
 				{
@@ -994,7 +994,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Amuleto de Whirlisprig"
+			title: "Whirlisprig Charm"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -1021,7 +1021,7 @@
 				}
 			]
 			description: [
-				"O §aWhirlisprig§r é um ajudante ligado a plantas e a cultivos."
+				"The §aWhirlisprig§r is a helper tied to plants and crops."
 			]
 			tasks: [
 				{
@@ -1038,7 +1038,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Amuleto de Drygmy"
+			title: "Drygmy Charm"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -1065,7 +1065,7 @@
 				}
 			]
 			description: [
-				"O §aDrygmy§r é um ajudante que gera Source ao seu redor."
+				"The §aDrygmy§r is a helper that generates Source around it."
 			]
 			tasks: [
 				{
@@ -1082,7 +1082,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Amuleto de Wixie"
+			title: "Wixie Charm"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -1109,7 +1109,7 @@
 				}
 			]
 			description: [
-				"O §aWixie§r é um ajudante ligado a poções e a fabricação."
+				"The §aWixie§r is a helper tied to potions and crafting."
 			]
 			tasks: [
 				{
@@ -1126,7 +1126,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Amuleto de Golem de Ametista"
+			title: "Amethyst Golem Charm"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -1153,7 +1153,7 @@
 				}
 			]
 			description: [
-				"O §aGolem de Ametista§r é um ajudante que coleta ametistas e cristais."
+				"The §aAmethyst Golem§r is a helper that collects amethyst and crystals."
 			]
 			tasks: [
 				{
@@ -1170,7 +1170,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Varinha Rabdomante"
+			title: "Dowsing Rod"
 			dependencies: [
 				"2000000000013002"
 			]
@@ -1197,9 +1197,9 @@
 				}
 			]
 			description: [
-				"§eFerramentas§r"
+				"§eTools§r"
 				""
-				"A §aVarinha Rabdomante§r ajuda a encontrar minérios e blocos a distância."
+				"The §aDowsing Rod§r helps find ores and blocks from a distance."
 			]
 			tasks: [
 				{
@@ -1216,7 +1216,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Espada do Encantador"
+			title: "Enchanter's Sword"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -1243,7 +1243,7 @@
 				}
 			]
 			description: [
-				"A §aEspada do Encantador§r é uma arma mágica com bônus ligados a feitiços."
+				"The §aEnchanter's Sword§r is a magic weapon with bonuses tied to spells."
 			]
 			tasks: [
 				{
@@ -1260,7 +1260,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Escudo do Encantador"
+			title: "Enchanter's Shield"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -1287,7 +1287,7 @@
 				}
 			]
 			description: [
-				"O §aEscudo do Encantador§r é um escudo mágico do Ars Nouveau."
+				"The §aEnchanter's Shield§r is a magic shield from Ars Nouveau."
 			]
 			tasks: [
 				{
@@ -1304,7 +1304,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Pergaminho de Teletransporte"
+			title: "Warp Scroll"
 			dependencies: [
 				"2000000000013030"
 			]
@@ -1331,7 +1331,7 @@
 				}
 			]
 			description: [
-				"O §aPergaminho de Teletransporte§r leva você a um ponto marcado, gastando o pergaminho."
+				"The §aWarp Scroll§r takes you to a marked point, using up the scroll."
 			]
 			tasks: [
 				{
@@ -1348,7 +1348,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Jarro de Criaturas"
+			title: "Mob Jar"
 			dependencies: [
 				"2000000000013022"
 			]
@@ -1375,7 +1375,7 @@
 				}
 			]
 			description: [
-				"O §aJarro de Criaturas§r guarda uma criatura e permite colher o que ela solta sem precisar caçá-la."
+				"The §aMob Jar§r holds a creature and lets you harvest what it drops without hunting it."
 			]
 			tasks: [
 				{
@@ -1392,7 +1392,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Jarro de Poções"
+			title: "Potion Jar"
 			dependencies: [
 				"2000000000013022"
 				"2000000000013032"
@@ -1420,7 +1420,7 @@
 				}
 			]
 			description: [
-				"O §aJarro de Poções§r armazena poções e as guarda para uso em construções do mod."
+				"The §aPotion Jar§r stores potions and keeps them for use in the mod's builds."
 			]
 			tasks: [
 				{
@@ -1437,7 +1437,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Mistura de Poções"
+			title: "Potion Melder"
 			dependencies: [
 				"2000000000013048"
 			]
@@ -1464,7 +1464,7 @@
 				}
 			]
 			description: [
-				"O §aMisturador de Poções§r combina poções de dois jarros em uma só."
+				"The §aPotion Melder§r combines potions from two jars into one."
 			]
 			tasks: [
 				{
@@ -1481,7 +1481,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Braseiro Ritual"
+			title: "Ritual Brazier"
 			dependencies: [
 				"2000000000013031"
 			]
@@ -1508,9 +1508,9 @@
 				}
 			]
 			description: [
-				"§eRituais§r"
+				"§eRituals§r"
 				""
-				"O §aBraseiro Ritual§r é o centro dos rituais: ele recebe uma tábua de ritual e os itens necessários para realizá-lo."
+				"The §aRitual Brazier§r is the center of rituals: it receives a ritual tablet and the items needed to perform it."
 			]
 			tasks: [
 				{

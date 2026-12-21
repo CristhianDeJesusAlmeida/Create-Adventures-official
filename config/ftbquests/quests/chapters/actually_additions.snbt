@@ -57,7 +57,7 @@
 	]
 	quests: [
 		{
-			title: "Reconstrutor Atômico"
+			title: "Atomic Reconstructor"
 			dependencies: [
 				"2000000000093002"
 			]
@@ -87,7 +87,7 @@
 			x: 0.0d
 			y: 3.4d
 			description: [
-				"Transforma itens com lasers e lentes. Ele é o coração do Actually Additions."
+				"Transforms items with lasers and lenses. It is the heart of Actually Additions."
 			]
 			tasks: [
 				{
@@ -101,7 +101,7 @@
 			]
 		}
 		{
-			title: "Lente"
+			title: "Lens"
 			dependencies: [
 				"2000000000860018"
 				"2000000000860001"
@@ -132,7 +132,7 @@
 			x: 7.8d
 			y: 3.4d
 			description: [
-				"Peça que define o que o reconstrutor faz."
+				"The part that defines what the reconstructor does."
 			]
 			tasks: [
 				{
@@ -146,7 +146,7 @@
 			]
 		}
 		{
-			title: "Cristal Restonia"
+			title: "Restonia Crystal"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -176,7 +176,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Cristal vermelho, base da energia do mod."
+				"A red crystal, the base of the mod's energy."
 			]
 			tasks: [
 				{
@@ -190,7 +190,7 @@
 			]
 		}
 		{
-			title: "Cristal Palis"
+			title: "Palis Crystal"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -220,7 +220,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Cristal azul."
+				"A blue crystal."
 			]
 			tasks: [
 				{
@@ -234,7 +234,7 @@
 			]
 		}
 		{
-			title: "Cristal Diamatine"
+			title: "Diamatine Crystal"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -264,7 +264,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Cristal azul-claro."
+				"A light blue crystal."
 			]
 			tasks: [
 				{
@@ -278,7 +278,7 @@
 			]
 		}
 		{
-			title: "Cristal do Vazio"
+			title: "Void Crystal"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -308,7 +308,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Cristal preto."
+				"A black crystal."
 			]
 			tasks: [
 				{
@@ -322,7 +322,7 @@
 			]
 		}
 		{
-			title: "Cristal Emeradic"
+			title: "Emeradic Crystal"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -352,7 +352,7 @@
 			x: 5.2d
 			y: 1.1d
 			description: [
-				"Cristal verde."
+				"A green crystal."
 			]
 			tasks: [
 				{
@@ -366,7 +366,7 @@
 			]
 		}
 		{
-			title: "Cristal Enori"
+			title: "Enori Crystal"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -396,7 +396,7 @@
 			x: 5.2d
 			y: 3.4d
 			description: [
-				"Cristal branco."
+				"A white crystal."
 			]
 			tasks: [
 				{
@@ -410,7 +410,7 @@
 			]
 		}
 		{
-			title: "Fortalecedor"
+			title: "Empowerer"
 			dependencies: [
 				"2000000000860028"
 				"2000000000860003"
@@ -441,7 +441,7 @@
 			x: 13.0d
 			y: 3.4d
 			description: [
-				"Fortalece cristais e sementes usando energia e itens em pedestais."
+				"Empowers crystals and seeds using energy and items on pedestals."
 			]
 			tasks: [
 				{
@@ -455,7 +455,7 @@
 			]
 		}
 		{
-			title: "Cristal Restonia Fortalecido"
+			title: "Empowered Restonia Crystal"
 			dependencies: [
 				"2000000000860003"
 				"2000000000860009"
@@ -486,7 +486,7 @@
 			x: 15.6d
 			y: 1.1d
 			description: [
-				"Versão mais forte do cristal vermelho."
+				"A stronger version of the red crystal."
 			]
 			tasks: [
 				{
@@ -500,7 +500,7 @@
 			]
 		}
 		{
-			title: "Cristal Palis Fortalecido"
+			title: "Empowered Palis Crystal"
 			dependencies: [
 				"2000000000860004"
 				"2000000000860009"
@@ -531,7 +531,7 @@
 			x: 15.6d
 			y: 5.8d
 			description: [
-				"Versão mais forte do cristal azul."
+				"A stronger version of the blue crystal."
 			]
 			tasks: [
 				{
@@ -545,7 +545,7 @@
 			]
 		}
 		{
-			title: "Cristal Diamatine Fortalecido"
+			title: "Empowered Diamatine Crystal"
 			dependencies: [
 				"2000000000860005"
 				"2000000000860009"
@@ -576,7 +576,7 @@
 			x: 18.2d
 			y: 3.4d
 			description: [
-				"Versão mais forte do cristal azul-claro."
+				"A stronger version of the light blue crystal."
 			]
 			tasks: [
 				{
@@ -590,7 +590,7 @@
 			]
 		}
 		{
-			title: "Cristal do Vazio Fortalecido"
+			title: "Empowered Void Crystal"
 			dependencies: [
 				"2000000000860006"
 				"2000000000860009"
@@ -621,7 +621,7 @@
 			x: 18.2d
 			y: 5.8d
 			description: [
-				"Versão mais forte do cristal preto."
+				"A stronger version of the black crystal."
 			]
 			tasks: [
 				{
@@ -635,7 +635,7 @@
 			]
 		}
 		{
-			title: "Cristal Emeradic Fortalecido"
+			title: "Empowered Emeradic Crystal"
 			dependencies: [
 				"2000000000860007"
 				"2000000000860009"
@@ -666,7 +666,7 @@
 			x: 15.6d
 			y: 3.4d
 			description: [
-				"Versão mais forte do cristal verde."
+				"A stronger version of the green crystal."
 			]
 			tasks: [
 				{
@@ -680,7 +680,7 @@
 			]
 		}
 		{
-			title: "Cristal Enori Fortalecido"
+			title: "Empowered Enori Crystal"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860009"
@@ -711,7 +711,7 @@
 			x: 18.2d
 			y: 1.1d
 			description: [
-				"Versão mais forte do cristal branco."
+				"A stronger version of the white crystal."
 			]
 			tasks: [
 				{
@@ -725,7 +725,7 @@
 			]
 		}
 		{
-			title: "Lente de Desencantamento"
+			title: "Disenchanting Lens"
 			dependencies: [
 				"2000000000860002"
 				"2000000000093004"
@@ -757,7 +757,7 @@
 			x: 20.8d
 			y: 3.4d
 			description: [
-				"Tira encantamentos dos itens."
+				"Removes enchantments from items."
 			]
 			tasks: [
 				{
@@ -771,7 +771,7 @@
 			]
 		}
 		{
-			title: "Lente do Minerador"
+			title: "Miner's Lens"
 			dependencies: [
 				"2000000000860018"
 				"2000000000860002"
@@ -802,7 +802,7 @@
 			x: 10.4d
 			y: 3.4d
 			description: [
-				"Faz o reconstrutor minerar minérios do subsolo."
+				"Makes the reconstructor mine ores from underground."
 			]
 			tasks: [
 				{
@@ -816,7 +816,7 @@
 			]
 		}
 		{
-			title: "Quartzo Negro"
+			title: "Black Quartz"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -846,7 +846,7 @@
 			x: 5.2d
 			y: 5.8d
 			description: [
-				"Quartzo escuro, usado em muitas peças."
+				"Dark quartz, used in many parts."
 			]
 			tasks: [
 				{
@@ -860,7 +860,7 @@
 			]
 		}
 		{
-			title: "Gerador a Carvão"
+			title: "Coal Generator"
 			dependencies: [
 				"2000000000860003"
 			]
@@ -890,7 +890,7 @@
 			x: 28.0d
 			y: 0.0d
 			description: [
-				"Queima carvão para gerar energia."
+				"Burns coal to generate power."
 			]
 			tasks: [
 				{
@@ -904,7 +904,7 @@
 			]
 		}
 		{
-			title: "Gerador de Folhas"
+			title: "Leaf Generator"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860019"
@@ -935,7 +935,7 @@
 			x: 30.6d
 			y: 0.0d
 			description: [
-				"Gera energia comendo folhas."
+				"Generates power by eating leaves."
 			]
 			tasks: [
 				{
@@ -949,7 +949,7 @@
 			]
 		}
 		{
-			title: "Gerador a Óleo"
+			title: "Oil Generator"
 			dependencies: [
 				"2000000000860019"
 				"2000000000860025"
@@ -980,7 +980,7 @@
 			x: 38.4d
 			y: 2.3d
 			description: [
-				"Queima óleo de canola refinado."
+				"Burns refined canola oil."
 			]
 			tasks: [
 				{
@@ -994,7 +994,7 @@
 			]
 		}
 		{
-			title: "Sementes de Canola"
+			title: "Canola Seeds"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -1024,7 +1024,7 @@
 			x: 25.4d
 			y: 3.4d
 			description: [
-				"Plante para obter canola."
+				"Plant to get canola."
 			]
 			tasks: [
 				{
@@ -1038,7 +1038,7 @@
 			]
 		}
 		{
-			title: "Prensa de Canola"
+			title: "Canola Press"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860003"
@@ -1069,7 +1069,7 @@
 			x: 28.0d
 			y: 2.3d
 			description: [
-				"Espreme canola e gera óleo."
+				"Presses canola into oil."
 			]
 			tasks: [
 				{
@@ -1083,7 +1083,7 @@
 			]
 		}
 		{
-			title: "Barril de Fermentação"
+			title: "Fermenting Barrel"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860023"
@@ -1114,7 +1114,7 @@
 			x: 30.6d
 			y: 4.6d
 			description: [
-				"Refina o óleo de canola."
+				"Refines canola oil."
 			]
 			tasks: [
 				{
@@ -1128,7 +1128,7 @@
 			]
 		}
 		{
-			title: "Óleo de Canola Refinado"
+			title: "Refined Canola Oil"
 			dependencies: [
 				"2000000000860024"
 			]
@@ -1158,7 +1158,7 @@
 			x: 35.8d
 			y: 3.4d
 			description: [
-				"Combustível do gerador a óleo."
+				"Fuel for the oil generator."
 			]
 			tasks: [
 				{
@@ -1172,7 +1172,7 @@
 			]
 		}
 		{
-			title: "Biorreator"
+			title: "Bioreactor"
 			dependencies: [
 				"2000000000860015"
 				"2000000000860019"
@@ -1203,7 +1203,7 @@
 			x: 41.0d
 			y: 1.1d
 			description: [
-				"Gera energia a partir de plantas."
+				"Generates power from plants."
 			]
 			tasks: [
 				{
@@ -1217,7 +1217,7 @@
 			]
 		}
 		{
-			title: "Bateria Simples"
+			title: "Single Battery"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860003"
@@ -1248,7 +1248,7 @@
 			x: 28.0d
 			y: 4.6d
 			description: [
-				"Guarda energia."
+				"Stores power."
 			]
 			tasks: [
 				{
@@ -1262,7 +1262,7 @@
 			]
 		}
 		{
-			title: "Bateria Dupla"
+			title: "Double Battery"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860027"
@@ -1293,7 +1293,7 @@
 			x: 30.6d
 			y: 6.9d
 			description: [
-				"Guarda mais energia."
+				"Stores more power."
 			]
 			tasks: [
 				{
@@ -1307,7 +1307,7 @@
 			]
 		}
 		{
-			title: "Bateria Tripla"
+			title: "Triple Battery"
 			dependencies: [
 				"2000000000860015"
 				"2000000000860028"
@@ -1338,7 +1338,7 @@
 			x: 41.0d
 			y: 5.8d
 			description: [
-				"Guarda mais energia."
+				"Stores more power."
 			]
 			tasks: [
 				{
@@ -1352,7 +1352,7 @@
 			]
 		}
 		{
-			title: "Bateria Quádrupla"
+			title: "Quadruple Battery"
 			dependencies: [
 				"2000000000860015"
 				"2000000000860029"
@@ -1383,7 +1383,7 @@
 			x: 43.6d
 			y: 3.4d
 			description: [
-				"Guarda mais energia."
+				"Stores more power."
 			]
 			tasks: [
 				{
@@ -1397,7 +1397,7 @@
 			]
 		}
 		{
-			title: "Bateria Quíntupla"
+			title: "Quintuple Battery"
 			dependencies: [
 				"2000000000860012"
 				"2000000000860030"
@@ -1428,7 +1428,7 @@
 			x: 46.2d
 			y: 3.4d
 			description: [
-				"A maior bateria portátil."
+				"The largest portable battery."
 			]
 			tasks: [
 				{
@@ -1442,7 +1442,7 @@
 			]
 		}
 		{
-			title: "Caixa de Baterias"
+			title: "Battery Box"
 			dependencies: [
 				"2000000000860039"
 				"2000000000860040"
@@ -1474,7 +1474,7 @@
 			x: 38.4d
 			y: 4.6d
 			description: [
-				"Guarda e carrega baterias."
+				"Stores and charges batteries."
 			]
 			tasks: [
 				{
@@ -1488,7 +1488,7 @@
 			]
 		}
 		{
-			title: "Retransmissor de Energia"
+			title: "Energy Laser Relay"
 			dependencies: [
 				"2000000000860003"
 			]
@@ -1518,7 +1518,7 @@
 			x: 28.0d
 			y: 6.9d
 			description: [
-				"Leva energia por lasers."
+				"Carries power by laser."
 			]
 			tasks: [
 				{
@@ -1532,7 +1532,7 @@
 			]
 		}
 		{
-			title: "Retransmissor de Energia Avançado"
+			title: "Advanced Energy Laser Relay"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860033"
@@ -1564,7 +1564,7 @@
 			x: 33.2d
 			y: 2.3d
 			description: [
-				"Retransmissor mais potente."
+				"A more powerful relay."
 			]
 			tasks: [
 				{
@@ -1578,7 +1578,7 @@
 			]
 		}
 		{
-			title: "Retransmissor de Energia Extremo"
+			title: "Extreme Energy Laser Relay"
 			dependencies: [
 				"2000000000860012"
 				"2000000000860034"
@@ -1610,7 +1610,7 @@
 			x: 41.0d
 			y: 3.4d
 			description: [
-				"O retransmissor mais potente."
+				"The most powerful relay."
 			]
 			tasks: [
 				{
@@ -1624,7 +1624,7 @@
 			]
 		}
 		{
-			title: "Retransmissor de Itens"
+			title: "Item Laser Relay"
 			dependencies: [
 				"2000000000860037"
 				"2000000000860033"
@@ -1655,7 +1655,7 @@
 			x: 35.8d
 			y: 5.8d
 			description: [
-				"Leva itens por lasers."
+				"Carries items by laser."
 			]
 			tasks: [
 				{
@@ -1669,7 +1669,7 @@
 			]
 		}
 		{
-			title: "Retransmissor de Fluidos"
+			title: "Fluid Laser Relay"
 			dependencies: [
 				"2000000000860033"
 			]
@@ -1699,7 +1699,7 @@
 			x: 33.2d
 			y: 4.6d
 			description: [
-				"Leva fluidos por lasers."
+				"Carries fluids by laser."
 			]
 			tasks: [
 				{
@@ -1713,7 +1713,7 @@
 			]
 		}
 		{
-			title: "Chave de Laser"
+			title: "Laser Wrench"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860033"
@@ -1744,7 +1744,7 @@
 			x: 33.2d
 			y: 6.9d
 			description: [
-				"Liga os retransmissores entre si."
+				"Links the relays to each other."
 			]
 			tasks: [
 				{
@@ -1758,7 +1758,7 @@
 			]
 		}
 		{
-			title: "Energizador"
+			title: "Energizer"
 			dependencies: [
 				"2000000000860003"
 				"2000000000860027"
@@ -1789,7 +1789,7 @@
 			x: 33.2d
 			y: 0.0d
 			description: [
-				"Carrega itens com energia."
+				"Charges items with energy."
 			]
 			tasks: [
 				{
@@ -1803,7 +1803,7 @@
 			]
 		}
 		{
-			title: "Esgotador"
+			title: "Enervator"
 			dependencies: [
 				"2000000000860003"
 				"2000000000860039"
@@ -1834,7 +1834,7 @@
 			x: 35.8d
 			y: 1.1d
 			description: [
-				"Tira a energia de itens."
+				"Drains energy from items."
 			]
 			tasks: [
 				{
@@ -1848,7 +1848,7 @@
 			]
 		}
 		{
-			title: "Coletor de Calor"
+			title: "Heat Collector"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860019"
@@ -1879,7 +1879,7 @@
 			x: 30.6d
 			y: 2.3d
 			description: [
-				"Gera energia com lava."
+				"Generates power from lava."
 			]
 			tasks: [
 				{
@@ -1893,7 +1893,7 @@
 			]
 		}
 		{
-			title: "Triturador"
+			title: "Crusher"
 			dependencies: [
 				"2000000000860003"
 				"2000000000860019"
@@ -1924,7 +1924,7 @@
 			x: 0.0d
 			y: 11.7d
 			description: [
-				"Tritura minérios em pó, dobrando o rendimento."
+				"Crushes ores into dust, doubling the yield."
 			]
 			tasks: [
 				{
@@ -1938,7 +1938,7 @@
 			]
 		}
 		{
-			title: "Triturador Duplo"
+			title: "Double Crusher"
 			dependencies: [
 				"2000000000860042"
 			]
@@ -1968,7 +1968,7 @@
 			x: 5.2d
 			y: 11.7d
 			description: [
-				"Duas trituradoras em uma."
+				"Two crushers in one."
 			]
 			tasks: [
 				{
@@ -1982,7 +1982,7 @@
 			]
 		}
 		{
-			title: "Fornalha Elétrica"
+			title: "Powered Furnace"
 			dependencies: [
 				"2000000000860008"
 				"1000000000000006"
@@ -2014,7 +2014,7 @@
 			x: 0.0d
 			y: 14.0d
 			description: [
-				"Funde itens com energia."
+				"Smelts items with power."
 			]
 			tasks: [
 				{
@@ -2028,7 +2028,7 @@
 			]
 		}
 		{
-			title: "Fazendeiro"
+			title: "Farmer"
 			dependencies: [
 				"2000000000860044"
 			]
@@ -2058,7 +2058,7 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Planta e colhe sozinho."
+				"Plants and harvests on its own."
 			]
 			tasks: [
 				{
@@ -2072,7 +2072,7 @@
 			]
 		}
 		{
-			title: "Colocador Automático"
+			title: "Block Placer"
 			dependencies: [
 				"2000000000860004"
 				"2000000000860019"
@@ -2103,7 +2103,7 @@
 			x: 0.0d
 			y: 16.3d
 			description: [
-				"Coloca blocos à frente."
+				"Places blocks in front of it."
 			]
 			tasks: [
 				{
@@ -2117,7 +2117,7 @@
 			]
 		}
 		{
-			title: "Quebrador Automático"
+			title: "Block Breaker"
 			dependencies: [
 				"2000000000860006"
 				"2000000000860019"
@@ -2148,7 +2148,7 @@
 			x: 0.0d
 			y: 18.6d
 			description: [
-				"Quebra blocos à frente."
+				"Breaks blocks in front of it."
 			]
 			tasks: [
 				{
@@ -2162,7 +2162,7 @@
 			]
 		}
 		{
-			title: "Largador de Precisão"
+			title: "Precision Dropper"
 			dependencies: [
 				"2000000000860004"
 				"2000000000860019"
@@ -2193,7 +2193,7 @@
 			x: 0.0d
 			y: 20.9d
 			description: [
-				"Larga itens com precisão."
+				"Drops items with precision."
 			]
 			tasks: [
 				{
@@ -2207,7 +2207,7 @@
 			]
 		}
 		{
-			title: "Alimentador Automático"
+			title: "Auto Feeder"
 			dependencies: [
 				"2000000000860019"
 			]
@@ -2237,7 +2237,7 @@
 			x: 2.6d
 			y: 11.7d
 			description: [
-				"Alimenta animais por perto."
+				"Feeds nearby animals."
 			]
 			tasks: [
 				{
@@ -2251,7 +2251,7 @@
 			]
 		}
 		{
-			title: "Coletor de Fluidos"
+			title: "Fluid Collector"
 			dependencies: [
 				"2000000000093001"
 				"2000000000860047"
@@ -2283,7 +2283,7 @@
 			x: 5.2d
 			y: 16.3d
 			description: [
-				"Coleta fluidos do mundo."
+				"Collects fluids from the world."
 			]
 			tasks: [
 				{
@@ -2297,7 +2297,7 @@
 			]
 		}
 		{
-			title: "Colocador de Fluidos"
+			title: "Fluid Placer"
 			dependencies: [
 				"2000000000093001"
 				"2000000000860046"
@@ -2329,7 +2329,7 @@
 			x: 7.8d
 			y: 15.1d
 			description: [
-				"Coloca fluidos no mundo."
+				"Places fluids in the world."
 			]
 			tasks: [
 				{
@@ -2343,7 +2343,7 @@
 			]
 		}
 		{
-			title: "Escavador Vertical"
+			title: "Vertical Digger"
 			dependencies: [
 				"2000000000860013"
 				"2000000000860047"
@@ -2374,7 +2374,7 @@
 			x: 10.4d
 			y: 14.0d
 			description: [
-				"Escava para baixo."
+				"Digs downward."
 			]
 			tasks: [
 				{
@@ -2388,7 +2388,7 @@
 			]
 		}
 		{
-			title: "Quebrador de Longo Alcance"
+			title: "Long-Range Breaker"
 			dependencies: [
 				"2000000000860047"
 				"2000000000860006"
@@ -2419,7 +2419,7 @@
 			x: 5.2d
 			y: 18.6d
 			description: [
-				"Quebra blocos mais longe."
+				"Breaks blocks from farther away."
 			]
 			tasks: [
 				{
@@ -2433,7 +2433,7 @@
 			]
 		}
 		{
-			title: "Coletor de Longo Alcance"
+			title: "Long-Range Collector"
 			dependencies: [
 				"2000000000860006"
 				"2000000000860019"
@@ -2464,7 +2464,7 @@
 			x: 2.6d
 			y: 14.0d
 			description: [
-				"Coleta itens num raio."
+				"Collects items in a radius."
 			]
 			tasks: [
 				{
@@ -2478,7 +2478,7 @@
 			]
 		}
 		{
-			title: "Solidificador de Experiência"
+			title: "Experience Solidifier"
 			dependencies: [
 				"2000000000860019"
 			]
@@ -2508,7 +2508,7 @@
 			x: 2.6d
 			y: 16.3d
 			description: [
-				"Transforma experiência em itens."
+				"Turns experience into items."
 			]
 			tasks: [
 				{
@@ -2522,7 +2522,7 @@
 			]
 		}
 		{
-			title: "Controlador da Fábrica de Lava"
+			title: "Lava Factory Controller"
 			dependencies: [
 				"2000000000860050"
 			]
@@ -2552,7 +2552,7 @@
 			x: 7.8d
 			y: 17.4d
 			description: [
-				"Fabrica lava com energia."
+				"Makes lava using power."
 			]
 			tasks: [
 				{
@@ -2566,7 +2566,7 @@
 			]
 		}
 		{
-			title: "Interface de Itens"
+			title: "Item Interface"
 			dependencies: [
 				"2000000000860003"
 				"2000000000860019"
@@ -2597,7 +2597,7 @@
 			x: 2.6d
 			y: 18.6d
 			description: [
-				"Dá acesso a inventários."
+				"Gives access to inventories."
 			]
 			tasks: [
 				{
@@ -2611,7 +2611,7 @@
 			]
 		}
 		{
-			title: "Filtro de Itens"
+			title: "Item Filter"
 			dependencies: [
 				"2000000000860018"
 				"2000000000860057"
@@ -2642,7 +2642,7 @@
 			x: 5.2d
 			y: 20.9d
 			description: [
-				"Filtra itens nas máquinas."
+				"Filters items in machines."
 			]
 			tasks: [
 				{
@@ -2656,7 +2656,7 @@
 			]
 		}
 		{
-			title: "Absorvedor de Choque"
+			title: "Shock Suppressor"
 			dependencies: [
 				"2000000000860013"
 				"2000000000860019"
@@ -2687,7 +2687,7 @@
 			x: 10.4d
 			y: 16.3d
 			description: [
-				"Evita explosões em cadeia."
+				"Prevents chain explosions."
 			]
 			tasks: [
 				{
@@ -2701,7 +2701,7 @@
 			]
 		}
 		{
-			title: "Interface do Jogador"
+			title: "Player Interface"
 			dependencies: [
 				"2000000000860012"
 				"2000000000860057"
@@ -2732,7 +2732,7 @@
 			x: 10.4d
 			y: 18.6d
 			description: [
-				"Dá acesso ao inventário de um jogador."
+				"Gives access to a player's inventory."
 			]
 			tasks: [
 				{
@@ -2746,7 +2746,7 @@
 			]
 		}
 		{
-			title: "Controlador de Lâmpadas"
+			title: "Lamp Controller"
 			dependencies: [
 				"2000000000860003"
 				"2000000000860019"
@@ -2777,7 +2777,7 @@
 			x: 2.6d
 			y: 20.9d
 			description: [
-				"Liga lâmpadas coloridas."
+				"Switches colored lamps."
 			]
 			tasks: [
 				{
@@ -2791,7 +2791,7 @@
 			]
 		}
 		{
-			title: "AIOT de Madeira"
+			title: "Wooden AIOT"
 			dependencies: [
 				"2000000000860003"
 			]
@@ -2821,7 +2821,7 @@
 			x: 17.6d
 			y: 14.0d
 			description: [
-				"Ferramenta tudo em um de madeira."
+				"A wooden all-in-one tool."
 			]
 			tasks: [
 				{
@@ -2835,7 +2835,7 @@
 			]
 		}
 		{
-			title: "AIOT de Pedra"
+			title: "Stone AIOT"
 			dependencies: [
 				"1000000000000005"
 				"2000000000860062"
@@ -2866,7 +2866,7 @@
 			x: 22.8d
 			y: 14.0d
 			description: [
-				"Ferramenta tudo em um de pedra."
+				"A stone all-in-one tool."
 			]
 			tasks: [
 				{
@@ -2880,7 +2880,7 @@
 			]
 		}
 		{
-			title: "AIOT de Ferro"
+			title: "Iron AIOT"
 			dependencies: [
 				"2000000000860063"
 			]
@@ -2910,7 +2910,7 @@
 			x: 25.4d
 			y: 14.0d
 			description: [
-				"Ferramenta tudo em um de ferro."
+				"An iron all-in-one tool."
 			]
 			tasks: [
 				{
@@ -2924,7 +2924,7 @@
 			]
 		}
 		{
-			title: "AIOT de Ouro"
+			title: "Golden AIOT"
 			dependencies: [
 				"2000000000860064"
 			]
@@ -2954,7 +2954,7 @@
 			x: 28.0d
 			y: 15.1d
 			description: [
-				"Ferramenta tudo em um de ouro."
+				"A gold all-in-one tool."
 			]
 			tasks: [
 				{
@@ -2968,7 +2968,7 @@
 			]
 		}
 		{
-			title: "AIOT de Diamante"
+			title: "Diamond AIOT"
 			dependencies: [
 				"2000000000093003"
 				"2000000000860065"
@@ -2999,7 +2999,7 @@
 			x: 30.6d
 			y: 11.7d
 			description: [
-				"Ferramenta tudo em um de diamante."
+				"A diamond all-in-one tool."
 			]
 			tasks: [
 				{
@@ -3013,7 +3013,7 @@
 			]
 		}
 		{
-			title: "AIOT de Netherite"
+			title: "Netherite AIOT"
 			dependencies: [
 				"2000000000860066"
 			]
@@ -3043,7 +3043,7 @@
 			x: 35.8d
 			y: 11.7d
 			description: [
-				"A melhor ferramenta tudo em um."
+				"The best all-in-one tool."
 			]
 			tasks: [
 				{
@@ -3057,7 +3057,7 @@
 			]
 		}
 		{
-			title: "Núcleo da Furadeira"
+			title: "Drill Core"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860003"
@@ -3090,7 +3090,7 @@
 			x: 28.0d
 			y: 17.4d
 			description: [
-				"Peça central da furadeira."
+				"The central part of the drill."
 			]
 			tasks: [
 				{
@@ -3104,7 +3104,7 @@
 			]
 		}
 		{
-			title: "Aumento de Velocidade I"
+			title: "Speed Upgrade I"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860003"
@@ -3136,7 +3136,7 @@
 			x: 30.6d
 			y: 14.0d
 			description: [
-				"Furadeira mais rápida."
+				"A faster drill."
 			]
 			tasks: [
 				{
@@ -3150,7 +3150,7 @@
 			]
 		}
 		{
-			title: "Aumento de Velocidade II"
+			title: "Speed Upgrade II"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860069"
@@ -3181,7 +3181,7 @@
 			x: 35.8d
 			y: 18.6d
 			description: [
-				"Furadeira mais rápida."
+				"A faster drill."
 			]
 			tasks: [
 				{
@@ -3195,7 +3195,7 @@
 			]
 		}
 		{
-			title: "Aumento de Velocidade III"
+			title: "Speed Upgrade III"
 			dependencies: [
 				"2000000000860015"
 				"2000000000860012"
@@ -3227,7 +3227,7 @@
 			x: 38.4d
 			y: 16.3d
 			description: [
-				"Furadeira mais rápida."
+				"A faster drill."
 			]
 			tasks: [
 				{
@@ -3241,7 +3241,7 @@
 			]
 		}
 		{
-			title: "Aumento de Área I"
+			title: "Area Upgrade I"
 			dependencies: [
 				"2000000000860005"
 				"2000000000860008"
@@ -3273,7 +3273,7 @@
 			x: 30.6d
 			y: 16.3d
 			description: [
-				"Fura 3x3."
+				"Drills 3x3."
 			]
 			tasks: [
 				{
@@ -3287,7 +3287,7 @@
 			]
 		}
 		{
-			title: "Aumento de Área II"
+			title: "Area Upgrade II"
 			dependencies: [
 				"2000000000860005"
 				"2000000000860015"
@@ -3319,7 +3319,7 @@
 			x: 35.8d
 			y: 20.9d
 			description: [
-				"Fura 5x5."
+				"Drills 5x5."
 			]
 			tasks: [
 				{
@@ -3333,7 +3333,7 @@
 			]
 		}
 		{
-			title: "Aumento de Fortuna I"
+			title: "Fortune Upgrade I"
 			dependencies: [
 				"2000000000860068"
 			]
@@ -3363,7 +3363,7 @@
 			x: 30.6d
 			y: 18.6d
 			description: [
-				"Dá fortuna à furadeira."
+				"Gives the drill Fortune."
 			]
 			tasks: [
 				{
@@ -3377,7 +3377,7 @@
 			]
 		}
 		{
-			title: "Aumento de Toque Suave"
+			title: "Silk Touch Upgrade"
 			dependencies: [
 				"2000000000860007"
 				"2000000000860005"
@@ -3409,7 +3409,7 @@
 			x: 30.6d
 			y: 20.9d
 			description: [
-				"Dá toque suave à furadeira."
+				"Gives the drill Silk Touch."
 			]
 			tasks: [
 				{
@@ -3423,7 +3423,7 @@
 			]
 		}
 		{
-			title: "Óculos do Engenheiro"
+			title: "Engineer's Goggles"
 			dependencies: [
 				"2000000000860003"
 				"2000000000860001"
@@ -3454,7 +3454,7 @@
 			x: 17.6d
 			y: 16.3d
 			description: [
-				"Mostram informações das máquinas."
+				"Show machine information."
 			]
 			tasks: [
 				{
@@ -3468,7 +3468,7 @@
 			]
 		}
 		{
-			title: "Anel"
+			title: "Ring"
 			dependencies: [
 				"2000000000860015"
 			]
@@ -3498,7 +3498,7 @@
 			x: 33.2d
 			y: 12.8d
 			description: [
-				"Base dos anéis mágicos."
+				"The base of the magic rings."
 			]
 			tasks: [
 				{
@@ -3512,7 +3512,7 @@
 			]
 		}
 		{
-			title: "Anel do Crescimento"
+			title: "Ring of Growth"
 			dependencies: [
 				"2000000000860015"
 				"2000000000860077"
@@ -3543,7 +3543,7 @@
 			x: 35.8d
 			y: 14.0d
 			description: [
-				"Acelera plantas por perto."
+				"Speeds up nearby plants."
 			]
 			tasks: [
 				{
@@ -3557,7 +3557,7 @@
 			]
 		}
 		{
-			title: "Anel de Magnetismo"
+			title: "Magnetic Ring"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860077"
@@ -3589,7 +3589,7 @@
 			x: 35.8d
 			y: 16.3d
 			description: [
-				"Atrai itens."
+				"Attracts items."
 			]
 			tasks: [
 				{
@@ -3603,7 +3603,7 @@
 			]
 		}
 		{
-			title: "Cajado de Teleporte"
+			title: "Teleport Staff"
 			dependencies: [
 				"2000000000860027"
 				"2000000000860012"
@@ -3636,7 +3636,7 @@
 			x: 33.2d
 			y: 15.1d
 			description: [
-				"Teleporta você para onde olha."
+				"Teleports you to where you look."
 			]
 			tasks: [
 				{
@@ -3650,7 +3650,7 @@
 			]
 		}
 		{
-			title: "Saco do Viajante"
+			title: "Traveler's Sack"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -3680,7 +3680,7 @@
 			x: 15.0d
 			y: 14.0d
 			description: [
-				"Mochila que guarda itens."
+				"A backpack that stores items."
 			]
 			tasks: [
 				{
@@ -3694,7 +3694,7 @@
 			]
 		}
 		{
-			title: "Saco do Vazio"
+			title: "Void Sack"
 			dependencies: [
 				"2000000000860081"
 			]
@@ -3724,7 +3724,7 @@
 			x: 17.6d
 			y: 18.6d
 			description: [
-				"Saco que descarta o que entra."
+				"A sack that discards whatever goes in."
 			]
 			tasks: [
 				{
@@ -3738,7 +3738,7 @@
 			]
 		}
 		{
-			title: "Soprador de Folhas"
+			title: "Leaf Blower"
 			dependencies: [
 				"2000000000860008"
 				"2000000000860001"
@@ -3769,7 +3769,7 @@
 			x: 20.2d
 			y: 14.0d
 			description: [
-				"Corta folhas ao redor."
+				"Cuts leaves around you."
 			]
 			tasks: [
 				{
@@ -3783,7 +3783,7 @@
 			]
 		}
 		{
-			title: "Conector Fantasma"
+			title: "Phantom Connector"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -3813,7 +3813,7 @@
 			x: 15.0d
 			y: 16.3d
 			description: [
-				"Liga blocos distantes."
+				"Links distant blocks."
 			]
 			tasks: [
 				{
@@ -3827,7 +3827,7 @@
 			]
 		}
 		{
-			title: "Face de Itens Fantasma"
+			title: "Phantom Item Face"
 			dependencies: [
 				"2000000000860084"
 			]
@@ -3857,7 +3857,7 @@
 			x: 20.2d
 			y: 16.3d
 			description: [
-				"Acessa inventários à distância."
+				"Accesses inventories from a distance."
 			]
 			tasks: [
 				{
@@ -3871,7 +3871,7 @@
 			]
 		}
 		{
-			title: "Face de Líquidos Fantasma"
+			title: "Phantom Liquiface"
 			dependencies: [
 				"2000000000093001"
 				"2000000000860085"
@@ -3903,7 +3903,7 @@
 			x: 22.8d
 			y: 16.3d
 			description: [
-				"Acessa tanques à distância."
+				"Accesses tanks from a distance."
 			]
 			tasks: [
 				{
@@ -3917,7 +3917,7 @@
 			]
 		}
 		{
-			title: "Face de Energia Fantasma"
+			title: "Phantom Energyface"
 			dependencies: [
 				"2000000000860085"
 				"2000000000860010"
@@ -3949,7 +3949,7 @@
 			x: 33.2d
 			y: 17.4d
 			description: [
-				"Liga energia à distância."
+				"Connects power from a distance."
 			]
 			tasks: [
 				{
@@ -3963,7 +3963,7 @@
 			]
 		}
 		{
-			title: "Face de Redstone Fantasma"
+			title: "Phantom Redstoneface"
 			dependencies: [
 				"2000000000860085"
 				"2000000000860010"
@@ -3995,7 +3995,7 @@
 			x: 33.2d
 			y: 19.8d
 			description: [
-				"Liga sinal à distância."
+				"Connects a signal from a distance."
 			]
 			tasks: [
 				{
@@ -4009,7 +4009,7 @@
 			]
 		}
 		{
-			title: "Quebrador Fantasma"
+			title: "Phantom Breaker"
 			dependencies: [
 				"2000000000860047"
 				"2000000000860085"
@@ -4041,7 +4041,7 @@
 			x: 25.4d
 			y: 16.3d
 			description: [
-				"Quebra blocos à distância."
+				"Breaks blocks from a distance."
 			]
 			tasks: [
 				{
@@ -4055,7 +4055,7 @@
 			]
 		}
 		{
-			title: "Colocador Fantasma"
+			title: "Phantom Placer"
 			dependencies: [
 				"2000000000860046"
 				"2000000000860085"
@@ -4087,7 +4087,7 @@
 			x: 25.4d
 			y: 18.6d
 			description: [
-				"Coloca blocos à distância."
+				"Places blocks from a distance."
 			]
 			tasks: [
 				{
@@ -4101,7 +4101,7 @@
 			]
 		}
 		{
-			title: "Amplificador de Alcance"
+			title: "Range Booster"
 			dependencies: [
 				"2000000000860005"
 				"2000000000860003"
@@ -4133,7 +4133,7 @@
 			x: 20.2d
 			y: 18.6d
 			description: [
-				"Aumenta o alcance dos fantasmas."
+				"Increases the range of the phantoms."
 			]
 			tasks: [
 				{
@@ -4147,7 +4147,7 @@
 			]
 		}
 		{
-			title: "Copo Vazio"
+			title: "Empty Cup"
 			dependencies: [
 				"2000000000860001"
 			]
@@ -4177,7 +4177,7 @@
 			x: 15.0d
 			y: 18.6d
 			description: [
-				"Base das bebidas de café."
+				"The base of coffee drinks."
 			]
 			tasks: [
 				{
@@ -4191,7 +4191,7 @@
 			]
 		}
 		{
-			title: "Cafeteira"
+			title: "Coffee Machine"
 			dependencies: [
 				"2000000000860006"
 				"2000000000860019"
@@ -4223,7 +4223,7 @@
 			x: 22.8d
 			y: 18.6d
 			description: [
-				"Faz café com bônus."
+				"Makes coffee with bonuses."
 			]
 			tasks: [
 				{

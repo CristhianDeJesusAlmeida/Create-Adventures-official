@@ -73,7 +73,7 @@
 	]
 	quests: [
 		{
-			title: "Bem-vindo ao Nuclear Science"
+			title: "Welcome to Nuclear Science"
 			icon: {
 				id: "nuclearscience:geigercounter"
 			}
@@ -96,11 +96,11 @@
 				}
 			]
 			description: [
-				"§eÁtomos e Perigo§r"
+				"§eAtoms and Danger§r"
 				""
-				"O §aNuclear Science§r é um complemento do Electrodynamics: traz radiação, reatores de fissão e fusão, aceleradores de partículas e muito mais, usando a eletricidade e as máquinas do Electrodynamics."
+				"§aNuclear Science§r is an Electrodynamics add-on: it brings radiation, fission and fusion reactors, particle accelerators and much more, using Electrodynamics' electricity and machines."
 				""
-				"Leia o guia do mod antes de ligar um reator."
+				"Read the mod's guide before turning on a reactor."
 			]
 			tasks: [
 				{
@@ -112,7 +112,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Minérios Radioativos"
+			title: "Radioactive Ores"
 			dependencies: [
 				"1000000000007901"
 			]
@@ -139,7 +139,7 @@
 				}
 			]
 			description: [
-				"O urânio (uraninita) e o tório (torianita) vêm do Electrodynamics e são a matéria-prima deste mod. Cuidado: itens e blocos radioativos emitem radiação."
+				"Uranium (uraninite) and thorium (thorianite) come from Electrodynamics and are this mod's raw material. Careful: radioactive items and blocks give off radiation."
 			]
 			tasks: [
 				{
@@ -165,7 +165,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Contador Geiger"
+			title: "Geiger Counter"
 			dependencies: [
 				"1000000000007644"
 				"1000000000007901"
@@ -193,9 +193,9 @@
 				}
 			]
 			description: [
-				"§eMedindo a Radiação§r"
+				"§eMeasuring Radiation§r"
 				""
-				"O Contador Geiger mede a radiação ao redor. Você também vê o quanto um item é radioativo segurando Ctrl sobre ele no inventário."
+				"The Geiger Counter measures the radiation around you. You can also see how radioactive an item is by holding Ctrl over it in your inventory."
 			]
 			tasks: [
 				{
@@ -212,7 +212,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Pílula de Iodo"
+			title: "Iodine Pill"
 			dependencies: [
 				"1000000000007903"
 			]
@@ -239,7 +239,7 @@
 				}
 			]
 			description: [
-				"A pílula de iodo dá resistência limitada à radiação por alguns minutos. É uma proteção temporária."
+				"The iodine pill gives limited radiation resistance for a few minutes. It is temporary protection."
 			]
 			tasks: [
 				{
@@ -256,7 +256,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Traje Hazmat"
+			title: "Hazmat Suit"
 			dependencies: [
 				"1000000000007904"
 			]
@@ -283,7 +283,7 @@
 				}
 			]
 			description: [
-				"O Traje Hazmat protege da radiação, mas gasta durabilidade enquanto você o usa."
+				"The Hazmat Suit protects against radiation, but loses durability while you wear it."
 			]
 			tasks: [
 				{
@@ -327,7 +327,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Blocos Revestidos de Chumbo"
+			title: "Lead-Lined Blocks"
 			dependencies: [
 				"1000000000007903"
 			]
@@ -354,7 +354,7 @@
 				}
 			]
 			description: [
-				"Blocos revestidos de chumbo reduzem a radiação que passa por eles. Como o jogador tem 2 blocos de altura, use 2 blocos para se proteger por completo."
+				"Lead-lined blocks reduce the radiation passing through them. Since the player is 2 blocks tall, use 2 blocks to be fully shielded."
 			]
 			tasks: [
 				{
@@ -389,7 +389,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Hazmat Reforçado"
+			title: "Reinforced Hazmat"
 			dependencies: [
 				"1000000000007905"
 			]
@@ -416,7 +416,7 @@
 				}
 			]
 			description: [
-				"A versão reforçada do traje tem mais durabilidade, mas, no fim, ela também acaba gastando."
+				"The reinforced version of the suit has more durability, but in the end it wears out as well."
 			]
 			tasks: [
 				{
@@ -460,7 +460,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Câmara de Nuvem"
+			title: "Cloud Chamber"
 			dependencies: [
 				"1000000000007657"
 				"1000000000007644"
@@ -489,7 +489,7 @@
 				}
 			]
 			description: [
-				"A Câmara de Nuvem, ligada e abastecida com metanol líquido, mostra todas as fontes de radiação ao redor, dentro de um certo raio."
+				"The Cloud Chamber, powered and supplied with liquid methanol, shows every radiation source around, within a certain radius."
 			]
 			tasks: [
 				{
@@ -506,7 +506,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Antídoto"
+			title: "Antidote"
 			dependencies: [
 				"1000000000007904"
 			]
@@ -533,7 +533,7 @@
 				}
 			]
 			description: [
-				"O Antídoto remove por completo o efeito de radiação."
+				"The Antidote completely removes the radiation effect."
 			]
 			tasks: [
 				{
@@ -550,7 +550,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Purificador de Fallout"
+			title: "Fallout Scrubber"
 			dependencies: [
 				"1000000000007657"
 				"1000000000007643"
@@ -579,7 +579,7 @@
 				}
 			]
 			description: [
-				"O Purificador de Fallout ajuda a limpar a radiação do ambiente. A radiação pode ser permanente, temporária ou se dissipar com o tempo."
+				"The Fallout Scrubber helps clean radiation from the environment. Radiation can be permanent, temporary or fade away over time."
 			]
 			tasks: [
 				{
@@ -596,7 +596,7 @@
 			y: 0.0d
 		}
 		{
-			title: "Bolo Amarelo"
+			title: "Yellowcake"
 			dependencies: [
 				"1000000000007902"
 			]
@@ -623,9 +623,9 @@
 				}
 			]
 			description: [
-				"§eProcessando Urânio§r"
+				"§eProcessing Uranium§r"
 				""
-				"O Bolo Amarelo é um concentrado de urânio, o primeiro passo do processamento."
+				"Yellowcake is a uranium concentrate, the first step of processing."
 			]
 			tasks: [
 				{
@@ -642,7 +642,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Extrator Químico"
+			title: "Chemical Extractor"
 			dependencies: [
 				"1000000000007643"
 				"1000000000007911"
@@ -670,7 +670,7 @@
 				}
 			]
 			description: [
-				"O Extrator Químico faz parte da cadeia de processamento de materiais radioativos. Veja a receita e os usos no JEI."
+				"The Chemical Extractor is part of the radioactive material processing chain. See the recipe and uses in JEI."
 			]
 			tasks: [
 				{
@@ -687,7 +687,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Processador Radioativo"
+			title: "Radioactive Processor"
 			dependencies: [
 				"1000000000007645"
 				"1000000000007912"
@@ -715,7 +715,7 @@
 				}
 			]
 			description: [
-				"O Processador Radioativo faz parte da cadeia de processamento de materiais radioativos. Veja a receita e os usos no JEI."
+				"The Radioactive Processor is part of the radioactive material processing chain. See the recipe and uses in JEI."
 			]
 			tasks: [
 				{
@@ -732,7 +732,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Caldeira Nuclear"
+			title: "Nuclear Boiler"
 			dependencies: [
 				"1000000000007643"
 				"1000000000007631"
@@ -761,7 +761,7 @@
 				}
 			]
 			description: [
-				"A Caldeira Nuclear faz parte da cadeia que prepara o urânio para a centrifugação. Veja os detalhes no JEI."
+				"The Nuclear Boiler is part of the chain that prepares uranium for centrifuging. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -778,7 +778,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Centrífuga a Gás"
+			title: "Gas Centrifuge"
 			dependencies: [
 				"1000000000007643"
 				"1000000000007914"
@@ -806,7 +806,7 @@
 				}
 			]
 			description: [
-				"A Centrífuga a Gás separa o hexafluoreto de urânio em seus isótopos U-235 e U-238, na proporção de 17,5% para 82,5%. Ela funciona sem parar enquanto tiver gás, e produz um item a cada 2500 mB acumulados."
+				"The Gas Centrifuge separates uranium hexafluoride into its isotopes U-235 and U-238, at a ratio of 17.5% to 82.5%. It runs nonstop as long as it has gas, and produces one item for every 2500 mB accumulated."
 			]
 			tasks: [
 				{
@@ -823,7 +823,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Urânio-235"
+			title: "Uranium-235"
 			dependencies: [
 				"1000000000007915"
 			]
@@ -850,7 +850,7 @@
 				}
 			]
 			description: [
-				"O Urânio-235 é o isótopo físsil usado no combustível enriquecido."
+				"Uranium-235 is the fissile isotope used in enriched fuel."
 			]
 			tasks: [
 				{
@@ -867,7 +867,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Urânio-238"
+			title: "Uranium-238"
 			dependencies: [
 				"1000000000007915"
 			]
@@ -894,7 +894,7 @@
 				}
 			]
 			description: [
-				"O Urânio-238 é o isótopo mais abundante do urânio."
+				"Uranium-238 is uranium's most abundant isotope."
 			]
 			tasks: [
 				{
@@ -911,7 +911,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Combustível Enriquecido"
+			title: "Enriched Fuel"
 			dependencies: [
 				"1000000000007916"
 			]
@@ -938,7 +938,7 @@
 				}
 			]
 			description: [
-				"A barra de combustível enriquecido aquece o reator de fissão. Quanto mais quente o núcleo, mais vapor e mais eletricidade."
+				"The enriched fuel rod heats the fission reactor. The hotter the core, the more steam and the more electricity."
 			]
 			tasks: [
 				{
@@ -955,7 +955,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Combustível Altamente Enriquecido"
+			title: "Highly Enriched Fuel"
 			dependencies: [
 				"1000000000007918"
 			]
@@ -982,7 +982,7 @@
 				}
 			]
 			description: [
-				"Esta barra esquenta ainda mais o núcleo. Um conjunto completo de algumas barras pode causar o derretimento: misture combustíveis ou use uma barra de controle."
+				"This rod heats the core even more. A full set of a few rods can cause a meltdown: mix fuels or use a control rod."
 			]
 			tasks: [
 				{
@@ -999,7 +999,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Reprocessador de Combustível"
+			title: "Fuel Reprocessor"
 			dependencies: [
 				"1000000000007919"
 			]
@@ -1026,7 +1026,7 @@
 				}
 			]
 			description: [
-				"O Reprocessador de Combustível trata barras de combustível usadas. Veja os detalhes no JEI."
+				"The Fuel Reprocessor treats spent fuel rods. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -1043,7 +1043,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Plutônio-239"
+			title: "Plutonium-239"
 			dependencies: [
 				"1000000000007920"
 			]
@@ -1069,7 +1069,7 @@
 				}
 			]
 			description: [
-				"O Plutônio-239 é um material avançado, ligado ao combustível de plutônio."
+				"Plutonium-239 is an advanced material, tied to plutonium fuel."
 			]
 			tasks: [
 				{
@@ -1086,7 +1086,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Combustível de Plutônio"
+			title: "Plutonium Fuel"
 			dependencies: [
 				"1000000000007921"
 			]
@@ -1113,7 +1113,7 @@
 				}
 			]
 			description: [
-				"A barra de combustível de plutônio é uma das opções para aquecer o núcleo do reator."
+				"The plutonium fuel rod is one of the options for heating the reactor core."
 			]
 			tasks: [
 				{
@@ -1130,7 +1130,7 @@
 			y: -2.0d
 		}
 		{
-			title: "Núcleo do Reator de Fissão"
+			title: "Fission Reactor Core"
 			dependencies: [
 				"1000000000007643"
 				"1000000000007905"
@@ -1159,9 +1159,9 @@
 				}
 			]
 			description: [
-				"§eEnergia Atômica§r"
+				"§eAtomic Power§r"
 				""
-				"O Reator de Fissão é a primeira fonte de energia atômica do mod: rudimentar, mas barata. Monte o núcleo com um volume de água de no mínimo 5x5x2 (o recomendado é 7x7x2) e cubra o topo da água com turbinas."
+				"The Fission Reactor is the mod's first atomic power source: rudimentary, but cheap. Build the core with a body of water at least 5x5x2 (7x7x2 is recommended) and cover the top of the water with turbines."
 			]
 			tasks: [
 				{
@@ -1178,7 +1178,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Barra de Controle de Fissão"
+			title: "Fission Control Rod"
 			dependencies: [
 				"1000000000007923"
 			]
@@ -1205,7 +1205,7 @@
 				}
 			]
 			description: [
-				"Coloque a barra embaixo do núcleo. Clique direito para estender e Shift+clique direito para recolher: quanto mais estendida, menor a taxa de fissão."
+				"Place the rod under the core. Right-click to extend and Shift+right-click to retract: the more extended, the lower the fission rate."
 			]
 			tasks: [
 				{
@@ -1222,7 +1222,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Turbina a Vapor"
+			title: "Steam Turbine"
 			dependencies: [
 				"1000000000007686"
 				"1000000000007643"
@@ -1251,7 +1251,7 @@
 				}
 			]
 			description: [
-				"As turbinas geram a energia: quanto mais quente o vapor, maior a voltagem. Ligue um fio no topo. Um grupo 3x3 vira uma turbina grande se você acertar a do centro com uma chave inglesa."
+				"Turbines generate the power: the hotter the steam, the higher the voltage. Attach a wire to the top. A 3x3 group becomes a large turbine if you hit the center one with a wrench."
 			]
 			tasks: [
 				{
@@ -1268,7 +1268,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Funil de Vapor"
+			title: "Steam Funnel"
 			dependencies: [
 				"1000000000007925"
 			]
@@ -1295,7 +1295,7 @@
 				}
 			]
 			description: [
-				"O Funil de Vapor transporta o vapor dos reatores por canos de gás. Coloque-o onde uma turbina iria."
+				"The Steam Funnel carries steam from the reactors through gas pipes. Place it where a turbine would go."
 			]
 			tasks: [
 				{
@@ -1312,7 +1312,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Célula de Deutério"
+			title: "Deuterium Cell"
 			dependencies: [
 				"1000000000007923"
 			]
@@ -1338,7 +1338,7 @@
 				}
 			]
 			description: [
-				"Colocar uma Célula de Deutério no núcleo ativo dá uma chance de transformá-la em Célula de Trítio."
+				"Placing a Deuterium Cell in the active core gives a chance of turning it into a Tritium Cell."
 			]
 			tasks: [
 				{
@@ -1355,7 +1355,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Célula de Trítio"
+			title: "Tritium Cell"
 			dependencies: [
 				"1000000000007927"
 			]
@@ -1382,7 +1382,7 @@
 				}
 			]
 			description: [
-				"A Célula de Trítio é um dos combustíveis do reator de fusão."
+				"The Tritium Cell is one of the fusion reactor's fuels."
 			]
 			tasks: [
 				{
@@ -1399,7 +1399,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Gerador de Radioisótopos"
+			title: "Radioisotope Generator"
 			dependencies: [
 				"1000000000007923"
 			]
@@ -1426,7 +1426,7 @@
 				}
 			]
 			description: [
-				"O Gerador de Radioisótopos usa o calor natural do decaimento radioativo para gerar eletricidade. Basta colocar um item radioativo nele."
+				"The Radioisotope Generator uses the natural heat of radioactive decay to generate electricity. Just put a radioactive item in it."
 			]
 			tasks: [
 				{
@@ -1443,7 +1443,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Polônio-210"
+			title: "Polonium-210"
 			dependencies: [
 				"1000000000007929"
 			]
@@ -1470,7 +1470,7 @@
 				}
 			]
 			description: [
-				"O Polônio-210 é um material radioativo avançado. Veja os usos no JEI."
+				"Polonium-210 is an advanced radioactive material. See its uses in JEI."
 			]
 			tasks: [
 				{
@@ -1487,7 +1487,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Actínio-225"
+			title: "Actinium-225"
 			dependencies: [
 				"1000000000007929"
 			]
@@ -1514,7 +1514,7 @@
 				}
 			]
 			description: [
-				"O Actínio-225 é um material radioativo avançado. Veja os usos no JEI."
+				"Actinium-225 is an advanced radioactive material. See its uses in JEI."
 			]
 			tasks: [
 				{
@@ -1531,7 +1531,7 @@
 			y: 2.0d
 		}
 		{
-			title: "Tampão de Congelamento do RSM"
+			title: "MSR Freeze Plug"
 			dependencies: [
 				"1000000000007924"
 				"1000000000007925"
@@ -1559,9 +1559,9 @@
 				}
 			]
 			description: [
-				"§eReator de Sal Fundido§r"
+				"§eMolten Salt Reactor§r"
 				""
-				"O Reator de Sal Fundido é uma versão bem mais refinada, e mais cara, do reator de fissão. Comece colocando o Tampão de Congelamento e, em cima dele, o núcleo."
+				"The Molten Salt Reactor is a far more refined, and more expensive, version of the fission reactor. Start by placing the Freeze Plug and, on top of it, the core."
 			]
 			tasks: [
 				{
@@ -1578,7 +1578,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Núcleo do Reator de Sal Fundido"
+			title: "Molten Salt Reactor Core"
 			dependencies: [
 				"1000000000007932"
 			]
@@ -1604,7 +1604,7 @@
 				}
 			]
 			description: [
-				"Esse reator não pode derreter, mas queima o combustível mais rápido quanto mais quente fica."
+				"This reactor cannot melt down, but burns fuel faster the hotter it gets."
 			]
 			tasks: [
 				{
@@ -1621,7 +1621,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Fornecedor de Sal Fundido"
+			title: "Molten Salt Supplier"
 			dependencies: [
 				"1000000000007933"
 			]
@@ -1648,7 +1648,7 @@
 				}
 			]
 			description: [
-				"Posicione o Fornecedor de frente para a porta verde do núcleo. O Tampão e o Fornecedor precisam de um pouco de energia."
+				"Position the Supplier facing the core's green door. The Plug and the Supplier need a little energy."
 			]
 			tasks: [
 				{
@@ -1665,7 +1665,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Sal FLiNaK"
+			title: "FLiNaK Salt"
 			dependencies: [
 				"1000000000007932"
 			]
@@ -1692,7 +1692,7 @@
 				}
 			]
 			description: [
-				"O FLiNaK é o sal condutor do reator. Ele é fornecido pelo Tampão de Congelamento e não é consumido."
+				"FLiNaK is the reactor's conductive salt. It is supplied by the Freeze Plug and is not consumed."
 			]
 			tasks: [
 				{
@@ -1709,7 +1709,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Poeira de Torianita"
+			title: "Thorianite Dust"
 			dependencies: [
 				"1000000000007902"
 			]
@@ -1736,7 +1736,7 @@
 				}
 			]
 			description: [
-				"A Poeira de Torianita é um ingrediente do combustível de sal do reator."
+				"Thorianite Dust is an ingredient of the reactor's salt fuel."
 			]
 			tasks: [
 				{
@@ -1753,7 +1753,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Sal Físsil (LiF-ThF4-UF4)"
+			title: "Fissile Salt (LiF-ThF4-UF4)"
 			dependencies: [
 				"1000000000007935"
 				"1000000000007936"
@@ -1781,7 +1781,7 @@
 				}
 			]
 			description: [
-				"O combustível do reator de sal fundido. Ele precisa estar derretido para funcionar: coloque a pelota no Fornecedor de Sal Fundido."
+				"The molten salt reactor's fuel. It must be melted to work: put the pellet in the Molten Salt Supplier."
 			]
 			tasks: [
 				{
@@ -1798,7 +1798,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Pré-Processador de Combustível do RSM"
+			title: "MSR Fuel Preprocessor"
 			dependencies: [
 				"1000000000007645"
 				"1000000000007937"
@@ -1826,7 +1826,7 @@
 				}
 			]
 			description: [
-				"O Pré-Processador prepara o combustível do reator de sal fundido. Veja os detalhes no JEI."
+				"The Preprocessor prepares the molten salt reactor's fuel. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -1843,7 +1843,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Cano VS-Cerâmica"
+			title: "VS-Ceramic Pipe"
 			dependencies: [
 				"1000000000007934"
 			]
@@ -1869,7 +1869,7 @@
 				}
 			]
 			description: [
-				"O Cano VS-Cerâmica leva o sal fundido a partir do topo do núcleo até o trocador de calor."
+				"The VS-Ceramic Pipe carries molten salt from the top of the core to the heat exchanger."
 			]
 			tasks: [
 				{
@@ -1886,7 +1886,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Trocador de Calor"
+			title: "Heat Exchanger"
 			dependencies: [
 				"1000000000007939"
 			]
@@ -1913,7 +1913,7 @@
 				}
 			]
 			description: [
-				"O Trocador de Calor passa o calor do sal fundido para o fluido que vai gerar vapor."
+				"The Heat Exchanger passes the heat of the molten salt to the fluid that will generate steam."
 			]
 			tasks: [
 				{
@@ -1930,7 +1930,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Barra de Controle do RSM"
+			title: "MSR Control Rod"
 			dependencies: [
 				"1000000000007933"
 			]
@@ -1957,7 +1957,7 @@
 				}
 			]
 			description: [
-				"A Barra de Controle do RSM diminui o consumo de combustível do reator."
+				"The MSR Control Rod lowers the reactor's fuel consumption."
 			]
 			tasks: [
 				{
@@ -1974,7 +1974,7 @@
 			y: 4.0d
 		}
 		{
-			title: "Eletroímã"
+			title: "Electromagnet"
 			dependencies: [
 				"1000000000007643"
 				"1000000000007925"
@@ -2002,9 +2002,9 @@
 				}
 			]
 			description: [
-				"§eFusão e Partículas§r"
+				"§eFusion and Particles§r"
 				""
-				"Os Eletroímãs formam as estruturas do reator de fusão e do acelerador de partículas. Podem ser opacos ou de vidro."
+				"Electromagnets form the structures of the fusion reactor and the particle accelerator. They can be opaque or glass."
 			]
 			tasks: [
 				{
@@ -2021,7 +2021,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Vidro Eletromagnético"
+			title: "Electromagnetic Glass"
 			dependencies: [
 				"1000000000007942"
 			]
@@ -2048,7 +2048,7 @@
 				}
 			]
 			description: [
-				"O Vidro Eletromagnético faz o mesmo papel do eletroímã, mas deixa você ver o que acontece lá dentro."
+				"Electromagnetic Glass does the same job as the electromagnet, but lets you see what happens inside."
 			]
 			tasks: [
 				{
@@ -2065,7 +2065,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Núcleo do Reator de Fusão"
+			title: "Fusion Reactor Core"
 			dependencies: [
 				"1000000000007933"
 				"1000000000007942"
@@ -2094,9 +2094,9 @@
 				}
 			]
 			description: [
-				"O Reator de Fusão é a maior fonte de energia do mod: mais de 6 MW. Monte um losango 13x13 de eletroímãs com o núcleo no centro, um anel nas laterais e outro losango como teto. Água por cima gera o vapor das turbinas, que operam a 480 V."
+				"The Fusion Reactor is the mod's biggest power source: over 6 MW. Build a 13x13 diamond shape of electromagnets with the core in the center, a ring on the sides and another diamond as the roof. Water on top generates the steam for the turbines, which run at 480 V."
 				""
-				"O núcleo precisa de 50 kJ/t a 480 V para funcionar e usa Células de Deutério e de Trítio como combustível."
+				"The core needs 50 kJ/t at 480 V to work and uses Deuterium and Tritium Cells as fuel."
 			]
 			tasks: [
 				{
@@ -2113,7 +2113,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Célula de Água Pesada"
+			title: "Heavy Water Cell"
 			dependencies: [
 				"1000000000007927"
 			]
@@ -2139,7 +2139,7 @@
 				}
 			]
 			description: [
-				"A Célula de Água Pesada faz parte da cadeia do deutério. Veja os detalhes no JEI."
+				"The Heavy Water Cell is part of the deuterium chain. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -2156,7 +2156,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Injetor de Partículas"
+			title: "Particle Injector"
 			dependencies: [
 				"1000000000007624"
 				"1000000000007942"
@@ -2184,7 +2184,7 @@
 				}
 			]
 			description: [
-				"O Injetor cria partículas a partir de qualquer bloco ou item usado como matéria. Elas nascem lentas e precisam de aceleradores para colidir."
+				"The Injector creates particles from any block or item used as matter. They are born slow and need accelerators to collide."
 			]
 			tasks: [
 				{
@@ -2201,7 +2201,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Acelerador Eletromagnético"
+			title: "Electromagnetic Accelerator"
 			dependencies: [
 				"1000000000007943"
 				"1000000000007644"
@@ -2230,7 +2230,7 @@
 				}
 			]
 			description: [
-				"O Acelerador Eletromagnético aumenta a velocidade das partículas que passam por ele."
+				"The Electromagnetic Accelerator increases the speed of the particles passing through it."
 			]
 			tasks: [
 				{
@@ -2247,7 +2247,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Portal Eletromagnético"
+			title: "Electromagnetic Gateway"
 			dependencies: [
 				"1000000000007643"
 				"1000000000007947"
@@ -2275,7 +2275,7 @@
 				}
 			]
 			description: [
-				"O Portal só deixa passar partículas com velocidade igual ou maior que a programada, em porcentagem da velocidade da luz."
+				"The Gateway only lets through particles at or above the programmed speed, as a percentage of the speed of light."
 			]
 			tasks: [
 				{
@@ -2292,7 +2292,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Diodo Eletromagnético"
+			title: "Electromagnetic Diode"
 			dependencies: [
 				"1000000000007948"
 			]
@@ -2319,7 +2319,7 @@
 				}
 			]
 			description: [
-				"O Diodo deixa as partículas passarem em uma só direção. A seta deve apontar para o sentido do movimento."
+				"The Diode lets particles through in one direction only. The arrow must point in the direction of movement."
 			]
 			tasks: [
 				{
@@ -2336,7 +2336,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Interruptor Eletromagnético"
+			title: "Electromagnetic Switch"
 			dependencies: [
 				"1000000000007643"
 				"1000000000007949"
@@ -2364,7 +2364,7 @@
 				}
 			]
 			description: [
-				"O Interruptor inverte a direção de uma partícula a cada duas que passam, o que faz duas partículas colidirem de frente."
+				"The Switch reverses the direction of one particle in every two that pass, which makes two particles collide head-on."
 			]
 			tasks: [
 				{
@@ -2381,7 +2381,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Célula Eletromagnética"
+			title: "Electromagnetic Cell"
 			dependencies: [
 				"1000000000007644"
 				"1000000000007942"
@@ -2408,7 +2408,7 @@
 				}
 			]
 			description: [
-				"A Célula Eletromagnética é um componente do acelerador de partículas. Veja os detalhes no JEI."
+				"The Electromagnetic Cell is a particle accelerator component. See the details in JEI."
 			]
 			tasks: [
 				{
@@ -2425,7 +2425,7 @@
 			y: 6.0d
 		}
 		{
-			title: "Células de Antimatéria"
+			title: "Antimatter Cells"
 			dependencies: [
 				"1000000000007950"
 			]
@@ -2452,9 +2452,9 @@
 				}
 			]
 			description: [
-				"§eMatéria Exótica§r"
+				"§eExotic Matter§r"
 				""
-				"O Acelerador de Partículas faz antimatéria quando duas partículas colidem em velocidades quase luminais. As células guardam 500 mg, 4 g ou 12 g."
+				"The Particle Accelerator makes antimatter when two particles collide at near-light speeds. The cells hold 500 mg, 4 g or 12 g."
 			]
 			tasks: [
 				{
@@ -2489,7 +2489,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Célula de Matéria Escura"
+			title: "Dark Matter Cell"
 			dependencies: [
 				"1000000000007952"
 			]
@@ -2516,7 +2516,7 @@
 				}
 			]
 			description: [
-				"A matéria escura só é criada quando as duas partículas viajam a pelo menos 99,99% da velocidade da luz."
+				"Dark matter is only created when both particles travel at at least 99.99% of the speed of light."
 			]
 			tasks: [
 				{
@@ -2533,7 +2533,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Montador Atômico"
+			title: "Atomic Assembler"
 			dependencies: [
 				"1000000000007953"
 			]
@@ -2560,7 +2560,7 @@
 				}
 			]
 			description: [
-				"O Montador Atômico duplica itens usando Células de Matéria Escura. Gasta 72 kW a 480 V; cada duplicação leva 5 minutos e consome um dos 12 usos da célula."
+				"The Atomic Assembler duplicates items using Dark Matter Cells. It uses 72 kW at 480 V; each duplication takes 5 minutes and consumes one of the cell's 12 uses."
 			]
 			tasks: [
 				{
@@ -2577,7 +2577,7 @@
 			y: 8.0d
 		}
 		{
-			title: "Cabo de Logística de Reatores"
+			title: "Reactor Logistics Cable"
 			dependencies: [
 				"1000000000007923"
 			]
@@ -2604,9 +2604,9 @@
 				}
 			]
 			description: [
-				"§eControle Remoto§r"
+				"§eRemote Control§r"
 				""
-				"O Cabo de Logística é uma fibra óptica resistente à radiação, que viaja longas distâncias sem gastar energia."
+				"The Logistics Cable is a radiation-resistant optical fiber that travels long distances without using energy."
 			]
 			tasks: [
 				{
@@ -2623,7 +2623,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Controlador RL"
+			title: "RL Controller"
 			dependencies: [
 				"1000000000007955"
 			]
@@ -2650,7 +2650,7 @@
 				}
 			]
 			description: [
-				"O Controlador RL é o cérebro da rede de logística: só pode haver um por rede."
+				"The RL Controller is the brain of the logistics network: there can be only one per network."
 			]
 			tasks: [
 				{
@@ -2667,7 +2667,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Interface de Fissão"
+			title: "Fission Interface"
 			dependencies: [
 				"1000000000007924"
 				"1000000000007643"
@@ -2695,7 +2695,7 @@
 				}
 			]
 			description: [
-				"A Interface de Fissão ocupa o lugar da barra de controle embaixo do reator e liga o núcleo à rede."
+				"The Fission Interface takes the place of the control rod under the reactor and links the core to the network."
 			]
 			tasks: [
 				{
@@ -2712,7 +2712,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Interface de Fusão"
+			title: "Fusion Interface"
 			dependencies: [
 				"1000000000007924"
 				"1000000000007643"
@@ -2743,7 +2743,7 @@
 				}
 			]
 			description: [
-				"A Interface de Fusão fica embaixo do núcleo do reator de fusão e liga o núcleo à rede."
+				"The Fusion Interface sits under the fusion reactor core and links the core to the network."
 			]
 			tasks: [
 				{
@@ -2760,7 +2760,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Interface do RSM"
+			title: "MSR Interface"
 			dependencies: [
 				"1000000000007941"
 				"1000000000007643"
@@ -2790,7 +2790,7 @@
 				}
 			]
 			description: [
-				"A Interface do RSM ocupa o lugar da barra de controle do reator de sal fundido."
+				"The MSR Interface takes the place of the molten salt reactor's control rod."
 			]
 			tasks: [
 				{
@@ -2807,7 +2807,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Módulo Monitor"
+			title: "Monitor Module"
 			dependencies: [
 				"1000000000007956"
 			]
@@ -2834,7 +2834,7 @@
 				}
 			]
 			description: [
-				"O Módulo Monitor mostra a distância informações do reator ligado a ele."
+				"The Monitor Module shows remote information about the reactor linked to it."
 			]
 			tasks: [
 				{
@@ -2851,7 +2851,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Módulo de Barra de Controle"
+			title: "Control Rod Module"
 			dependencies: [
 				"1000000000007924"
 				"1000000000007956"
@@ -2879,7 +2879,7 @@
 				}
 			]
 			description: [
-				"O Módulo de Barra de Controle funciona como uma barra de controle remota. Com redstone, a força do sinal define a inserção."
+				"The Control Rod Module works as a remote control rod. With redstone, the signal strength sets the insertion."
 			]
 			tasks: [
 				{
@@ -2896,7 +2896,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Módulo de Suprimentos"
+			title: "Supply Module"
 			dependencies: [
 				"1000000000007956"
 			]
@@ -2923,7 +2923,7 @@
 				}
 			]
 			description: [
-				"O Módulo de Suprimentos reabastece o reator e retira o resíduo: o que está nos 9 slots de cima entra no reator, e a rede tenta guardar o resíduo nos 9 de baixo."
+				"The Supply Module refuels the reactor and removes waste: what is in the top 9 slots goes into the reactor, and the network tries to store the waste in the bottom 9."
 			]
 			tasks: [
 				{
@@ -2940,7 +2940,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Módulo Termômetro"
+			title: "Thermometer Module"
 			dependencies: [
 				"1000000000007960"
 				"1000000000007956"
@@ -2967,7 +2967,7 @@
 				}
 			]
 			description: [
-				"O Módulo Termômetro monitora a temperatura do reator. Com um comparador de redstone, ele gera um sinal em relação à temperatura programada."
+				"The Thermometer Module monitors the reactor's temperature. With a redstone comparator, it produces a signal relative to the programmed temperature."
 			]
 			tasks: [
 				{
@@ -2984,7 +2984,7 @@
 			y: 10.0d
 		}
 		{
-			title: "Carregador de Chunks"
+			title: "Chunk Loader"
 			dependencies: [
 				"1000000000007901"
 			]
@@ -3011,9 +3011,9 @@
 				}
 			]
 			description: [
-				"§eUtilidades§r"
+				"§eUtilities§r"
 				""
-				"O Carregador de Chunks mantém carregada uma área de 3x3 chunks centrada no chunk onde ele está, sem exigir nada para funcionar."
+				"The Chunk Loader keeps a 3x3 chunk area loaded, centered on the chunk it is in, and needs nothing to work."
 			]
 			tasks: [
 				{
@@ -3030,7 +3030,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Túnel Quântico"
+			title: "Quantum Tunnel"
 			dependencies: [
 				"1000000000007944"
 			]
@@ -3057,7 +3057,7 @@
 				}
 			]
 			description: [
-				"O Túnel Quântico transporta itens, fluidos, gases e energia entre pontos instantaneamente, ligado por frequências. Ele precisa estar carregado para funcionar."
+				"The Quantum Tunnel carries items, fluids, gases and energy between points instantly, linked by frequencies. It must be charged to work."
 			]
 			tasks: [
 				{
@@ -3074,7 +3074,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Teletransportador"
+			title: "Teleporter"
 			dependencies: [
 				"1000000000007965"
 			]
@@ -3101,7 +3101,7 @@
 				}
 			]
 			description: [
-				"O Teletransportador leva uma entidade para as coordenadas programadas e a viagem é de ida só: você precisa de dois, um para ir e outro para voltar. Há uma recarga de 4 segundos entre os usos."
+				"The Teleporter takes an entity to the programmed coordinates, and the trip is one-way: you need two, one to go and one to return. There is a 4-second cooldown between uses."
 			]
 			tasks: [
 				{
@@ -3118,7 +3118,7 @@
 			y: 12.0d
 		}
 		{
-			title: "Cartão de Frequência"
+			title: "Frequency Card"
 			dependencies: [
 				"1000000000007966"
 			]
@@ -3145,7 +3145,7 @@
 				}
 			]
 			description: [
-				"O Cartão de Frequência guarda coordenadas: clique com o botão direito em um bloco para gravar, e depois importe no Teletransportador."
+				"The Frequency Card stores coordinates: right-click a block to record, then import into the Teleporter."
 			]
 			tasks: [
 				{

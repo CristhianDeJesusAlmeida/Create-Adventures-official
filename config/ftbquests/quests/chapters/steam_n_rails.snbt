@@ -111,7 +111,7 @@
 	]
 	quests: [
 		{
-			title: "Trilho de Carvalho"
+			title: "Oak Track"
 			dependencies: [
 				"2000000000003070"
 			]
@@ -141,7 +141,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Trilho de madeira do Steam 'n' Rails. Existem versões para cada madeira."
+				"Wooden track from Steam 'n' Rails. There are versions for every wood."
 			]
 			tasks: [
 				{
@@ -155,7 +155,7 @@
 			]
 		}
 		{
-			title: "Trilho Estreito de Carvalho"
+			title: "Narrow Oak Track"
 			dependencies: [
 				"2000000000890001"
 			]
@@ -185,7 +185,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Bitola estreita, para trens menores."
+				"Narrow gauge, for smaller trains."
 			]
 			tasks: [
 				{
@@ -199,7 +199,7 @@
 			]
 		}
 		{
-			title: "Trilho Largo de Carvalho"
+			title: "Wide Oak Track"
 			dependencies: [
 				"2000000000890001"
 			]
@@ -229,7 +229,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Bitola larga, para trens maiores."
+				"Wide gauge, for larger trains."
 			]
 			tasks: [
 				{
@@ -243,7 +243,7 @@
 			]
 		}
 		{
-			title: "Trilho sem Dormentes"
+			title: "Tieless Track"
 			dependencies: [
 				"2000000000890001"
 			]
@@ -273,7 +273,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Trilho limpo, sem dormentes."
+				"Clean track with no ties."
 			]
 			tasks: [
 				{
@@ -287,7 +287,7 @@
 			]
 		}
 		{
-			title: "Trilho sem Dormentes Estreito"
+			title: "Narrow Tieless Track"
 			dependencies: [
 				"2000000000890004"
 			]
@@ -317,7 +317,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Bitola estreita sem dormentes."
+				"Narrow gauge with no ties."
 			]
 			tasks: [
 				{
@@ -331,7 +331,7 @@
 			]
 		}
 		{
-			title: "Trilho sem Dormentes Largo"
+			title: "Wide Tieless Track"
 			dependencies: [
 				"2000000000890004"
 			]
@@ -361,7 +361,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Bitola larga sem dormentes."
+				"Wide gauge with no ties."
 			]
 			tasks: [
 				{
@@ -375,7 +375,7 @@
 			]
 		}
 		{
-			title: "Trilho Fantasma"
+			title: "Phantom Track"
 			dependencies: [
 				"2000000000890001"
 			]
@@ -405,7 +405,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Trilho que aparece só quando o trem passa."
+				"Track that appears only when the train passes."
 			]
 			tasks: [
 				{
@@ -419,7 +419,7 @@
 			]
 		}
 		{
-			title: "Trilho do Ender"
+			title: "Ender Track"
 			dependencies: [
 				"2000000000890007"
 				"2000000000093002"
@@ -450,7 +450,7 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Trilho que liga pontos distantes."
+				"Track that links distant points."
 			]
 			tasks: [
 				{
@@ -464,7 +464,7 @@
 			]
 		}
 		{
-			title: "Trilho Monotrilho"
+			title: "Monorail Track"
 			dependencies: [
 				"2000000000890001"
 			]
@@ -494,7 +494,7 @@
 			x: 2.6d
 			y: 9.2d
 			description: [
-				"Trilho único, para monotrilhos."
+				"A single rail, for monorails."
 			]
 			tasks: [
 				{
@@ -508,7 +508,7 @@
 			]
 		}
 		{
-			title: "Caldeira de Locometal"
+			title: "Locometal Boiler"
 			dependencies: [
 				"2000000000093001"
 				"2000000000003061"
@@ -539,7 +539,7 @@
 			x: 9.8d
 			y: 0.0d
 			description: [
-				"Peça visual para a caldeira da locomotiva."
+				"Visual piece for the locomotive's boiler."
 			]
 			tasks: [
 				{
@@ -553,7 +553,7 @@
 			]
 		}
 		{
-			title: "Caixa de Fumaça de Locometal"
+			title: "Locometal Smokebox"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -583,7 +583,7 @@
 			x: 9.8d
 			y: 2.3d
 			description: [
-				"Frente da locomotiva."
+				"Front of the locomotive."
 			]
 			tasks: [
 				{
@@ -597,7 +597,7 @@
 			]
 		}
 		{
-			title: "Volante de Locometal"
+			title: "Locometal Flywheel"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -627,7 +627,7 @@
 			x: 9.8d
 			y: 4.6d
 			description: [
-				"Roda das locomotivas a vapor."
+				"Wheel of steam locomotives."
 			]
 			tasks: [
 				{
@@ -641,7 +641,7 @@
 			]
 		}
 		{
-			title: "Pilar de Locometal"
+			title: "Locometal Pillar"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -671,7 +671,7 @@
 			x: 9.8d
 			y: 6.9d
 			description: [
-				"Pilar de locometal."
+				"A locometal pillar."
 			]
 			tasks: [
 				{
@@ -685,7 +685,7 @@
 			]
 		}
 		{
-			title: "Ventilação de Locometal"
+			title: "Locometal Vent"
 			dependencies: [
 				"2000000000003061"
 			]
@@ -715,7 +715,7 @@
 			x: 9.8d
 			y: 9.2d
 			description: [
-				"Ventilação de locometal."
+				"A locometal vent."
 			]
 			tasks: [
 				{
@@ -729,7 +729,7 @@
 			]
 		}
 		{
-			title: "Chaminé a Lenha"
+			title: "Woodburner Chimney"
 			dependencies: [
 				"2000000000890011"
 			]
@@ -759,7 +759,7 @@
 			x: 12.4d
 			y: 5.8d
 			description: [
-				"Chaminé para locomotivas a lenha."
+				"Chimney for wood-fired locomotives."
 			]
 			tasks: [
 				{
@@ -773,7 +773,7 @@
 			]
 		}
 		{
-			title: "Chaminé a Carvão"
+			title: "Coalburner Chimney"
 			dependencies: [
 				"2000000000890015"
 			]
@@ -803,7 +803,7 @@
 			x: 15.0d
 			y: 4.6d
 			description: [
-				"Chaminé para locomotivas a carvão."
+				"Chimney for coal-fired locomotives."
 			]
 			tasks: [
 				{
@@ -817,7 +817,7 @@
 			]
 		}
 		{
-			title: "Chaminé a Óleo"
+			title: "Oilburner Chimney"
 			dependencies: [
 				"2000000000890016"
 			]
@@ -847,7 +847,7 @@
 			x: 17.6d
 			y: 2.3d
 			description: [
-				"Chaminé para locomotivas a óleo."
+				"Chimney for oil-fired locomotives."
 			]
 			tasks: [
 				{
@@ -861,7 +861,7 @@
 			]
 		}
 		{
-			title: "Chaminé Aerodinâmica"
+			title: "Streamlined Chimney"
 			dependencies: [
 				"2000000000890016"
 			]
@@ -891,7 +891,7 @@
 			x: 17.6d
 			y: 4.6d
 			description: [
-				"Chaminé de linhas aerodinâmicas."
+				"Chimney with aerodynamic lines."
 			]
 			tasks: [
 				{
@@ -905,7 +905,7 @@
 			]
 		}
 		{
-			title: "Chaminé Dupla"
+			title: "Long Chimney"
 			dependencies: [
 				"2000000000890016"
 			]
@@ -935,7 +935,7 @@
 			x: 17.6d
 			y: 6.9d
 			description: [
-				"Chaminé longa."
+				"A tall chimney."
 			]
 			tasks: [
 				{
@@ -949,7 +949,7 @@
 			]
 		}
 		{
-			title: "Chaminé Estilo Cabine"
+			title: "Caboose-Style Chimney"
 			dependencies: [
 				"2000000000890015"
 			]
@@ -979,7 +979,7 @@
 			x: 15.0d
 			y: 6.9d
 			description: [
-				"Chaminé estilo cabine."
+				"A caboose-style chimney."
 			]
 			tasks: [
 				{
@@ -993,7 +993,7 @@
 			]
 		}
 		{
-			title: "Ventilador do Radiador"
+			title: "Radiator Fan"
 			dependencies: [
 				"2000000000890017"
 			]
@@ -1023,7 +1023,7 @@
 			x: 20.2d
 			y: 4.6d
 			description: [
-				"Chaminé das locomotivas a diesel."
+				"Chimney of diesel locomotives."
 			]
 			tasks: [
 				{
@@ -1037,7 +1037,7 @@
 			]
 		}
 		{
-			title: "Tanque de Combustível"
+			title: "Fuel Tank"
 			dependencies: [
 				"2000000000003046"
 				"2000000000890010"
@@ -1068,7 +1068,7 @@
 			x: 12.4d
 			y: 3.4d
 			description: [
-				"Guarda o combustível da locomotiva."
+				"Holds the locomotive's fuel."
 			]
 			tasks: [
 				{
@@ -1082,7 +1082,7 @@
 			]
 		}
 		{
-			title: "Interface de Combustível Portátil"
+			title: "Portable Fuel Interface"
 			dependencies: [
 				"2000000000003064"
 				"2000000000003031"
@@ -1114,7 +1114,7 @@
 			x: 15.0d
 			y: 2.3d
 			description: [
-				"Abastece a locomotiva por fora."
+				"Refuels the locomotive from outside."
 			]
 			tasks: [
 				{
@@ -1128,7 +1128,7 @@
 			]
 		}
 		{
-			title: "Apito do Condutor"
+			title: "Conductor Whistle"
 			dependencies: [
 				"2000000000003075"
 			]
@@ -1158,7 +1158,7 @@
 			x: 0.0d
 			y: 15.2d
 			description: [
-				"Chama os condutores do trem."
+				"Calls the train's conductors."
 			]
 			tasks: [
 				{
@@ -1172,7 +1172,7 @@
 			]
 		}
 		{
-			title: "Semáforo"
+			title: "Semaphore"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003073"
@@ -1203,7 +1203,7 @@
 			x: 0.0d
 			y: 17.4d
 			description: [
-				"Sinal de trilho, mostra se a via está livre."
+				"Track signal that shows whether the line is clear."
 			]
 			tasks: [
 				{
@@ -1217,7 +1217,7 @@
 			]
 		}
 		{
-			title: "Lente Remota"
+			title: "Remote Lens"
 			dependencies: [
 				"2000000000003062"
 				"2000000000890025"
@@ -1248,7 +1248,7 @@
 			x: 5.2d
 			y: 14.0d
 			description: [
-				"Mostra a via à distância."
+				"Shows the line from a distance."
 			]
 			tasks: [
 				{
@@ -1262,7 +1262,7 @@
 			]
 		}
 		{
-			title: "Para-choque Pequeno"
+			title: "Small Buffer"
 			dependencies: [
 				"2000000000003002"
 				"2000000000003070"
@@ -1293,7 +1293,7 @@
 			x: 0.0d
 			y: 19.8d
 			description: [
-				"Para-choque no fim da via."
+				"A buffer at the end of the line."
 			]
 			tasks: [
 				{
@@ -1307,7 +1307,7 @@
 			]
 		}
 		{
-			title: "Para-choque"
+			title: "Buffer"
 			dependencies: [
 				"2000000000890027"
 			]
@@ -1337,7 +1337,7 @@
 			x: 5.2d
 			y: 16.3d
 			description: [
-				"Para-choque no fim da via."
+				"A buffer at the end of the line."
 			]
 			tasks: [
 				{
@@ -1351,7 +1351,7 @@
 			]
 		}
 		{
-			title: "Para-choque Grande"
+			title: "Large Buffer"
 			dependencies: [
 				"2000000000890027"
 				"2000000000890028"
@@ -1382,7 +1382,7 @@
 			x: 7.8d
 			y: 17.4d
 			description: [
-				"O maior para-choque."
+				"The largest buffer."
 			]
 			tasks: [
 				{
@@ -1396,7 +1396,7 @@
 			]
 		}
 		{
-			title: "Engate Link and Pin"
+			title: "Link and Pin Coupler"
 			dependencies: [
 				"2000000000003002"
 				"2000000000003071"
@@ -1427,7 +1427,7 @@
 			x: 0.0d
 			y: 22.0d
 			description: [
-				"Liga os vagões por engate."
+				"Couples cars together."
 			]
 			tasks: [
 				{
@@ -1441,7 +1441,7 @@
 			]
 		}
 		{
-			title: "Engate de Madeira"
+			title: "Wooden Coupler"
 			dependencies: [
 				"2000000000890030"
 			]
@@ -1471,7 +1471,7 @@
 			x: 5.2d
 			y: 18.6d
 			description: [
-				"Engate de madeira entre os vagões."
+				"A wooden coupler between cars."
 			]
 			tasks: [
 				{
@@ -1485,7 +1485,7 @@
 			]
 		}
 		{
-			title: "Engate Copycat"
+			title: "Copycat Coupler"
 			dependencies: [
 				"2000000000890030"
 			]
@@ -1515,7 +1515,7 @@
 			x: 5.2d
 			y: 20.9d
 			description: [
-				"Engate que copia o bloco ao lado."
+				"A coupler that copies the neighboring block."
 			]
 			tasks: [
 				{
@@ -1529,7 +1529,7 @@
 			]
 		}
 		{
-			title: "Carrinho de Mão"
+			title: "Handcar"
 			dependencies: [
 				"2000000000003044"
 				"2000000000003001"
@@ -1562,7 +1562,7 @@
 			x: 2.6d
 			y: 16.3d
 			description: [
-				"Carrinho que corre nos trilhos e vai por força humana."
+				"A cart that runs on tracks and moves by muscle power."
 			]
 			tasks: [
 				{
@@ -1576,7 +1576,7 @@
 			]
 		}
 		{
-			title: "Vagonete com Bancada"
+			title: "Workbench Minecart"
 			dependencies: [
 				"2000000000003070"
 			]
@@ -1606,7 +1606,7 @@
 			x: 2.6d
 			y: 18.6d
 			description: [
-				"Vagonete com uma bancada."
+				"A minecart with a crafting table."
 			]
 			tasks: [
 				{
@@ -1620,7 +1620,7 @@
 			]
 		}
 		{
-			title: "Vagonete com Jukebox"
+			title: "Jukebox Minecart"
 			dependencies: [
 				"2000000000003070"
 			]
@@ -1650,7 +1650,7 @@
 			x: 2.6d
 			y: 20.9d
 			description: [
-				"Vagonete que toca música."
+				"A minecart that plays music."
 			]
 			tasks: [
 				{
@@ -1664,7 +1664,7 @@
 			]
 		}
 		{
-			title: "Pincel"
+			title: "Brush"
 			dependencies: [
 				"2000000000890010"
 			]
@@ -1694,7 +1694,7 @@
 			x: 5.2d
 			y: 23.2d
 			description: [
-				"Pinta as peças de locometal."
+				"Paints locometal pieces."
 			]
 			tasks: [
 				{
@@ -1708,7 +1708,7 @@
 			]
 		}
 		{
-			title: "Jarra de Tinta Vazia"
+			title: "Empty Paint Jar"
 			dependencies: [
 				"2000000000890036"
 			]
@@ -1738,7 +1738,7 @@
 			x: 7.8d
 			y: 19.8d
 			description: [
-				"Guarda tinta."
+				"Holds paint."
 			]
 			tasks: [
 				{

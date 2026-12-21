@@ -2,7 +2,7 @@
 	default_hide_dependency_lines: true
 	default_quest_shape: "rsquare"
 	filename: "armas"
-	title: "Armas: Simply Swords e Miracles"
+	title: "Weapons: Simply Swords and Miracles"
 	group: "21C0000000000005"
 	icon: {
 		id: "simplyswords:iron_longsword"
@@ -141,7 +141,7 @@
 	]
 	quests: [
 		{
-			title: "Chakram de Ferro"
+			title: "Iron Chakram"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -171,7 +171,7 @@
 			x: 0.0d
 			y: 0.0d
 			description: [
-				"Arma de arremesso que volta para a mão. Faça com ferro e uma barra."
+				"A throwing weapon that returns to your hand. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -185,7 +185,7 @@
 			]
 		}
 		{
-			title: "Claymore de Ferro"
+			title: "Iron Claymore"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -215,7 +215,7 @@
 			x: 0.0d
 			y: 2.3d
 			description: [
-				"Espada pesada de duas mãos. Faça com ferro e uma barra."
+				"A heavy two-handed sword. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -229,7 +229,7 @@
 			]
 		}
 		{
-			title: "Sabre de Ferro"
+			title: "Iron Sabre"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -259,7 +259,7 @@
 			x: 0.0d
 			y: 4.6d
 			description: [
-				"Sabre curvo e rápido. Faça com ferro e uma barra."
+				"A curved, fast sabre. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -273,7 +273,7 @@
 			]
 		}
 		{
-			title: "Glaive de Ferro"
+			title: "Iron Glaive"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -303,7 +303,7 @@
 			x: 0.0d
 			y: 6.9d
 			description: [
-				"Lâmina longa de haste. Faça com ferro e uma barra."
+				"A long polearm blade. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -317,7 +317,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Ferro"
+			title: "Iron Greataxe"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -347,7 +347,7 @@
 			x: 0.0d
 			y: 9.2d
 			description: [
-				"Machado enorme, lento e muito forte. Faça com ferro e uma barra."
+				"A huge axe, slow and very strong. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -361,7 +361,7 @@
 			]
 		}
 		{
-			title: "Martelo Grande de Ferro"
+			title: "Iron Greathammer"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -391,7 +391,7 @@
 			x: 2.6d
 			y: 0.0d
 			description: [
-				"Martelo pesado que atordoa. Faça com ferro e uma barra."
+				"A heavy hammer that stuns. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -405,7 +405,7 @@
 			]
 		}
 		{
-			title: "Alabarda de Ferro"
+			title: "Iron Halberd"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -435,7 +435,7 @@
 			x: 2.6d
 			y: 2.3d
 			description: [
-				"Alabarda, com alcance e dano. Faça com ferro e uma barra."
+				"A halberd with reach and damage. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -449,7 +449,7 @@
 			]
 		}
 		{
-			title: "Katana de Ferro"
+			title: "Iron Katana"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -479,7 +479,7 @@
 			x: 2.6d
 			y: 4.6d
 			description: [
-				"Lâmina fina e rápida. Faça com ferro e uma barra."
+				"A thin, fast blade. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -493,7 +493,7 @@
 			]
 		}
 		{
-			title: "Espada Longa de Ferro"
+			title: "Iron Longsword"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -523,7 +523,7 @@
 			x: 2.6d
 			y: 6.9d
 			description: [
-				"Espada longa, equilibrada. Faça com ferro e uma barra."
+				"A balanced longsword. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -537,7 +537,7 @@
 			]
 		}
 		{
-			title: "Florete de Ferro"
+			title: "Iron Rapier"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -567,7 +567,7 @@
 			x: 2.6d
 			y: 9.2d
 			description: [
-				"Florete, ágil e preciso. Faça com ferro e uma barra."
+				"A rapier, agile and precise. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -581,7 +581,7 @@
 			]
 		}
 		{
-			title: "Sai de Ferro"
+			title: "Iron Sai"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -611,7 +611,7 @@
 			x: 5.2d
 			y: 0.0d
 			description: [
-				"Par de adagas curtas. Faça com ferro e uma barra."
+				"A pair of short daggers. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -625,7 +625,7 @@
 			]
 		}
 		{
-			title: "Foice de Ferro"
+			title: "Iron Scythe"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -655,7 +655,7 @@
 			x: 5.2d
 			y: 2.3d
 			description: [
-				"Foice de ceifar, com alcance. Faça com ferro e uma barra."
+				"A reaping scythe with reach. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -669,7 +669,7 @@
 			]
 		}
 		{
-			title: "Lança de Ferro"
+			title: "Iron Spear"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -699,7 +699,7 @@
 			x: 5.2d
 			y: 4.6d
 			description: [
-				"Lança com bom alcance. Faça com ferro e uma barra."
+				"A spear with good reach. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -713,7 +713,7 @@
 			]
 		}
 		{
-			title: "Lâmina Dupla de Ferro"
+			title: "Iron Twinblade"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -743,7 +743,7 @@
 			x: 5.2d
 			y: 6.9d
 			description: [
-				"Lâmina dupla, para ataques rápidos. Faça com ferro e uma barra."
+				"A double blade for fast attacks. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -757,7 +757,7 @@
 			]
 		}
 		{
-			title: "Glaive de Guerra de Ferro"
+			title: "Iron Warglaive"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -787,7 +787,7 @@
 			x: 5.2d
 			y: 9.2d
 			description: [
-				"Glaive de guerra, rápida e leve. Faça com ferro e uma barra."
+				"A war glaive, quick and light. Craft it from iron and a rod."
 			]
 			tasks: [
 				{
@@ -801,7 +801,7 @@
 			]
 		}
 		{
-			title: "Espada Longa de Ouro"
+			title: "Golden Longsword"
 			dependencies: [
 				"1000000000950004"
 				"20000000920009"
@@ -832,7 +832,7 @@
 			x: 9.8d
 			y: 0.0d
 			description: [
-				"Versão de ouro desta arma, mais forte."
+				"The gold version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -846,7 +846,7 @@
 			]
 		}
 		{
-			title: "Claymore de Ouro"
+			title: "Golden Claymore"
 			dependencies: [
 				"1000000000950004"
 				"20000000920002"
@@ -877,7 +877,7 @@
 			x: 9.8d
 			y: 2.3d
 			description: [
-				"Versão de ouro desta arma, mais forte."
+				"The gold version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -891,7 +891,7 @@
 			]
 		}
 		{
-			title: "Katana de Ouro"
+			title: "Golden Katana"
 			dependencies: [
 				"1000000000950004"
 				"20000000920008"
@@ -922,7 +922,7 @@
 			x: 9.8d
 			y: 4.6d
 			description: [
-				"Versão de ouro desta arma, mais forte."
+				"The gold version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -936,7 +936,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Ouro"
+			title: "Golden Greataxe"
 			dependencies: [
 				"1000000000950004"
 				"20000000920005"
@@ -967,7 +967,7 @@
 			x: 9.8d
 			y: 6.9d
 			description: [
-				"Versão de ouro desta arma, mais forte."
+				"The gold version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -981,7 +981,7 @@
 			]
 		}
 		{
-			title: "Florete de Ouro"
+			title: "Golden Rapier"
 			dependencies: [
 				"1000000000950004"
 				"20000000920010"
@@ -1012,7 +1012,7 @@
 			x: 9.8d
 			y: 9.2d
 			description: [
-				"Versão de ouro desta arma, mais forte."
+				"The gold version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1026,7 +1026,7 @@
 			]
 		}
 		{
-			title: "Espada Longa de Diamante"
+			title: "Diamond Longsword"
 			dependencies: [
 				"2000000000093002"
 				"20000000920016"
@@ -1057,7 +1057,7 @@
 			x: 0.0d
 			y: 14.0d
 			description: [
-				"Versão de diamante desta arma, mais forte."
+				"The diamond version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1071,7 +1071,7 @@
 			]
 		}
 		{
-			title: "Claymore de Diamante"
+			title: "Diamond Claymore"
 			dependencies: [
 				"2000000000093002"
 				"20000000920017"
@@ -1102,7 +1102,7 @@
 			x: 0.0d
 			y: 16.3d
 			description: [
-				"Versão de diamante desta arma, mais forte."
+				"The diamond version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1116,7 +1116,7 @@
 			]
 		}
 		{
-			title: "Katana de Diamante"
+			title: "Diamond Katana"
 			dependencies: [
 				"2000000000093002"
 				"20000000920018"
@@ -1147,7 +1147,7 @@
 			x: 0.0d
 			y: 18.6d
 			description: [
-				"Versão de diamante desta arma, mais forte."
+				"The diamond version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1161,7 +1161,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Diamante"
+			title: "Diamond Greataxe"
 			dependencies: [
 				"2000000000093002"
 				"20000000920019"
@@ -1192,7 +1192,7 @@
 			x: 0.0d
 			y: 20.9d
 			description: [
-				"Versão de diamante desta arma, mais forte."
+				"The diamond version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1206,7 +1206,7 @@
 			]
 		}
 		{
-			title: "Florete de Diamante"
+			title: "Diamond Rapier"
 			dependencies: [
 				"2000000000093002"
 				"20000000920020"
@@ -1237,7 +1237,7 @@
 			x: 0.0d
 			y: 23.2d
 			description: [
-				"Versão de diamante desta arma, mais forte."
+				"The diamond version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1251,7 +1251,7 @@
 			]
 		}
 		{
-			title: "Espada Longa de Netherita"
+			title: "Netherite Longsword"
 			dependencies: [
 				"20000000920021"
 				"2000000000091011"
@@ -1282,7 +1282,7 @@
 			x: 7.2d
 			y: 14.0d
 			description: [
-				"Versão de netherita desta arma, mais forte."
+				"The netherite version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1296,7 +1296,7 @@
 			]
 		}
 		{
-			title: "Claymore de Netherita"
+			title: "Netherite Claymore"
 			dependencies: [
 				"20000000920022"
 				"2000000000091011"
@@ -1327,7 +1327,7 @@
 			x: 7.2d
 			y: 16.3d
 			description: [
-				"Versão de netherita desta arma, mais forte."
+				"The netherite version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1341,7 +1341,7 @@
 			]
 		}
 		{
-			title: "Katana de Netherita"
+			title: "Netherite Katana"
 			dependencies: [
 				"20000000920023"
 				"2000000000091011"
@@ -1372,7 +1372,7 @@
 			x: 7.2d
 			y: 18.6d
 			description: [
-				"Versão de netherita desta arma, mais forte."
+				"The netherite version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1386,7 +1386,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Netherita"
+			title: "Netherite Greataxe"
 			dependencies: [
 				"20000000920024"
 				"2000000000091011"
@@ -1417,7 +1417,7 @@
 			x: 7.2d
 			y: 20.9d
 			description: [
-				"Versão de netherita desta arma, mais forte."
+				"The netherite version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1431,7 +1431,7 @@
 			]
 		}
 		{
-			title: "Florete de Netherita"
+			title: "Netherite Rapier"
 			dependencies: [
 				"20000000920025"
 				"2000000000091011"
@@ -1462,7 +1462,7 @@
 			x: 7.2d
 			y: 23.2d
 			description: [
-				"Versão de netherita desta arma, mais forte."
+				"The netherite version of this weapon, stronger."
 			]
 			tasks: [
 				{
@@ -1476,7 +1476,7 @@
 			]
 		}
 		{
-			title: "Gema Fundida no Nether"
+			title: "Nether-Fused Gem"
 			dependencies: [
 				"20000000920041"
 				"2000000000091011"
@@ -1507,7 +1507,7 @@
 			x: 4.6d
 			y: 18.6d
 			description: [
-				"Gema usada para melhorar armas para a netherita."
+				"A gem used to upgrade weapons to netherite."
 			]
 			tasks: [
 				{
@@ -1521,7 +1521,7 @@
 			]
 		}
 		{
-			title: "Gema Fundida em Runas"
+			title: "Rune-Fused Gem"
 			dependencies: [
 				"20000000920041"
 				"20000000920031"
@@ -1552,7 +1552,7 @@
 			x: 0.0d
 			y: 30.3d
 			description: [
-				"Gema que concede poderes rúnicos às armas."
+				"A gem that grants runic powers to weapons."
 			]
 			tasks: [
 				{
@@ -1566,7 +1566,7 @@
 			]
 		}
 		{
-			title: "Forja Rúnica"
+			title: "Runic Forge"
 			dependencies: [
 				"1000000000950004"
 				"2000000000091001"
@@ -1598,7 +1598,7 @@
 			x: 2.6d
 			y: 30.3d
 			description: [
-				"Bancada para forjar armas rúnicas."
+				"A bench for forging runic weapons."
 			]
 			tasks: [
 				{
@@ -1612,7 +1612,7 @@
 			]
 		}
 		{
-			title: "Espada Longa Rúnica"
+			title: "Runic Longsword"
 			dependencies: [
 				"2000000000093002"
 				"20000000920033"
@@ -1644,7 +1644,7 @@
 			x: 5.2d
 			y: 28.0d
 			description: [
-				"Arma rúnica, com habilidade especial."
+				"A runic weapon with a special ability."
 			]
 			tasks: [
 				{
@@ -1658,7 +1658,7 @@
 			]
 		}
 		{
-			title: "Claymore Rúnica"
+			title: "Runic Claymore"
 			dependencies: [
 				"2000000000093002"
 				"20000000920033"
@@ -1690,7 +1690,7 @@
 			x: 5.2d
 			y: 30.3d
 			description: [
-				"Arma rúnica, com habilidade especial."
+				"A runic weapon with a special ability."
 			]
 			tasks: [
 				{
@@ -1704,7 +1704,7 @@
 			]
 		}
 		{
-			title: "Katana Rúnica"
+			title: "Runic Katana"
 			dependencies: [
 				"2000000000093002"
 				"20000000920033"
@@ -1736,7 +1736,7 @@
 			x: 5.2d
 			y: 32.6d
 			description: [
-				"Arma rúnica, com habilidade especial."
+				"A runic weapon with a special ability."
 			]
 			tasks: [
 				{
@@ -1750,7 +1750,7 @@
 			]
 		}
 		{
-			title: "Machado Grande Rúnica"
+			title: "Runic Greataxe"
 			dependencies: [
 				"2000000000093002"
 				"20000000920033"
@@ -1782,7 +1782,7 @@
 			x: 7.8d
 			y: 28.0d
 			description: [
-				"Arma rúnica, com habilidade especial."
+				"A runic weapon with a special ability."
 			]
 			tasks: [
 				{
@@ -1796,7 +1796,7 @@
 			]
 		}
 		{
-			title: "Florete Rúnica"
+			title: "Runic Rapier"
 			dependencies: [
 				"2000000000093002"
 				"20000000920033"
@@ -1828,7 +1828,7 @@
 			x: 7.8d
 			y: 30.3d
 			description: [
-				"Arma rúnica, com habilidade especial."
+				"A runic weapon with a special ability."
 			]
 			tasks: [
 				{
@@ -1842,7 +1842,7 @@
 			]
 		}
 		{
-			title: "Foice Rúnica"
+			title: "Runic Scythe"
 			dependencies: [
 				"2000000000093002"
 				"20000000920033"
@@ -1874,7 +1874,7 @@
 			x: 7.8d
 			y: 32.6d
 			description: [
-				"Arma rúnica, com habilidade especial."
+				"A runic weapon with a special ability."
 			]
 			tasks: [
 				{
@@ -1888,7 +1888,7 @@
 			]
 		}
 		{
-			title: "Resquício Contido"
+			title: "Contained Remnant"
 			dependencies: [
 				"1000000000000007"
 				"2000000000091011"
@@ -1919,7 +1919,7 @@
 			x: 12.4d
 			y: 29.1d
 			description: [
-				"Resquício de um mundo antigo, base de armas únicas."
+				"A remnant of an ancient world, the base of unique weapons."
 			]
 			tasks: [
 				{
@@ -1933,7 +1933,7 @@
 			]
 		}
 		{
-			title: "Resquício Fortalecido"
+			title: "Strengthened Remnant"
 			dependencies: [
 				"20000000920040"
 			]
@@ -1963,7 +1963,7 @@
 			x: 15.0d
 			y: 28.0d
 			description: [
-				"Resquício melhorado."
+				"An upgraded remnant."
 			]
 			tasks: [
 				{
@@ -2007,7 +2007,7 @@
 			x: 17.6d
 			y: 29.1d
 			description: [
-				"Arma única, que invoca a maré."
+				"A unique weapon that summons the tide."
 			]
 			tasks: [
 				{
@@ -2021,7 +2021,7 @@
 			]
 		}
 		{
-			title: "Espada em um Palito"
+			title: "Sword on a Stick"
 			dependencies: [
 				"20000000920009"
 				"1000000000000004"
@@ -2052,7 +2052,7 @@
 			x: 15.0d
 			y: 30.3d
 			description: [
-				"Uma espada em um palito. Sim."
+				"A sword on a stick. Yes."
 			]
 			tasks: [
 				{
@@ -2066,7 +2066,7 @@
 			]
 		}
 		{
-			title: "Cajado de Madeira"
+			title: "Wooden Staff"
 			dependencies: [
 				"1000000000000004"
 			]
@@ -2096,7 +2096,7 @@
 			x: 0.0d
 			y: 37.4d
 			description: [
-				"Cajado simples do Weapons of Miracles."
+				"A simple staff from Weapons of Miracles."
 			]
 			tasks: [
 				{
@@ -2110,7 +2110,7 @@
 			]
 		}
 		{
-			title: "Cajado de Pedra"
+			title: "Stone Staff"
 			dependencies: [
 				"20000000920044"
 			]
@@ -2140,7 +2140,7 @@
 			x: 2.6d
 			y: 37.4d
 			description: [
-				"Cajado de pedra."
+				"A stone staff."
 			]
 			tasks: [
 				{
@@ -2154,7 +2154,7 @@
 			]
 		}
 		{
-			title: "Cajado de Ferro"
+			title: "Iron Staff"
 			dependencies: [
 				"1000000000000007"
 				"20000000920045"
@@ -2185,7 +2185,7 @@
 			x: 5.2d
 			y: 37.4d
 			description: [
-				"Cajado de ferro."
+				"An iron staff."
 			]
 			tasks: [
 				{
@@ -2199,7 +2199,7 @@
 			]
 		}
 		{
-			title: "Cajado de Ouro"
+			title: "Golden Staff"
 			dependencies: [
 				"1000000000950004"
 				"20000000920046"
@@ -2230,7 +2230,7 @@
 			x: 7.8d
 			y: 37.4d
 			description: [
-				"Cajado de ouro."
+				"A gold staff."
 			]
 			tasks: [
 				{
@@ -2244,7 +2244,7 @@
 			]
 		}
 		{
-			title: "Cajado de Diamante"
+			title: "Diamond Staff"
 			dependencies: [
 				"2000000000093002"
 				"20000000920047"
@@ -2275,7 +2275,7 @@
 			x: 10.4d
 			y: 37.4d
 			description: [
-				"Cajado de diamante."
+				"A diamond staff."
 			]
 			tasks: [
 				{
@@ -2289,7 +2289,7 @@
 			]
 		}
 		{
-			title: "Cajado de Netherita"
+			title: "Netherite Staff"
 			dependencies: [
 				"2000000000091011"
 				"20000000920048"
@@ -2320,7 +2320,7 @@
 			x: 13.0d
 			y: 37.4d
 			description: [
-				"Cajado de netherita."
+				"A netherite staff."
 			]
 			tasks: [
 				{
@@ -2334,7 +2334,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Ferro (Miracles)"
+			title: "Iron Greataxe (Miracles)"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -2364,7 +2364,7 @@
 			x: 17.6d
 			y: 37.4d
 			description: [
-				"Machado pesado."
+				"A heavy axe."
 			]
 			tasks: [
 				{
@@ -2378,7 +2378,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Ouro (Miracles)"
+			title: "Golden Greataxe (Miracles)"
 			dependencies: [
 				"1000000000950004"
 				"20000000920050"
@@ -2409,7 +2409,7 @@
 			x: 20.2d
 			y: 37.4d
 			description: [
-				"Machado de ouro."
+				"A gold axe."
 			]
 			tasks: [
 				{
@@ -2423,7 +2423,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Diamante (Miracles)"
+			title: "Diamond Greataxe (Miracles)"
 			dependencies: [
 				"2000000000093002"
 				"20000000920051"
@@ -2454,7 +2454,7 @@
 			x: 22.8d
 			y: 37.4d
 			description: [
-				"Machado de diamante."
+				"A diamond axe."
 			]
 			tasks: [
 				{
@@ -2468,7 +2468,7 @@
 			]
 		}
 		{
-			title: "Machado Grande de Netherita (Miracles)"
+			title: "Netherite Greataxe (Miracles)"
 			dependencies: [
 				"2000000000091011"
 				"20000000920052"
@@ -2499,7 +2499,7 @@
 			x: 25.4d
 			y: 37.4d
 			description: [
-				"Machado de netherita."
+				"A netherite axe."
 			]
 			tasks: [
 				{
@@ -2513,7 +2513,7 @@
 			]
 		}
 		{
-			title: "Monóculo Dourado"
+			title: "Golden Monocle"
 			dependencies: [
 				"1000000000950004"
 			]
@@ -2543,7 +2543,7 @@
 			x: 0.0d
 			y: 42.2d
 			description: [
-				"Acessório de ouro."
+				"A gold accessory."
 			]
 			tasks: [
 				{
@@ -2557,7 +2557,7 @@
 			]
 		}
 		{
-			title: "Relógio de Bolso Dourado"
+			title: "Golden Pocket Watch"
 			dependencies: [
 				"1000000000950004"
 			]
@@ -2587,7 +2587,7 @@
 			x: 0.0d
 			y: 44.5d
 			description: [
-				"Acessório de ouro."
+				"A gold accessory."
 			]
 			tasks: [
 				{
@@ -2601,7 +2601,7 @@
 			]
 		}
 		{
-			title: "Brincos de Esmeralda"
+			title: "Emerald Earrings"
 			dependencies: [
 				"1000000000000007"
 			]
@@ -2631,7 +2631,7 @@
 			x: 0.0d
 			y: 46.8d
 			description: [
-				"Acessório de esmeralda."
+				"An emerald accessory."
 			]
 			tasks: [
 				{
@@ -2645,7 +2645,7 @@
 			]
 		}
 		{
-			title: "Coroa de Diamante"
+			title: "Diamond Crown"
 			dependencies: [
 				"2000000000093002"
 			]
@@ -2675,7 +2675,7 @@
 			x: 0.0d
 			y: 49.1d
 			description: [
-				"Coroa, acessório de diamante."
+				"A crown, a diamond accessory."
 			]
 			tasks: [
 				{
@@ -2689,7 +2689,7 @@
 			]
 		}
 		{
-			title: "Máscara de Netherita"
+			title: "Netherite Mask"
 			dependencies: [
 				"2000000000091011"
 				"20000000920057"
@@ -2720,7 +2720,7 @@
 			x: 2.6d
 			y: 46.8d
 			description: [
-				"Acessório de netherita."
+				"A netherite accessory."
 			]
 			tasks: [
 				{
@@ -2734,7 +2734,7 @@
 			]
 		}
 		{
-			title: "Cinto de Netherita"
+			title: "Netherite Belt"
 			dependencies: [
 				"2000000000091011"
 			]
@@ -2764,7 +2764,7 @@
 			x: 0.0d
 			y: 51.4d
 			description: [
-				"Acessório de netherita."
+				"A netherite accessory."
 			]
 			tasks: [
 				{
@@ -2808,7 +2808,7 @@
 			x: 7.2d
 			y: 42.2d
 			description: [
-				"Arma única do Weapons of Miracles."
+				"A unique weapon from Weapons of Miracles."
 			]
 			tasks: [
 				{
@@ -2853,7 +2853,7 @@
 			x: 7.2d
 			y: 44.5d
 			description: [
-				"Manoplas com garras."
+				"Clawed gauntlets."
 			]
 			tasks: [
 				{
@@ -2898,7 +2898,7 @@
 			x: 7.2d
 			y: 46.8d
 			description: [
-				"Arma única."
+				"A unique weapon."
 			]
 			tasks: [
 				{
@@ -2942,7 +2942,7 @@
 			x: 7.2d
 			y: 49.1d
 			description: [
-				"Arma única."
+				"A unique weapon."
 			]
 			tasks: [
 				{
@@ -2987,7 +2987,7 @@
 			x: 7.2d
 			y: 51.4d
 			description: [
-				"Arma única, de luz."
+				"A unique weapon, made of light."
 			]
 			tasks: [
 				{
