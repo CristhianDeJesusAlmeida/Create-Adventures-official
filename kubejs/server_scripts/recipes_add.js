@@ -107,4 +107,17 @@ ServerEvents.recipes(event => {
         event.recipes.create.milling(recipe.output, recipe.input);
     });
 
+    // Ender Pearl renovável sem Endermen: fruta do coro -> olho do Ender (montagem sequencial) -> lixa -> pérola.
+    // Justo: o olho gasta 2 de pó de blaze e a lixa não devolve o pó, então pérola -> olho -> pérola nunca multiplica.
+    event.recipes.create.sequenced_assembly(
+        ['minecraft:ender_eye'],
+        'minecraft:popped_chorus_fruit',
+        [
+            event.recipes.create.deploying('kubejs:incomplete_ender_eye', ['kubejs:incomplete_ender_eye', 'minecraft:blaze_powder']),
+            event.recipes.create.pressing('kubejs:incomplete_ender_eye', 'kubejs:incomplete_ender_eye')
+        ]
+    ).transitionalItem('kubejs:incomplete_ender_eye').loops(2);
+
+    event.recipes.create.sandpaper_polishing('minecraft:ender_pearl', 'minecraft:ender_eye');
+
 });

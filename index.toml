@@ -526,11 +526,15 @@ hash = "cd0e8e1ccf13d7300b752604faf2b2ad8d7edd64dc6e5f4c33a9d7d04952b2f8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes_add.js"
-hash = "a5c3719bcf51749492390d78c91b568c7c01d41a85ab0f9aa29080e153270506"
+hash = "4c0fdbdc6151d604cace150e64d86a4c28524db5b4a5acdb1892907cc68d5a1e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes_remove.js"
 hash = "beae40fd3dd359346db2279a6c007e46bb941b4bd07f3c7113026da94fcf952d"
+
+[[files]]
+file = "kubejs/startup_scripts/ender_eye.js"
+hash = "afb4894829732305a85b21a10d736269a53c38cab13e9435aaf088becac95284"
 
 [[files]]
 file = "kubejs/startup_scripts/stack.js"
