@@ -118,6 +118,7 @@ ServerEvents.recipes(event => {
         ]
     ).transitionalItem('kubejs:incomplete_ender_eye').loops(2);
 
+    // A lixa também vale no Bulk Sanding (ventilador atrás de Quicksand, do Create Dragons Plus), que reaproveita as receitas de lixa.
     event.recipes.create.sandpaper_polishing('minecraft:ender_pearl', 'minecraft:ender_eye');
 
 });
