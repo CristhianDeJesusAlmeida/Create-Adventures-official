@@ -1871,6 +1871,11 @@ hash = "902b9f7cae33327dfb12e7a2dd454b20625644ce3c760d21b985e75e18a57e7c"
 metafile = true
 
 [[files]]
+file = "mods/stack-refill.pw.toml"
+hash = "1986d4303ca24193e2ccfaa19e3c902872bb69582ede061b270269e3f404f84f"
+metafile = true
+
+[[files]]
 file = "mods/starbunclemania.pw.toml"
 hash = "ab2c89f6522d1d30ccec20d200e9a19418979edd8b19efa24b31f0464959e47b"
 metafile = true
