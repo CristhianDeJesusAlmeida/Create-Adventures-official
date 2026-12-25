@@ -108,7 +108,7 @@ ServerEvents.recipes(event => {
     });
 
     // Ender Pearl renovável sem Endermen: fruta do coro -> olho do Ender (montagem sequencial) -> lixa -> pérola.
-    // Justo: o olho gasta 2 de pó de blaze e a lixa não devolve o pó, então pérola -> olho -> pérola nunca multiplica.
+    // Método alternativo: o Perfect Processing já dá o olho lixando obsidiana chorona, sem pó de blaze. A lixa não devolve o pó, então pérola -> olho -> pérola nunca multiplica.
     event.recipes.create.sequenced_assembly(
         ['minecraft:ender_eye'],
         'minecraft:popped_chorus_fruit',

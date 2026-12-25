@@ -526,7 +526,7 @@ hash = "cd0e8e1ccf13d7300b752604faf2b2ad8d7edd64dc6e5f4c33a9d7d04952b2f8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes_add.js"
-hash = "96f73f08e10da1f3eacbf4f831f405fbac3afc99ea0b2aaf248d30a5aaf68ae4"
+hash = "2e4cf9e02e05050696a8604ab431ee0474683dc669becbb3cb40fcb74cdf136b"
 
 [[files]]
 file = "kubejs/server_scripts/recipes_remove.js"
