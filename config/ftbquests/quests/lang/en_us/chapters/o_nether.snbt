@@ -1,78 +1,116 @@
 {
 	quest.1000000000950001.quest_desc: [
 		"Soul sand slows anyone walking on it and is the base of several builds. Look in the soul sand valleys."
+		""
+		"§eUse:§r Put water above it to make a bubble column that lifts you up."
 	]
 	quest.1000000000950001.title: "Soul Sand"
 	quest.1000000000950002.quest_desc: [
 		"Nether quartz shows up as ore in the walls and is used in redstone and building blocks."
+		""
+		"§eUse:§r Make comparators and observers, and mine it for quick experience."
 	]
 	quest.1000000000950002.title: "Nether Quartz"
 	quest.1000000000950003.quest_desc: [
 		"Glowstone dust amplifies potions and lights things up well. It drops from the glowing stones hanging from the ceiling."
+		""
+		"§eUse:§r Four powders make a block again, a bright light source for your base."
 	]
 	quest.1000000000950003.title: "Glowstone"
 	quest.1000000000950004.quest_desc: [
 		"Gold is the piglins' currency and goes into many recipes. It is common in the Nether."
+		""
+		"§eUse:§r Toss an ingot to a piglin to barter for items."
 	]
 	quest.1000000000950004.title: "Gold"
 	quest.1000000000950005.quest_desc: [
 		"The anchor sets your respawn point in the Nether. Crying obsidian, from bastion chests, is the key."
+		""
+		"§eUse:§r Charge it with glowstone. Never use it outside the Nether: it explodes."
 	]
 	quest.1000000000950005.title: "Respawn Anchor"
 	quest.1000000000950006.quest_desc: [
 		"Wither skeletons live in the fortresses. Bring a sword with looting and stay alert: the skull is rare."
+		""
+		"§eUse:§r Collect three to summon the Wither."
 	]
 	quest.1000000000950006.title: "Wither Skull"
 	quest.1000000000950007.quest_desc: [
 		"Three skulls and soul sand summon the Wither. Do it far from your base, in the open, and with good armor. It destroys blocks around it."
+		""
+		"§eUse:§r Keep your distance while it charges up: it explodes when it finishes."
 	]
 	quest.1000000000950007.title: "Summon the Wither"
 	quest.1000000000950008.quest_desc: [
 		"A nether star, glass and obsidian make the beacon. Build a pyramid of iron, gold or diamond blocks for it to work."
+		""
+		"§eUse:§r Place it on top of the pyramid and pick an effect using an ingot or gem."
 	]
 	quest.1000000000950008.title: "Beacon"
 	quest.2000000000091001.quest_desc: [
 		"Obsidian forms when water meets a still lava source, and only a diamond pickaxe can break it. Ten blocks are enough for the portal."
+		""
+		"§eUse:§r Pour water over still lava with a bucket to make it where you want it."
 	]
 	quest.2000000000091001.title: "Obsidian"
 	quest.2000000000091002.quest_desc: [
 		"An iron ingot and a piece of flint make a flint and steel, which lights the portal. Flint drops from breaking gravel."
+		""
+		"§eUse:§r Keep a spare in your inventory: a ghast can put your portal out."
 	]
 	quest.2000000000091002.title: "Flint and Steel"
 	quest.2000000000091003.quest_desc: [
 		"Piglins turn hostile to anyone who shows up without gold. Wear at least one piece of golden armor before going in."
+		""
+		"§eUse:§r A golden helmet is the cheapest piece. Wear it before crossing."
 	]
 	quest.2000000000091003.title: "Golden Armor"
 	quest.2000000000091004.quest_desc: [
 		"Build the frame, light the portal and step through. Bring blocks, food and water, because lava and ghasts show no mercy."
+		""
+		"§eUse:§r Write down the coordinates of both sides of the portal."
 	]
 	quest.2000000000091004.title: "Nether Portal"
 	quest.2000000000091005.quest_desc: [
 		"Fortresses are large Nether brick structures, full of blazes and warts."
+		""
+		"§eUse:§r Mark the way in with torches or blocks: the corridors all look alike."
 	]
 	quest.2000000000091005.title: "Nether Fortress"
 	quest.2000000000091006.quest_desc: [
 		"Blazes patrol the fortresses. Bring a bow and fire protection, and collect rods for potions and eyes of ender."
+		""
+		"§eUse:§r Rods become blaze powder, which fuels the brewing stand."
 	]
 	quest.2000000000091006.title: "Blaze Rods"
 	quest.2000000000091007.quest_desc: [
 		"Bastions guard treasure and are full of piglins. Go well equipped and wearing gold."
+		""
+		"§eUse:§r Look for chests with smithing templates, needed for netherite gear."
 	]
 	quest.2000000000091007.title: "Bastion"
 	quest.2000000000091008.quest_desc: [
 		"Wart grows on soul sand inside fortresses and is the base of almost every potion."
+		""
+		"§eUse:§r Take soul sand home and start a farm: it grows in any dimension."
 	]
 	quest.2000000000091008.title: "Nether Wart"
 	quest.2000000000091009.quest_desc: [
 		"With a blaze rod and a wart you can build your brewing stand and make your first potion."
+		""
+		"§eUse:§r Brew water bottles with nether wart first, then add the effect ingredient."
 	]
 	quest.2000000000091009.title: "Local Brewery"
 	quest.2000000000091010.quest_desc: [
 		"Ancient debris is rare and sits deep in the Nether. Bring a diamond pickaxe and plenty of patience."
+		""
+		"§eUse:§r Smelt them into scrap. Explosions are a good way to uncover them, since they survive blasts."
 	]
 	quest.2000000000091010.title: "Ancient Debris"
 	quest.2000000000091011.quest_desc: [
 		"Smelt the debris to get scraps and combine them with gold. Netherite is the best material in the base game."
+		""
+		"§eUse:§r Upgrade diamond gear in a smithing table with a netherite template."
 	]
 	quest.2000000000091011.title: "Netherite Ingot"
 }

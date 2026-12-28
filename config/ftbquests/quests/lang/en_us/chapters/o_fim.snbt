@@ -1,62 +1,92 @@
 {
 	quest.1000000000960001.quest_desc: [
 		"Glass, an eye of ender and a ghast tear make the End crystal."
+		""
+		"§eUse:§r Place it on obsidian or bedrock. Any hit makes it explode."
 	]
 	quest.1000000000960001.title: "End Crystal"
 	quest.1000000000960002.quest_desc: [
 		"Four crystals around the portal call the dragon back. You can repeat the fight as many times as you like."
+		""
+		"§eUse:§r Set one crystal on each side of the exit portal."
 	]
 	quest.1000000000960002.title: "The End... Again"
 	quest.1000000000960003.quest_desc: [
 		"The shulkers in End cities drop shells. They make you levitate and are the base of the shulker box."
+		""
+		"§eUse:§r Two shells and a chest make a shulker box."
 	]
 	quest.1000000000960003.title: "Shulker Shell"
 	quest.1000000000960004.quest_desc: [
 		"The shulker box stores items and keeps its contents when broken. It is the best portable storage in the base game."
+		""
+		"§eUse:§r Dye the boxes by color to know what is inside."
 	]
 	quest.1000000000960004.title: "Shulker Box"
 	quest.1000000000960005.quest_desc: [
 		"Take a shulker bullet and levitate. Watch out for the fall at the end."
+		""
+		"§eUse:§r A water bucket or an ender pearl saves you when the effect ends."
 	]
 	quest.1000000000960005.title: "Levitation"
 	quest.2000000000092001.quest_desc: [
 		"Endermen carry pearls and spawn often in the Nether's warped forests. Looking them in the eye makes them hostile, so be careful."
+		""
+		"§eUse:§r Throw one to teleport, but save most of them for eyes of ender."
 	]
 	quest.2000000000092001.title: "Ender Pearls"
 	quest.2000000000092002.quest_desc: [
 		"Grind blaze rods to get powder, the other ingredient of the eye of ender."
+		""
+		"§eUse:§r Each rod gives two powders."
 	]
 	quest.2000000000092002.title: "Blaze Powder"
 	quest.2000000000092003.quest_desc: [
 		"One pearl and one blaze powder make an eye of ender. Craft a handful, because some get lost along the way."
+		""
+		"§eUse:§r You need them to find the stronghold and to fill the portal frame."
 	]
 	quest.2000000000092003.title: "Eye of Ender"
 	quest.2000000000092004.quest_desc: [
 		"Throw the eye of ender and follow the path it points to. It leads to the stronghold with the End portal."
+		""
+		"§eUse:§r Pick the eye up when it falls. Dig down where it starts pointing to the ground."
 	]
 	quest.2000000000092004.title: "Spy Eye"
 	quest.2000000000092005.quest_desc: [
 		"Bring a bow, plenty of arrows and a carved pumpkin on your head so you don't anger the endermen. Nobody comes back from the End unprepared."
+		""
+		"§eUse:§r Put your bed spawn near the portal so you can return quickly."
 	]
 	quest.2000000000092005.title: "Preparing for the End"
 	quest.2000000000092006.quest_desc: [
 		"Activate the portal with the eyes of ender and jump in. On the other side, a floating island and a dragon are waiting for you."
+		""
+		"§eUse:§r Take blocks to build a bridge in case you arrive far from the island."
 	]
 	quest.2000000000092006.title: "Enter the End"
 	quest.2000000000092007.quest_desc: [
 		"Destroy the crystals that heal the dragon and bring it down. This is the most famous fight in the base game."
+		""
+		"§eUse:§r Shoot the crystals first. Those inside iron cages need you to climb up."
 	]
 	quest.2000000000092007.title: "Free the End"
 	quest.2000000000092008.quest_desc: [
 		"After the dragon, a gateway portal appears. Step into it to reach the outer islands."
+		""
+		"§eUse:§r Throw an ender pearl into the small gateway to go through it."
 	]
 	quest.2000000000092008.title: "Remote Portal"
 	quest.2000000000092009.quest_desc: [
 		"End cities sit on the outer islands and guard treasure and shulkers. Go prepared."
+		""
+		"§eUse:§r Carry a water bucket to break your fall after levitating."
 	]
 	quest.2000000000092009.title: "End City"
 	quest.2000000000092010.quest_desc: [
 		"An End ship holds the wings. With an elytra and rockets, the whole world is within your reach."
+		""
+		"§eUse:§r Fly with fireworks and repair the wings with phantom membrane."
 	]
 	quest.2000000000092010.title: "The Sky's the Limit"
 }

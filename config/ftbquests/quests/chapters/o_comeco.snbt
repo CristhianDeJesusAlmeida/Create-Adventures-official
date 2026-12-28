@@ -33,6 +33,8 @@
 				"Every journey starts with wood. Gather logs from any tree, make planks and build your crafting table."
 				""
 				"The biomes here have a wide variety of trees, and any wood will do."
+				""
+				"§eUse:§r Keep it near your base: most early recipes need its 3x3 grid."
 			]
 			tasks: [
 				{
@@ -72,6 +74,8 @@
 			y: 0.0d
 			description: [
 				"With the wooden pickaxe, collect stone and make a better tool. It opens the way to coal and iron."
+				""
+				"§eUse:§r Mine iron with it. A wooden pickaxe breaks iron ore but drops nothing."
 			]
 			tasks: [
 				{
@@ -111,6 +115,8 @@
 			y: 0.0d
 			description: [
 				"Cook food, smelt ores and make glass. Later you will swap the furnace for machines, but it stays useful throughout the game."
+				""
+				"§eUse:§r Put the item on top and fuel below. One coal smelts eight items."
 			]
 			tasks: [
 				{
@@ -155,6 +161,8 @@
 			y: 0.0d
 			description: [
 				"Iron is the base of tools, weapons and many mod recipes. Look in caves and on mountainsides, and smelt the ores in the furnace."
+				""
+				"§eUse:§r Make an iron pickaxe and a bucket first, then think about armor."
 			]
 			tasks: [
 				{
@@ -196,6 +204,8 @@
 				"Andesite is the stone that opens up §2Create§r. It shows up in caves and can also be made by mixing diorite and cobblestone."
 				""
 				"Once you complete this quest, the §2Create§r chapter continues from here."
+				""
+				"§eUse:§r Stock up before starting Create: its first machines use a lot of andesite."
 			]
 			tasks: [
 				{
@@ -241,6 +251,8 @@
 				"This world has dangerous creatures, and many are much stronger than the ones in the base game. Put on armor before you leave your base."
 				""
 				"§cEpic Fight§r changes melee combat. Practice your weapon's attacks before facing bosses."
+				""
+				"§eUse:§r Keep a spare weapon and some food on you before exploring at night."
 			]
 			tasks: [
 				{
@@ -282,6 +294,8 @@
 			y: 2.0d
 			description: [
 				"The §aShield§r blocks arrows and melee attacks. It is well worth having in your first fights."
+				""
+				"§eUse:§r Put it in your off hand and raise it when you see an arrow coming."
 			]
 			tasks: [
 				{
@@ -326,6 +340,8 @@
 			y: 2.0d
 			description: [
 				"Sleeping skips the night and sets your respawn point. Make a bed from wool and planks."
+				""
+				"§eUse:§r Sleep in it once to save the spawn point. If the bed is broken, you go back to the world spawn."
 			]
 			tasks: [
 				{
@@ -372,6 +388,8 @@
 			y: 2.0d
 			description: [
 				"Plant wheat and bake bread. With §6Farmer's Delight§r in the pack, there are many more cooking recipes to explore."
+				""
+				"§eUse:§r Plant the seeds near water on tilled soil and replant after every harvest."
 			]
 			tasks: [
 				{
@@ -416,6 +434,8 @@
 			y: 2.0d
 			description: [
 				"Before long you will have too many items. Start with a chest and, when you can, move on to §6Storage Drawers§r and §6Functional Storage§r, which hold far more in less space."
+				""
+				"§eUse:§r Sort by type early and label the chests with item frames or signs."
 			]
 			tasks: [
 				{
@@ -455,6 +475,8 @@
 			]
 			description: [
 				"A bucket of water saves your life near lava and opens the way to a lot of things. Make one from three iron ingots."
+				""
+				"§eUse:§r Carry water to cancel fall damage, put out fire and turn lava into obsidian."
 			]
 			tasks: [
 				{
@@ -492,6 +514,8 @@
 			]
 			description: [
 				"Diamonds sit deep underground, near the lava. Bring water, be careful and use the iron pickaxe."
+				""
+				"§eUse:§r Spend the first ones on a pickaxe and an enchanting table."
 			]
 			tasks: [
 				{
@@ -530,6 +554,8 @@
 			]
 			description: [
 				"It is the only one that mines obsidian, the key to the Nether. The next stage of your journey starts here."
+				""
+				"§eUse:§r Break obsidian standing on a safe block: lava is often right under it."
 			]
 			tasks: [
 				{
@@ -567,6 +593,8 @@
 			]
 			description: [
 				"Four obsidian blocks, two diamonds and a book make the enchanting table. This pack has §6Apothic Enchanting§r, which expands that system a lot: its chapter explains the shelves."
+				""
+				"§eUse:§r Place it in a room with space around it for bookshelves."
 			]
 			tasks: [
 				{
@@ -602,6 +630,8 @@
 				"Monsters spawn in the dark. Make torches from coal and sticks and light up your base and the caves."
 				""
 				"Coal shows up in almost every cave. You can also make charcoal by smelting logs."
+				""
+				"§eUse:§r Place torches as you explore, always on the same side, so you can follow them back."
 			]
 			tasks: [
 				{
@@ -636,6 +666,8 @@
 			y: -2.0d
 			description: [
 				"Copper is common and widely used in the mods, especially §2Create§r. Smelt the raw ore in the furnace."
+				""
+				"§eUse:§r Keep a stack smelted: Create asks for copper in pipes and tanks."
 			]
 			tasks: [
 				{
@@ -670,6 +702,8 @@
 			y: -2.0d
 			description: [
 				"Redstone carries power and signals to mechanisms. It is found a bit below the iron layer, in deep caves."
+				""
+				"§eUse:§r Lay it on the ground to carry signals from levers and buttons to doors and machines."
 			]
 			tasks: [
 				{
@@ -704,6 +738,8 @@
 			y: -2.0d
 			description: [
 				"Lapis lazuli is the fuel for enchanting. Collect plenty before using the enchanting table."
+				""
+				"§eUse:§r Each enchantment spends up to three, plus experience levels."
 			]
 			tasks: [
 				{
@@ -738,6 +774,8 @@
 			y: -2.0d
 			description: [
 				"The compass points to the world spawn. It helps you get home when you are lost."
+				""
+				"§eUse:§r Use it on a lodestone to make it point there instead of the world spawn."
 			]
 			tasks: [
 				{
@@ -772,6 +810,8 @@
 			y: 4.0d
 			description: [
 				"A fishing rod gives you food, enchantments and rare items, and also helps with thirst and hunger."
+				""
+				"§eUse:§r Cast into water and reel in when the float sinks."
 			]
 			tasks: [
 				{
@@ -806,6 +846,8 @@
 			y: 4.0d
 			description: [
 				"Raw meat barely fills you up. Cook it in the furnace to restore much more hunger."
+				""
+				"§eUse:§r Keep a stack in the hotbar. Smokers cook food twice as fast as furnaces."
 			]
 			tasks: [
 				{
@@ -840,6 +882,8 @@
 			y: 4.0d
 			description: [
 				"Shears sheer sheep without hurting them and harvest leaves, cobwebs and vines."
+				""
+				"§eUse:§r Shear sheep again after they eat grass and the wool grows back."
 			]
 			tasks: [
 				{
@@ -876,6 +920,8 @@
 				"A bow lets you attack from a distance. You will need it against blazes and for the End."
 				""
 				"Arrows call for flint, a stick and a feather."
+				""
+				"§eUse:§r Hold the button to draw fully: a full draw hits harder and farther."
 			]
 			tasks: [
 				{
@@ -919,6 +965,8 @@
 			y: 4.0d
 			description: [
 				"The iron chestplate is a big step up in protection. Complete the set before exploring the Nether."
+				""
+				"§eUse:§r Craft helmet, leggings and boots too. Carry spare iron for repairs."
 			]
 			tasks: [
 				{
@@ -953,6 +1001,8 @@
 			y: 4.0d
 			description: [
 				"Villagers trade items for emeralds. It is worth setting up a trading village to get enchanted books and tools."
+				""
+				"§eUse:§r Give a jobless villager a work block to choose its profession, such as a lectern for books."
 			]
 			tasks: [
 				{
@@ -985,6 +1035,8 @@
 			y: 2.0d
 			description: [
 				"Put an item and lapis lazuli in the enchanting table and choose an option. This world has §6Apothic Enchanting§r, which goes well beyond that."
+				""
+				"§eUse:§r Enchant the tools you use most first, such as your pickaxe and weapon."
 			]
 			tasks: [
 				{
@@ -1017,6 +1069,8 @@
 			y: 2.0d
 			description: [
 				"Bookshelves around the table unlock stronger enchantments. Get paper and leather for books and build a ring of shelves."
+				""
+				"§eUse:§r Leave one block of air between the shelves and the table."
 			]
 			tasks: [
 				{
@@ -1051,6 +1105,8 @@
 			y: 0.0d
 			description: [
 				"The anvil combines enchantments, repairs items and renames gear. It is made from iron blocks."
+				""
+				"§eUse:§r Combine two damaged copies of an item to repair it and keep the enchantments."
 			]
 			tasks: [
 				{

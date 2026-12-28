@@ -1,62 +1,92 @@
 {
 	quest.1000000000960001.quest_desc: [
 		"Cristais de vidro, olho de ender e lágrima de ghast dão o cristal do Fim."
+		""
+		"§eUso:§r Coloque sobre obsidiana ou bedrock. Qualquer golpe faz ele explodir."
 	]
 	quest.1000000000960001.title: "Cristal do Fim"
 	quest.1000000000960002.quest_desc: [
 		"Quatro cristais ao redor do portal chamam o dragão de novo. Dá para repetir a luta quantas vezes quiser."
+		""
+		"§eUso:§r Coloque um cristal em cada lado do portal de saída."
 	]
 	quest.1000000000960002.title: "O Fim... Outra Vez"
 	quest.1000000000960003.quest_desc: [
 		"Os shulkers das cidades do Fim soltam conchas. Elas levitam e dão a base da caixa de shulker."
+		""
+		"§eUso:§r Duas conchas e um baú formam a caixa de shulker."
 	]
 	quest.1000000000960003.title: "Concha de Shulker"
 	quest.1000000000960004.quest_desc: [
 		"A caixa de shulker guarda itens e mantém o conteúdo ao ser quebrada. É o melhor armazenamento portátil do jogo base."
+		""
+		"§eUso:§r Tinja as caixas por cor para saber o que tem dentro."
 	]
 	quest.1000000000960004.title: "Caixa de Shulker"
 	quest.1000000000960005.quest_desc: [
 		"Tome um tiro de shulker e levite. Cuidado com a queda no final."
+		""
+		"§eUso:§r Um balde de água ou uma pérola salva você quando o efeito acabar."
 	]
 	quest.1000000000960005.title: "Levitação"
 	quest.2000000000092001.quest_desc: [
 		"Os endermen carregam pérolas e aparecem muito nas florestas deformadas do Nether. Olhar nos olhos deles os deixa hostis, então tenha cuidado."
+		""
+		"§eUso:§r Arremesse para se teleportar, mas guarde a maioria para os olhos de ender."
 	]
 	quest.2000000000092001.title: "Pérolas de Ender"
 	quest.2000000000092002.quest_desc: [
 		"Triture hastes de blaze para obter o pó, o outro ingrediente do olho de ender."
+		""
+		"§eUso:§r Cada haste rende dois pós."
 	]
 	quest.2000000000092002.title: "Pó de Blaze"
 	quest.2000000000092003.quest_desc: [
 		"Uma pérola e um pó de blaze formam o olho de ender. Faça um punhado deles, porque alguns se perdem no caminho."
+		""
+		"§eUso:§r Você precisa deles para achar a fortaleza e completar a moldura do portal."
 	]
 	quest.2000000000092003.title: "Olho de Ender"
 	quest.2000000000092004.quest_desc: [
 		"Arremesse o olho de ender e siga o caminho que ele aponta. Ele leva até a fortaleza com o portal do Fim."
+		""
+		"§eUso:§r Recolha o olho quando ele cair. Cave onde ele passar a apontar para baixo."
 	]
 	quest.2000000000092004.title: "Olho Espião"
 	quest.2000000000092005.quest_desc: [
 		"Leve arco e muitas flechas e uma abóbora esculpida na cabeça para não irritar os endermen. Ninguém volta do Fim sem preparo."
+		""
+		"§eUso:§r Deixe o ponto de renascimento perto do portal para voltar rápido."
 	]
 	quest.2000000000092005.title: "Preparação para o Fim"
 	quest.2000000000092006.quest_desc: [
 		"Ative o portal com os olhos de ender e pule. Do outro lado, uma ilha flutuante e um dragão esperam por você."
+		""
+		"§eUso:§r Leve blocos para fazer uma ponte caso você chegue longe da ilha."
 	]
 	quest.2000000000092006.title: "Entrar no Fim"
 	quest.2000000000092007.quest_desc: [
 		"Destrua os cristais que curam o dragão e derrube-o. Esta é a luta mais famosa do jogo base."
+		""
+		"§eUso:§r Atire nos cristais primeiro. Os que têm grade de ferro exigem que você suba."
 	]
 	quest.2000000000092007.title: "Libertar o Fim"
 	quest.2000000000092008.quest_desc: [
 		"Depois do dragão, um portal de passagem aparece. Entre nele para chegar às ilhas externas."
+		""
+		"§eUso:§r Arremesse uma pérola no portal pequeno para atravessar."
 	]
 	quest.2000000000092008.title: "Portal Remoto"
 	quest.2000000000092009.quest_desc: [
 		"As cidades do Fim ficam nas ilhas externas e guardam tesouros e shulkers. Vá preparado."
+		""
+		"§eUso:§r Leve um balde de água para amortecer a queda depois de levitar."
 	]
 	quest.2000000000092009.title: "Cidade do Fim"
 	quest.2000000000092010.quest_desc: [
 		"Um navio do Fim guarda as asas. Com élitros e foguetes, o mundo inteiro fica ao seu alcance."
+		""
+		"§eUso:§r Voe com foguetes e conserte as asas com membrana de phantom."
 	]
 	quest.2000000000092010.title: "Os Céus são o Limite"
 }
