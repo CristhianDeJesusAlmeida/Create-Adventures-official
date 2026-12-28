@@ -524,7 +524,7 @@
 			x: 12.0d
 			y: 3.0d
 			description: [
-				"The shulkers in End cities drop shells. They make you levitate and are the base of the shulker box."
+				"The shulkers in End cities drop shells. Their projectiles make you levitate, and the shells are the base of the shulker box."
 				""
 				"§eUse:§r Two shells and a chest make a shulker box."
 			]

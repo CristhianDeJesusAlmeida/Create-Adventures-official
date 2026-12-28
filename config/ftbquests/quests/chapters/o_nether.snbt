@@ -123,7 +123,7 @@
 			description: [
 				"Piglins turn hostile to anyone who shows up without gold. Wear at least one piece of golden armor before going in."
 				""
-				"§eUse:§r A golden helmet is the cheapest piece. Wear it before crossing."
+				"§eUse:§r Wear it before crossing and keep it on around piglins."
 			]
 			tasks: [
 				{
@@ -357,7 +357,7 @@
 				}
 			]
 			description: [
-				"With a blaze rod and a wart you can build your brewing stand and make your first potion."
+				"A blaze rod and cobblestone make the brewing stand. Nether wart is the first ingredient of your potions."
 				""
 				"§eUse:§r Brew water bottles with nether wart first, then add the effect ingredient."
 			]

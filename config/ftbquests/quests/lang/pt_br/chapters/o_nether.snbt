@@ -62,7 +62,7 @@
 	quest.2000000000091003.quest_desc: [
 		"Os piglins ficam hostis com quem aparece sem ouro. Vista ao menos uma peça de armadura de ouro antes de entrar."
 		""
-		"§eUso:§r O capacete é a peça mais barata. Vista antes de atravessar."
+		"§eUso:§r Vista antes de atravessar e não tire perto dos piglins."
 	]
 	quest.2000000000091003.title: "Armadura de Ouro"
 	quest.2000000000091004.quest_desc: [
@@ -96,7 +96,7 @@
 	]
 	quest.2000000000091008.title: "Verruga do Nether"
 	quest.2000000000091009.quest_desc: [
-		"Com uma haste de blaze e uma verruga você monta o seu suporte de poções e prepara a primeira poção."
+		"Uma haste de blaze e pedregulho formam o suporte de poções. A verruga é o primeiro ingrediente das suas poções."
 		""
 		"§eUso:§r Primeiro prepare frascos de água com a verruga, depois ponha o ingrediente do efeito."
 	]

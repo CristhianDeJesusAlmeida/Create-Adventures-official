@@ -114,7 +114,7 @@ hash = "579e629ba27a2aea3c816f0a181a6218245833089f050b198d1093e9f0ba73fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/introducao.snbt"
-hash = "cb4dc39830ee9ee5ef5732a84b91ce4075ac879f513afb6d493a4ec16a389a02"
+hash = "1d9b765c3f6b9a8d50697b288fad314b2960b9cba17a9496f146e80cbf6ea000"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spellbooks.snbt"
@@ -138,11 +138,11 @@ hash = "224245052d1638e39993605a1e5e2faa56766050516c5ef40cfbc0f4bda9cc94"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_fim.snbt"
-hash = "eaeb89ba6a45857da96bc598ccfc73d5c46c478250104e24d88f1996ed23700b"
+hash = "4394dab0dad676bbaa4be40039b9b0719f819c797817f584080bcf506ab2cb34"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_nether.snbt"
-hash = "c1ec8b04813b70ea549c5c084a59b01939c0f947bc6a147185752f032b50f46e"
+hash = "37e32cd12b7ac13afebe3a4d7e23f77cbc2620419f14a769aa7de98d3a898530"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
@@ -282,7 +282,7 @@ hash = "f981a9e707c01debdff5f30ae46c9b006f129e551156da3f80dfd8717e4387d1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/introducao.snbt"
-hash = "216f5de4a57ef5f97f0ec9bd875fbc9e003173f1477b5873941b71f66e217ffa"
+hash = "a8bb6bc08e8b0b9a28dc92e2c3c07ac4e05527c524a3fb49c22cdaa2f3d3d1bc"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/irons_spellbooks.snbt"
@@ -306,11 +306,11 @@ hash = "459c270b5f03156d6d09154f876606e0d3701773adf9280bb90ff878bc1bac53"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_fim.snbt"
-hash = "67ba43fa5aa5a10a9889c3caa2a01c1cccadf71d1800fa8018913e53e78d0950"
+hash = "94c02a7662125b25e70ff9b93752dfb76ffbeeef404a037e0f70898d50529fda"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_nether.snbt"
-hash = "216b6501bbc3d242aa00a1bac2a7a53164dde91987581322007c590cab5ff4b9"
+hash = "0d978ddb4d52fa76ca805d7b6397439d16757af316ccc7403171e80e9f42d9fb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/occultism.snbt"
@@ -446,7 +446,7 @@ hash = "b46c5759ae7cdeeabd3ca024c46ef75a6a97f4a8e13bb02bddd5310d74b5be16"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/introducao.snbt"
-hash = "37a0dd49a34539e888cfc3f6b340e7cabf2df8385c734f51401b9223943b9e78"
+hash = "07d663d7b848ccd68f9fa050a06455ae9472d12f2a8347e708ec4fb4a8a32e2e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/irons_spellbooks.snbt"
@@ -470,11 +470,11 @@ hash = "92b600914801b9a4af19ad8edda5f1e824334de78fa780898d9fb973fbfa5052"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_fim.snbt"
-hash = "a6d47a07bf35d39dfc83acf484ccc2d00f6ba2261c177f5c3711ee9e740bda67"
+hash = "842279f81258cfdd555ba54c04d65ba31b633c1db58e9c43e966b05986c9a70f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_nether.snbt"
-hash = "e36c6b6efcd886e54f25055aa796293a6858708096d8874a6bc4dbc1d32b8393"
+hash = "2a99291a92f21414dd15779db8bbcc8d29c4dfc17ef625b294822fd38e47b234"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/occultism.snbt"
