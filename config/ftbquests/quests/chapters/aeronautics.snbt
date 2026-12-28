@@ -1590,7 +1590,7 @@
 		{
 			title: "Andesite Propeller"
 			dependencies: [
-				"1000000000001034"
+				"1000000000001033"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
@@ -1622,8 +1622,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -3.0d
+			x: 1.5d
+			y: -2.0d
 		}
 		{
 			title: "Shafted Envelope"
