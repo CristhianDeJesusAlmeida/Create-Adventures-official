@@ -13,44 +13,44 @@
 		{
 			id: "4000000000000167"
 			linked_quest: "1000000000007644"
-			x: 17.1d
-			y: 7.5d
+			x: -8.0d
+			y: 1.5d
 		}
 		{
 			id: "4000000000000168"
 			linked_quest: "1000000000007657"
-			x: 15.4d
-			y: -3.6d
+			x: 2.0d
+			y: -7.5d
 		}
 		{
 			id: "4000000000000169"
 			linked_quest: "1000000000007643"
-			x: 9.8d
-			y: 7.8d
+			x: 4.0d
+			y: 13.5d
 		}
 		{
 			id: "400000000000016C"
 			linked_quest: "1000000000007645"
-			x: 11.1d
-			y: -3.5d
+			x: 6.0d
+			y: -6.0d
 		}
 		{
 			id: "400000000000016D"
 			linked_quest: "1000000000007631"
-			x: 10.0d
-			y: -4.4d
+			x: 8.0d
+			y: 3.0d
 		}
 		{
 			id: "400000000000016E"
 			linked_quest: "1000000000007686"
-			x: 2.3d
-			y: 2.0d
+			x: 16.0d
+			y: 4.5d
 		}
 		{
 			id: "400000000000016F"
 			linked_quest: "1000000000007624"
-			x: 11.1d
-			y: 7.5d
+			x: 16.0d
+			y: 12.0d
 		}
 	]
 	quests: [
@@ -181,8 +181,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 2.0d
+			y: -3.0d
 		}
 		{
 			title: "Iodine Pill"
@@ -225,8 +225,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			title: "Hazmat Suit"
@@ -296,8 +296,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 6.0d
+			y: -3.0d
 		}
 		{
 			title: "Lead-Lined Blocks"
@@ -358,8 +358,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 4.0d
+			y: -4.5d
 		}
 		{
 			title: "Reinforced Hazmat"
@@ -429,8 +429,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 8.0d
+			y: -1.5d
 		}
 		{
 			title: "Cloud Chamber"
@@ -475,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 4.0d
+			y: -6.0d
 		}
 		{
 			title: "Antidote"
@@ -519,8 +519,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 0.0d
+			x: 10.0d
+			y: -6.0d
 		}
 		{
 			title: "Fallout Scrubber"
@@ -565,8 +565,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 0.0d
+			x: 8.0d
+			y: -7.5d
 		}
 		{
 			title: "Yellowcake"
@@ -612,7 +612,7 @@
 				}
 			]
 			x: 4.0d
-			y: -2.0d
+			y: 0.0d
 		}
 		{
 			title: "Chemical Extractor"
@@ -657,7 +657,7 @@
 				}
 			]
 			x: 6.0d
-			y: -2.0d
+			y: -1.5d
 		}
 		{
 			title: "Radioactive Processor"
@@ -702,7 +702,7 @@
 				}
 			]
 			x: 8.0d
-			y: -2.0d
+			y: 1.5d
 		}
 		{
 			title: "Nuclear Boiler"
@@ -748,7 +748,7 @@
 				}
 			]
 			x: 10.0d
-			y: -2.0d
+			y: 1.5d
 		}
 		{
 			title: "Gas Centrifuge"
@@ -793,7 +793,7 @@
 				}
 			]
 			x: 12.0d
-			y: -2.0d
+			y: 1.5d
 		}
 		{
 			title: "Uranium-235"
@@ -837,7 +837,7 @@
 				}
 			]
 			x: 14.0d
-			y: -2.0d
+			y: -1.5d
 		}
 		{
 			title: "Uranium-238"
@@ -880,8 +880,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: -2.0d
+			x: 14.0d
+			y: 1.5d
 		}
 		{
 			title: "Enriched Fuel"
@@ -924,8 +924,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: -2.0d
+			x: 16.0d
+			y: -4.5d
 		}
 		{
 			title: "Highly Enriched Fuel"
@@ -968,8 +968,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: -2.0d
+			x: 18.0d
+			y: -3.0d
 		}
 		{
 			title: "Fuel Reprocessor"
@@ -1012,8 +1012,8 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
-			y: -2.0d
+			x: 20.0d
+			y: -3.0d
 		}
 		{
 			title: "Plutonium-239"
@@ -1055,8 +1055,8 @@
 					type: "item"
 				}
 			]
-			x: 24.0d
-			y: -2.0d
+			x: 22.0d
+			y: -3.0d
 		}
 		{
 			title: "Plutonium Fuel"
@@ -1099,8 +1099,8 @@
 					type: "item"
 				}
 			]
-			x: 26.0d
-			y: -2.0d
+			x: 24.0d
+			y: -3.0d
 		}
 		{
 			title: "Fission Reactor Core"
@@ -1147,8 +1147,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 16.0d
+			y: 0.0d
 		}
 		{
 			title: "Fission Control Rod"
@@ -1191,8 +1191,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 18.0d
+			y: -1.5d
 		}
 		{
 			title: "Steam Turbine"
@@ -1237,8 +1237,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.0d
+			x: 18.0d
+			y: 1.5d
 		}
 		{
 			title: "Steam Funnel"
@@ -1281,8 +1281,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.0d
+			x: 20.0d
+			y: 1.5d
 		}
 		{
 			title: "Deuterium Cell"
@@ -1324,8 +1324,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 2.0d
+			x: 18.0d
+			y: 4.5d
 		}
 		{
 			title: "Tritium Cell"
@@ -1368,8 +1368,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 2.0d
+			x: 20.0d
+			y: 3.0d
 		}
 		{
 			title: "Radioisotope Generator"
@@ -1412,8 +1412,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 2.0d
+			x: 18.0d
+			y: -6.0d
 		}
 		{
 			title: "Polonium-210"
@@ -1456,8 +1456,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 2.0d
+			x: 20.0d
+			y: -6.0d
 		}
 		{
 			title: "Actinium-225"
@@ -1501,7 +1501,7 @@
 				}
 			]
 			x: 20.0d
-			y: 2.0d
+			y: -7.5d
 		}
 		{
 			title: "MSR Freeze Plug"
@@ -1547,8 +1547,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 20.0d
+			y: 6.0d
 		}
 		{
 			title: "Molten Salt Reactor Core"
@@ -1590,8 +1590,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 4.0d
+			x: 22.0d
+			y: 6.0d
 		}
 		{
 			title: "Molten Salt Supplier"
@@ -1634,8 +1634,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 4.0d
+			x: 24.0d
+			y: 6.0d
 		}
 		{
 			title: "FLiNaK Salt"
@@ -1678,8 +1678,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 4.0d
+			x: 22.0d
+			y: 4.5d
 		}
 		{
 			title: "Thorianite Dust"
@@ -1722,8 +1722,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 4.0d
+			x: 22.0d
+			y: 7.5d
 		}
 		{
 			title: "Fissile Salt (LiF-ThF4-UF4)"
@@ -1767,8 +1767,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 4.0d
+			x: 24.0d
+			y: 4.5d
 		}
 		{
 			title: "MSR Fuel Preprocessor"
@@ -1812,8 +1812,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 4.0d
+			x: 26.0d
+			y: 3.0d
 		}
 		{
 			title: "VS-Ceramic Pipe"
@@ -1855,8 +1855,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 4.0d
+			x: 26.0d
+			y: 4.5d
 		}
 		{
 			title: "Heat Exchanger"
@@ -1899,8 +1899,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 4.0d
+			x: 28.0d
+			y: 7.5d
 		}
 		{
 			title: "MSR Control Rod"
@@ -1943,8 +1943,8 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
-			y: 4.0d
+			x: 24.0d
+			y: 7.5d
 		}
 		{
 			title: "Electromagnet"
@@ -1990,8 +1990,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 20.0d
+			y: 10.5d
 		}
 		{
 			title: "Electromagnetic Glass"
@@ -2034,8 +2034,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 22.0d
+			y: 10.5d
 		}
 		{
 			title: "Fusion Reactor Core"
@@ -2082,8 +2082,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 24.0d
+			y: 9.0d
 		}
 		{
 			title: "Heavy Water Cell"
@@ -2125,8 +2125,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 6.0d
+			x: 22.0d
+			y: 3.0d
 		}
 		{
 			title: "Particle Injector"
@@ -2170,8 +2170,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 6.0d
+			x: 22.0d
+			y: 12.0d
 		}
 		{
 			title: "Electromagnetic Accelerator"
@@ -2216,8 +2216,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 6.0d
+			x: 24.0d
+			y: 13.5d
 		}
 		{
 			title: "Electromagnetic Gateway"
@@ -2261,8 +2261,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 6.0d
+			x: 26.0d
+			y: 15.0d
 		}
 		{
 			title: "Electromagnetic Diode"
@@ -2305,8 +2305,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 6.0d
+			x: 28.0d
+			y: 13.5d
 		}
 		{
 			title: "Electromagnetic Switch"
@@ -2350,8 +2350,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 6.0d
+			x: 30.0d
+			y: 12.0d
 		}
 		{
 			title: "Electromagnetic Cell"
@@ -2395,7 +2395,7 @@
 				}
 			]
 			x: 22.0d
-			y: 6.0d
+			y: 13.5d
 		}
 		{
 			title: "Antimatter Cells"
@@ -2458,8 +2458,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 8.0d
+			x: 32.0d
+			y: 12.0d
 		}
 		{
 			title: "Dark Matter Cell"
@@ -2502,8 +2502,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 8.0d
+			x: 34.0d
+			y: 12.0d
 		}
 		{
 			title: "Atomic Assembler"
@@ -2546,8 +2546,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 8.0d
+			x: 36.0d
+			y: 12.0d
 		}
 		{
 			title: "Reactor Logistics Cable"
@@ -2592,8 +2592,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 10.0d
+			x: 26.0d
+			y: -1.5d
 		}
 		{
 			title: "RL Controller"
@@ -2636,8 +2636,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 10.0d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			title: "Fission Interface"
@@ -2681,8 +2681,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 10.0d
+			x: 32.0d
+			y: 3.0d
 		}
 		{
 			title: "Fusion Interface"
@@ -2729,8 +2729,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 10.0d
+			x: 32.0d
+			y: 7.5d
 		}
 		{
 			title: "MSR Interface"
@@ -2776,8 +2776,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 10.0d
+			x: 30.0d
+			y: 6.0d
 		}
 		{
 			title: "Monitor Module"
@@ -2820,8 +2820,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 10.0d
+			x: 30.0d
+			y: -1.5d
 		}
 		{
 			title: "Control Rod Module"
@@ -2865,8 +2865,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 10.0d
+			x: 30.0d
+			y: -3.0d
 		}
 		{
 			title: "Supply Module"
@@ -2909,8 +2909,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 10.0d
+			x: 30.0d
+			y: -6.0d
 		}
 		{
 			title: "Thermometer Module"
@@ -2953,8 +2953,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 10.0d
+			x: 32.0d
+			y: -1.5d
 		}
 		{
 			title: "Chunk Loader"
@@ -2999,8 +2999,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 12.0d
+			x: 2.0d
+			y: 3.0d
 		}
 		{
 			title: "Quantum Tunnel"
@@ -3043,8 +3043,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 12.0d
+			x: 26.0d
+			y: 10.5d
 		}
 		{
 			title: "Teleporter"
@@ -3087,8 +3087,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 12.0d
+			x: 30.0d
+			y: 9.0d
 		}
 		{
 			title: "Frequency Card"
@@ -3131,8 +3131,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 12.0d
+			x: 32.0d
+			y: 9.0d
 		}
 	]
 	title: "Nuclear Science"
