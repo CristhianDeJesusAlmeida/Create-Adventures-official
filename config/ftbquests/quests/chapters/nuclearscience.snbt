@@ -63,15 +63,6 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
-					count: 2
-					id: "2000000000030001"
-					item: {
-						count: 1
-						id: "nuclearscience:canisterlead"
-					}
-					type: "item"
-				}
-				{
 					id: "2000000000030002"
 					type: "xp_levels"
 					xp_levels: 1

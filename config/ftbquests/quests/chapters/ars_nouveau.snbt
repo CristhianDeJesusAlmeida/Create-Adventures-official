@@ -20,26 +20,9 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
-					count: 16
-					id: "3000000001300001"
-					item: {
-						count: 1
-						id: "minecraft:lapis_lazuli"
-					}
-					type: "item"
-				}
-				{
 					id: "3000000001300002"
 					type: "xp_levels"
 					xp_levels: 1
-				}
-				{
-					id: "3000000001399001"
-					item: {
-						count: 1
-						id: "ars_nouveau:worn_notebook"
-					}
-					type: "item"
 				}
 			]
 			description: [

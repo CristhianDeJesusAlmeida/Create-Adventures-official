@@ -54,7 +54,7 @@ hash = "ae835a9cf860b010a217224b908797aa6ae52e8a481c20608de9723e5bceb019"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "bd09f64f8b7d12b0c71315e4b84c9b963bb51d931dd3aefb6ae1aaa78cc09967"
+hash = "cdd37a9b02b24805886246b96e7712d7b2b3ea001464ce8581c02ca3538dc3d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau_glifos.snbt"
@@ -102,7 +102,7 @@ hash = "9d1f8a2cd87ed8b137ffc5b4ef8336a91f74fed25e8e458567263941e8fbf4ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electrodynamics.snbt"
-hash = "c38afadf6ddcb8c7ab97ae32e3c135757963ca5a8ce10f09f9a364e278097920"
+hash = "d66003ca3f4fe822d44a2d9b50cda75abc2fb291b606ccb7adf1fb92c6bd3040"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epic_fight.snbt"
@@ -118,7 +118,7 @@ hash = "1d9b765c3f6b9a8d50697b288fad314b2960b9cba17a9496f146e80cbf6ea000"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spellbooks.snbt"
-hash = "d30ab7e13432abd812fd20fa5f567f6201501a5a06498d5b0d6668558fbf4b4e"
+hash = "a6ea0f6979649747baa304252d5f48bf2337d02c1187624c8d1751f03e56963b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kaleidoscope_cookery.snbt"
@@ -130,7 +130,7 @@ hash = "bd65dbbc4c231b6752bfa11b68c18a63240982b06036d8900e61a4cd783f6f7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nuclearscience.snbt"
-hash = "c1444051232637cae4a8b2ae8b3edb41d19e8272f152676b35ade02baee50655"
+hash = "6f1fc5e5fa9b08fe232176abf698711656f7c3a209e153d6d406e1a604ac5439"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_comeco.snbt"
@@ -222,7 +222,7 @@ hash = "66b235a151df1b923b83a1be8375bd718b86b6899e741ed2adf41fe3a0a71f7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_nouveau.snbt"
-hash = "96b423aaaee81fccdf15b1cd366276ecd6989fd687942808a9ab84c831e5c3e8"
+hash = "c16b07cee227892816897450867aacee1c7db0720fa98dde62d09a75b2734eea"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_nouveau_glifos.snbt"
@@ -386,7 +386,7 @@ hash = "9d4bd0ec03a84a80a742b9a73e0cd17d218c73a150541cbab3a0e0ba9f985fc6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_nouveau.snbt"
-hash = "b2cc3214ad375cc9a17568efaa1051d8255e86186854e8487ff817866ceb15d0"
+hash = "571384facc30e6a4e7b53b6af7f169a75b57a4657e3358615781caf54dcbd4ca"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_nouveau_glifos.snbt"

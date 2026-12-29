@@ -4,7 +4,7 @@
 		""
 		"The §aWorn Notebook§r is the Ars Nouveau guide: it explains glyphs, Source sources, rituals and familiars. Consult it whenever you have questions."
 		""
-		"In this pack the notebook does not come at the start of the game: click the quest to receive it as a reward."
+		"In this pack the notebook does not come at the start of the game: craft your own (see the recipe in JEI)."
 	]
 	quest.2000000000013001.title: "Worn Notebook"
 	quest.2000000000013002.quest_desc: [

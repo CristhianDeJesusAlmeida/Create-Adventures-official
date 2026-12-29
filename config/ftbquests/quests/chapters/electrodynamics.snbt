@@ -20,15 +20,6 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
-					count: 8
-					id: "2000000000010001"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-				{
 					id: "2000000000010002"
 					type: "xp_levels"
 					xp_levels: 1
