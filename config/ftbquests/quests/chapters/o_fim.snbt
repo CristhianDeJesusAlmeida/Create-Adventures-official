@@ -446,6 +446,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000025"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000096000011"
 					type: "xp_levels"
 					xp_levels: 2
@@ -482,6 +491,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000026"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000096000021"
 					type: "xp_levels"
 					xp_levels: 5
@@ -515,6 +533,15 @@
 			id: "1000000000960003"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 6
+					id: "3A00000000000027"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000096000031"
 					type: "xp_levels"
@@ -552,6 +579,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000028"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000096000041"
 					type: "xp_levels"
 					xp_levels: 3
@@ -587,6 +623,15 @@
 			id: "1000000000960005"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 64
+					id: "3A00000000000029"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000096000051"
 					type: "xp_levels"

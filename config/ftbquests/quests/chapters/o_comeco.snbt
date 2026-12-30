@@ -619,6 +619,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000018"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000094000011"
 					type: "xp_levels"
 					xp_levels: 1
@@ -657,6 +666,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 8
+					id: "3A00000000000019"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000094000021"
 					type: "xp_levels"
 					xp_levels: 1
@@ -692,6 +710,15 @@
 			id: "1000000000940003"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 8
+					id: "3A0000000000001A"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000094000031"
 					type: "xp_levels"
@@ -729,6 +756,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 8
+					id: "3A0000000000001B"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000094000041"
 					type: "xp_levels"
 					xp_levels: 1
@@ -764,6 +800,15 @@
 			id: "1000000000940005"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 16
+					id: "3A0000000000001C"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000094000051"
 					type: "xp_levels"
@@ -801,6 +846,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A0000000000001D"
+					item: {
+						count: 1
+						id: "minecraft:cooked_cod"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000094000061"
 					type: "xp_levels"
 					xp_levels: 1
@@ -836,6 +890,15 @@
 			id: "1000000000940007"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 8
+					id: "3A0000000000001E"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000094000071"
 					type: "xp_levels"
@@ -873,6 +936,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A0000000000001F"
+					item: {
+						count: 1
+						id: "minecraft:white_wool"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000094000081"
 					type: "xp_levels"
 					xp_levels: 1
@@ -908,6 +980,15 @@
 			id: "1000000000940009"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 32
+					id: "3A00000000000020"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000094000091"
 					type: "xp_levels"
@@ -992,6 +1073,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 8
+					id: "3A00000000000021"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000094000111"
 					type: "xp_levels"
 					xp_levels: 2
@@ -1026,6 +1116,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000022"
+					item: {
+						count: 1
+						id: "minecraft:lapis_lazuli"
+					}
+					type: "item"
+				}
+				{
 					id: "3000000094000121"
 					type: "xp_levels"
 					xp_levels: 2
@@ -1059,6 +1158,15 @@
 			id: "1000000000940013"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 8
+					id: "3A00000000000023"
+					item: {
+						count: 1
+						id: "minecraft:book"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000094000131"
 					type: "xp_levels"
@@ -1095,6 +1203,15 @@
 			id: "1000000000940014"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 16
+					id: "3A00000000000024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
 				{
 					id: "3000000094000141"
 					type: "xp_levels"

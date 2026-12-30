@@ -22,15 +22,15 @@ hash = "acd529ccb8db74d4f7b6d23909cf581b737155c2c1a1f2cca0d41656e62ac80e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "d46e6c5aa1d9bea30e36de7a9b9cdcf4ecc4c68ad0a90caf297e782978f017e0"
+hash = "f7ab055380ca6d056212187e904fd7c39e8c41215df5b521c41b0b47e3c81ca0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis.snbt"
-hash = "8fee285f2ffa884c44a37d558a9283954e7671cb40f1620d2404667bad1e3093"
+hash = "f0162115284474b61b442f17052f69a47c28105843cefd791c5aa26c7d99c51a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis_gear.snbt"
-hash = "0516ecab308c1d9515aac311f0478a6b6540de5d54da26dbd70617b576850953"
+hash = "6bcff078ef843f39ffac75f7eed16a865836d6fc5fc415dec357f1634e27b096"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
@@ -134,15 +134,15 @@ hash = "6c4b6df5eef596b4c65f69633d42ee927dfb51c2ff59fb2f9e62b4e7c8904a28"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_comeco.snbt"
-hash = "224245052d1638e39993605a1e5e2faa56766050516c5ef40cfbc0f4bda9cc94"
+hash = "52f3f2fbdb41960e8534d81bdda2bb1e131d5866b418ddd08418e354525b5e75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_fim.snbt"
-hash = "4394dab0dad676bbaa4be40039b9b0719f819c797817f584080bcf506ab2cb34"
+hash = "d2904188f1b51bd9edf33b887a2f43d09301b9ab31b51ec494b9da3f01a06ddd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_nether.snbt"
-hash = "37e32cd12b7ac13afebe3a4d7e23f77cbc2620419f14a769aa7de98d3a898530"
+hash = "4dff30a92ff0c28edbaa169a5051bcdb832b859e54252b56d16e1769a24b37f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"

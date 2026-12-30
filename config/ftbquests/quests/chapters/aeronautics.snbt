@@ -81,6 +81,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000001"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
 					id: "2000000000001045"
 					type: "xp"
 					xp: 10

@@ -314,6 +314,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000014"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
 					id: "2000000000001222"
 					type: "xp_levels"
 					xp_levels: 5
@@ -387,6 +396,15 @@
 			hide_dependency_lines: true
 			rewards: [
 				{
+					count: 16
+					id: "3A00000000000015"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
 					id: "2000000000001226"
 					type: "xp_levels"
 					xp_levels: 3
@@ -420,6 +438,15 @@
 			id: "1000000000001100"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 4
+					id: "3A00000000000016"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
 				{
 					id: "2000000000001228"
 					type: "xp_levels"
@@ -536,6 +563,15 @@
 			id: "1000000000001103"
 			hide_dependency_lines: true
 			rewards: [
+				{
+					count: 2
+					id: "3A00000000000017"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
 				{
 					id: "2000000000001235"
 					type: "xp_levels"
