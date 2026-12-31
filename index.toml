@@ -561,6 +561,10 @@ file = "kubejs/server_scripts/create_wrench.js"
 hash = "cd0e8e1ccf13d7300b752604faf2b2ad8d7edd64dc6e5f4c33a9d7d04952b2f8"
 
 [[files]]
+file = "kubejs/server_scripts/epicfight_roll.js"
+hash = "700563d6d6001fed2aa70cdbf8b50096c480d21453ed37348a5ddcccaf6c94dd"
+
+[[files]]
 file = "kubejs/server_scripts/lantern_belt_tag.js"
 hash = "a71ec548450c35afe98707f944b273dda0807e227697faacb53ad57444531ad8"
 
