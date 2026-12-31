@@ -25,6 +25,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Configuração do Ars Nouveau sem o livro inicial: o caderno agora é a recompensa da primeira quest.
 
 ### Alterado
+- Create Deep Seas atualizado de 3.4.8 para 3.4.9 (Headlight, arpão, canhão de desentupidor e correções de inundação; ainda sem teste no jogo).
 - NeoForge atualizado de 21.1.248 para 21.1.265 (exigido por mods novos; passou antes por 21.1.252 e 21.1.256).
 - Pack com 282 mods.
 - Linhas de dependência escondidas em todos os capítulos de quests.
