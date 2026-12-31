@@ -84,7 +84,7 @@
 					id: "3000000082000000"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:chest))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:chest)item(sophisticatedstorage:copper_chest)item(sophisticatedstorage:diamond_chest)item(sophisticatedstorage:gold_chest)item(sophisticatedstorage:iron_chest)item(sophisticatedstorage:netherite_chest))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -133,7 +133,7 @@
 					id: "3000000082000001"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:barrel))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:barrel)item(sophisticatedstorage:copper_barrel)item(sophisticatedstorage:diamond_barrel)item(sophisticatedstorage:gold_barrel)item(sophisticatedstorage:iron_barrel)item(sophisticatedstorage:netherite_barrel))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -458,7 +458,7 @@
 					id: "3000000082000008"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:copper_chest))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:copper_chest)item(sophisticatedstorage:copper_barrel)item(sophisticatedstorage:limited_copper_barrel_1)item(sophisticatedstorage:limited_copper_barrel_2)item(sophisticatedstorage:limited_copper_barrel_3)item(sophisticatedstorage:limited_copper_barrel_4))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -507,7 +507,7 @@
 					id: "3000000082000009"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:iron_chest))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:iron_chest)item(sophisticatedstorage:iron_barrel)item(sophisticatedstorage:limited_iron_barrel_1)item(sophisticatedstorage:limited_iron_barrel_2)item(sophisticatedstorage:limited_iron_barrel_3)item(sophisticatedstorage:limited_iron_barrel_4))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -556,7 +556,7 @@
 					id: "3000000082000010"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:gold_chest))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:gold_chest)item(sophisticatedstorage:gold_barrel)item(sophisticatedstorage:limited_gold_barrel_1)item(sophisticatedstorage:limited_gold_barrel_2)item(sophisticatedstorage:limited_gold_barrel_3)item(sophisticatedstorage:limited_gold_barrel_4))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -605,7 +605,7 @@
 					id: "3000000082000011"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:diamond_chest))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:diamond_chest)item(sophisticatedstorage:diamond_barrel)item(sophisticatedstorage:limited_diamond_barrel_1)item(sophisticatedstorage:limited_diamond_barrel_2)item(sophisticatedstorage:limited_diamond_barrel_3)item(sophisticatedstorage:limited_diamond_barrel_4))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -654,7 +654,7 @@
 					id: "3000000082000012"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:netherite_chest))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:netherite_chest)item(sophisticatedstorage:netherite_barrel)item(sophisticatedstorage:limited_netherite_barrel_1)item(sophisticatedstorage:limited_netherite_barrel_2)item(sophisticatedstorage:limited_netherite_barrel_3)item(sophisticatedstorage:limited_netherite_barrel_4))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -703,7 +703,7 @@
 					id: "3000000082000013"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:shulker_box))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:copper_shulker_box)item(sophisticatedstorage:diamond_shulker_box)item(sophisticatedstorage:gold_shulker_box)item(sophisticatedstorage:iron_shulker_box)item(sophisticatedstorage:netherite_shulker_box)item(sophisticatedstorage:shulker_box))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -752,7 +752,7 @@
 					id: "3000000082000014"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:tank))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:copper_tank)item(sophisticatedstorage:diamond_tank)item(sophisticatedstorage:gold_tank)item(sophisticatedstorage:iron_tank)item(sophisticatedstorage:netherite_tank)item(sophisticatedstorage:tank))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
@@ -801,7 +801,7 @@
 					id: "3000000082000015"
 					item: {
 						components: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:limited_barrel_1))"
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:limited_barrel_1)item(sophisticatedstorage:limited_barrel_2)item(sophisticatedstorage:limited_barrel_3)item(sophisticatedstorage:limited_barrel_4)item(sophisticatedstorage:limited_copper_barrel_1)item(sophisticatedstorage:limited_copper_barrel_2)item(sophisticatedstorage:limited_copper_barrel_3)item(sophisticatedstorage:limited_copper_barrel_4)item(sophisticatedstorage:limited_diamond_barrel_1)item(sophisticatedstorage:limited_diamond_barrel_2)item(sophisticatedstorage:limited_diamond_barrel_3)item(sophisticatedstorage:limited_diamond_barrel_4)item(sophisticatedstorage:limited_gold_barrel_1)item(sophisticatedstorage:limited_gold_barrel_2)item(sophisticatedstorage:limited_gold_barrel_3)item(sophisticatedstorage:limited_gold_barrel_4)item(sophisticatedstorage:limited_iron_barrel_1)item(sophisticatedstorage:limited_iron_barrel_2)item(sophisticatedstorage:limited_iron_barrel_3)item(sophisticatedstorage:limited_iron_barrel_4)item(sophisticatedstorage:limited_netherite_barrel_1)item(sophisticatedstorage:limited_netherite_barrel_2)item(sophisticatedstorage:limited_netherite_barrel_3)item(sophisticatedstorage:limited_netherite_barrel_4))"
 						}
 						count: 1
 						id: "ftbfiltersystem:smart_filter"
