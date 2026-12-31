@@ -41,42 +41,46 @@
 		"§eUse:§r Pairs well with a stack upgrade on chests that store ores and ingots."
 	]
 	quest.2000000000820007.title: "Compression Upgrade"
-	quest.2000000000820008.quest_desc: [
-		"Upgrades a wooden chest to copper in place. Items and settings stay where they are."
-		""
-		"§eUse:§r Right-click the chest with it instead of crafting and moving everything to a new one."
-	]
-	quest.2000000000820008.title: "Tier: Basic to Copper"
 	quest.2000000000820009.quest_desc: [
-		"First metal tier of the chest, with more slots than the wooden one."
+		"§eFirst step§r"
 		""
-		"§eUse:§r Swap it in when your wooden chests start filling up."
+		"Copper ingots around a lever. The cheapest upgrade, already giving more room."
+		""
+		"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 	]
-	quest.2000000000820009.title: "Copper Chest"
+	quest.2000000000820009.title: "Copper Upgrade"
 	quest.2000000000820010.quest_desc: [
-		"Tier above copper, with more slots and more upgrade slots."
+		"§eMore room§r"
 		""
-		"§eUse:§r Use it for the chests you open all the time, like the main base storage."
+		"Iron ingots and a lever. Go from basic or from copper, whichever you already have."
+		""
+		"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 	]
-	quest.2000000000820010.title: "Iron Chest"
+	quest.2000000000820010.title: "Iron Upgrade"
 	quest.2000000000820011.quest_desc: [
-		"Tier above iron, with even more storage and upgrade slots."
+		"§eGolden storage§r"
 		""
-		"§eUse:§r Worth it for chests that take several upgrades at once."
+		"Gold ingots around the iron upgrade. Any upgrade that reaches gold counts."
+		""
+		"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 	]
-	quest.2000000000820011.title: "Gold Chest"
+	quest.2000000000820011.title: "Gold Upgrade"
 	quest.2000000000820012.quest_desc: [
-		"Advanced chest tier, with lots of room and upgrade slots."
+		"§eBig capacity§r"
 		""
-		"§eUse:§r Good as a central chest tied to a controller."
+		"Diamonds around the gold upgrade. Save it for the chests and barrels you use most."
+		""
+		"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 	]
-	quest.2000000000820012.title: "Diamond Chest"
+	quest.2000000000820012.title: "Diamond Upgrade"
 	quest.2000000000820013.quest_desc: [
-		"Top chest tier, with the most room and upgrade slots."
+		"§eThe top tier§r"
 		""
-		"§eUse:§r The last upgrade step. Finish the diamond tier first."
+		"The last tier needs netherite; check JEI for the cheapest path from what you own. The most room there is."
+		""
+		"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 	]
-	quest.2000000000820013.title: "Netherite Chest"
+	quest.2000000000820013.title: "Netherite Upgrade"
 	quest.2000000000820014.quest_desc: [
 		"A shulker box that accepts Sophisticated Storage upgrades and keeps its contents when broken."
 		""

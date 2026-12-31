@@ -41,42 +41,46 @@
 		"§eUso:§r Combina com a melhoria de pilha em baús de minérios e lingotes."
 	]
 	quest.2000000000820007.title: "Melhoria de Compressão"
-	quest.2000000000820008.quest_desc: [
-		"Evolui um baú de madeira para cobre no próprio lugar, sem perder itens nem configurações."
-		""
-		"§eUso:§r Clique com o botão direito no baú em vez de craftar um novo e mover tudo."
-	]
-	quest.2000000000820008.title: "Tier: de Básico para Cobre"
 	quest.2000000000820009.quest_desc: [
-		"Primeiro nível de metal do baú, com mais slots que o de madeira."
+		"§ePrimeiro salto§r"
 		""
-		"§eUso:§r Troque quando seus baús de madeira começarem a encher."
+		"Lingotes de cobre em volta de uma alavanca. É o upgrade mais barato e já dá mais espaço."
+		""
+		"§eUso:§r Clique com o botão direito no baú, barril, shulker ou tanque já colocado: ele sobe de nível sem perder o conteúdo."
 	]
-	quest.2000000000820009.title: "Baú de Cobre"
+	quest.2000000000820009.title: "Upgrade de Cobre"
 	quest.2000000000820010.quest_desc: [
-		"Nível acima do cobre, com mais slots e mais espaço para melhorias."
+		"§eMais espaço§r"
 		""
-		"§eUso:§r Use nos baús que você abre sempre, como o estoque principal da base."
+		"Lingotes de ferro e uma alavanca. Vale partir do básico ou do cobre, conforme o que você já tem."
+		""
+		"§eUso:§r Clique com o botão direito no baú, barril, shulker ou tanque já colocado: ele sobe de nível sem perder o conteúdo."
 	]
-	quest.2000000000820010.title: "Baú de Ferro"
+	quest.2000000000820010.title: "Upgrade de Ferro"
 	quest.2000000000820011.quest_desc: [
-		"Nível acima do ferro, com ainda mais armazenamento e slots de melhoria."
+		"§eDepósito dourado§r"
 		""
-		"§eUso:§r Vale para baús que recebem várias melhorias ao mesmo tempo."
+		"Lingotes de ouro em volta do upgrade de ferro. Qualquer upgrade que chegue ao ouro vale."
+		""
+		"§eUso:§r Clique com o botão direito no baú, barril, shulker ou tanque já colocado: ele sobe de nível sem perder o conteúdo."
 	]
-	quest.2000000000820011.title: "Baú de Ouro"
+	quest.2000000000820011.title: "Upgrade de Ouro"
 	quest.2000000000820012.quest_desc: [
-		"Nível avançado do baú, com muito espaço e slots de melhoria."
+		"§eGrande capacidade§r"
 		""
-		"§eUso:§r Bom como baú central ligado a um controlador."
+		"Diamantes em volta do upgrade de ouro. Guarde para os baús e barris que você mais usa."
+		""
+		"§eUso:§r Clique com o botão direito no baú, barril, shulker ou tanque já colocado: ele sobe de nível sem perder o conteúdo."
 	]
-	quest.2000000000820012.title: "Baú de Diamante"
+	quest.2000000000820012.title: "Upgrade de Diamante"
 	quest.2000000000820013.quest_desc: [
-		"Maior nível do baú, com mais espaço e mais slots de melhoria."
+		"§eO topo§r"
 		""
-		"§eUso:§r É o último passo de melhoria. Termine o nível diamante antes."
+		"O último nível pede netherita; veja no JEI o caminho mais barato a partir do que você tem. É o máximo de espaço."
+		""
+		"§eUso:§r Clique com o botão direito no baú, barril, shulker ou tanque já colocado: ele sobe de nível sem perder o conteúdo."
 	]
-	quest.2000000000820013.title: "Baú de Netherite"
+	quest.2000000000820013.title: "Upgrade de Netherita"
 	quest.2000000000820014.quest_desc: [
 		"Uma caixa shulker que aceita as melhorias do Sophisticated Storage e mantém o conteúdo ao ser quebrada."
 		""

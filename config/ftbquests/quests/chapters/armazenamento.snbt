@@ -373,59 +373,13 @@
 			]
 		}
 		{
-			title: "Tier: Basic to Copper"
-			dependencies: [
-				"2000000000820003"
-			]
-			dependency_requirement: "all_completed"
-			icon: {
-				id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
-			}
-			id: "2000000000820008"
-			hide_dependency_lines: true
-			rewards: [
-				{
-					count: 4
-					id: "3000000082100014"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-				{
-					id: "3000000082100015"
-					type: "xp_levels"
-					xp_levels: 1
-				}
-			]
-			size: 1.0d
-			x: 4.5d
-			y: 5.4d
-			description: [
-				"Upgrades a wooden chest to copper in place. Items and settings stay where they are."
-				""
-				"§eUse:§r Right-click the chest with it instead of crafting and moving everything to a new one."
-			]
-			tasks: [
-				{
-					id: "3000000082000007"
-					item: {
-						count: 1
-						id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
-					}
-					type: "item"
-				}
-			]
-		}
-		{
-			title: "Copper Chest"
+			title: "Copper Upgrade"
 			dependencies: [
 				"2000000000820001"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "sophisticatedstorage:copper_chest"
+				id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
 			}
 			id: "2000000000820009"
 			hide_dependency_lines: true
@@ -449,29 +403,29 @@
 			x: 3.0d
 			y: 14.85d
 			description: [
-				"First metal tier of the chest, with more slots than the wooden one."
+				"First step."
 				""
-				"§eUse:§r Swap it in when your wooden chests start filling up."
+				"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 			]
 			tasks: [
 				{
 					id: "3000000082000008"
 					item: {
 						count: 1
-						id: "sophisticatedstorage:copper_chest"
+						id: "sophisticatedstorage:basic_to_copper_tier_upgrade"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Iron Chest"
+			title: "Iron Upgrade"
 			dependencies: [
 				"2000000000820009"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "sophisticatedstorage:iron_chest"
+				id: "sophisticatedstorage:basic_to_iron_tier_upgrade"
 			}
 			id: "2000000000820010"
 			hide_dependency_lines: true
@@ -495,29 +449,32 @@
 			x: 4.5d
 			y: 14.85d
 			description: [
-				"Tier above copper, with more slots and more upgrade slots."
+				"More room."
 				""
-				"§eUse:§r Use it for the chests you open all the time, like the main base storage."
+				"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 			]
 			tasks: [
 				{
 					id: "3000000082000009"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:basic_to_iron_tier_upgrade)item(sophisticatedstorage:copper_to_iron_tier_upgrade))"
+						}
 						count: 1
-						id: "sophisticatedstorage:iron_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Gold Chest"
+			title: "Gold Upgrade"
 			dependencies: [
 				"2000000000820010"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "sophisticatedstorage:gold_chest"
+				id: "sophisticatedstorage:basic_to_gold_tier_upgrade"
 			}
 			id: "2000000000820011"
 			hide_dependency_lines: true
@@ -541,29 +498,32 @@
 			x: 6.0d
 			y: 14.85d
 			description: [
-				"Tier above iron, with even more storage and upgrade slots."
+				"Golden storage."
 				""
-				"§eUse:§r Worth it for chests that take several upgrades at once."
+				"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 			]
 			tasks: [
 				{
 					id: "3000000082000010"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:basic_to_gold_tier_upgrade)item(sophisticatedstorage:copper_to_gold_tier_upgrade)item(sophisticatedstorage:iron_to_gold_tier_upgrade))"
+						}
 						count: 1
-						id: "sophisticatedstorage:gold_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Diamond Chest"
+			title: "Diamond Upgrade"
 			dependencies: [
 				"2000000000820011"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "sophisticatedstorage:diamond_chest"
+				id: "sophisticatedstorage:basic_to_diamond_tier_upgrade"
 			}
 			id: "2000000000820012"
 			hide_dependency_lines: true
@@ -587,29 +547,32 @@
 			x: 7.5d
 			y: 14.85d
 			description: [
-				"Advanced chest tier, with lots of room and upgrade slots."
+				"Big capacity."
 				""
-				"§eUse:§r Good as a central chest tied to a controller."
+				"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 			]
 			tasks: [
 				{
 					id: "3000000082000011"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:basic_to_diamond_tier_upgrade)item(sophisticatedstorage:copper_to_diamond_tier_upgrade)item(sophisticatedstorage:iron_to_diamond_tier_upgrade)item(sophisticatedstorage:gold_to_diamond_tier_upgrade))"
+						}
 						count: 1
-						id: "sophisticatedstorage:diamond_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
 			]
 		}
 		{
-			title: "Netherite Chest"
+			title: "Netherite Upgrade"
 			dependencies: [
 				"2000000000820012"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "sophisticatedstorage:netherite_chest"
+				id: "sophisticatedstorage:basic_to_netherite_tier_upgrade"
 			}
 			id: "2000000000820013"
 			hide_dependency_lines: true
@@ -633,16 +596,19 @@
 			x: 9.0d
 			y: 14.85d
 			description: [
-				"Top chest tier, with the most room and upgrade slots."
+				"The top tier."
 				""
-				"§eUse:§r The last upgrade step. Finish the diamond tier first."
+				"§eUse:§r Right-click a placed chest, barrel, shulker box or tank: it levels up and keeps its contents."
 			]
 			tasks: [
 				{
 					id: "3000000082000012"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:basic_to_netherite_tier_upgrade)item(sophisticatedstorage:copper_to_netherite_tier_upgrade)item(sophisticatedstorage:iron_to_netherite_tier_upgrade)item(sophisticatedstorage:gold_to_netherite_tier_upgrade)item(sophisticatedstorage:diamond_to_netherite_tier_upgrade))"
+						}
 						count: 1
-						id: "sophisticatedstorage:netherite_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
