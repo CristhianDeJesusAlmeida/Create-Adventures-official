@@ -62,7 +62,7 @@ hash = "83519eed78f7d3d44397d67e5fb642fc9b065027de9ce0c03de170f54aefdfbc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armazenamento.snbt"
-hash = "c87aea95e0108fa7d330b50019513767ee193f833fcce5bb6773e8434788ff9b"
+hash = "fc5fcec80f5fabf8526466f27bf043a7e3192f74e6cc9b0ae974556d345fd9de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_addons.snbt"
@@ -150,7 +150,7 @@ hash = "93a71ade017d398183cdcc074a37583d8b9d0e01bd705cddf85708464ca1000a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_comeco.snbt"
-hash = "5d0bac17b90a61c99180afb3e4c5fe0c199bca5f43dd105b3ef3029fcfba5a3a"
+hash = "52f3f2fbdb41960e8534d81bdda2bb1e131d5866b418ddd08418e354525b5e75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_fim.snbt"
@@ -185,12 +185,16 @@ file = "config/ftbquests/quests/chapters/supplementaries.snbt"
 hash = "2be37cb8849dac2af0605c588035ad9d7db19fdf779fb2188c7de40a9f8220ca"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/utils.snbt"
+hash = "d58da7703a305e637a6129477bd073bfd603a6d434383dcfe355328609463707"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "7ccd614f4d888f4d0af3ed9eaf4dcb33b246f81e47ff19ed431b276a9875a097"
+hash = "48427ddaeece0579460813a771a7bb6e4e07d79a1aab554277a32e7c4417a16c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
@@ -238,7 +242,7 @@ hash = "958cb617eb1cde70f4a83fd294e0284ae4cc4c5b8be8337dcdae386dbfa89198"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armazenamento.snbt"
-hash = "7290742b1cf814d97954f7699b2b0086d57999e7d5dc67b61220c78b82c8b078"
+hash = "6b3b95b0a687002cf1a601c6163c0565c4a41d082621e269f8f9818090c51bb3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_addons.snbt"
@@ -326,7 +330,7 @@ hash = "2484328dad52aee9bc2fd6cd93e8f31bde9d6d7feb7ea96447c902d938b3c033"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_comeco.snbt"
-hash = "9824b1db5dc8e0d6995ab556a2df24c0bf81c9d59b856715b8939df818b34d8e"
+hash = "459c270b5f03156d6d09154f876606e0d3701773adf9280bb90ff878bc1bac53"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_fim.snbt"
@@ -361,8 +365,12 @@ file = "config/ftbquests/quests/lang/en_us/chapters/supplementaries.snbt"
 hash = "f922672adbbf4526fe94d4a612b9ace208b5124cc327d6ad539d314349668909"
 
 [[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/utils.snbt"
+hash = "5e0703c2ac544416874835af3826335af245ccc20d9567a47b41b35047a7dec0"
+
+[[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt"
-hash = "df8fcf49742b509c3ba6ad0296c48b5401124e64433d6c36d9e7d7ad1dba806e"
+hash = "5ac7825acadd7a6c30a333ea566787a9ce74adfaf4f1083043960e53509d1bd3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter_group.snbt"
@@ -410,7 +418,7 @@ hash = "baf666831fa08fd767d26b8d90768aed37b574874111de3db25caa0cde9aca2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armazenamento.snbt"
-hash = "bd3b46e7b2d7889cf26616854b15baa119f84b6aed66d461abc9ecd466928f0c"
+hash = "493e639ac79b4c0e275aac9cab54dbd6aa8e378d2154a97519801f79eda8dfa7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_addons.snbt"
@@ -498,7 +506,7 @@ hash = "9724bd3df7b79372f0cd1411e5d342f5cd0d2444a11bc34d995cb559d17e31cf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_comeco.snbt"
-hash = "53327c212ea993b5a9997a7f34da65d2eb766c051ab402575a840e811fcf8b09"
+hash = "92b600914801b9a4af19ad8edda5f1e824334de78fa780898d9fb973fbfa5052"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_fim.snbt"
@@ -531,6 +539,10 @@ hash = "d47416c1d733654d69b0524286d2b6a9e1586590bf696cfe21cfbd227c274080"
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/supplementaries.snbt"
 hash = "a7a585c5cef3995c0658c47d7d63906fa4adfce917ad361ac469e34d21c69ec9"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/utils.snbt"
+hash = "499ec0d705c1be6741f6a2164f7ee0946e9e1049d75178ef43d49ace1a3dd853"
 
 [[files]]
 file = "config/iris.properties"

@@ -473,46 +473,6 @@
 		"§eUse:§r Pair it with a chest of the same color at the base."
 	]
 	quest.2000000000820079.title: "Ender Pouch"
-	quest.5A01000000000060.quest_desc: [
-		"An alternative to sophisticated backpacks, made of leather, string and iron."
-	]
-	quest.5A01000000000060.title: "Plain Backpack"
-	quest.5A01000000000061.quest_desc: [
-		"Hang your backpack at home."
-	]
-	quest.5A01000000000061.title: "Backpack Shelf"
-	quest.5A01000000000062.quest_desc: [
-		"Automate your backpack with a dock."
-	]
-	quest.5A01000000000062.title: "Backpack Dock"
-	quest.5A01000000000063.quest_desc: [
-		"Place many blocks at once."
-	]
-	quest.5A01000000000063.title: "Construction Stick"
-	quest.5A01000000000064.quest_desc: [
-		"Reaches more blocks."
-	]
-	quest.5A01000000000064.title: "Diamond Stick"
-	quest.5A01000000000065.quest_desc: [
-		"The best stick."
-	]
-	quest.5A01000000000065.title: "Netherite Stick"
-	quest.5A01000000000066.quest_desc: [
-		"An upgrade to build in mid air."
-	]
-	quest.5A01000000000066.title: "Angel Template"
-	quest.5A01000000000067.quest_desc: [
-		"A crafting table in your hand. Other stations have versions too."
-	]
-	quest.5A01000000000067.title: "Table on a Stick"
-	quest.5A01000000001001.quest_desc: [
-		"Get rid of spare items."
-	]
-	quest.5A01000000001001.title: "Trash Can"
-	quest.5A01000000001002.quest_desc: [
-		"Combine the item, liquid and energy trash cans."
-	]
-	quest.5A01000000001002.title: "Ultimate Trash Can"
 	quest.5A01000000001003.quest_desc: [
 		"A copper backtank becomes a backpack upgrade."
 	]

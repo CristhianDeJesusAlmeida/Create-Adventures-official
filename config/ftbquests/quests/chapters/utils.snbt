@@ -1,0 +1,528 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "utils"
+	group: ""
+	icon: {
+		id: "naturescompass:naturescompass"
+	}
+	id: "5C00000000000001"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "5A01000000000068"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000014C"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000014D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000014B"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5A01000000000069"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000014F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000150"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000014E"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "sawmill:sawmill"
+			}
+			id: "5A01000000001004"
+			rewards: [
+				{
+					count: 16
+					id: "5A0300000000100B"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000100C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000100A"
+					item: {
+						count: 1
+						id: "sawmill:sawmill"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "via_romana:charting_map"
+			}
+			id: "5A01000000001005"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000100E"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000100F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000100D"
+					item: {
+						count: 1
+						id: "via_romana:charting_map"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			icon: {
+				id: "backpacked:backpack"
+			}
+			id: "5A01000000000060"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000134"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000135"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000133"
+					item: {
+						count: 1
+						id: "backpacked:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 33.3d
+		}
+		{
+			dependencies: [
+				"5A01000000000060"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "backpacked:oak_backpack_shelf"
+			}
+			id: "5A01000000000061"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000137"
+					item: {
+						count: 1
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000138"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000136"
+					item: {
+						count: 1
+						id: "backpacked:oak_backpack_shelf"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 33.3d
+		}
+		{
+			dependencies: [
+				"5A01000000000060"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "backpacked:backpack_dock"
+			}
+			id: "5A01000000000062"
+			rewards: [
+				{
+					count: 2
+					id: "5A0300000000013A"
+					item: {
+						count: 1
+						id: "minecraft:hopper"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000013B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000139"
+					item: {
+						count: 1
+						id: "backpacked:backpack_dock"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 34.8d
+		}
+		{
+			icon: {
+				id: "constructionstick:iron_stick"
+			}
+			id: "5A01000000000063"
+			rewards: [
+				{
+					count: 16
+					id: "5A0300000000013D"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000013E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000013C"
+					item: {
+						count: 1
+						id: "constructionstick:iron_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 34.8d
+		}
+		{
+			dependencies: [
+				"5A01000000000063"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "constructionstick:diamond_stick"
+			}
+			id: "5A01000000000064"
+			rewards: [
+				{
+					count: 2
+					id: "5A03000000000140"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000141"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000013F"
+					item: {
+						count: 1
+						id: "constructionstick:diamond_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 36.3d
+		}
+		{
+			dependencies: [
+				"5A01000000000064"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "constructionstick:netherite_stick"
+			}
+			id: "5A01000000000065"
+			rewards: [
+				{
+					count: 1
+					id: "5A03000000000143"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000144"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000142"
+					item: {
+						count: 1
+						id: "constructionstick:netherite_stick"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 36.3d
+		}
+		{
+			dependencies: [
+				"5A01000000000063"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "constructionstick:template_angel"
+			}
+			id: "5A01000000000066"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000146"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000147"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000145"
+					item: {
+						count: 1
+						id: "constructionstick:template_angel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 37.8d
+		}
+		{
+			icon: {
+				id: "crafting_on_a_stick:crafting_table"
+			}
+			id: "5A01000000000067"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000149"
+					item: {
+						count: 1
+						id: "minecraft:stick"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000014A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000148"
+					item: {
+						count: 1
+						id: "crafting_on_a_stick:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 36.3d
+		}
+		{
+			icon: {
+				id: "trashcans:item_trash_can"
+			}
+			id: "5A01000000001001"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000001002"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000001003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000001001"
+					item: {
+						count: 1
+						id: "trashcans:item_trash_can"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 40.8d
+		}
+		{
+			dependencies: [
+				"5A01000000001001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "trashcans:ultimate_trash_can"
+			}
+			id: "5A01000000001002"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000001005"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000001006"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000001004"
+					item: {
+						count: 1
+						id: "trashcans:ultimate_trash_can"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 40.8d
+		}
+	]
+}

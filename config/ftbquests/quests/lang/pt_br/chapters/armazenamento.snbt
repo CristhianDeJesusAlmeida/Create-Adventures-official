@@ -473,46 +473,6 @@
 		"§eUso:§r Combine com um baú da mesma cor na base."
 	]
 	quest.2000000000820079.title: "Bolsa do Ender"
-	quest.5A01000000000060.quest_desc: [
-		"Uma alternativa às mochilas sofisticadas, feita com couro, linha e ferro."
-	]
-	quest.5A01000000000060.title: "Mochila Simples"
-	quest.5A01000000000061.quest_desc: [
-		"Pendure a mochila em casa."
-	]
-	quest.5A01000000000061.title: "Prateleira de Mochila"
-	quest.5A01000000000062.quest_desc: [
-		"Automatize a mochila com uma doca."
-	]
-	quest.5A01000000000062.title: "Doca de Mochila"
-	quest.5A01000000000063.quest_desc: [
-		"Coloque vários blocos de uma vez."
-	]
-	quest.5A01000000000063.title: "Varinha de Construção"
-	quest.5A01000000000064.quest_desc: [
-		"Alcança mais blocos."
-	]
-	quest.5A01000000000064.title: "Varinha de Diamante"
-	quest.5A01000000000065.quest_desc: [
-		"A melhor das varinhas."
-	]
-	quest.5A01000000000065.title: "Varinha de Netherita"
-	quest.5A01000000000066.quest_desc: [
-		"Uma melhoria para construir no ar."
-	]
-	quest.5A01000000000066.title: "Molde do Anjo"
-	quest.5A01000000000067.quest_desc: [
-		"Uma bancada na palma da mão. Há versões para outras estações."
-	]
-	quest.5A01000000000067.title: "Bancada no Palito"
-	quest.5A01000000001001.quest_desc: [
-		"Descarte os itens que sobram."
-	]
-	quest.5A01000000001001.title: "Lixeira"
-	quest.5A01000000001002.quest_desc: [
-		"Junte as lixeiras de itens, líquidos e energia."
-	]
-	quest.5A01000000001002.title: "Lixeira Suprema"
 	quest.5A01000000001003.quest_desc: [
 		"Um tanque de cobre vira uma melhoria de mochila."
 	]
