@@ -19,6 +19,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Epic Fight: Curios Compat, para os itens dos slots do Curios aparecerem no modelo do Epic Fight (ainda sem teste no jogo).
 - Golpes do Epic Fight para as 5 espadas e a maça do Creator Sword (ainda sem teste no jogo).
 - No modo de combate do Epic Fight, o rolamento do Bosses'Rise passa a usar a animação do Epic Fight (ainda sem teste no jogo).
+- Aeronautics reorganizado em grade, um bloco por mod (ainda sem teste no jogo).
 - Livro de quests organizado em grupos: Create, Tecnologia e Energia, Armazenamento e ME, Magia, Aventura e Combate, Culinária e Decoração. Introdução e os capítulos do Minecraft ficam no topo, fora de grupo.
 - Capítulo Utils com os utilitários soltos (bússolas, serraria, Via Romana, bastões de construção, mesa portátil, lixeiras e Backpacked). Glifos entrou em Ars Nouveau, Apotheosis Gear em Apotheosis, e Ore Excavation, Enchantment Industry e Diesel Generators viraram Create: Indústria. Layout mais compacto em 14 capítulos (ainda sem teste no jogo).
 - Capítulo Artifacts no grupo Aventura e Combate: uma quest por artefato (48) mais a do Mímico, em colunas por slot com um ícone em cima de cada uma; as 5 que estavam em Aventura foram para ele (ainda sem teste no jogo).

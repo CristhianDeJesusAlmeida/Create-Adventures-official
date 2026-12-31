@@ -13,56 +13,56 @@
 		{
 			id: "5A040000000000AE"
 			linked_quest: "2000000000003054"
-			x: -1.0d
-			y: 17.75d
+			x: -3.0d
+			y: 9.5d
 		}
 		{
 			id: "5A040000000000AF"
 			linked_quest: "2000000000003061"
-			x: -1.0d
-			y: 18.25d
+			x: -3.0d
+			y: 11.0d
 		}
 		{
 			id: "5A040000000000B0"
 			linked_quest: "2000000000003043"
-			x: -1.0d
-			y: 20.75d
+			x: -4.5d
+			y: 9.5d
 		}
 		{
 			id: "5A040000000000B1"
 			linked_quest: "2000000000003062"
-			x: 1.0d
-			y: 17.75d
+			x: -4.5d
+			y: 11.0d
 		}
 		{
 			id: "5A040000000000B2"
 			linked_quest: "2000000000003009"
-			x: -1.0d
-			y: 31.25d
+			x: -3.0d
+			y: 18.5d
 		}
 		{
 			id: "5A040000000000B3"
 			linked_quest: "2000000000003046"
-			x: -1.0d
-			y: 32.75d
+			x: -3.0d
+			y: 20.0d
 		}
 		{
 			id: "400000000000003B"
 			linked_quest: "2000000000003002"
-			x: 0.0d
-			y: -7.9d
+			x: -3.0d
+			y: 0.0d
 		}
 		{
 			id: "400000000000003C"
 			linked_quest: "2000000000003044"
-			x: 2.4d
-			y: -8.5d
+			x: -3.0d
+			y: 1.5d
 		}
 		{
 			id: "400000000000003E"
 			linked_quest: "2000000000003001"
-			x: -2.4d
-			y: -8.5d
+			x: -4.5d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -104,8 +104,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 5.0d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			title: "The Heart of Aeronautics"
@@ -147,7 +147,7 @@
 				}
 			]
 			x: 1.5d
-			y: 3.0d
+			y: 0.0d
 		}
 		{
 			title: "Early Aerodynamics"
@@ -195,8 +195,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.5d
+			x: 0.0d
+			y: 22.5d
 		}
 		{
 			title: "Rotational Force in the Air"
@@ -244,8 +244,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -1.5d
+			x: 7.5d
+			y: 1.5d
 		}
 		{
 			title: "Gyroscopic Stability"
@@ -279,8 +279,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -4.0d
+			x: 0.0d
+			y: 1.5d
 		}
 		{
 			title: "Lifting Surfaces"
@@ -314,8 +314,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -4.0d
+			x: 1.5d
+			y: 7.0d
 		}
 		{
 			title: "Optimized Efficiency"
@@ -358,8 +358,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -4.0d
+			x: 13.5d
+			y: 0.0d
 		}
 		{
 			title: "Integrated Propulsion System"
@@ -406,8 +406,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -5.5d
+			x: 3.0d
+			y: 22.5d
 		}
 		{
 			title: "Assembly Complete: Advanced Propulsion"
@@ -475,8 +475,8 @@
 					type: "item"
 				}
 			]
-			x: 5.0d
-			y: -7.0d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
 			title: "Ventilation and Airflow"
@@ -530,8 +530,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: -4.0d
+			x: 0.0d
+			y: 7.0d
 		}
 		{
 			title: "Assembly Complete: Pneumatic Systems"
@@ -607,8 +607,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: -7.0d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			title: "Enveloped Structures"
@@ -642,8 +642,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -4.0d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			title: "Steam Venting"
@@ -677,8 +677,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -5.5d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			title: "Adjustable Heat"
@@ -712,8 +712,8 @@
 					type: "item"
 				}
 			]
-			x: 0.5d
-			y: -5.5d
+			x: 7.5d
+			y: 0.0d
 		}
 		{
 			title: "Assembly Complete: Steam Systems"
@@ -790,8 +790,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -7.0d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			title: "Catching the Air Currents"
@@ -844,8 +844,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -5.5d
+			x: 3.0d
+			y: 7.0d
 		}
 		{
 			title: "Assembly Complete: Sail Navigation"
@@ -918,8 +918,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: -7.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			title: "Wheel Mounts"
@@ -953,8 +953,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: -4.0d
+			x: 6.0d
+			y: 22.5d
 		}
 		{
 			title: "Maximum Grip"
@@ -991,8 +991,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: -5.5d
+			x: 1.5d
+			y: 22.5d
 		}
 		{
 			title: "Assembly Complete: Ground Vehicles"
@@ -1068,8 +1068,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: -7.0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			title: "Compact Propulsion"
@@ -1108,8 +1108,8 @@
 					type: "item"
 				}
 			]
-			x: -1.0d
-			y: 3.0d
+			x: 4.5d
+			y: 22.5d
 		}
 		{
 			title: "Steering and Control"
@@ -1152,8 +1152,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: 4.0d
+			x: 3.0d
+			y: 3.0d
 		}
 		{
 			title: "Mechanical Elasticity"
@@ -1196,8 +1196,8 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: 2.0d
+			x: 12.0d
+			y: 1.5d
 		}
 		{
 			title: "Proportional Power Transmission"
@@ -1239,8 +1239,8 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: 4.5d
+			x: 6.0d
+			y: 3.0d
 		}
 		{
 			title: "Universal Joint"
@@ -1283,7 +1283,7 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
+			x: 0.0d
 			y: 3.0d
 		}
 		{
@@ -1318,7 +1318,7 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
+			x: 9.0d
 			y: 1.5d
 		}
 		{
@@ -1373,8 +1373,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 3.0d
+			x: 4.5d
+			y: 7.0d
 		}
 		{
 			title: "Laser Precision"
@@ -1425,7 +1425,7 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 1.5d
 			y: 3.0d
 		}
 		{
@@ -1460,8 +1460,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
-			y: 4.0d
+			x: 4.5d
+			y: 3.0d
 		}
 		{
 			title: "Speed Monitoring"
@@ -1502,7 +1502,7 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
+			x: 10.5d
 			y: 1.5d
 		}
 		{
@@ -1545,8 +1545,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
-			y: 2.0d
+			x: 13.5d
+			y: 1.5d
 		}
 		{
 			title: "Written Redstone Communication"
@@ -1589,8 +1589,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 4.5d
+			x: 7.5d
+			y: 3.0d
 		}
 		{
 			title: "The Block That Defies Gravity"
@@ -1629,8 +1629,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: -2.0d
+			x: 6.0d
+			y: 1.5d
 		}
 		{
 			title: "Andesite Propeller"
@@ -1667,8 +1667,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -2.0d
+			x: 4.5d
+			y: 1.5d
 		}
 		{
 			title: "Shafted Envelope"
@@ -1705,8 +1705,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: -7.0d
+			x: 12.0d
+			y: 0.0d
 		}
 		{
 			title: "Gyroscopic Mechanism"
@@ -1750,8 +1750,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 7.5d
+			x: 10.5d
+			y: 3.0d
 		}
 		{
 			title: "Navigation Table"
@@ -1788,8 +1788,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 9.0d
+			x: 0.0d
+			y: 4.5d
 		}
 		{
 			title: "Gimbal Sensor"
@@ -1828,8 +1828,8 @@
 					type: "item"
 				}
 			]
-			x: -0.5d
-			y: 9.0d
+			x: 13.5d
+			y: 3.0d
 		}
 		{
 			title: "Optical Sensor"
@@ -1869,7 +1869,7 @@
 				}
 			]
 			x: 1.5d
-			y: 10.5d
+			y: 4.5d
 		}
 		{
 			title: "Docking Connector"
@@ -1908,8 +1908,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
-			y: 7.5d
+			x: 12.0d
+			y: 3.0d
 		}
 		{
 			title: "Rope Winch"
@@ -1946,8 +1946,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 7.5d
+			x: 9.0d
+			y: 3.0d
 		}
 		{
 			title: "Assembly Complete: Autopilot"
@@ -2017,8 +2017,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 12.5d
+			x: 3.0d
+			y: 4.5d
 		}
 		{
 			icon: {
@@ -2053,7 +2053,7 @@
 				}
 			]
 			x: 0.0d
-			y: 15.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2091,8 +2091,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 15.5d
+			x: 1.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2130,8 +2130,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 17.0d
+			x: 3.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2170,8 +2170,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 18.5d
+			x: 4.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2209,8 +2209,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 20.0d
+			x: 9.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2248,8 +2248,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 21.5d
+			x: 10.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2288,8 +2288,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 18.5d
+			x: 6.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2328,8 +2328,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 18.5d
+			x: 7.5d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2367,8 +2367,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 23.0d
+			x: 12.0d
+			y: 9.5d
 		}
 		{
 			dependencies: [
@@ -2408,7 +2408,7 @@
 				}
 			]
 			x: 0.0d
-			y: 24.5d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -2446,8 +2446,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 26.0d
+			x: 4.5d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -2485,8 +2485,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 24.5d
+			x: 1.5d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -2524,8 +2524,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 24.5d
+			x: 3.0d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -2563,8 +2563,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 26.0d
+			x: 6.0d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -2602,8 +2602,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 27.5d
+			x: 7.5d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -2641,8 +2641,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 29.0d
+			x: 9.0d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -2681,7 +2681,7 @@
 				}
 			]
 			x: 0.0d
-			y: 30.5d
+			y: 16.0d
 		}
 		{
 			dependencies: [
@@ -2719,8 +2719,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 30.5d
+			x: 1.5d
+			y: 16.0d
 		}
 		{
 			dependencies: [
@@ -2758,8 +2758,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 32.0d
+			x: 4.5d
+			y: 16.0d
 		}
 		{
 			dependencies: [
@@ -2797,8 +2797,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 33.5d
+			x: 7.5d
+			y: 16.0d
 		}
 		{
 			dependencies: [
@@ -2836,8 +2836,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 35.0d
+			x: 9.0d
+			y: 16.0d
 		}
 		{
 			dependencies: [
@@ -2876,7 +2876,7 @@
 				}
 			]
 			x: 0.0d
-			y: 32.0d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2914,8 +2914,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 33.5d
+			x: 1.5d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2953,8 +2953,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 36.5d
+			x: 6.0d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -2992,8 +2992,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 38.0d
+			x: 9.0d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3031,8 +3031,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 35.0d
+			x: 3.0d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3070,8 +3070,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 39.5d
+			x: 10.5d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3109,8 +3109,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 39.5d
+			x: 12.0d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3148,8 +3148,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 36.5d
+			x: 4.5d
+			y: 18.5d
 		}
 		{
 			dependencies: [
@@ -3188,8 +3188,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 41.0d
+			x: 0.0d
+			y: 20.0d
 		}
 		{
 			dependencies: [
@@ -3225,8 +3225,8 @@
 					type: "biome"
 				}
 			]
-			x: 6.0d
-			y: 39.5d
+			x: 13.5d
+			y: 18.5d
 		}
 		{
 			dependencies: ["5A01000000000029"]
@@ -3262,8 +3262,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 30.5d
+			x: 3.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["5A01000000000029"]
@@ -3299,8 +3299,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 32.0d
+			x: 6.0d
+			y: 16.0d
 		}
 		{
 			dependencies: ["5A0100000000002F"]
@@ -3336,8 +3336,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 36.5d
+			x: 7.5d
+			y: 18.5d
 		}
 	]
 }
