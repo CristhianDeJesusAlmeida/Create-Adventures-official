@@ -32,7 +32,7 @@
 	quest.6A01000000000000.quest_desc: [
 		"§eAlguns baús mordem§r"
 		""
-		"Artefatos vêm de acampamentos subterrâneos, baús e §aMímicos§r, ao acaso. Equipe o que achar nos slots de acessório e complete na ordem que quiser."
+		"§aDerrote um Mímico§r para completar. Artefatos vêm de acampamentos subterrâneos, baús e Mímicos, ao acaso: equipe nos slots de acessório."
 	]
 	quest.6A01000000000000.title: "Mímico"
 	quest.6A01000000000001.quest_desc: [

@@ -354,9 +354,9 @@
 	]
 	quest.5A01000000000044.title: "Starbucket"
 	quest.5A01000000000045.quest_desc: [
-		"§eCondense source§r"
+		"§eLiquid source§r"
 		""
-		"A fluid jar and a relay make the §aSource Condenser§r."
+		"The §aSource Condenser§r turns Source from jars into a stable fluid and fills tanks below. The Dominion Wand links a specific jar."
 	]
 	quest.5A01000000000045.title: "Source Condenser"
 	quest.5A01000000001007.quest_desc: [

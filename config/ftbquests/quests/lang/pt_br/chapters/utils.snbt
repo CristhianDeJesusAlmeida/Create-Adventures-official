@@ -20,7 +20,7 @@
 	quest.5A01000000001005.quest_desc: [
 		"§eAbra estradas§r"
 		""
-		"Use o §aMapa de Cartografia§r para registrar um caminho andando por ele. Depois ligue uma placa perto da rota para viajar rápido."
+		"Use o §aMapa de Estradas§r para registrar um caminho andando por ele. Faça a rota com blocos de estrada (terra batida, tijolo, pedra polida): sem eles o mod acusa região pouco desenvolvida. Depois ligue uma placa perto da rota."
 	]
 	quest.5A01000000001005.title: "Mapa de Estradas"
 	quest.5A01000000000060.quest_desc: [

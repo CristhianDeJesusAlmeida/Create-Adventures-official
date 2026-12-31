@@ -202,9 +202,9 @@
 	]
 	quest.5A0100000000001C.title: "Propulsor"
 	quest.5A0100000000001D.quest_desc: [
-		"§eEmpuxo a carvão§r"
+		"§ePropulsor sólido§r"
 		""
-		"O §aPropulsor de Combustível Sólido§r dispensa tanques e bombas. Uma opção simples para as primeiras naves."
+		"O §aPropulsor de Combustível Sólido§r é a alternativa para quem não quer queimar líquidos."
 	]
 	quest.5A0100000000001D.title: "Combustível Sólido"
 	quest.5A0100000000001E.quest_desc: [
@@ -214,7 +214,7 @@
 	]
 	quest.5A0100000000001E.title: "Motor Stirling"
 	quest.5A0100000000001F.quest_desc: [
-		"§ePropulsão elétrica§r"
+		"§ePropulsor avançado§r"
 		""
 		"O §aPropulsor Iônico§r pede acumulador e indutor de redstone do Simulated, além de um mecanismo de precisão. É um passo caro e avançado."
 	]
@@ -360,7 +360,7 @@
 	quest.5A01000000000037.quest_desc: [
 		"§eDesça ao Abismo§r"
 		""
-		"Monte o §aBarômetro§r e acompanhe a profundidade na descida até o bioma abissal. Vá com traje completo e lastro funcionando."
+		"§aChegue ao bioma abissal§r para completar. O §aBarômetro§r ajuda a acompanhar a profundidade; vá com traje completo e lastro funcionando."
 	]
 	quest.5A01000000000037.title: "O Abismo"
 	quest.5A0100000000008E.quest_desc: [

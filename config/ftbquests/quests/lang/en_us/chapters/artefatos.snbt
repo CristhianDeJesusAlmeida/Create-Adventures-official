@@ -32,7 +32,7 @@
 	quest.6A01000000000000.quest_desc: [
 		"§eSome chests bite§r"
 		""
-		"Artifacts come from underground campsites, chests and §aMimics§r, at random. Wear them in accessory slots and finish in any order."
+		"§aDefeat a Mimic§r to complete this. Artifacts come from underground campsites, chests and Mimics, at random: wear them in accessory slots."
 	]
 	quest.6A01000000000000.title: "Mimic"
 	quest.6A01000000000001.quest_desc: [

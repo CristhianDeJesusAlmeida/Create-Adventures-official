@@ -20,7 +20,7 @@
 	quest.5A01000000001005.quest_desc: [
 		"§eChart the roads§r"
 		""
-		"Use the §aCharting Map§r to record a path by walking it. Then link a sign near the route for fast travel."
+		"Use the §aCharting Map§r to record a path by walking it. Build the route from road blocks (dirt path, bricks, polished stone) or the mod reports an underdeveloped region. Then link a sign near it."
 	]
 	quest.5A01000000001005.title: "Road Map"
 	quest.5A01000000000060.quest_desc: [

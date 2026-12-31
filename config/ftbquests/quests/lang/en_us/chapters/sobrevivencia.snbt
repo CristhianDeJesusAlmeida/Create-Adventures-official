@@ -56,7 +56,7 @@
 	quest.5A01000000000089.quest_desc: [
 		"§eSew your comfort§r"
 		""
-		"At the §aSewing Table§r you apply coats to clothing using warm and cold threads."
+		"The §aSewing Table§r makes cold and warm thread from fern leaves, and applies coats to clothing."
 	]
 	quest.5A01000000000089.title: "Sewing Table"
 	quest.5A0100000000008A.quest_desc: [

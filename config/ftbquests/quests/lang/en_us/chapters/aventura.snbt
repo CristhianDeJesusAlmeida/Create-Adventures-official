@@ -322,31 +322,31 @@
 	quest.5A0100000000000C.quest_desc: [
 		"§eIce and claws§r"
 		""
-		"Find the lair of §aSkor the Yeti§r. The ice gauntlet freezes targets on hit and is your trophy."
+		"§aDefeat Skor the Yeti§r in his hideout. The ice gauntlet freezes targets on hit."
 	]
 	quest.5A0100000000000C.title: "Skor, the Yeti"
 	quest.5A0100000000000D.quest_desc: [
 		"§eUnder the sand§r"
 		""
-		"Seek the nest of §aSirok§r in the desert. The sandworm gauntlet shoots poison while right-click is held."
+		"§aDefeat Sirok the Sandworm§r in its nest. The sandworm gauntlet shoots poison while right-click is held."
 	]
 	quest.5A0100000000000D.title: "Sirok, the Sandworm"
 	quest.5A0100000000000E.quest_desc: [
 		"§eDuel below§r"
 		""
-		"§aHelvar§r waits in the underworld arena. His sword throws a powerful slash on right-click."
+		"§aDefeat Helvar§r in the underworld arena. His sword throws a powerful slash on right-click."
 	]
 	quest.5A0100000000000E.title: "Helvar, the Knight"
 	quest.5A0100000000000F.quest_desc: [
 		"§eSea monster§r"
 		""
-		"Find the ship of §aNerakyss§r on the ocean. Kraken teeth become special weapons."
+		"§aDefeat Nerakyss the Kraken§r; look for its ship at sea. The teeth become special weapons."
 	]
 	quest.5A0100000000000F.title: "Nerakyss, the Kraken"
 	quest.5A01000000000010.quest_desc: [
 		"§eThe dragon tower§r"
 		""
-		"§aAshlord§r lives atop the dragon tower. Bring fire resistance."
+		"§aDefeat Ashlord§r in the dragon tower. Bring fire resistance."
 	]
 	quest.5A01000000000010.title: "Ashlord, the Dragon"
 	quest.5A01000000000011.quest_desc: [

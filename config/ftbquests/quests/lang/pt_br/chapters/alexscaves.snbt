@@ -14,7 +14,7 @@
 	quest.5A0100000000006C.quest_desc: [
 		"§eCavernas Magnéticas§r"
 		""
-		"Explore o primeiro bioma raro e traga neodímio. Junte o minério bruto a um lingote de ferro para obter o §aLingote Escarlate§r."
+		"§aEncontre as Cavernas Magnéticas.§r De lá vem o neodímio, que vira lingote junto com ferro."
 	]
 	quest.5A0100000000006C.title: "Cavernas Magnéticas"
 	quest.5A0100000000006D.quest_desc: [
@@ -38,7 +38,7 @@
 	quest.5A01000000000070.quest_desc: [
 		"§eTerra dos dinossauros§r"
 		""
-		"As §aCavernas Primordiais§r são um mundo perdido. Vá preparado e procure §aOssos Pesados§r por lá."
+		"§aEncontre as Cavernas Primordiais.§r É um mundo perdido: vá preparado."
 	]
 	quest.5A01000000000070.title: "Cavernas Primordiais"
 	quest.5A01000000000071.quest_desc: [
@@ -56,13 +56,13 @@
 	quest.5A01000000000073.quest_desc: [
 		"§eO colosso vulcânico§r"
 		""
-		"Enfrente o §aLuxtructossauro§r e traga o fragmento tectônico. Leve resistência ao fogo e comida de sobra."
+		"§aDerrote o Luxtructossauro.§r Leve resistência ao fogo e comida de sobra."
 	]
 	quest.5A01000000000073.title: "Luxtructossauro"
 	quest.5A01000000000074.quest_desc: [
 		"§eZona radioativa§r"
 		""
-		"Nas §aCavernas Tóxicas§r a radiação é o perigo. A §aMáscara Antirradiação§r é o primeiro item a fazer."
+		"§aEncontre as Cavernas Tóxicas.§r Lá a radiação é o perigo, então prepare proteção."
 	]
 	quest.5A01000000000074.title: "Cavernas Tóxicas"
 	quest.5A01000000000075.quest_desc: [
@@ -86,25 +86,25 @@
 	quest.5A01000000000078.quest_desc: [
 		"§eO maior monstro§r"
 		""
-		"A §aTremorzilla§r é um desafio opcional e enorme, ligado ao embrião imortal. Só vá com equipamento de fim de jogo."
+		"§aDerrote a Tremorzilla.§r É um desafio opcional e enorme: só vá com equipamento de fim de jogo."
 	]
 	quest.5A01000000000078.title: "Tremorzilla"
 	quest.5A01000000000079.quest_desc: [
-		"§eLeve como respirar§r"
+		"§eNo fundo do mar§r"
 		""
-		"A §aFossa Abissal§r fica no fundo do mar. O §aCapacete de Mergulho§r ajuda você a ficar lá embaixo."
+		"§aEncontre a Fossa Abissal.§r Um capacete de mergulho ajuda você a ficar lá embaixo."
 	]
 	quest.5A01000000000079.title: "Fossa Abissal"
 	quest.5A0100000000007A.quest_desc: [
 		"§ePredador das profundezas§r"
 		""
-		"O §aHullbreaker§r é enorme e opcional. A neve marinha, obtida alimentando um porco-do-mar, serve até para rejuvenescer corais."
+		"§aDerrote o Hullbreaker.§r É enorme e opcional; não vá sem equipamento de mergulho e uma boa arma."
 	]
 	quest.5A0100000000007A.title: "Hullbreaker"
 	quest.5A0100000000007B.quest_desc: [
 		"§eReino sem luz§r"
 		""
-		"Os §aVazios Desolados§r são escuridão quase total. Leve tochas, comida e uma rota de volta para buscar §aEscuridão Pura§r."
+		"§aEncontre os Vazios Desolados.§r É escuridão quase total: leve tochas, comida e uma rota de volta."
 	]
 	quest.5A0100000000007B.title: "Vazios Desolados"
 	quest.5A0100000000007C.quest_desc: [
@@ -122,7 +122,7 @@
 	quest.5A0100000000007E.quest_desc: [
 		"§eTudo doce§r"
 		""
-		"Na §aCaverna de Doces§r quase tudo é comestível. Explore e colha os ingredientes do lugar."
+		"§aEncontre a Caverna de Doces.§r Quase tudo lá é comestível."
 	]
 	quest.5A0100000000007E.title: "Caverna de Doces"
 	quest.5A0100000000007F.quest_desc: [

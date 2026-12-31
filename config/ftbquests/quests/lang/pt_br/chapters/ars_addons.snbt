@@ -354,9 +354,9 @@
 	]
 	quest.5A01000000000044.title: "Balde Estrelado"
 	quest.5A01000000000045.quest_desc: [
-		"§eCondense source§r"
+		"§eSource líquido§r"
 		""
-		"Jarro de fluidos e relé formam o §aCondensador de Source§r."
+		"O §aCondensador de Source§r transforma o Source dos jarros em um fluido estável e o despeja nos tanques abaixo. A Varinha do Domínio liga um jarro específico."
 	]
 	quest.5A01000000000045.title: "Condensador de Source"
 	quest.5A01000000001007.quest_desc: [

@@ -202,9 +202,9 @@
 	]
 	quest.5A0100000000001C.title: "Thruster"
 	quest.5A0100000000001D.quest_desc: [
-		"§eSolid fuel thrust§r"
+		"§eSolid thruster§r"
 		""
-		"The §aSolid Fuel Thruster§r needs no tanks or pumps. A simple choice for early ships."
+		"The §aSolid Fuel Thruster§r is the option if you would rather not burn liquids."
 	]
 	quest.5A0100000000001D.title: "Solid Fuel"
 	quest.5A0100000000001E.quest_desc: [
@@ -214,7 +214,7 @@
 	]
 	quest.5A0100000000001E.title: "Stirling Engine"
 	quest.5A0100000000001F.quest_desc: [
-		"§eElectric propulsion§r"
+		"§eAdvanced thruster§r"
 		""
 		"The §aIon Thruster§r needs the Simulated redstone accumulator and inductor plus a precision mechanism. An expensive, late step."
 	]
@@ -360,7 +360,7 @@
 	quest.5A01000000000037.quest_desc: [
 		"§eInto the Abyss§r"
 		""
-		"Build the §aBarometer§r and watch your depth on the way to the abyssal biome. Take the full suit and a working ballast."
+		"§aReach the abyssal biome§r to complete this. The §aBarometer§r helps you watch your depth; take the full suit and a working ballast."
 	]
 	quest.5A01000000000037.title: "The Abyss"
 	quest.5A0100000000008E.quest_desc: [

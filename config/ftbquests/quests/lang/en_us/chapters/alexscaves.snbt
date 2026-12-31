@@ -14,7 +14,7 @@
 	quest.5A0100000000006C.quest_desc: [
 		"§eMagnetic Caves§r"
 		""
-		"Explore this rare biome and bring back neodymium. Combine the raw ore with an iron ingot for a §aScarlet Ingot§r."
+		"§aFind the Magnetic Caves.§r Neodymium comes from there and becomes an ingot with iron."
 	]
 	quest.5A0100000000006C.title: "Magnetic Caves"
 	quest.5A0100000000006D.quest_desc: [
@@ -38,7 +38,7 @@
 	quest.5A01000000000070.quest_desc: [
 		"§eLand of dinosaurs§r"
 		""
-		"The §aPrimordial Caves§r are a lost world. Go prepared and look for §aHeavy Bones§r."
+		"§aFind the Primordial Caves.§r It is a lost world, so go prepared."
 	]
 	quest.5A01000000000070.title: "Primordial Caves"
 	quest.5A01000000000071.quest_desc: [
@@ -56,13 +56,13 @@
 	quest.5A01000000000073.quest_desc: [
 		"§eThe volcanic giant§r"
 		""
-		"Face the §aLuxtructosaurus§r and bring back its tectonic shard. Take fire resistance and plenty of food."
+		"§aDefeat the Luxtructosaurus.§r Take fire resistance and plenty of food."
 	]
 	quest.5A01000000000073.title: "Luxtructosaurus"
 	quest.5A01000000000074.quest_desc: [
 		"§eRadioactive zone§r"
 		""
-		"Radiation is the danger in the §aToxic Caves§r. The §aHazmat Mask§r is the first thing to make."
+		"§aFind the Toxic Caves.§r Radiation is the danger there, so bring protection."
 	]
 	quest.5A01000000000074.title: "Toxic Caves"
 	quest.5A01000000000075.quest_desc: [
@@ -86,25 +86,25 @@
 	quest.5A01000000000078.quest_desc: [
 		"§eThe biggest monster§r"
 		""
-		"§aTremorzilla§r is a huge optional challenge tied to the immortal embryo. Only go with endgame gear."
+		"§aDefeat Tremorzilla.§r A huge optional challenge: only go with endgame gear."
 	]
 	quest.5A01000000000078.title: "Tremorzilla"
 	quest.5A01000000000079.quest_desc: [
-		"§eAs easy as breathing§r"
+		"§eDeep down§r"
 		""
-		"The §aAbyssal Chasm§r lies deep in the sea. The §aDiving Helmet§r helps you stay down there."
+		"§aFind the Abyssal Chasm.§r A diving helmet helps you stay down there."
 	]
 	quest.5A01000000000079.title: "Abyssal Chasm"
 	quest.5A0100000000007A.quest_desc: [
 		"§eDeep predator§r"
 		""
-		"The §aHullbreaker§r is huge and optional. Marine snow, from feeding a sea pig, can even rejuvenate coral."
+		"§aDefeat the Hullbreaker.§r It is huge and optional; do not go without diving gear and a good weapon."
 	]
 	quest.5A0100000000007A.title: "Hullbreaker"
 	quest.5A0100000000007B.quest_desc: [
 		"§eRealm without light§r"
 		""
-		"The §aForlorn Hollows§r are nearly pitch dark. Bring torches, food and a way out to gather §aPure Darkness§r."
+		"§aFind the Forlorn Hollows.§r It is nearly pitch dark: bring torches, food and a way out."
 	]
 	quest.5A0100000000007B.title: "Forlorn Hollows"
 	quest.5A0100000000007C.quest_desc: [
@@ -122,7 +122,7 @@
 	quest.5A0100000000007E.quest_desc: [
 		"§eAll sweet§r"
 		""
-		"In the §aCandy Cavity§r almost everything is edible. Explore and gather its ingredients."
+		"§aFind the Candy Cavity.§r Almost everything there is edible."
 	]
 	quest.5A0100000000007E.title: "Candy Cavity"
 	quest.5A0100000000007F.quest_desc: [
