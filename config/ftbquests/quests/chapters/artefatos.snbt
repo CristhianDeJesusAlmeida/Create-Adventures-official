@@ -7,6 +7,56 @@
 		id: "artifacts:cloud_in_a_bottle"
 	}
 	id: "6A00000000000001"
+	images: [
+		{
+			height: 1.5d
+			image: "minecraft:textures/item/leather_helmet.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			image: "minecraft:textures/item/heart_of_the_sea.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			image: "minecraft:textures/item/iron_pickaxe.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			image: "minecraft:textures/item/lead.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			image: "minecraft:textures/item/leather_boots.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			image: "minecraft:textures/item/apple.png"
+			rotation: 0.0d
+			width: 1.5d
+			x: 10.0d
+			y: 0.0d
+		}
+	]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
@@ -41,7 +91,7 @@
 					value: 1L
 				}
 			]
-			x: -1.5d
+			x: -2.0d
 			y: 0.0d
 		}
 		{
@@ -78,7 +128,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 1.75d
 		}
 		{
 			icon: {
@@ -113,8 +163,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 0.0d
+			y: 3.25d
 		}
 		{
 			icon: {
@@ -149,8 +199,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 0.0d
+			y: 4.75d
 		}
 		{
 			icon: {
@@ -185,8 +235,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 0.0d
+			x: 0.0d
+			y: 6.25d
 		}
 		{
 			icon: {
@@ -221,8 +271,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 0.0d
+			y: 7.75d
 		}
 		{
 			icon: {
@@ -257,8 +307,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 0.0d
+			x: 0.0d
+			y: 9.25d
 		}
 		{
 			icon: {
@@ -293,8 +343,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 0.0d
+			x: 0.0d
+			y: 10.75d
 		}
 		{
 			icon: {
@@ -329,8 +379,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 0.0d
+			x: 0.0d
+			y: 12.25d
 		}
 		{
 			icon: {
@@ -365,8 +415,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.5d
+			x: 2.0d
+			y: 1.75d
 		}
 		{
 			icon: {
@@ -401,8 +451,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 1.5d
+			x: 2.0d
+			y: 3.25d
 		}
 		{
 			icon: {
@@ -437,8 +487,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.5d
+			x: 2.0d
+			y: 4.75d
 		}
 		{
 			icon: {
@@ -473,8 +523,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 1.5d
+			x: 2.0d
+			y: 6.25d
 		}
 		{
 			icon: {
@@ -509,8 +559,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.5d
+			x: 2.0d
+			y: 7.75d
 		}
 		{
 			icon: {
@@ -545,8 +595,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 1.5d
+			x: 2.0d
+			y: 9.25d
 		}
 		{
 			icon: {
@@ -581,8 +631,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 1.5d
+			x: 2.0d
+			y: 10.75d
 		}
 		{
 			icon: {
@@ -617,8 +667,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 1.5d
+			x: 2.0d
+			y: 12.25d
 		}
 		{
 			icon: {
@@ -653,8 +703,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 1.5d
+			x: 2.0d
+			y: 13.75d
 		}
 		{
 			icon: {
@@ -689,8 +739,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 3.0d
+			x: 4.0d
+			y: 1.75d
 		}
 		{
 			icon: {
@@ -725,8 +775,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 3.0d
+			x: 4.0d
+			y: 3.25d
 		}
 		{
 			icon: {
@@ -761,8 +811,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 3.0d
+			x: 4.0d
+			y: 4.75d
 		}
 		{
 			icon: {
@@ -797,8 +847,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 3.0d
+			x: 4.0d
+			y: 6.25d
 		}
 		{
 			icon: {
@@ -833,8 +883,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.0d
+			x: 4.0d
+			y: 7.75d
 		}
 		{
 			icon: {
@@ -869,8 +919,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 3.0d
+			x: 4.0d
+			y: 9.25d
 		}
 		{
 			icon: {
@@ -905,8 +955,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 3.0d
+			x: 4.0d
+			y: 10.75d
 		}
 		{
 			icon: {
@@ -941,8 +991,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 3.0d
+			x: 4.0d
+			y: 12.25d
 		}
 		{
 			icon: {
@@ -977,8 +1027,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 3.0d
+			x: 4.0d
+			y: 13.75d
 		}
 		{
 			icon: {
@@ -1013,8 +1063,8 @@
 					type: "item"
 				}
 			]
-			x: 13.5d
-			y: 3.0d
+			x: 4.0d
+			y: 15.25d
 		}
 		{
 			icon: {
@@ -1049,8 +1099,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.5d
+			x: 6.0d
+			y: 1.75d
 		}
 		{
 			icon: {
@@ -1085,8 +1135,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 4.5d
+			x: 6.0d
+			y: 3.25d
 		}
 		{
 			icon: {
@@ -1121,8 +1171,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 4.5d
+			x: 6.0d
+			y: 4.75d
 		}
 		{
 			icon: {
@@ -1157,8 +1207,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 4.5d
+			x: 6.0d
+			y: 6.25d
 		}
 		{
 			icon: {
@@ -1194,7 +1244,7 @@
 				}
 			]
 			x: 6.0d
-			y: 4.5d
+			y: 7.75d
 		}
 		{
 			icon: {
@@ -1229,8 +1279,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 4.5d
+			x: 6.0d
+			y: 9.25d
 		}
 		{
 			icon: {
@@ -1265,8 +1315,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 4.5d
+			x: 6.0d
+			y: 10.75d
 		}
 		{
 			icon: {
@@ -1301,8 +1351,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 4.5d
+			x: 6.0d
+			y: 12.25d
 		}
 		{
 			icon: {
@@ -1337,8 +1387,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 6.0d
+			x: 8.0d
+			y: 1.75d
 		}
 		{
 			icon: {
@@ -1373,8 +1423,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 6.0d
+			x: 8.0d
+			y: 3.25d
 		}
 		{
 			icon: {
@@ -1409,8 +1459,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 6.0d
+			x: 8.0d
+			y: 4.75d
 		}
 		{
 			icon: {
@@ -1445,8 +1495,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 6.0d
+			x: 8.0d
+			y: 6.25d
 		}
 		{
 			icon: {
@@ -1481,8 +1531,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 8.0d
+			y: 7.75d
 		}
 		{
 			icon: {
@@ -1517,8 +1567,8 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 6.0d
+			x: 8.0d
+			y: 9.25d
 		}
 		{
 			icon: {
@@ -1553,8 +1603,8 @@
 					type: "item"
 				}
 			]
-			x: 9.0d
-			y: 6.0d
+			x: 8.0d
+			y: 10.75d
 		}
 		{
 			icon: {
@@ -1589,8 +1639,8 @@
 					type: "item"
 				}
 			]
-			x: 10.5d
-			y: 6.0d
+			x: 8.0d
+			y: 12.25d
 		}
 		{
 			icon: {
@@ -1625,8 +1675,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 6.0d
+			x: 8.0d
+			y: 13.75d
 		}
 		{
 			icon: {
@@ -1661,8 +1711,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 7.5d
+			x: 10.0d
+			y: 1.75d
 		}
 		{
 			icon: {
@@ -1697,8 +1747,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 7.5d
+			x: 10.0d
+			y: 3.25d
 		}
 		{
 			icon: {
@@ -1733,8 +1783,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 7.5d
+			x: 10.0d
+			y: 4.75d
 		}
 		{
 			dependencies: ["5A01000000000018"]
@@ -1771,8 +1821,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 7.5d
+			x: 10.0d
+			y: 6.25d
 		}
 	]
 }
