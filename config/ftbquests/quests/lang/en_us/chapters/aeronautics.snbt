@@ -301,4 +301,16 @@
 		"Descend into the abyss biome. Go prepared."
 	]
 	quest.5A01000000000037.title: "The Abyss"
+	quest.5A0100000000008E.quest_desc: [
+		"Left-click fires. Stuck in a block, hold it again to haul yourself up; right-click drags in your catch."
+	]
+	quest.5A0100000000008E.title: "Harpoon"
+	quest.5A0100000000008F.quest_desc: [
+		"Wind it with rotation, fire with redstone. The rope can be walked on to board another ship."
+	]
+	quest.5A0100000000008F.title: "Plunger Cannon"
+	quest.5A01000000000090.quest_desc: [
+		"Power it with redstone to light the way. Right-click to set colour, brightness, angle and range."
+	]
+	quest.5A01000000000090.title: "Headlight"
 }

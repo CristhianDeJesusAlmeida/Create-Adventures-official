@@ -3228,5 +3228,116 @@
 			x: 6.0d
 			y: 39.5d
 		}
+		{
+			dependencies: ["5A01000000000029"]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_high_seas:harpoon"
+			}
+			id: "5A0100000000008E"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000100"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000101"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000FE"
+					item: {
+						count: 1
+						id: "create_high_seas:harpoon"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 30.5d
+		}
+		{
+			dependencies: ["5A01000000000029"]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_high_seas:plunger_cannon"
+			}
+			id: "5A0100000000008F"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000102"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000103"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000FF"
+					item: {
+						count: 1
+						id: "create_high_seas:plunger_cannon"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 32.0d
+		}
+		{
+			dependencies: ["5A0100000000002F"]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:headlight"
+			}
+			id: "5A01000000000090"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000104"
+					item: {
+						count: 1
+						id: "minecraft:glass_pane"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000105"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000100"
+					item: {
+						count: 1
+						id: "create_submarine:headlight"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 36.5d
+		}
 	]
 }

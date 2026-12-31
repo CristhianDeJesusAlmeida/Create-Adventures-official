@@ -30,7 +30,7 @@ hash = "6739d9940bc65f5467cebdf8d294c166b4ee44d15827e566b91dbbff9c38baf7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "74ff9cf804ef28f477141f6dd1785b9f5e3b7edc3e7c709670a4f900b878e2f3"
+hash = "ddcc65b5fedb44133bb9887f11320ab9ddcde657be8fad9c039e8f920faa7c24"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/alexscaves.snbt"
@@ -206,7 +206,7 @@ hash = "d3d8d82b064f0193e98b234ac7bf02dcc81f86328437767389ab4d45bc1f939f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aeronautics.snbt"
-hash = "ee92a16b73a792dbbb454d821f2ee79965dfc8ff36dd5e89108db0e83e0877b8"
+hash = "4b12b13c17cedede5d5a5014ed5b57ecb7c0e6558213e17ddf461203bdd35924"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/alexscaves.snbt"
@@ -378,7 +378,7 @@ hash = "f112616367879c431c184cc6c73c05d6bf2e364a1c57dc920963366b0bb9709a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aeronautics.snbt"
-hash = "5ca0199c1e1378e57880667f9bae50e07bf55f0030f9c346cce44fcea8d7a655"
+hash = "ff6a7813711ca5002c5834305dfafff90aca819dccc5730c64fd26f5f5f20d84"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/alexscaves.snbt"

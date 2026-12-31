@@ -301,4 +301,16 @@
 		"Desça até o bioma abissal. Vá preparado."
 	]
 	quest.5A01000000000037.title: "O Abismo"
+	quest.5A0100000000008E.quest_desc: [
+		"Clique esquerdo dispara. Preso num bloco, segure de novo para se puxar; o direito arrasta o que foi fisgado."
+	]
+	quest.5A0100000000008E.title: "Arpão"
+	quest.5A0100000000008F.quest_desc: [
+		"Dê rotação para armar e redstone para disparar. A corda serve de ponte até outro navio."
+	]
+	quest.5A0100000000008F.title: "Canhão de Desentupidor"
+	quest.5A01000000000090.quest_desc: [
+		"Ligue na redstone para iluminar à frente. Clique direito muda cor, brilho, ângulo e alcance."
+	]
+	quest.5A01000000000090.title: "Farol"
 }
