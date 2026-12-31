@@ -82,7 +82,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 1.5d
 			y: 0.0d
 		}
 		{
@@ -128,7 +128,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 5.25d
 			y: 0.0d
 		}
 		{
@@ -172,7 +172,7 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 6.75d
 			y: 0.0d
 		}
 		{
@@ -216,7 +216,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -262,8 +262,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 18.75d
+			y: 0.0d
 		}
 		{
 			title: "Source Relay"
@@ -306,8 +306,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 20.25d
+			y: 0.0d
 		}
 		{
 			title: "Dominion Wand"
@@ -350,8 +350,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 27.0d
+			y: 1.95d
 		}
 		{
 			title: "Agronomic Sourcelink"
@@ -396,8 +396,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 4.0d
+			x: 21.75d
+			y: 0.0d
 		}
 		{
 			title: "Vitalic Sourcelink"
@@ -440,8 +440,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 20.25d
+			y: 1.5d
 		}
 		{
 			title: "Volcanic Sourcelink"
@@ -484,8 +484,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 4.0d
+			x: 21.75d
+			y: 1.5d
 		}
 		{
 			title: "Alchemical Sourcelink"
@@ -528,8 +528,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 4.0d
+			x: 20.25d
+			y: 3.0d
 		}
 		{
 			title: "Mycelial Sourcelink"
@@ -572,8 +572,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 4.0d
+			x: 21.75d
+			y: 3.0d
 		}
 		{
 			title: "Enchanting Apparatus"
@@ -618,8 +618,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 25.5d
+			y: 1.95d
 		}
 		{
 			title: "Arcane Pedestal"
@@ -662,8 +662,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 6.0d
+			x: 24.0d
+			y: 0.0d
 		}
 		{
 			title: "Imbuement Chamber"
@@ -706,8 +706,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 20.25d
+			y: 4.5d
 		}
 		{
 			title: "Arcane Core"
@@ -750,8 +750,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 3.0d
+			y: 0.0d
 		}
 		{
 			title: "Apprentice Spell Book"
@@ -794,8 +794,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 6.0d
+			x: 6.75d
+			y: 9.75d
 		}
 		{
 			title: "Archmage Spell Book"
@@ -838,8 +838,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 6.0d
+			x: 8.25d
+			y: 9.75d
 		}
 		{
 			title: "Alteration Table"
@@ -882,8 +882,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 6.0d
+			x: 8.25d
+			y: 0.0d
 		}
 		{
 			title: "Alchemist's Crown"
@@ -926,8 +926,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 6.0d
+			x: 28.5d
+			y: 1.95d
 		}
 		{
 			title: "Starbuncle Charm"
@@ -973,8 +973,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 8.0d
+			x: 27.0d
+			y: 3.45d
 		}
 		{
 			title: "Whirlisprig Charm"
@@ -1017,8 +1017,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 8.0d
+			x: 28.5d
+			y: 3.45d
 		}
 		{
 			title: "Drygmy Charm"
@@ -1061,8 +1061,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 8.0d
+			x: 27.0d
+			y: 4.95d
 		}
 		{
 			title: "Wixie Charm"
@@ -1105,8 +1105,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 8.0d
+			x: 28.5d
+			y: 4.95d
 		}
 		{
 			title: "Amethyst Golem Charm"
@@ -1149,8 +1149,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 8.0d
+			x: 27.0d
+			y: 6.45d
 		}
 		{
 			title: "Dowsing Rod"
@@ -1195,8 +1195,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 10.0d
+			x: 3.0d
+			y: 1.5d
 		}
 		{
 			title: "Enchanter's Sword"
@@ -1239,8 +1239,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 10.0d
+			x: 28.5d
+			y: 6.45d
 		}
 		{
 			title: "Enchanter's Shield"
@@ -1283,8 +1283,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 10.0d
+			x: 27.0d
+			y: 7.95d
 		}
 		{
 			title: "Warp Scroll"
@@ -1327,8 +1327,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 10.0d
+			x: 28.5d
+			y: 7.95d
 		}
 		{
 			title: "Mob Jar"
@@ -1371,8 +1371,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 10.0d
+			x: 21.75d
+			y: 4.5d
 		}
 		{
 			title: "Potion Jar"
@@ -1416,8 +1416,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 10.0d
+			x: 20.25d
+			y: 6.45d
 		}
 		{
 			title: "Potion Melder"
@@ -1460,8 +1460,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 10.0d
+			x: 21.75d
+			y: 6.45d
 		}
 		{
 			title: "Ritual Brazier"
@@ -1506,8 +1506,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 10.0d
+			x: 25.5d
+			y: 0.0d
 		}
 		{
 			title: "Form: Touch"
@@ -1554,8 +1554,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 8.25d
+			y: 1.95d
 		}
 		{
 			title: "Form: Projectile"
@@ -1598,7 +1598,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 13.5d
 			y: 0.0d
 		}
 		{
@@ -1642,8 +1642,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 0.0d
+			x: 12.0d
+			y: 5.85d
 		}
 		{
 			title: "Effect: Break"
@@ -1688,8 +1688,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 9.75d
+			y: 1.95d
 		}
 		{
 			title: "Effect: Harm"
@@ -1732,8 +1732,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.0d
+			x: 15.0d
+			y: 1.95d
 		}
 		{
 			title: "Effect: Heal"
@@ -1776,8 +1776,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 2.0d
+			x: 13.5d
+			y: 5.85d
 		}
 		{
 			title: "Effect: Ignite"
@@ -1820,8 +1820,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 2.0d
+			x: 15.0d
+			y: 3.9d
 		}
 		{
 			title: "Effect: Light"
@@ -1864,8 +1864,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 9.75d
+			y: 3.45d
 		}
 		{
 			title: "Effect: Leap"
@@ -1908,8 +1908,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 2.0d
+			x: 13.5d
+			y: 7.8d
 		}
 		{
 			title: "Effect: Blink"
@@ -1952,8 +1952,8 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 4.0d
+			x: 15.0d
+			y: 7.8d
 		}
 		{
 			title: "Effect: Explosion"
@@ -1996,8 +1996,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 4.0d
+			x: 16.5d
+			y: 3.9d
 		}
 		{
 			title: "Effect: Lightning"
@@ -2040,8 +2040,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 4.0d
+			x: 16.5d
+			y: 1.95d
 		}
 		{
 			title: "Effect: Growth"
@@ -2084,8 +2084,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 9.75d
+			y: 4.95d
 		}
 		{
 			title: "Effect: Smelt"
@@ -2128,8 +2128,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.0d
+			x: 9.75d
+			y: 6.45d
 		}
 		{
 			title: "Augments"
@@ -2192,7 +2192,7 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -2263,7 +2263,7 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
+			x: 16.5d
 			y: 0.0d
 		}
 	]

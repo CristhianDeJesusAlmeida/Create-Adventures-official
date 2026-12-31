@@ -15,248 +15,248 @@
 		{
 			id: "40000000000000A3"
 			linked_quest: "1000000000007452"
-			x: -1.5d
-			y: 0.2d
+			x: 0.0d
+			y: 1.95d
 		}
 		{
 			id: "40000000000000A4"
 			linked_quest: "1000000000007413"
-			x: -1.5d
-			y: 2.0d
+			x: 30.75d
+			y: 1.5d
 		}
 		{
 			id: "40000000000000A5"
 			linked_quest: "2000000000003082"
-			x: 0.9d
-			y: -0.4d
+			x: 26.25d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000A6"
 			linked_quest: "2000000000003083"
-			x: -0.3d
-			y: -0.7d
+			x: 24.75d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000A7"
 			linked_quest: "1000000000007453"
-			x: -2.4d
-			y: 1.1d
+			x: 27.75d
+			y: 1.5d
 		}
 		{
 			id: "40000000000000A8"
 			linked_quest: "2000000000003048"
-			x: -1.5d
-			y: 4.3d
+			x: 0.0d
+			y: 7.8d
 		}
 		{
 			id: "40000000000000AB"
 			linked_quest: "2000000000003044"
-			x: 11.1d
-			y: 31.4d
+			x: 19.2d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000AF"
 			linked_quest: "2000000000003061"
-			x: 13.7d
-			y: 17.5d
+			x: 13.65d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000B1"
 			linked_quest: "2000000000003020"
-			x: 0.9d
-			y: 9.5d
+			x: 30.75d
+			y: 4.5d
 		}
 		{
 			id: "40000000000000B2"
 			linked_quest: "2000000000003043"
-			x: 6.8d
-			y: 5.2d
+			x: 0.0d
+			y: 11.25d
 		}
 		{
 			id: "40000000000000B4"
 			linked_quest: "2000000000003021"
-			x: 3.5d
-			y: -0.4d
+			x: 27.75d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000B5"
 			linked_quest: "2000000000003050"
-			x: 6.5d
-			y: 3.4d
+			x: 0.0d
+			y: 5.85d
 		}
 		{
 			id: "40000000000000B6"
 			linked_quest: "2000000000003031"
-			x: 6.9d
-			y: 6.6d
+			x: 4.05d
+			y: 8.85d
 		}
 		{
 			id: "40000000000000B7"
 			linked_quest: "2000000000003002"
-			x: 3.5d
-			y: 9.6d
+			x: 4.05d
+			y: 16.2d
 		}
 		{
 			id: "40000000000000B9"
 			linked_quest: "2000000000003062"
-			x: 7.9d
-			y: 5.9d
+			x: 4.05d
+			y: 6.9d
 		}
 		{
 			id: "40000000000000BE"
 			linked_quest: "2000000000003025"
-			x: 13.7d
-			y: 5.8d
+			x: 4.05d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000BF"
 			linked_quest: "1000000000001048"
-			x: 6.7d
-			y: 8.3d
+			x: 4.05d
+			y: 12.3d
 		}
 		{
 			id: "40000000000000C0"
 			linked_quest: "1000000000001056"
-			x: 6.1d
-			y: 10.7d
+			x: 27.75d
+			y: 6.0d
 		}
 		{
 			id: "40000000000000C2"
 			linked_quest: "2000000000003046"
-			x: 16.3d
-			y: 17.4d
+			x: 8.1d
+			y: 11.85d
 		}
 		{
 			id: "40000000000000C4"
 			linked_quest: "2000000000003009"
-			x: -1.5d
-			y: 32.9d
+			x: 19.2d
+			y: 6.45d
 		}
 		{
 			id: "40000000000000C6"
 			linked_quest: "2000000000003003"
-			x: 13.5d
-			y: 0.8d
+			x: 26.25d
+			y: 1.5d
 		}
 		{
 			id: "40000000000000C7"
 			linked_quest: "2000000000003010"
-			x: 13.5d
-			y: 8.2d
+			x: 26.25d
+			y: 4.5d
 		}
 		{
 			id: "40000000000000C9"
 			linked_quest: "2000000000003001"
-			x: 20.6d
-			y: 9.8d
+			x: 8.1d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000CA"
 			linked_quest: "2000000000003012"
-			x: 13.5d
-			y: 10.1d
+			x: 26.25d
+			y: 6.0d
 		}
 		{
 			id: "40000000000000CB"
 			linked_quest: "1000000000940002"
-			x: 19.5d
-			y: -0.5d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000CC"
 			linked_quest: "1000000000940005"
-			x: 8.4d
-			y: 16.3d
+			x: 8.1d
+			y: 7.95d
 		}
 		{
 			id: "40000000000000CE"
 			linked_quest: "2000000000003047"
-			x: 8.0d
-			y: 2.8d
+			x: 0.0d
+			y: 3.9d
 		}
 		{
 			id: "40000000000000CF"
 			linked_quest: "2000000000003006"
-			x: 10.7d
-			y: 8.4d
+			x: 27.75d
+			y: 4.5d
 		}
 		{
 			id: "40000000000000D0"
 			linked_quest: "2000000000003004"
-			x: 11.5d
-			y: 0.8d
+			x: 24.75d
+			y: 1.5d
 		}
 		{
 			id: "40000000000000D1"
 			linked_quest: "2000000000003065"
-			x: 12.4d
-			y: -0.1d
+			x: 29.25d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000D2"
 			linked_quest: "2000000000003088"
-			x: 16.3d
-			y: 5.8d
+			x: 4.05d
+			y: 4.95d
 		}
 		{
 			id: "40000000000000D3"
 			linked_quest: "2000000000003015"
-			x: 12.4d
-			y: 8.7d
+			x: 4.05d
+			y: 14.25d
 		}
 		{
 			id: "40000000000000D4"
 			linked_quest: "2000000000003014"
-			x: 11.5d
-			y: 9.6d
+			x: 24.75d
+			y: 6.0d
 		}
 		{
 			id: "40000000000000D5"
 			linked_quest: "1000000000950004"
-			x: -1.5d
-			y: 17.2d
+			x: 8.1d
+			y: 9.9d
 		}
 		{
 			id: "40000000000000D6"
 			linked_quest: "2000000000093002"
-			x: 8.0d
-			y: 20.1d
+			x: 26.25d
+			y: 7.5d
 		}
 		{
 			id: "40000000000000D8"
 			linked_quest: "1000000000000007"
-			x: 13.7d
-			y: 19.8d
+			x: 13.65d
+			y: 9.45d
 		}
 		{
 			id: "40000000000000D9"
 			linked_quest: "1000000000001061"
-			x: 11.5d
-			y: 24.7d
+			x: 29.25d
+			y: 7.5d
 		}
 		{
 			id: "40000000000000DA"
 			linked_quest: "2000000000003064"
-			x: 17.1d
-			y: 20.7d
+			x: 13.65d
+			y: 15.9d
 		}
 		{
 			id: "40000000000000DB"
 			linked_quest: "20000000900023"
-			x: 16.5d
-			y: 21.8d
+			x: 27.75d
+			y: 7.5d
 		}
 		{
 			id: "40000000000000DC"
 			linked_quest: "1000000000940003"
-			x: 16.5d
-			y: 15.4d
+			x: 30.75d
+			y: 6.0d
 		}
 		{
 			id: "40000000000000DD"
 			linked_quest: "2000000000003011"
-			x: -1.5d
-			y: 30.5d
+			x: 13.65d
+			y: 17.85d
 		}
 	]
 	quests: [
@@ -292,8 +292,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 1.1d
+			x: 1.5d
+			y: 1.95d
 			description: [
 				"Links Create's stock system to the AE2 ME network."
 			]
@@ -336,7 +336,7 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
+			x: 30.75d
 			y: 0.0d
 			description: [
 				"A pattern that makes the ME network request items through the stock system."
@@ -380,8 +380,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 3.4d
+			x: 1.5d
+			y: 7.8d
 			description: [
 				"A depot that trades with villagers using Create."
 			]
@@ -424,8 +424,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 5.8d
+			x: 20.7d
+			y: 0.0d
 			description: [
 				"A blank schematic for storing building patterns."
 			]
@@ -468,8 +468,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 4.6d
+			x: 27.75d
+			y: 3.0d
 			description: [
 				"A schematic that repeats a block pattern."
 			]
@@ -514,8 +514,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 8.0d
+			x: 16.65d
+			y: 0.0d
 			description: [
 				"Generates stone and ores without lava and water. Click with a block to choose what it generates."
 			]
@@ -560,8 +560,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 1.1d
+			x: 1.5d
+			y: 11.25d
 			description: [
 				"Cuts food and crops with a blade, hooked up to Create."
 			]
@@ -604,8 +604,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 3.4d
+			x: 1.5d
+			y: 5.85d
 			description: [
 				"Spreads liquid fertilizer over crops."
 			]
@@ -648,8 +648,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 2.3d
+			x: 24.75d
+			y: 3.0d
 			description: [
 				"Fertilizer for the sprinkler."
 			]
@@ -695,8 +695,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 5.8d
+			x: 5.55d
+			y: 8.85d
 			description: [
 				"Create's jetpack, which uses compressed air."
 			]
@@ -742,8 +742,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 6.9d
+			x: 5.55d
+			y: 10.35d
 			description: [
 				"A stronger jetpack, resistant to fire."
 			]
@@ -787,8 +787,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 8.0d
+			x: 5.55d
+			y: 16.2d
 			description: [
 				"A small tire for vehicles."
 			]
@@ -833,8 +833,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 9.2d
+			x: 5.55d
+			y: 12.3d
 			description: [
 				"A mount that holds wheels on small vehicles."
 			]
@@ -878,8 +878,8 @@
 				}
 			]
 			size: 1.5d
-			x: 9.8d
-			y: 2.3d
+			x: 5.55d
+			y: 0.0d
 			description: [
 				"An iron casing used in Dreams and Desires machines."
 			]
@@ -924,8 +924,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 0.0d
+			x: 9.6d
+			y: 11.85d
 			description: [
 				"A press stronger and faster than the mechanical one."
 			]
@@ -970,8 +970,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 2.3d
+			x: 1.5d
+			y: 12.75d
 			description: [
 				"A strong fan, for cooking and washing many items."
 			]
@@ -1017,8 +1017,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 4.6d
+			x: 5.55d
+			y: 6.9d
 			description: [
 				"A gold mixer, better than the brass one."
 			]
@@ -1062,8 +1062,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 5.8d
+			x: 11.1d
+			y: 3.0d
 			description: [
 				"A part of the gilded mixer."
 			]
@@ -1106,8 +1106,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 6.9d
+			x: 29.25d
+			y: 3.0d
 			description: [
 				"A funnel that filters what passes."
 			]
@@ -1152,8 +1152,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 9.2d
+			x: 9.6d
+			y: 4.5d
 			description: [
 				"Generates force from heat."
 			]
@@ -1198,7 +1198,7 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
+			x: 9.6d
 			y: 0.0d
 			description: [
 				"Fluid input and output for machines."
@@ -1244,8 +1244,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 1.1d
+			x: 1.5d
+			y: 0.0d
 			description: [
 				"Measures the fluid in tanks and pipes."
 			]
@@ -1289,8 +1289,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 4.6d
+			x: 1.5d
+			y: 3.9d
 			description: [
 				"A small crank, for turning by hand."
 			]
@@ -1333,8 +1333,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 9.2d
+			x: 29.25d
+			y: 4.5d
 			description: [
 				"The large version of the crank."
 			]
@@ -1379,8 +1379,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 6.9d
+			x: 1.5d
+			y: 14.25d
 			description: [
 				"Reverses the direction of rotation with a redstone signal."
 			]
@@ -1425,8 +1425,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 2.3d
+			x: 15.15d
+			y: 0.0d
 			description: [
 				"A gearbox that connects every side."
 			]
@@ -1470,8 +1470,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 4.6d
+			x: 5.55d
+			y: 4.95d
 			description: [
 				"A speed controller with multiple sides."
 			]
@@ -1516,8 +1516,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 6.9d
+			x: 5.55d
+			y: 14.25d
 			description: [
 				"Shows a block's rotation and stress."
 			]
@@ -1563,8 +1563,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 2.3d
+			x: 11.1d
+			y: 0.0d
 			description: [
 				"A drill that uses Create's force."
 			]
@@ -1610,8 +1610,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 3.4d
+			x: 9.6d
+			y: 1.5d
 			description: [
 				"A portable saw."
 			]
@@ -1656,8 +1656,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 5.8d
+			x: 9.6d
+			y: 3.0d
 			description: [
 				"Breaks blocks very fast."
 			]
@@ -1703,8 +1703,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 4.6d
+			x: 11.1d
+			y: 1.5d
 			description: [
 				"A turret that fires potatoes at enemies."
 			]
@@ -1748,8 +1748,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 6.9d
+			x: 1.5d
+			y: 9.3d
 			description: [
 				"A roller table for processing items in a line."
 			]
@@ -1792,8 +1792,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 8.0d
+			x: 30.75d
+			y: 3.0d
 			description: [
 				"A catalyst candle that smokes."
 			]
@@ -1836,8 +1836,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 1.1d
+			x: 29.25d
+			y: 1.5d
 			description: [
 				"A catalyst candle that freezes."
 			]
@@ -1880,8 +1880,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 3.4d
+			x: 26.25d
+			y: 3.0d
 			description: [
 				"A catalyst candle that haunts."
 			]
@@ -1924,8 +1924,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 8.0d
+			x: 24.75d
+			y: 4.5d
 			description: [
 				"Liquid chocolate milkshake."
 			]
@@ -1968,8 +1968,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 14.0d
+			x: 9.6d
+			y: 13.35d
 			description: [
 				"Dragon's breath in liquid form."
 			]
@@ -2013,8 +2013,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 16.3d
+			x: 9.6d
+			y: 9.9d
 			description: [
 				"A tank that holds fluid, but breaks easily."
 			]
@@ -2058,8 +2058,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 15.2d
+			x: 29.25d
+			y: 6.0d
 			description: [
 				"A fragile tank that floats."
 			]
@@ -2104,8 +2104,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.2d
-			y: 18.6d
+			x: 9.6d
+			y: 7.95d
 			description: [
 				"The base part of flight computers."
 			]
@@ -2149,8 +2149,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 15.2d
+			x: 15.15d
+			y: 1.5d
 			description: [
 				"A computer that pilots the aircraft."
 			]
@@ -2194,8 +2194,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 14.0d
+			x: 15.15d
+			y: 9.45d
 			description: [
 				"Links seats, indicators and controls."
 			]
@@ -2238,8 +2238,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 17.4d
+			x: 24.75d
+			y: 7.5d
 			description: [
 				"Measures the position of an assembled aircraft."
 			]
@@ -2284,8 +2284,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 16.3d
+			x: 16.65d
+			y: 1.5d
 			description: [
 				"Marks which side is the front of the aircraft."
 			]
@@ -2331,8 +2331,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 18.6d
+			x: 15.15d
+			y: 3.0d
 			description: [
 				"Shows the aircraft's tilt."
 			]
@@ -2378,8 +2378,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 18.6d
+			x: 16.65d
+			y: 3.0d
 			description: [
 				"Projects flight data into your view."
 			]
@@ -2425,8 +2425,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 20.9d
+			x: 15.15d
+			y: 4.5d
 			description: [
 				"Holds the aircraft's tilt."
 			]
@@ -2473,8 +2473,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 23.2d
+			x: 16.65d
+			y: 4.5d
 			description: [
 				"Holds the flight height."
 			]
@@ -2522,8 +2522,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 14.0d
+			x: 15.15d
+			y: 10.95d
 			description: [
 				"A terminal where you control the aircraft's flight."
 			]
@@ -2568,8 +2568,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 19.8d
+			x: 5.55d
+			y: 1.5d
 			description: [
 				"A thruster that changes direction by itself."
 			]
@@ -2615,8 +2615,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 18.6d
+			x: 15.15d
+			y: 15.9d
 			description: [
 				"The small version of the vector thruster."
 			]
@@ -2662,8 +2662,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 20.9d
+			x: 5.55d
+			y: 3.0d
 			description: [
 				"An ion thruster, more efficient."
 			]
@@ -2709,8 +2709,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 16.3d
+			x: 11.1d
+			y: 4.5d
 			description: [
 				"A terminal that stores flight routes."
 			]
@@ -2754,8 +2754,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 22.0d
+			x: 15.15d
+			y: 12.45d
 			description: [
 				"A hook for landing on arresting wires."
 			]
@@ -2800,8 +2800,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 23.2d
+			x: 15.15d
+			y: 13.95d
 			description: [
 				"A wire that holds the hook on landing."
 			]
@@ -2844,8 +2844,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 31.4d
+			x: 15.15d
+			y: 17.85d
 			description: [
 				"Cocoa fat, the base of chocolates."
 			]
@@ -2888,8 +2888,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 33.8d
+			x: 20.7d
+			y: 6.45d
 			description: [
 				"Ground cocoa."
 			]
@@ -2932,8 +2932,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 32.6d
+			x: 30.75d
+			y: 9.0d
 			description: [
 				"A simple bonbon."
 			]
@@ -2977,8 +2977,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 30.3d
+			x: 26.25d
+			y: 9.0d
 			description: [
 				"A whole bar of chocolate."
 			]
@@ -3021,8 +3021,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 30.3d
+			x: 27.75d
+			y: 9.0d
 			description: [
 				"A bar of white chocolate."
 			]
@@ -3065,8 +3065,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 32.6d
+			x: 24.75d
+			y: 10.5d
 			description: [
 				"A bar of dark chocolate."
 			]
@@ -3109,8 +3109,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 34.9d
+			x: 29.25d
+			y: 10.5d
 			description: [
 				"A bar of pink chocolate."
 			]
@@ -3153,8 +3153,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 29.1d
+			x: 24.75d
+			y: 9.0d
 			description: [
 				"Liquid caramel."
 			]
@@ -3197,8 +3197,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 31.4d
+			x: 29.25d
+			y: 9.0d
 			description: [
 				"Liquid dark chocolate."
 			]
@@ -3241,8 +3241,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 33.8d
+			x: 26.25d
+			y: 10.5d
 			description: [
 				"Liquid white chocolate."
 			]
@@ -3285,8 +3285,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 36.0d
+			x: 30.75d
+			y: 10.5d
 			description: [
 				"Liquid ruby chocolate."
 			]
@@ -3329,8 +3329,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 28.0d
+			x: 30.75d
+			y: 7.5d
 			description: [
 				"A Christmas sweet."
 			]
@@ -3373,8 +3373,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 37.2d
+			x: 24.75d
+			y: 12.0d
 			description: [
 				"A gingerbread cookie."
 			]
@@ -3417,8 +3417,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 34.9d
+			x: 27.75d
+			y: 10.5d
 			description: [
 				"Dough for gingerbread cookies."
 			]
@@ -3461,8 +3461,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.4d
-			y: 28.0d
+			x: 22.2d
+			y: 0.0d
 			description: [
 				"A decorative catwalk."
 			]
@@ -3505,8 +3505,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 30.3d
+			x: 22.2d
+			y: 1.5d
 			description: [
 				"Decorative andesite bars."
 			]
@@ -3550,8 +3550,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 32.6d
+			x: 11.1d
+			y: 6.0d
 			description: [
 				"An industrial door."
 			]
@@ -3594,8 +3594,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 34.9d
+			x: 22.2d
+			y: 3.0d
 			description: [
 				"A hull for train cars."
 			]
@@ -3638,8 +3638,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 28.0d
+			x: 20.7d
+			y: 1.5d
 			description: [
 				"A metal sheet for decoration."
 			]
@@ -3683,8 +3683,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 30.3d
+			x: 9.6d
+			y: 6.0d
 			description: [
 				"A decorative support beam."
 			]
@@ -3727,8 +3727,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 32.6d
+			x: 15.15d
+			y: 7.5d
 			description: [
 				"A decorative brass catwalk."
 			]
@@ -3771,8 +3771,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 34.9d
+			x: 16.65d
+			y: 7.5d
 			description: [
 				"Decorative brass bars."
 			]
@@ -3815,8 +3815,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 28.0d
+			x: 15.15d
+			y: 6.0d
 			description: [
 				"A decorative stack of coins."
 			]
@@ -3859,8 +3859,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 30.3d
+			x: 16.65d
+			y: 6.0d
 			description: [
 				"A lamp in a brass cage."
 			]
@@ -3903,8 +3903,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 32.6d
+			x: 20.7d
+			y: 3.0d
 			description: [
 				"A decorative container."
 			]
@@ -3947,8 +3947,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 34.9d
+			x: 20.7d
+			y: 4.5d
 			description: [
 				"A decorative plate."
 			]

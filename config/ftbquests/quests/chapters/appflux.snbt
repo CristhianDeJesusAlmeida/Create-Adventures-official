@@ -15,56 +15,56 @@
 		{
 			id: "4000000000000040"
 			linked_quest: "1000000000007403"
-			x: -1.5d
-			y: 2.5d
+			x: 0.0d
+			y: 1.95d
 		}
 		{
 			id: "4000000000000041"
 			linked_quest: "1000000000007410"
-			x: 13.9d
-			y: 1.4d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000042"
 			linked_quest: "1000000000940003"
-			x: 10.9d
-			y: 3.2d
+			x: 8.1d
+			y: 1.5d
 		}
 		{
 			id: "4000000000000043"
 			linked_quest: "1000000000007411"
-			x: -0.9d
-			y: 15.5d
+			x: 4.05d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000044"
 			linked_quest: "1000000000007413"
-			x: 16.9d
-			y: 14.0d
+			x: 0.0d
+			y: 3.9d
 		}
 		{
 			id: "4000000000000046"
 			linked_quest: "1000000000007427"
-			x: 6.9d
-			y: 17.3d
+			x: 4.05d
+			y: 1.95d
 		}
 		{
 			id: "4000000000000047"
 			linked_quest: "1000000000007417"
-			x: 6.5d
-			y: 20.0d
+			x: 9.6d
+			y: 7.5d
 		}
 		{
 			id: "4000000000000048"
 			linked_quest: "1000000000007418"
-			x: 11.9d
-			y: 19.7d
+			x: 8.1d
+			y: 7.5d
 		}
 		{
 			id: "4000000000000049"
 			linked_quest: "1000000000007416"
-			x: -1.5d
-			y: 19.7d
+			x: 4.05d
+			y: 6.9d
 		}
 	]
 	quests: [
@@ -96,8 +96,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 3.4d
+			x: 1.5d
+			y: 1.95d
 			description: [
 				"The crystal that starts AppFlux, made from redstone. It brings FE power into the ME network."
 				""
@@ -142,7 +142,7 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
+			x: 8.1d
 			y: 0.0d
 			description: [
 				"A redstone crystal holding a charge."
@@ -188,8 +188,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 2.3d
+			x: 14.1d
+			y: 0.0d
 			description: [
 				"A block of the charged crystal."
 				""
@@ -234,8 +234,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 2.3d
+			x: 12.6d
+			y: 0.0d
 			description: [
 				"A resin that insulates the energy circuits."
 				""
@@ -280,8 +280,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 4.6d
+			x: 11.1d
+			y: 1.5d
 			description: [
 				"Insulating resin after hardening."
 				""
@@ -326,8 +326,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 4.6d
+			x: 9.6d
+			y: 1.5d
 			description: [
 				"Diamond dust, an ingredient of the AppFlux energy parts."
 				""
@@ -372,8 +372,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 6.9d
+			x: 12.6d
+			y: 1.5d
 			description: [
 				"Emerald dust, an ingredient of the AppFlux energy parts."
 				""
@@ -419,8 +419,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 1.1d
+			x: 11.1d
+			y: 0.0d
 			description: [
 				"The printed circuit that becomes the energy processor."
 				""
@@ -465,7 +465,7 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
+			x: 9.6d
 			y: 0.0d
 			description: [
 				"The press that prints the energy circuit."
@@ -513,8 +513,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.4d
-			y: 2.3d
+			x: 1.5d
+			y: 0.0d
 			description: [
 				"A processor that manages FE on the ME network."
 				""
@@ -559,8 +559,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 11.7d
+			x: 14.1d
+			y: 1.5d
 			description: [
 				"The housing for FE cells."
 				""
@@ -607,8 +607,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 14.0d
+			x: 5.55d
+			y: 0.0d
 			description: [
 				"The 1k component for FE cells."
 				""
@@ -654,8 +654,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 12.8d
+			x: 8.1d
+			y: 6.0d
 			description: [
 				"The 4k component for FE cells."
 				""
@@ -701,8 +701,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 12.8d
+			x: 9.6d
+			y: 6.0d
 			description: [
 				"The 16k component for FE cells."
 				""
@@ -748,8 +748,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 12.8d
+			x: 11.1d
+			y: 6.0d
 			description: [
 				"The 64k component for FE cells."
 				""
@@ -795,8 +795,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 12.8d
+			x: 12.6d
+			y: 6.0d
 			description: [
 				"The 256k component for FE cells."
 				""
@@ -842,8 +842,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 12.8d
+			x: 1.5d
+			y: 3.9d
 			description: [
 				"The 1M component for FE cells."
 				""
@@ -889,8 +889,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 12.8d
+			x: 1.5d
+			y: 5.4d
 			description: [
 				"The 4M component for FE cells."
 				""
@@ -936,8 +936,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 12.8d
+			x: 1.5d
+			y: 6.9d
 			description: [
 				"The 16M component for FE cells."
 				""
@@ -983,8 +983,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.8d
-			y: 12.8d
+			x: 1.5d
+			y: 8.4d
 			description: [
 				"The 64M component for FE cells."
 				""
@@ -1030,8 +1030,8 @@
 				}
 			]
 			size: 1.0d
-			x: 23.4d
-			y: 12.8d
+			x: 1.5d
+			y: 9.9d
 			description: [
 				"The largest component for FE cells."
 				""
@@ -1077,8 +1077,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 11.7d
+			x: 8.1d
+			y: 3.0d
 			description: [
 				"An FE cell with 1k capacity. It stores power on the ME network."
 				""
@@ -1124,8 +1124,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 11.7d
+			x: 9.6d
+			y: 3.0d
 			description: [
 				"An FE cell with 4k capacity. It stores power on the ME network."
 				""
@@ -1171,8 +1171,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 11.7d
+			x: 11.1d
+			y: 3.0d
 			description: [
 				"An FE cell with 16k capacity. It stores power on the ME network."
 				""
@@ -1218,8 +1218,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 11.7d
+			x: 12.6d
+			y: 3.0d
 			description: [
 				"An FE cell with 64k capacity. It stores power on the ME network."
 				""
@@ -1265,8 +1265,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 11.7d
+			x: 14.1d
+			y: 3.0d
 			description: [
 				"An FE cell with 256k capacity. It stores power on the ME network."
 				""
@@ -1312,8 +1312,8 @@
 				}
 			]
 			size: 1.0d
-			x: 41.0d
-			y: 11.7d
+			x: 8.1d
+			y: 4.5d
 			description: [
 				"An FE cell with 1M capacity. It stores power on the ME network."
 				""
@@ -1359,8 +1359,8 @@
 				}
 			]
 			size: 1.0d
-			x: 43.6d
-			y: 11.7d
+			x: 9.6d
+			y: 4.5d
 			description: [
 				"An FE cell with 4M capacity. It stores power on the ME network."
 				""
@@ -1406,8 +1406,8 @@
 				}
 			]
 			size: 1.0d
-			x: 46.2d
-			y: 11.7d
+			x: 11.1d
+			y: 4.5d
 			description: [
 				"An FE cell with 16M capacity. It stores power on the ME network."
 				""
@@ -1453,8 +1453,8 @@
 				}
 			]
 			size: 1.0d
-			x: 48.8d
-			y: 11.7d
+			x: 12.6d
+			y: 4.5d
 			description: [
 				"An FE cell with 64M capacity. It stores power on the ME network."
 				""
@@ -1500,8 +1500,8 @@
 				}
 			]
 			size: 1.0d
-			x: 51.4d
-			y: 11.7d
+			x: 14.1d
+			y: 4.5d
 			description: [
 				"The largest FE cell. It stores power on the ME network."
 				""
@@ -1550,8 +1550,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 18.8d
+			x: 5.55d
+			y: 1.95d
 			description: [
 				"A portable FE cell that you carry in your inventory."
 				""
@@ -1600,8 +1600,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 18.8d
+			x: 5.55d
+			y: 3.45d
 			description: [
 				"A portable FE cell with more capacity."
 				""
@@ -1650,8 +1650,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 18.8d
+			x: 5.55d
+			y: 4.95d
 			description: [
 				"The portable FE cell with the largest capacity."
 				""
@@ -1697,8 +1697,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 18.8d
+			x: 5.55d
+			y: 6.9d
 			description: [
 				"Links the ME network to the power of adjacent machines."
 				""
@@ -1744,8 +1744,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 18.8d
+			x: 14.1d
+			y: 6.0d
 			description: [
 				"A card that charges machines with energy."
 				""

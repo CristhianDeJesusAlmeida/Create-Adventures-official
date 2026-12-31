@@ -15,20 +15,20 @@
 		{
 			id: "4000000000000152"
 			linked_quest: "1000000000000007"
-			x: 2.5d
-			y: 14.9d
+			x: 8.1d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000155"
 			linked_quest: "2000000000093002"
-			x: 5.9d
-			y: 8.7d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000159"
 			linked_quest: "2000000000091011"
-			x: 8.5d
-			y: 8.7d
+			x: 4.05d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -60,8 +60,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 1.1d
+			x: 11.1d
+			y: 0.0d
 			description: [
 				"A glove that changes how you fight: punch and strike with your hands."
 			]
@@ -104,7 +104,7 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
+			x: 13.65d
 			y: 0.0d
 			description: [
 				"A wooden training sword."
@@ -148,8 +148,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 1.1d
+			x: 15.15d
+			y: 0.0d
 			description: [
 				"A legendary Japanese sword that gives fast combos."
 			]
@@ -192,8 +192,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.6d
-			y: 2.3d
+			x: 16.65d
+			y: 0.0d
 			description: [
 				"Teaches a new combat skill. Open the skills panel to use it."
 			]
@@ -236,7 +236,7 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
+			x: 9.6d
 			y: 0.0d
 			description: [
 				"A long, curved Japanese sword, fast and precise."
@@ -281,7 +281,7 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
+			x: 1.5d
 			y: 0.0d
 			description: [
 				"A long, curved Japanese sword, fast and precise."
@@ -326,7 +326,7 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
+			x: 5.55d
 			y: 0.0d
 			description: [
 				"A long, curved Japanese sword, fast and precise."
@@ -370,8 +370,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 7.1d
+			x: 9.6d
+			y: 1.5d
 			description: [
 				"A two-handed longsword with wide swings."
 			]
@@ -415,8 +415,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 7.1d
+			x: 1.5d
+			y: 1.5d
 			description: [
 				"A two-handed longsword with wide swings."
 			]
@@ -460,8 +460,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 7.1d
+			x: 5.55d
+			y: 1.5d
 			description: [
 				"A two-handed longsword with wide swings."
 			]
@@ -504,8 +504,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 7.1d
+			x: 11.1d
+			y: 1.5d
 			description: [
 				"A spear that hits from afar and pierces."
 			]
@@ -549,8 +549,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 7.1d
+			x: 1.5d
+			y: 3.0d
 			description: [
 				"A spear that hits from afar and pierces."
 			]
@@ -594,8 +594,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 7.1d
+			x: 5.55d
+			y: 3.0d
 			description: [
 				"A spear that hits from afar and pierces."
 			]
@@ -638,8 +638,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 11.9d
+			x: 9.6d
+			y: 3.0d
 			description: [
 				"A huge sword: slow, but very strong."
 			]
@@ -683,8 +683,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 11.9d
+			x: 1.5d
+			y: 4.5d
 			description: [
 				"A huge sword: slow, but very strong."
 			]
@@ -728,8 +728,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 11.9d
+			x: 5.55d
+			y: 4.5d
 			description: [
 				"A huge sword: slow, but very strong."
 			]
@@ -772,8 +772,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 11.9d
+			x: 11.1d
+			y: 3.0d
 			description: [
 				"A short, fast weapon, good for combos."
 			]
@@ -817,8 +817,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 11.9d
+			x: 1.5d
+			y: 6.0d
 			description: [
 				"A short, fast weapon, good for combos."
 			]
@@ -862,8 +862,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 11.9d
+			x: 5.55d
+			y: 6.0d
 			description: [
 				"A short, fast weapon, good for combos."
 			]
@@ -906,8 +906,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 16.7d
+			x: 9.6d
+			y: 4.5d
 			description: [
 				"Basic material for grips. Two pieces of leather make six strips."
 			]
@@ -950,8 +950,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 16.7d
+			x: 18.15d
+			y: 0.0d
 			description: [
 				"A medieval weapon grip, made from a stick and a leather strip."
 			]
@@ -994,8 +994,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 17.8d
+			x: 13.65d
+			y: 1.5d
 			description: [
 				"A long shaft for spears and halberds."
 			]
@@ -1038,8 +1038,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 19.0d
+			x: 11.1d
+			y: 4.5d
 			description: [
 				"Obtained by smelting iron ingots in a blast furnace."
 			]
@@ -1082,8 +1082,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 19.0d
+			x: 16.65d
+			y: 1.5d
 			description: [
 				"A small plate made from steel nuggets."
 			]
@@ -1126,8 +1126,8 @@
 				}
 			]
 			size: 1.5d
-			x: 9.8d
-			y: 17.8d
+			x: 15.15d
+			y: 1.5d
 			description: [
 				"A short medieval sword. The base for the larger swords."
 			]
@@ -1170,8 +1170,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 16.7d
+			x: 19.65d
+			y: 0.0d
 			description: [
 				"A large two-handed sword."
 			]
@@ -1214,8 +1214,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 19.0d
+			x: 18.15d
+			y: 1.5d
 			description: [
 				"A sword used with one hand or two."
 			]
@@ -1259,8 +1259,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 21.3d
+			x: 13.65d
+			y: 3.0d
 			description: [
 				"A steel greatsword, huge and heavy."
 			]
@@ -1303,8 +1303,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 23.6d
+			x: 16.65d
+			y: 3.0d
 			description: [
 				"A long spear, for keeping enemies at a distance."
 			]
@@ -1347,8 +1347,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 20.1d
+			x: 19.65d
+			y: 1.5d
 			description: [
 				"A mace that breaks armor."
 			]
@@ -1392,8 +1392,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 22.4d
+			x: 15.15d
+			y: 3.0d
 			description: [
 				"A steel hammer, also used as a weapon."
 			]
@@ -1436,8 +1436,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 24.8d
+			x: 18.15d
+			y: 3.0d
 			description: [
 				"A larger bow, with more range."
 			]
@@ -1481,8 +1481,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 25.9d
+			x: 19.65d
+			y: 3.0d
 			description: [
 				"A steel crossbow, strong and slow."
 			]
@@ -1525,8 +1525,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 31.8d
+			x: 9.6d
+			y: 6.0d
 			description: [
 				"A medieval wooden shield. The base for the metal shields."
 			]
@@ -1569,8 +1569,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 30.7d
+			x: 13.65d
+			y: 4.5d
 			description: [
 				"A shield reinforced with iron."
 			]
@@ -1615,8 +1615,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 31.8d
+			x: 1.5d
+			y: 7.5d
 			description: [
 				"A shield reinforced with diamond."
 			]
@@ -1660,8 +1660,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 31.8d
+			x: 5.55d
+			y: 7.5d
 			description: [
 				"The strongest shield in the mod."
 			]
@@ -1704,8 +1704,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 33.0d
+			x: 18.15d
+			y: 4.5d
 			description: [
 				"A small, light steel shield."
 			]
@@ -1748,8 +1748,8 @@
 				}
 			]
 			size: 1.5d
-			x: 12.4d
-			y: 34.1d
+			x: 13.65d
+			y: 6.0d
 			description: [
 				"Padded armor, the first piece of medieval protection."
 			]
@@ -1793,8 +1793,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 31.8d
+			x: 16.65d
+			y: 4.5d
 			description: [
 				"Steel mail armor."
 			]
@@ -1838,8 +1838,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 34.1d
+			x: 15.15d
+			y: 6.0d
 			description: [
 				"A steel breastplate with plates."
 			]
@@ -1882,8 +1882,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 35.3d
+			x: 16.65d
+			y: 6.0d
 			description: [
 				"Full steel plate armor. Evolves from the half armor."
 			]
@@ -1926,8 +1926,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 30.7d
+			x: 15.15d
+			y: 4.5d
 			description: [
 				"Crusader armor, with cloth over reinforced mail."
 			]
@@ -1971,8 +1971,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 36.5d
+			x: 18.15d
+			y: 6.0d
 			description: [
 				"A medieval steel helm."
 			]
@@ -2015,8 +2015,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 37.6d
+			x: 19.65d
+			y: 6.0d
 			description: [
 				"A closed knight's helm, an evolution of the barbute."
 			]
@@ -2059,8 +2059,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 33.0d
+			x: 19.65d
+			y: 4.5d
 			description: [
 				"A large, closed helm, with mail underneath."
 			]

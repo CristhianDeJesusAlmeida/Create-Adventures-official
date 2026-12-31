@@ -15,170 +15,170 @@
 		{
 			id: "40000000000000EB"
 			linked_quest: "2000000000003001"
-			x: 11.8d
-			y: 6.0d
+			x: 8.1d
+			y: 3.9d
 		}
 		{
 			id: "40000000000000EF"
 			linked_quest: "2000000000003046"
-			x: 24.5d
-			y: 1.9d
+			x: 4.05d
+			y: 3.9d
 		}
 		{
 			id: "40000000000000F0"
 			linked_quest: "2000000000003010"
-			x: 1.7d
-			y: 8.4d
+			x: 30.45d
+			y: 4.5d
 		}
 		{
 			id: "40000000000000F1"
 			linked_quest: "2000000000003011"
-			x: 3.9d
-			y: 3.5d
+			x: 8.1d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000F2"
 			linked_quest: "2000000000003002"
-			x: 9.3d
-			y: 0.8d
+			x: 0.0d
+			y: 11.7d
 		}
 		{
 			id: "40000000000000F4"
 			linked_quest: "2000000000003012"
-			x: 4.0d
-			y: -1.3d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000F5"
 			linked_quest: "2000000000003062"
-			x: 9.3d
-			y: 6.1d
+			x: 8.1d
+			y: 13.8d
 		}
 		{
 			id: "40000000000000F7"
 			linked_quest: "2000000000003025"
-			x: 11.8d
-			y: 1.0d
+			x: 4.05d
+			y: 1.95d
 		}
 		{
 			id: "40000000000000F9"
 			linked_quest: "2000000000003050"
-			x: 24.5d
-			y: 4.9d
+			x: 31.95d
+			y: 1.5d
 		}
 		{
 			id: "40000000000000FA"
 			linked_quest: "2000000000003068"
-			x: 13.0d
-			y: 6.4d
+			x: 31.95d
+			y: 3.0d
 		}
 		{
 			id: "40000000000000FB"
 			linked_quest: "2000000000003043"
-			x: 16.5d
-			y: 0.8d
+			x: 4.05d
+			y: 0.0d
 		}
 		{
 			id: "40000000000000FE"
 			linked_quest: "2000000000003009"
-			x: 4.2d
-			y: 0.3d
+			x: 31.95d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000101"
 			linked_quest: "2000000000003037"
-			x: 4.4d
-			y: 8.4d
+			x: 23.4d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000102"
 			linked_quest: "2000000000093004"
-			x: 6.0d
-			y: -0.7d
+			x: 0.0d
+			y: 3.9d
 		}
 		{
 			id: "4000000000000105"
 			linked_quest: "2000000000090034"
-			x: 1.7d
-			y: -0.4d
+			x: 0.0d
+			y: 5.85d
 		}
 		{
 			id: "4000000000000107"
 			linked_quest: "2000000000003022"
-			x: 4.8d
-			y: -0.8d
+			x: 0.0d
+			y: 1.95d
 		}
 		{
 			id: "4000000000000108"
 			linked_quest: "2000000000003061"
-			x: 6.5d
-			y: 3.4d
+			x: 4.05d
+			y: 9.3d
 		}
 		{
 			id: "4000000000000109"
 			linked_quest: "2000000000090013"
-			x: -1.3d
-			y: 4.6d
+			x: 30.45d
+			y: 1.5d
 		}
 		{
 			id: "400000000000010A"
 			linked_quest: "1000000000001102"
-			x: 3.9d
-			y: 9.6d
+			x: 23.4d
+			y: 5.4d
 		}
 		{
 			id: "400000000000010B"
 			linked_quest: "1000000000001091"
-			x: 1.7d
-			y: 9.5d
+			x: 23.4d
+			y: 3.45d
 		}
 		{
 			id: "400000000000010C"
 			linked_quest: "1000000000001094"
-			x: 1.3d
-			y: 2.3d
+			x: 4.05d
+			y: 7.35d
 		}
 		{
 			id: "400000000000013E"
 			linked_quest: "2000000000092003"
-			x: -1.5d
-			y: 0.2d
+			x: 0.0d
+			y: 7.8d
 		}
 		{
 			id: "4000000000000142"
 			linked_quest: "2000000000003020"
-			x: 1.3d
-			y: 3.5d
+			x: 28.95d
+			y: 1.5d
 		}
 		{
 			id: "4000000000000146"
 			linked_quest: "2000000000003030"
-			x: 11.6d
-			y: -0.6d
+			x: 28.95d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000149"
 			linked_quest: "2000000000093002"
-			x: 10.7d
-			y: 3.8d
+			x: 8.1d
+			y: 1.95d
 		}
 		{
 			id: "400000000000014A"
 			linked_quest: "2000000000091011"
-			x: 13.9d
-			y: 0.2d
+			x: 0.0d
+			y: 9.75d
 		}
 		{
 			id: "400000000000014B"
 			linked_quest: "2000000000003038"
-			x: -1.5d
-			y: 6.2d
+			x: 28.95d
+			y: 3.0d
 		}
 		{
 			id: "400000000000014C"
 			linked_quest: "2000000000003054"
-			x: 1.5d
-			y: 6.2d
+			x: 30.45d
+			y: 3.0d
 		}
 	]
 	quests: [
@@ -210,8 +210,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 0.0d
+			x: 9.6d
+			y: 3.9d
 			description: [
 				"Saw or grind wood to get chips. They become solid fuel and building material."
 			]
@@ -255,8 +255,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 2.3d
+			x: 11.1d
+			y: 5.4d
 			description: [
 				"Holds fluids and fuel to carry in your hand."
 			]
@@ -299,8 +299,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 4.6d
+			x: 14.1d
+			y: 6.9d
 			description: [
 				"A tool for working with sheet metal."
 			]
@@ -343,8 +343,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 6.9d
+			x: 11.1d
+			y: 9.9d
 			description: [
 				"Cuts wires and cables."
 			]
@@ -387,8 +387,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 0.0d
+			x: 11.1d
+			y: 3.9d
 			description: [
 				"Lights fires and fuel."
 			]
@@ -431,8 +431,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 2.3d
+			x: 12.6d
+			y: 5.4d
 			description: [
 				"Cut from a sheet. Shapes pressed parts."
 			]
@@ -475,8 +475,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 4.6d
+			x: 9.6d
+			y: 8.4d
 			description: [
 				"A building panel made by molding."
 			]
@@ -521,8 +521,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.6d
-			y: 6.9d
+			x: 12.6d
+			y: 9.9d
 			description: [
 				"Ferments plants on a large scale to produce ethanol."
 			]
@@ -566,8 +566,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 0.0d
+			x: 12.6d
+			y: 3.9d
 			description: [
 				"Covers the basin so ethanol can ferment inside it."
 			]
@@ -612,8 +612,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 2.3d
+			x: 1.5d
+			y: 11.7d
 			description: [
 				"Burns liquid fuel to produce heat."
 			]
@@ -657,8 +657,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.2d
-			y: 4.6d
+			x: 11.1d
+			y: 8.4d
 			description: [
 				"Shows where there is oil underground."
 			]
@@ -703,8 +703,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 4.6d
+			x: 5.55d
+			y: 1.95d
 			description: [
 				"Drills the ground down to the oil."
 			]
@@ -749,8 +749,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 4.6d
+			x: 12.6d
+			y: 8.4d
 			description: [
 				"Turns the pumpjack's arm."
 			]
@@ -795,8 +795,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 4.6d
+			x: 14.1d
+			y: 8.4d
 			description: [
 				"Turns rotation into a back-and-forth motion."
 			]
@@ -840,8 +840,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 3.4d
+			x: 9.6d
+			y: 6.9d
 			description: [
 				"The moving part that draws up the oil."
 			]
@@ -884,8 +884,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 6.9d
+			x: 5.55d
+			y: 5.4d
 			description: [
 				"Stores crude oil."
 			]
@@ -931,8 +931,8 @@
 				}
 			]
 			size: 1.5d
-			x: 20.8d
-			y: 3.4d
+			x: 11.1d
+			y: 6.9d
 			description: [
 				"Separates oil into diesel, gasoline and other fuels."
 			]
@@ -976,8 +976,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 0.0d
+			x: 9.6d
+			y: 11.85d
 			description: [
 				"A part in every diesel engine."
 			]
@@ -1022,8 +1022,8 @@
 				}
 			]
 			size: 1.0d
-			x: 26.0d
-			y: 1.1d
+			x: 9.6d
+			y: 5.4d
 			description: [
 				"Reduces engine noise."
 			]
@@ -1068,8 +1068,8 @@
 				}
 			]
 			size: 1.0d
-			x: 26.0d
-			y: 3.4d
+			x: 12.6d
+			y: 6.9d
 			description: [
 				"Increases the engine's power."
 			]
@@ -1114,8 +1114,8 @@
 				}
 			]
 			size: 1.5d
-			x: 23.4d
-			y: 3.4d
+			x: 11.1d
+			y: 11.85d
 			description: [
 				"Burns liquid fuel to generate rotational force."
 			]
@@ -1159,8 +1159,8 @@
 				}
 			]
 			size: 1.5d
-			x: 26.0d
-			y: 5.8d
+			x: 9.6d
+			y: 9.9d
 			description: [
 				"A larger engine, built from modules."
 			]
@@ -1206,8 +1206,8 @@
 				}
 			]
 			size: 1.5d
-			x: 28.6d
-			y: 3.4d
+			x: 5.55d
+			y: 3.9d
 			description: [
 				"The most powerful engine."
 			]
@@ -1252,8 +1252,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 2.3d
+			x: 9.6d
+			y: 13.8d
 			description: [
 				"Sprays fluids at a distance."
 			]
@@ -1297,8 +1297,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 2.3d
+			x: 11.1d
+			y: 13.8d
 			description: [
 				"Becomes a flamethrower with fuel."
 			]
@@ -1345,8 +1345,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 2.3d
+			x: 5.55d
+			y: 0.0d
 			description: [
 				"A turret that shoots fluids at enemies."
 			]
@@ -1389,8 +1389,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 2.3d
+			x: 14.1d
+			y: 5.4d
 			description: [
 				"A fast road made from asphalt."
 			]
@@ -1434,8 +1434,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 4.6d
+			x: 1.5d
+			y: 13.2d
 			description: [
 				"A building girder."
 			]
@@ -1478,8 +1478,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 6.9d
+			x: 14.1d
+			y: 9.9d
 			description: [
 				"Holds tracks and lays them by itself."
 			]
@@ -1524,8 +1524,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 1.1d
+			x: 16.35d
+			y: 3.9d
 			description: [
 				"Spins on kinetic force and grinds items that carry experience, turning them into liquid experience."
 			]
@@ -1570,8 +1570,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 0.0d
+			x: 17.85d
+			y: 3.9d
 			description: [
 				"Compress liquid experience in a basin with the press to get the solid block."
 			]
@@ -1614,8 +1614,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 3.4d
+			x: 9.6d
+			y: 0.0d
 			description: [
 				"Eggs, sugar and lapis lazuli compacted in the basin."
 			]
@@ -1660,8 +1660,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 6.9d
+			x: 11.1d
+			y: 0.0d
 			description: [
 				"Fill the base with liquid experience using the spout."
 			]
@@ -1704,8 +1704,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 9.2d
+			x: 12.6d
+			y: 0.0d
 			description: [
 				"Cut the cake into slices. Each one returns experience when eaten."
 			]
@@ -1748,8 +1748,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 5.8d
+			x: 24.9d
+			y: 0.0d
 			description: [
 				"Copies the enchantment from a book onto another item. Needs a spout."
 			]
@@ -1794,8 +1794,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.8d
-			y: 2.3d
+			x: 1.5d
+			y: 3.9d
 			description: [
 				"A blaze burner with an enchanting table: enchants items using liquid experience."
 			]
@@ -1839,8 +1839,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.8d
-			y: 4.6d
+			x: 1.5d
+			y: 0.0d
 			description: [
 				"A blaze burner with an anvil: repairs and combines items using liquid experience."
 			]
@@ -1884,8 +1884,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 0.0d
+			x: 19.35d
+			y: 3.9d
 			description: [
 				"A lantern that stores liquid experience."
 			]
@@ -1928,8 +1928,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 2.3d
+			x: 19.35d
+			y: 5.4d
 			description: [
 				"A fluid hatch used to connect experience to the machines."
 			]
@@ -1972,8 +1972,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 4.6d
+			x: 19.35d
+			y: 6.9d
 			description: [
 				"Press an experience block to get the mold used in the printer."
 			]
@@ -2016,8 +2016,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 6.9d
+			x: 19.35d
+			y: 8.85d
 			description: [
 				"A rare block of concentrated experience, used in advanced molds."
 			]
@@ -2060,8 +2060,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 3.4d
+			x: 20.85d
+			y: 8.85d
 			description: [
 				"Each hyper experience block turns into 9 nuggets."
 			]
@@ -2105,8 +2105,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 5.8d
+			x: 20.85d
+			y: 10.35d
 			description: [
 				"Press a hyper experience block to get the mold."
 			]
@@ -2149,8 +2149,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 8.0d
+			x: 24.9d
+			y: 1.5d
 			description: [
 				"Infuses fluids into Apothic Enchanting items."
 			]
@@ -2195,8 +2195,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.6d
-			y: 1.1d
+			x: 1.5d
+			y: 5.85d
 			description: [
 				"Sequenced assembly starting from the pearl End shelf."
 			]
@@ -2241,8 +2241,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 3.4d
+			x: 5.55d
+			y: 12.3d
 			description: [
 				"A bag that stores items and ties into Apothic Enchanting."
 			]
@@ -2285,8 +2285,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 5.8d
+			x: 24.9d
+			y: 7.35d
 			description: [
 				"Central piece of the Apotheosis affix machines."
 			]
@@ -2330,8 +2330,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.8d
-			y: 9.2d
+			x: 26.4d
+			y: 7.35d
 			description: [
 				"Blaze burner upgrade for working Apotheosis affixes."
 			]
@@ -2374,8 +2374,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 8.0d
+			x: 24.9d
+			y: 3.45d
 			description: [
 				"Cuts Apotheosis gems using crystalline dust."
 			]
@@ -2419,8 +2419,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 2.3d
+			x: 5.55d
+			y: 7.35d
 			description: [
 				"Sequenced assembly for the first affix tier."
 			]
@@ -2463,8 +2463,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 4.6d
+			x: 1.5d
+			y: 1.95d
 			description: [
 				"Sequenced assembly for the middle affix tier."
 			]
@@ -2508,8 +2508,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 6.9d
+			x: 24.9d
+			y: 5.4d
 			description: [
 				"Sequenced assembly for the highest affix tier."
 			]
@@ -2553,8 +2553,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 1.1d
+			x: 1.5d
+			y: 7.8d
 			description: [
 				"Points toward the nearest ore vein. It is the first step to excavating."
 			]
@@ -2597,7 +2597,7 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
+			x: 30.45d
 			y: 0.0d
 			description: [
 				"Keeps track of the veins you have already found, for later reference."
@@ -2644,8 +2644,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 2.3d
+			x: 5.55d
+			y: 10.8d
 			description: [
 				"Shows what a vein holds and how much is left in it. Works with rotational force."
 			]
@@ -2688,8 +2688,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 1.1d
+			x: 14.1d
+			y: 3.9d
 			description: [
 				"The basic bit for the drilling machine. Good for most veins."
 			]
@@ -2738,8 +2738,8 @@
 				}
 			]
 			size: 1.5d
-			x: 9.8d
-			y: 0.0d
+			x: 5.55d
+			y: 9.3d
 			description: [
 				"A multiblock that drills a vein and delivers the ores. It needs a drill bit and plenty of power."
 			]
@@ -2783,8 +2783,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 2.3d
+			x: 9.6d
+			y: 1.95d
 			description: [
 				"A stronger bit, for the hardest veins."
 			]
@@ -2828,8 +2828,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 1.1d
+			x: 1.5d
+			y: 9.75d
 			description: [
 				"The best bit. Netherite and hardened veins also require lava alongside it."
 			]
@@ -2877,8 +2877,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 7.1d
+			x: 5.55d
+			y: 13.8d
 			description: [
 				"A multiblock that pumps fluids from underground veins, such as water."
 			]
@@ -2921,8 +2921,8 @@
 				}
 			]
 			size: 1.0d
-			x: 4.6d
-			y: 7.1d
+			x: 28.95d
+			y: 4.5d
 			description: [
 				"Comes out of redstone veins in the drilling machine."
 			]
@@ -2965,8 +2965,8 @@
 				}
 			]
 			size: 1.0d
-			x: 4.6d
-			y: 9.4d
+			x: 31.95d
+			y: 4.5d
 			description: [
 				"Comes out of diamond veins. It must be processed to become diamond."
 			]
@@ -3009,8 +3009,8 @@
 				}
 			]
 			size: 1.0d
-			x: 4.6d
-			y: 11.7d
+			x: 28.95d
+			y: 6.0d
 			description: [
 				"Comes out of emerald veins. It must be processed to become emerald."
 			]

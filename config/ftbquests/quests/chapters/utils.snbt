@@ -42,8 +42,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 7.0d
+			x: 5.55d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -77,8 +77,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 8.5d
+			x: 5.55d
+			y: 1.5d
 		}
 		{
 			icon: {
@@ -112,8 +112,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 11.5d
+			x: 5.55d
+			y: 3.0d
 		}
 		{
 			icon: {
@@ -147,8 +147,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 13.0d
+			x: 5.55d
+			y: 4.5d
 		}
 		{
 			icon: {
@@ -183,7 +183,7 @@
 				}
 			]
 			x: 0.0d
-			y: 33.3d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -221,8 +221,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 33.3d
+			x: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -260,8 +260,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 34.8d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
 			icon: {
@@ -296,7 +296,7 @@
 				}
 			]
 			x: 0.0d
-			y: 34.8d
+			y: 3.45d
 		}
 		{
 			dependencies: [
@@ -334,8 +334,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 36.3d
+			x: 1.5d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -373,8 +373,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 36.3d
+			x: 3.0d
+			y: 5.4d
 		}
 		{
 			dependencies: [
@@ -412,8 +412,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 37.8d
+			x: 1.5d
+			y: 3.45d
 		}
 		{
 			icon: {
@@ -447,8 +447,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 36.3d
+			x: 5.55d
+			y: 6.0d
 		}
 		{
 			icon: {
@@ -483,7 +483,7 @@
 				}
 			]
 			x: 0.0d
-			y: 40.8d
+			y: 7.35d
 		}
 		{
 			dependencies: [
@@ -521,8 +521,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 40.8d
+			x: 1.5d
+			y: 7.35d
 		}
 	]
 }

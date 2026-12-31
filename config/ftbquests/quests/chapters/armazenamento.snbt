@@ -15,32 +15,32 @@
 		{
 			id: "4000000000000060"
 			linked_quest: "1000000000007705"
-			x: -0.9d
-			y: 15.9d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000063"
 			linked_quest: "1000000000000004"
-			x: 34.5d
-			y: 3.4d
+			x: 43.05d
+			y: 1.95d
 		}
 		{
 			id: "4000000000000064"
 			linked_quest: "1000000000000006"
-			x: 31.8d
-			y: 10.5d
+			x: 43.05d
+			y: 3.45d
 		}
 		{
 			id: "4000000000000065"
 			linked_quest: "2000000000093001"
-			x: 26.5d
-			y: 22.3d
+			x: 43.05d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000068"
 			linked_quest: "2000000000093002"
-			x: 34.1d
-			y: 21.3d
+			x: 0.0d
+			y: 16.8d
 		}
 	]
 	quests: [
@@ -72,8 +72,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 4.6d
+			x: 1.5d
+			y: 0.0d
 			description: [
 				"Wooden chest with upgrade slots. It is the base of Sophisticated Storage: every other chest tier and upgrade builds on it."
 				""
@@ -118,8 +118,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 2.3d
+			x: 3.0d
+			y: 3.45d
 			description: [
 				"Barrel version of the chest. Same upgrades, same tiers, but with a more compact look."
 				""
@@ -164,8 +164,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 4.6d
+			x: 3.0d
+			y: 5.4d
 			description: [
 				"Base part of every Sophisticated Storage upgrade. Crafted once, it is combined with other items to make each upgrade."
 				""
@@ -210,8 +210,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 2.3d
+			x: 4.5d
+			y: 6.9d
 			description: [
 				"Raises how many items fit in each slot of the chest, so the same number of slots holds many more items."
 				""
@@ -256,8 +256,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 4.6d
+			x: 4.5d
+			y: 9.9d
 			description: [
 				"Destroys items that no longer fit in the chest. It has a filter, so you choose what gets discarded."
 				""
@@ -302,8 +302,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 6.9d
+			x: 4.5d
+			y: 11.4d
 			description: [
 				"Moves items between the chest and the inventory next to it, with no pipes."
 				""
@@ -348,8 +348,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 9.2d
+			x: 4.5d
+			y: 12.9d
 			description: [
 				"Compresses items into blocks inside the chest, like ingots into blocks, so they take less room."
 				""
@@ -394,8 +394,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 0.0d
+			x: 4.5d
+			y: 5.4d
 			description: [
 				"Upgrades a wooden chest to copper in place. Items and settings stay where they are."
 				""
@@ -440,8 +440,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 6.9d
+			x: 3.0d
+			y: 14.85d
 			description: [
 				"First metal tier of the chest, with more slots than the wooden one."
 				""
@@ -486,8 +486,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 4.6d
+			x: 4.5d
+			y: 14.85d
 			description: [
 				"Tier above copper, with more slots and more upgrade slots."
 				""
@@ -532,8 +532,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 4.6d
+			x: 6.0d
+			y: 14.85d
 			description: [
 				"Tier above iron, with even more storage and upgrade slots."
 				""
@@ -578,8 +578,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 4.6d
+			x: 7.5d
+			y: 14.85d
 			description: [
 				"Advanced chest tier, with lots of room and upgrade slots."
 				""
@@ -624,8 +624,8 @@
 				}
 			]
 			size: 1.5d
-			x: 18.2d
-			y: 4.6d
+			x: 9.0d
+			y: 14.85d
 			description: [
 				"Top chest tier, with the most room and upgrade slots."
 				""
@@ -670,8 +670,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 2.3d
+			x: 3.0d
+			y: 0.0d
 			description: [
 				"A shulker box that accepts Sophisticated Storage upgrades and keeps its contents when broken."
 				""
@@ -716,8 +716,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 4.6d
+			x: 3.0d
+			y: 1.5d
 			description: [
 				"A tank that stores fluids and accepts upgrades."
 				""
@@ -762,8 +762,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 0.0d
+			x: 4.5d
+			y: 3.45d
 			description: [
 				"A barrel that exposes a limited number of slots to hoppers and pipes, instead of all of them."
 				""
@@ -808,8 +808,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 2.3d
+			x: 4.5d
+			y: 8.4d
 			description: [
 				"Lets you paint chests and barrels and change their materials."
 				""
@@ -854,8 +854,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.2d
-			y: 6.9d
+			x: 11.25d
+			y: 0.0d
 			description: [
 				"The heart of a storage network. It connects the chests and barrels around it."
 				""
@@ -900,8 +900,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 6.9d
+			x: 12.75d
+			y: 0.0d
 			description: [
 				"Connects a chest to the controller even when it is outside the controller's range."
 				""
@@ -946,8 +946,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 9.2d
+			x: 12.75d
+			y: 1.5d
 			description: [
 				"A single port to insert and extract items from the whole network."
 				""
@@ -992,8 +992,8 @@
 				}
 			]
 			size: 1.5d
-			x: 22.8d
-			y: 4.6d
+			x: 15.0d
+			y: 0.0d
 			description: [
 				"Backpack that keeps its contents and takes upgrades. It can be worn and also placed on the ground like a chest."
 				""
@@ -1038,8 +1038,8 @@
 				}
 			]
 			size: 1.0d
-			x: 25.4d
-			y: 3.4d
+			x: 16.5d
+			y: 0.0d
 			description: [
 				"Base part of every backpack upgrade."
 				""
@@ -1084,8 +1084,8 @@
 				}
 			]
 			size: 1.0d
-			x: 25.4d
-			y: 5.8d
+			x: 16.5d
+			y: 13.35d
 			description: [
 				"First metal tier of the backpack, with more slots than the basic one."
 				""
@@ -1130,8 +1130,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 9.2d
+			x: 18.0d
+			y: 13.35d
 			description: [
 				"Tier above copper, with more room and more upgrade slots."
 				""
@@ -1176,8 +1176,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 6.9d
+			x: 19.5d
+			y: 13.35d
 			description: [
 				"Tier above iron, with more room and upgrade slots."
 				""
@@ -1222,8 +1222,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 6.9d
+			x: 21.0d
+			y: 13.35d
 			description: [
 				"Advanced backpack tier, with lots of room and upgrade slots."
 				""
@@ -1268,8 +1268,8 @@
 				}
 			]
 			size: 1.5d
-			x: 41.0d
-			y: 5.8d
+			x: 22.5d
+			y: 13.35d
 			description: [
 				"Top backpack tier, with the most room and upgrade slots."
 				""
@@ -1314,8 +1314,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 0.0d
+			x: 18.0d
+			y: 9.45d
 			description: [
 				"Raises how many items fit in each slot of the backpack."
 				""
@@ -1360,8 +1360,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 2.3d
+			x: 19.5d
+			y: 9.45d
 			description: [
 				"A stronger stack multiplier than tier I, for the same backpack."
 				""
@@ -1406,8 +1406,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 2.3d
+			x: 21.0d
+			y: 9.45d
 			description: [
 				"A stronger stack multiplier than tier II."
 				""
@@ -1452,8 +1452,8 @@
 				}
 			]
 			size: 1.0d
-			x: 41.0d
-			y: 3.4d
+			x: 22.5d
+			y: 9.45d
 			description: [
 				"The strongest stack multiplier of the line."
 				""
@@ -1498,8 +1498,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 2.3d
+			x: 18.0d
+			y: 11.4d
 			description: [
 				"Picks up items from the ground into the backpack when you walk over them, with an optional filter."
 				""
@@ -1544,8 +1544,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 4.6d
+			x: 19.5d
+			y: 11.4d
 			description: [
 				"Pulls nearby items into the backpack without you having to touch them."
 				""
@@ -1590,8 +1590,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 4.6d
+			x: 21.0d
+			y: 11.4d
 			description: [
 				"A magnet with a filter and a larger range than the basic one."
 				""
@@ -1636,8 +1636,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 4.6d
+			x: 18.0d
+			y: 3.0d
 			description: [
 				"Sets which items the backpack accepts or refuses."
 				""
@@ -1682,8 +1682,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 6.9d
+			x: 19.5d
+			y: 4.5d
 			description: [
 				"Eats food from the backpack by itself when you are hungry."
 				""
@@ -1728,8 +1728,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 9.2d
+			x: 18.0d
+			y: 7.5d
 			description: [
 				"Refills the stack in your hand from the backpack as it runs out."
 				""
@@ -1774,7 +1774,7 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
+			x: 18.0d
 			y: 0.0d
 			description: [
 				"Deposits the backpack's items into nearby chests."
@@ -1820,8 +1820,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 2.3d
+			x: 18.0d
+			y: 1.5d
 			description: [
 				"Destroys items you do not want to carry, with a filter."
 				""
@@ -1867,8 +1867,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 4.6d
+			x: 19.5d
+			y: 3.0d
 			description: [
 				"A crafting table inside the backpack."
 				""
@@ -1914,8 +1914,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 6.9d
+			x: 18.0d
+			y: 6.0d
 			description: [
 				"A furnace inside the backpack."
 				""
@@ -1960,8 +1960,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 9.2d
+			x: 19.5d
+			y: 7.5d
 			description: [
 				"Stores fluids in the backpack."
 				""
@@ -2007,7 +2007,7 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
+			x: 19.5d
 			y: 0.0d
 			description: [
 				"Fills and empties fluids from the world, working together with a tank upgrade."
@@ -2053,8 +2053,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 2.3d
+			x: 19.5d
+			y: 1.5d
 			description: [
 				"Stores power in the backpack."
 				""
@@ -2099,8 +2099,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 4.6d
+			x: 18.0d
+			y: 4.5d
 			description: [
 				"The backpack does not disappear when it falls into the void or fire, and it never despawns."
 				""
@@ -2145,8 +2145,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 6.9d
+			x: 19.5d
+			y: 6.0d
 			description: [
 				"Lets you store other backpacks inside this one."
 				""
@@ -2191,8 +2191,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 17.4d
+			x: 24.75d
+			y: 0.0d
 			description: [
 				"A drawer that holds a huge amount of a single item. It is the base of the Storage Drawers line."
 				""
@@ -2237,8 +2237,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 14.0d
+			x: 26.25d
+			y: 1.95d
 			description: [
 				"Two drawers side by side, each for a different item."
 				""
@@ -2283,8 +2283,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 14.0d
+			x: 27.75d
+			y: 1.95d
 			description: [
 				"Four drawers in the same block, each for a different item."
 				""
@@ -2329,8 +2329,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 16.3d
+			x: 26.25d
+			y: 3.9d
 			description: [
 				"First capacity upgrade for drawers, which raises how much each one holds."
 				""
@@ -2375,8 +2375,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 16.3d
+			x: 27.75d
+			y: 8.85d
 			description: [
 				"Capacity upgrade with a bigger boost than the obsidian one."
 				""
@@ -2421,8 +2421,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 17.4d
+			x: 29.25d
+			y: 8.85d
 			description: [
 				"Capacity upgrade with a bigger boost than the copper one."
 				""
@@ -2467,8 +2467,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 17.4d
+			x: 30.75d
+			y: 8.85d
 			description: [
 				"Capacity upgrade with a bigger boost than the iron one."
 				""
@@ -2513,8 +2513,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 17.4d
+			x: 32.25d
+			y: 8.85d
 			description: [
 				"Capacity upgrade with a bigger boost than the gold one."
 				""
@@ -2559,8 +2559,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 17.4d
+			x: 33.75d
+			y: 8.85d
 			description: [
 				"Capacity upgrade with a bigger boost than the emerald one."
 				""
@@ -2605,8 +2605,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.8d
-			y: 17.4d
+			x: 35.25d
+			y: 8.85d
 			description: [
 				"The largest drawer capacity upgrade."
 				""
@@ -2651,8 +2651,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 18.6d
+			x: 27.75d
+			y: 5.4d
 			description: [
 				"Destroys items that no longer fit in the drawer."
 				""
@@ -2697,8 +2697,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 20.9d
+			x: 27.75d
+			y: 6.9d
 			description: [
 				"Makes the drawer emit a redstone signal that grows as it fills."
 				""
@@ -2743,8 +2743,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 15.2d
+			x: 27.75d
+			y: 3.9d
 			description: [
 				"Moves items between the drawer and the inventory next to it."
 				""
@@ -2789,8 +2789,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 18.6d
+			x: 26.25d
+			y: 0.0d
 			description: [
 				"A drawer that stores an item and its compressed forms (ingot, block) in one place and converts between them."
 				""
@@ -2835,8 +2835,8 @@
 				}
 			]
 			size: 1.5d
-			x: 2.6d
-			y: 20.9d
+			x: 26.25d
+			y: 10.8d
 			description: [
 				"Connects all the drawers around it into one network, so you access them from a single point."
 				""
@@ -2881,8 +2881,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 17.4d
+			x: 27.75d
+			y: 10.8d
 			description: [
 				"The network port for pipes and hoppers."
 				""
@@ -2927,8 +2927,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 19.8d
+			x: 27.75d
+			y: 12.3d
 			description: [
 				"Locks or unlocks what each drawer holds."
 				""
@@ -2973,8 +2973,8 @@
 				}
 			]
 			size: 1.5d
-			x: 25.4d
-			y: 18.6d
+			x: 37.5d
+			y: 0.0d
 			description: [
 				"The Functional Storage drawer, with slots for upgrades."
 				""
@@ -3019,8 +3019,8 @@
 				}
 			]
 			size: 1.5d
-			x: 28.0d
-			y: 14.0d
+			x: 39.0d
+			y: 6.45d
 			description: [
 				"The controller of the Functional Storage network. It connects the drawers around it."
 				""
@@ -3065,8 +3065,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 17.4d
+			x: 40.5d
+			y: 6.45d
 			description: [
 				"Extends the reach of the controller's network."
 				""
@@ -3111,8 +3111,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 16.3d
+			x: 40.5d
+			y: 0.0d
 			description: [
 				"Compacts an item into its blocks (ingots into blocks) and converts between them automatically."
 				""
@@ -3157,8 +3157,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 18.6d
+			x: 40.5d
+			y: 1.5d
 			description: [
 				"A simpler version of the compacting drawer, without the extra slots."
 				""
@@ -3203,8 +3203,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 20.9d
+			x: 40.5d
+			y: 3.0d
 			description: [
 				"Drawers with the same code share contents across the world."
 				""
@@ -3250,8 +3250,8 @@
 				}
 			]
 			size: 1.0d
-			x: 28.0d
-			y: 23.2d
+			x: 44.55d
+			y: 0.0d
 			description: [
 				"Stores fluids like a drawer."
 				""
@@ -3296,8 +3296,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 14.0d
+			x: 39.0d
+			y: 0.0d
 			description: [
 				"Stores weapons, armor and tools in a compact block."
 				""
@@ -3343,8 +3343,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 19.8d
+			x: 1.5d
+			y: 16.8d
 			description: [
 				"Links drawers to the controller."
 				""
@@ -3389,8 +3389,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 16.3d
+			x: 39.0d
+			y: 1.5d
 			description: [
 				"Copies the settings of one drawer and pastes them into another."
 				""
@@ -3435,8 +3435,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 18.6d
+			x: 39.0d
+			y: 3.0d
 			description: [
 				"Pulls items from neighboring blocks into the drawer."
 				""
@@ -3481,8 +3481,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 20.9d
+			x: 39.0d
+			y: 4.5d
 			description: [
 				"Pushes items from the drawer into neighboring blocks."
 				""
@@ -3527,8 +3527,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 23.2d
+			x: 40.5d
+			y: 4.5d
 			description: [
 				"Picks up items that drop on the ground near the drawer."
 				""
@@ -3573,8 +3573,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 29.1d
+			x: 1.5d
+			y: 18.75d
 			description: [
 				"Two chests with the same color combination share the same contents, anywhere in the world."
 				""
@@ -3619,8 +3619,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 28.0d
+			x: 3.0d
+			y: 18.75d
 			description: [
 				"Tanks of the same color combination share fluids across the world."
 				""
@@ -3665,8 +3665,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 30.3d
+			x: 3.0d
+			y: 20.25d
 			description: [
 				"Carries an Ender chest in your pocket and opens it anywhere."
 				""
@@ -3715,8 +3715,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 42.3d
+			x: 43.05d
+			y: 4.95d
 		}
 	]
 }

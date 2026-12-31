@@ -15,98 +15,98 @@
 		{
 			id: "400000000000008F"
 			linked_quest: "1000000000950004"
-			x: 16.3d
-			y: 3.4d
+			x: 0.0d
+			y: 1.95d
 		}
 		{
 			id: "4000000000000090"
 			linked_quest: "2000000000091011"
-			x: -1.5d
-			y: 4.3d
+			x: 15.15d
+			y: 1.5d
 		}
 		{
 			id: "4000000000000091"
 			linked_quest: "1000000000940014"
-			x: 11.9d
-			y: 4.9d
+			x: 0.0d
+			y: 14.85d
 		}
 		{
 			id: "4000000000000092"
 			linked_quest: "2000000000092003"
-			x: 24.1d
-			y: 3.4d
+			x: 0.0d
+			y: 6.9d
 		}
 		{
 			id: "4000000000000093"
 			linked_quest: "1000000000960003"
-			x: 16.1d
-			y: 5.5d
+			x: 0.0d
+			y: 16.8d
 		}
 		{
 			id: "4000000000000094"
 			linked_quest: "2000000000092002"
-			x: 18.5d
-			y: 8.4d
+			x: 4.05d
+			y: 3.45d
 		}
 		{
 			id: "4000000000000095"
 			linked_quest: "1000000000950001"
-			x: 16.1d
-			y: 7.8d
+			x: 13.65d
+			y: 3.0d
 		}
 		{
 			id: "4000000000000096"
 			linked_quest: "2000000000093002"
-			x: 19.3d
-			y: -1.5d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000097"
 			linked_quest: "1000000000000007"
-			x: -1.5d
-			y: 40.9d
+			x: 8.1d
+			y: 0.0d
 		}
 		{
 			id: "400000000000009B"
 			linked_quest: "2000000000091001"
-			x: 21.4d
-			y: 8.2d
+			x: 4.05d
+			y: 0.0d
 		}
 		{
 			id: "400000000000009C"
 			linked_quest: "1000000000940003"
-			x: 10.1d
-			y: 23.9d
+			x: 4.05d
+			y: 8.85d
 		}
 		{
 			id: "400000000000009E"
 			linked_quest: "2000000000091006"
-			x: 13.7d
-			y: 12.8d
+			x: 4.05d
+			y: 5.4d
 		}
 		{
 			id: "400000000000009F"
 			linked_quest: "1000000000007702"
-			x: 18.9d
-			y: 16.3d
+			x: 13.65d
+			y: 7.5d
 		}
 		{
 			id: "40000000000000A0"
 			linked_quest: "1000000000000004"
-			x: -1.5d
-			y: 30.0d
+			x: 4.05d
+			y: 15.75d
 		}
 		{
 			id: "40000000000000A1"
 			linked_quest: "2000000000092001"
-			x: 11.9d
-			y: 27.7d
+			x: 4.05d
+			y: 13.8d
 		}
 		{
 			id: "40000000000000A2"
 			linked_quest: "1000000000940002"
-			x: 1.1d
-			y: 33.5d
+			x: 4.05d
+			y: 17.7d
 		}
 	]
 	quests: [
@@ -139,8 +139,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 3.4d
+			x: 1.5d
+			y: 3.45d
 			description: [
 				"Summoning item that opens the way to the Cataclysm bosses."
 			]
@@ -183,8 +183,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 3.4d
+			x: 18.15d
+			y: 0.0d
 			description: [
 				"Metal taken from the Ancient Remnant. Used in weapons and in the fusion anvil."
 			]
@@ -227,8 +227,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 2.3d
+			x: 15.15d
+			y: 0.0d
 			description: [
 				"A spear of ancient metal."
 			]
@@ -271,8 +271,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 4.6d
+			x: 16.65d
+			y: 1.5d
 			description: [
 				"A dark, tough alloy."
 			]
@@ -315,7 +315,7 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
+			x: 12.15d
 			y: 0.0d
 			description: [
 				"A black steel tool."
@@ -359,8 +359,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 2.3d
+			x: 16.65d
+			y: 0.0d
 			description: [
 				"A black steel tool."
 			]
@@ -403,8 +403,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 4.6d
+			x: 18.15d
+			y: 1.5d
 			description: [
 				"A black steel tool."
 			]
@@ -447,8 +447,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 6.9d
+			x: 12.15d
+			y: 3.0d
 			description: [
 				"A black steel tool."
 			]
@@ -491,8 +491,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 1.1d
+			x: 13.65d
+			y: 0.0d
 			description: [
 				"A black steel tool."
 			]
@@ -535,8 +535,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 3.4d
+			x: 12.15d
+			y: 1.5d
 			description: [
 				"A black steel tool."
 			]
@@ -581,8 +581,8 @@
 				}
 			]
 			size: 1.5d
-			x: 10.4d
-			y: 5.8d
+			x: 1.5d
+			y: 14.85d
 			description: [
 				"An anvil that fuses boss items into gear."
 			]
@@ -625,8 +625,8 @@
 				}
 			]
 			size: 1.5d
-			x: 13.0d
-			y: 3.4d
+			x: 13.65d
+			y: 1.5d
 			description: [
 				"A forge that creates the most advanced gear."
 			]
@@ -671,8 +671,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 0.0d
+			x: 1.5d
+			y: 1.95d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -716,8 +716,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 2.3d
+			x: 1.5d
+			y: 8.4d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -762,8 +762,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 4.6d
+			x: 1.5d
+			y: 16.8d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -809,8 +809,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 6.9d
+			x: 5.55d
+			y: 3.45d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -855,7 +855,7 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
+			x: 1.5d
 			y: 0.0d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
@@ -901,8 +901,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 2.3d
+			x: 9.6d
+			y: 0.0d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -947,8 +947,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 4.6d
+			x: 5.55d
+			y: 0.0d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -993,8 +993,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 6.9d
+			x: 1.5d
+			y: 4.95d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -1038,8 +1038,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 0.0d
+			x: 1.5d
+			y: 6.9d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1084,8 +1084,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 2.3d
+			x: 1.5d
+			y: 9.9d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1129,8 +1129,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 4.6d
+			x: 1.5d
+			y: 11.4d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1176,8 +1176,8 @@
 				}
 			]
 			size: 1.0d
-			x: 22.8d
-			y: 6.9d
+			x: 1.5d
+			y: 12.9d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1220,8 +1220,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 12.8d
+			x: 18.15d
+			y: 3.0d
 			description: [
 				"Cursed metal from the Cataclysm bosses."
 			]
@@ -1264,8 +1264,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 11.7d
+			x: 15.15d
+			y: 3.0d
 			description: [
 				"Cursium armor."
 			]
@@ -1308,8 +1308,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 14.0d
+			x: 13.65d
+			y: 4.5d
 			description: [
 				"Cursium armor."
 			]
@@ -1352,8 +1352,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 16.3d
+			x: 16.65d
+			y: 6.0d
 			description: [
 				"Cursium armor."
 			]
@@ -1396,8 +1396,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 18.6d
+			x: 18.15d
+			y: 7.5d
 			description: [
 				"Cursium armor."
 			]
@@ -1440,8 +1440,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 15.1d
+			x: 12.15d
+			y: 6.0d
 			description: [
 				"Fire metal from the Cataclysm."
 			]
@@ -1484,8 +1484,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 11.7d
+			x: 16.65d
+			y: 3.0d
 			description: [
 				"Ignitium armor."
 			]
@@ -1528,8 +1528,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 14.0d
+			x: 15.15d
+			y: 4.5d
 			description: [
 				"Ignitium armor."
 			]
@@ -1572,8 +1572,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 16.3d
+			x: 18.15d
+			y: 6.0d
 			description: [
 				"Ignitium armor."
 			]
@@ -1616,8 +1616,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 18.6d
+			x: 12.15d
+			y: 9.0d
 			description: [
 				"Ignitium armor."
 			]
@@ -1660,8 +1660,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 15.1d
+			x: 13.65d
+			y: 6.0d
 			description: [
 				"An ignitium chestplate with elytra."
 			]
@@ -1704,8 +1704,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 17.4d
+			x: 15.15d
+			y: 7.5d
 			description: [
 				"Dark metal from the Cataclysm."
 			]
@@ -1749,8 +1749,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 11.7d
+			x: 5.55d
+			y: 5.4d
 			description: [
 				"Fire weapon from the Ignis boss."
 			]
@@ -1794,8 +1794,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 12.8d
+			x: 12.15d
+			y: 4.5d
 			description: [
 				"A fire weapon."
 			]
@@ -1840,8 +1840,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 14.0d
+			x: 16.65d
+			y: 4.5d
 			description: [
 				"A long-range weapon."
 			]
@@ -1886,8 +1886,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 16.3d
+			x: 12.15d
+			y: 7.5d
 			description: [
 				"Bow from the Cursed boss."
 			]
@@ -1932,8 +1932,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 18.6d
+			x: 13.65d
+			y: 9.0d
 			description: [
 				"The Harbinger's sword."
 			]
@@ -1977,8 +1977,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 20.9d
+			x: 5.55d
+			y: 10.35d
 			description: [
 				"A cutting weapon."
 			]
@@ -2023,8 +2023,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 11.7d
+			x: 5.55d
+			y: 8.85d
 			description: [
 				"An electric weapon."
 			]
@@ -2068,8 +2068,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 15.1d
+			x: 15.15d
+			y: 6.0d
 			description: [
 				"A combat gauntlet."
 			]
@@ -2112,8 +2112,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 14.0d
+			x: 18.15d
+			y: 4.5d
 			description: [
 				"A combat gauntlet."
 			]
@@ -2159,8 +2159,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 16.3d
+			x: 5.55d
+			y: 6.9d
 			description: [
 				"A fire shield."
 			]
@@ -2204,8 +2204,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 17.4d
+			x: 16.65d
+			y: 7.5d
 			description: [
 				"Weapon from the desert boss."
 			]
@@ -2248,8 +2248,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 18.6d
+			x: 15.15d
+			y: 9.0d
 			description: [
 				"A spear of lightning."
 			]
@@ -2293,8 +2293,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 19.8d
+			x: 16.65d
+			y: 9.0d
 			description: [
 				"A spear of thunder."
 			]
@@ -2337,8 +2337,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 20.9d
+			x: 18.15d
+			y: 9.0d
 			description: [
 				"The thunderbolt spear."
 			]
@@ -2381,8 +2381,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 29.1d
+			x: 5.55d
+			y: 15.75d
 			description: [
 				"A book that shows the creatures of Alex's Mobs and what they are used for."
 			]
@@ -2425,8 +2425,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 25.7d
+			x: 12.15d
+			y: 10.5d
 			description: [
 				"A glove for use with a falcon."
 			]
@@ -2469,8 +2469,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 28.0d
+			x: 12.15d
+			y: 12.0d
 			description: [
 				"Shows nearby creatures."
 			]
@@ -2515,8 +2515,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 26.8d
+			x: 5.55d
+			y: 13.8d
 			description: [
 				"Locates things in the End."
 			]
@@ -2560,8 +2560,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 29.1d
+			x: 12.15d
+			y: 13.5d
 			description: [
 				"Finds rare fish."
 			]
@@ -2604,8 +2604,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 30.3d
+			x: 15.15d
+			y: 13.5d
 			description: [
 				"A lasso for creatures."
 			]
@@ -2649,8 +2649,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 32.6d
+			x: 5.55d
+			y: 17.7d
 			description: [
 				"A hook that drags."
 			]
@@ -2693,8 +2693,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 25.7d
+			x: 13.65d
+			y: 10.5d
 			description: [
 				"A whip weapon."
 			]
@@ -2737,8 +2737,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 28.0d
+			x: 13.65d
+			y: 12.0d
 			description: [
 				"Opens portals."
 			]
@@ -2782,8 +2782,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 30.3d
+			x: 5.55d
+			y: 1.5d
 			description: [
 				"Swaps items."
 			]
@@ -2827,8 +2827,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 31.4d
+			x: 13.65d
+			y: 15.0d
 			description: [
 				"A blood weapon."
 			]
@@ -2871,8 +2871,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 32.6d
+			x: 16.65d
+			y: 15.0d
 			description: [
 				"A sonic weapon."
 			]
@@ -2916,8 +2916,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 26.8d
+			x: 5.55d
+			y: 11.85d
 			description: [
 				"Creates wind."
 			]
@@ -2960,8 +2960,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 29.1d
+			x: 18.15d
+			y: 12.0d
 			description: [
 				"Sprays blood."
 			]
@@ -3004,8 +3004,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 31.4d
+			x: 12.15d
+			y: 15.0d
 			description: [
 				"A board that glides over lava."
 			]
@@ -3048,8 +3048,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 25.7d
+			x: 15.15d
+			y: 10.5d
 			description: [
 				"Boots that grant speed."
 			]
@@ -3092,8 +3092,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 28.0d
+			x: 15.15d
+			y: 12.0d
 			description: [
 				"Swimming boots."
 			]
@@ -3136,8 +3136,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 30.3d
+			x: 16.65d
+			y: 13.5d
 			description: [
 				"Armor with a bonus in water."
 			]
@@ -3180,8 +3180,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 32.6d
+			x: 18.15d
+			y: 15.0d
 			description: [
 				"Cave leggings."
 			]
@@ -3224,8 +3224,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 25.7d
+			x: 16.65d
+			y: 10.5d
 			description: [
 				"Emu leggings."
 			]
@@ -3268,8 +3268,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 28.0d
+			x: 16.65d
+			y: 12.0d
 			description: [
 				"An exploring hat."
 			]
@@ -3312,8 +3312,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 30.3d
+			x: 18.15d
+			y: 13.5d
 			description: [
 				"A moose headdress."
 			]
@@ -3356,8 +3356,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 32.6d
+			x: 12.15d
+			y: 16.5d
 			description: [
 				"Stone armor."
 			]
@@ -3400,8 +3400,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 26.8d
+			x: 18.15d
+			y: 10.5d
 			description: [
 				"A helmet for the cold."
 			]
@@ -3444,8 +3444,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 29.1d
+			x: 13.65d
+			y: 13.5d
 			description: [
 				"Insect elytra."
 			]
@@ -3488,8 +3488,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 31.4d
+			x: 15.15d
+			y: 15.0d
 			description: [
 				"A shell with spikes."
 			]
@@ -3532,8 +3532,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 37.4d
+			x: 9.6d
+			y: 1.5d
 			description: [
 				"A blowing weapon."
 			]
@@ -3576,8 +3576,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 39.7d
+			x: 9.6d
+			y: 3.0d
 			description: [
 				"Blowgun ammunition."
 			]
@@ -3620,8 +3620,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 42.0d
+			x: 9.6d
+			y: 4.5d
 			description: [
 				"A fast dagger."
 			]
@@ -3664,8 +3664,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 44.3d
+			x: 9.6d
+			y: 6.0d
 			description: [
 				"An iron spear."
 			]
@@ -3710,8 +3710,8 @@
 					value: 1L
 				}
 			]
-			x: 0.0d
-			y: 47.3d
+			x: 13.65d
+			y: 16.5d
 		}
 		{
 			icon: {
@@ -3743,8 +3743,8 @@
 					value: 1L
 				}
 			]
-			x: 0.0d
-			y: 48.8d
+			x: 15.15d
+			y: 16.5d
 		}
 		{
 			icon: {
@@ -3776,8 +3776,8 @@
 					value: 1L
 				}
 			]
-			x: 0.0d
-			y: 50.3d
+			x: 16.65d
+			y: 16.5d
 		}
 		{
 			icon: {
@@ -3809,8 +3809,8 @@
 					value: 1L
 				}
 			]
-			x: 0.0d
-			y: 51.8d
+			x: 8.1d
+			y: 7.95d
 		}
 		{
 			icon: {
@@ -3842,8 +3842,8 @@
 					value: 1L
 				}
 			]
-			x: 0.0d
-			y: 53.3d
+			x: 8.1d
+			y: 11.4d
 		}
 		{
 			dependencies: [
@@ -3881,8 +3881,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 53.3d
+			x: 9.6d
+			y: 11.4d
 		}
 		{
 			dependencies: [
@@ -3920,8 +3920,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 51.8d
+			x: 9.6d
+			y: 7.95d
 		}
 		{
 			dependencies: [
@@ -3959,8 +3959,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 54.8d
+			x: 9.6d
+			y: 9.45d
 		}
 		{
 			icon: {
@@ -3995,8 +3995,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 54.8d
+			x: 18.15d
+			y: 16.5d
 		}
 		{
 			icon: {
@@ -4031,8 +4031,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 56.3d
+			x: 12.15d
+			y: 18.0d
 		}
 		{
 			icon: {
@@ -4067,8 +4067,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 57.8d
+			x: 13.65d
+			y: 18.0d
 		}
 		{
 			icon: {
@@ -4103,8 +4103,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 59.3d
+			x: 15.15d
+			y: 18.0d
 		}
 		{
 			icon: {
@@ -4139,8 +4139,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 60.8d
+			x: 16.65d
+			y: 18.0d
 		}
 	]
 }

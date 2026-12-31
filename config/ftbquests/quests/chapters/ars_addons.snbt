@@ -15,176 +15,176 @@
 		{
 			id: "5A040000000000DE"
 			linked_quest: "2000000000013023"
-			x: 1.0d
-			y: 59.25d
+			x: 23.25d
+			y: 13.5d
 		}
 		{
 			id: "4000000000000069"
 			linked_quest: "1000000000940001"
-			x: 4.1d
-			y: 1.4d
+			x: 5.55d
+			y: 7.95d
 		}
 		{
 			id: "400000000000006B"
 			linked_quest: "2000000000013002"
-			x: 1.3d
-			y: 1.2d
+			x: 5.55d
+			y: 0.0d
 		}
 		{
 			id: "400000000000006D"
 			linked_quest: "1000000000000007"
-			x: 4.1d
-			y: -0.9d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "400000000000006E"
 			linked_quest: "1000000000950004"
-			x: 5.7d
-			y: 3.5d
+			x: 5.55d
+			y: 14.4d
 		}
 		{
 			id: "4000000000000070"
 			linked_quest: "2000000000013046"
-			x: 5.7d
-			y: 1.4d
+			x: 23.25d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000071"
 			linked_quest: "2000000000013038"
-			x: 5.7d
-			y: 5.5d
+			x: 9.6d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000073"
 			linked_quest: "2000000000013030"
-			x: 9.1d
-			y: -0.5d
+			x: 0.0d
+			y: 1.95d
 		}
 		{
 			id: "4000000000000074"
 			linked_quest: "2000000000091011"
-			x: 11.5d
-			y: 0.8d
+			x: 0.0d
+			y: 10.35d
 		}
 		{
 			id: "4000000000000075"
 			linked_quest: "2000000000013024"
-			x: 8.7d
-			y: 7.8d
+			x: 27.75d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000076"
 			linked_quest: "2000000000092001"
-			x: 11.6d
-			y: 6.1d
+			x: 9.6d
+			y: 3.45d
 		}
 		{
 			id: "4000000000000077"
 			linked_quest: "2000000000013022"
-			x: 11.1d
-			y: 7.5d
+			x: 9.6d
+			y: 5.4d
 		}
 		{
 			id: "4000000000000079"
 			linked_quest: "2000000000013040"
-			x: 10.1d
-			y: 8.2d
+			x: 9.6d
+			y: 7.35d
 		}
 		{
 			id: "400000000000007A"
 			linked_quest: "2000000000091002"
-			x: 1.1d
-			y: 12.5d
+			x: 9.6d
+			y: 15.15d
 		}
 		{
 			id: "400000000000007B"
 			linked_quest: "2000000000091003"
-			x: 6.7d
-			y: 17.2d
+			x: 13.65d
+			y: 1.95d
 		}
 		{
 			id: "400000000000007C"
 			linked_quest: "1000000000007430"
-			x: 8.3d
-			y: 14.9d
+			x: 29.25d
+			y: 1.5d
 		}
 		{
 			id: "400000000000007D"
 			linked_quest: "1000000000007425"
-			x: 9.5d
-			y: 12.2d
+			x: 26.25d
+			y: 1.5d
 		}
 		{
 			id: "400000000000007E"
 			linked_quest: "1000000000007416"
-			x: 10.6d
-			y: 11.3d
+			x: 9.6d
+			y: 11.25d
 		}
 		{
 			id: "400000000000007F"
 			linked_quest: "1000000000007429"
-			x: 13.7d
-			y: 15.2d
+			x: 9.6d
+			y: 17.1d
 		}
 		{
 			id: "4000000000000080"
 			linked_quest: "1000000000007432"
-			x: 16.5d
-			y: 10.8d
+			x: 9.6d
+			y: 9.3d
 		}
 		{
 			id: "4000000000000081"
 			linked_quest: "1000000000007433"
-			x: 18.5d
-			y: 11.3d
+			x: 9.6d
+			y: 13.2d
 		}
 		{
 			id: "4000000000000082"
 			linked_quest: "1000000000007427"
-			x: 16.8d
-			y: 16.7d
+			x: 13.65d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000083"
 			linked_quest: "1000000000007417"
-			x: 13.8d
-			y: 10.4d
+			x: 29.25d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000084"
 			linked_quest: "2000000000880017"
-			x: -1.5d
-			y: 22.0d
+			x: 13.65d
+			y: 3.9d
 		}
 		{
 			id: "4000000000000085"
 			linked_quest: "2000000000013047"
-			x: 1.5d
-			y: 22.0d
+			x: 29.25d
+			y: 4.5d
 		}
 		{
 			id: "4000000000000086"
 			linked_quest: "2000000000880008"
-			x: -0.9d
-			y: 19.6d
+			x: 27.75d
+			y: 3.0d
 		}
 		{
 			id: "4000000000000087"
 			linked_quest: "2000000000013050"
-			x: 0.9d
-			y: 19.6d
+			x: 29.25d
+			y: 3.0d
 		}
 		{
 			id: "4000000000000088"
 			linked_quest: "2000000000880007"
-			x: 0.0d
-			y: 22.9d
+			x: 24.75d
+			y: 6.0d
 		}
 		{
 			id: "400000000000008A"
 			linked_quest: "2000000000013032"
-			x: 5.9d
-			y: 24.5d
+			x: 17.7d
+			y: 0.0d
 		}
 	]
 	quests: [
@@ -217,8 +217,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 0.0d
+			x: 7.05d
+			y: 7.95d
 			description: [
 				"A decorative lantern made of sourcestone."
 			]
@@ -263,7 +263,7 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
+			x: 1.5d
 			y: 0.0d
 			description: [
 				"A lantern that glows with magelight."
@@ -308,8 +308,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 2.3d
+			x: 7.05d
+			y: 9.45d
 			description: [
 				"An archwood lantern."
 			]
@@ -353,8 +353,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 4.6d
+			x: 7.05d
+			y: 10.95d
 			description: [
 				"A golden lantern."
 			]
@@ -397,8 +397,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 6.9d
+			x: 26.25d
+			y: 0.0d
 			description: [
 				"A decorative chain."
 			]
@@ -441,8 +441,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 2.3d
+			x: 7.05d
+			y: 0.0d
 			description: [
 				"A sourcestone door."
 			]
@@ -485,8 +485,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 4.6d
+			x: 7.05d
+			y: 3.0d
 			description: [
 				"A sourcestone wall."
 			]
@@ -529,8 +529,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 6.9d
+			x: 7.05d
+			y: 4.5d
 			description: [
 				"A decorative magebloom carpet."
 			]
@@ -574,8 +574,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 0.0d
+			x: 7.05d
+			y: 14.4d
 			description: [
 				"Points the way back to a marked place."
 			]
@@ -618,8 +618,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 2.3d
+			x: 7.05d
+			y: 1.5d
 			description: [
 				"A bag that stores items to take with you."
 			]
@@ -664,8 +664,8 @@
 				}
 			]
 			size: 1.5d
-			x: 7.2d
-			y: 4.6d
+			x: 11.1d
+			y: 0.0d
 			description: [
 				"Holds several warp scrolls in a single item."
 			]
@@ -709,8 +709,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 2.3d
+			x: 1.5d
+			y: 10.35d
 			description: [
 				"A stable version of the index, with no loss on use."
 			]
@@ -753,8 +753,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 4.6d
+			x: 24.75d
+			y: 0.0d
 			description: [
 				"A block that gathers warp points."
 			]
@@ -798,8 +798,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 6.9d
+			x: 7.05d
+			y: 15.9d
 			description: [
 				"An upgraded version of the dominion wand."
 			]
@@ -842,8 +842,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 1.1d
+			x: 1.5d
+			y: 1.95d
 			description: [
 				"Stores the experience of whoever uses it."
 			]
@@ -887,8 +887,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 3.4d
+			x: 11.1d
+			y: 3.45d
 			description: [
 				"A source jar linked between distant points."
 			]
@@ -931,8 +931,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 5.8d
+			x: 11.1d
+			y: 7.35d
 			description: [
 				"Spawns creatures using source."
 			]
@@ -976,8 +976,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 14.0d
+			x: 7.05d
+			y: 12.45d
 			description: [
 				"Grants night vision while it holds a charge."
 			]
@@ -1020,8 +1020,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 11.7d
+			x: 23.25d
+			y: 1.5d
 			description: [
 				"Prevents fall damage."
 			]
@@ -1065,8 +1065,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 14.0d
+			x: 11.1d
+			y: 15.15d
 			description: [
 				"Grants fire resistance."
 			]
@@ -1109,8 +1109,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 16.3d
+			x: 24.75d
+			y: 3.0d
 			description: [
 				"Lets you breathe underwater."
 			]
@@ -1153,8 +1153,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 11.7d
+			x: 24.75d
+			y: 1.5d
 			description: [
 				"Saves you from falling into the void."
 			]
@@ -1197,8 +1197,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 14.0d
+			x: 27.75d
+			y: 1.5d
 			description: [
 				"Works like a rechargeable totem of undying."
 			]
@@ -1242,8 +1242,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 16.3d
+			x: 15.15d
+			y: 1.95d
 			description: [
 				"Makes piglins peaceful."
 			]
@@ -1290,8 +1290,8 @@
 				}
 			]
 			size: 1.5d
-			x: 9.8d
-			y: 14.0d
+			x: 7.05d
+			y: 6.0d
 			description: [
 				"The base part of AE2 source cells."
 			]
@@ -1335,8 +1335,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 11.7d
+			x: 11.1d
+			y: 5.4d
 			description: [
 				"A source jar linked to the ME network."
 			]
@@ -1380,8 +1380,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 14.0d
+			x: 11.1d
+			y: 11.25d
 			description: [
 				"Passes source from the ME network to other blocks."
 			]
@@ -1425,8 +1425,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 16.3d
+			x: 11.1d
+			y: 17.1d
 			description: [
 				"Stores source on the ME network."
 			]
@@ -1471,8 +1471,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 11.7d
+			x: 11.1d
+			y: 9.3d
 			description: [
 				"Stores more source."
 			]
@@ -1517,8 +1517,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 12.8d
+			x: 11.1d
+			y: 13.2d
 			description: [
 				"Stores even more source."
 			]
@@ -1565,8 +1565,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 14.0d
+			x: 15.15d
+			y: 0.0d
 			description: [
 				"A source cell you carry with you."
 			]
@@ -1609,8 +1609,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 16.3d
+			x: 26.25d
+			y: 3.0d
 			description: [
 				"Carries source between two points, with no cables."
 			]
@@ -1653,8 +1653,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 15.1d
+			x: 23.25d
+			y: 3.0d
 			description: [
 				"Carries spells between two points."
 			]
@@ -1701,8 +1701,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 21.1d
+			x: 15.15d
+			y: 3.9d
 			description: [
 				"An Ars Ocultas altar, used in rituals that link Ars Nouveau to Occultism."
 			]
@@ -1745,8 +1745,8 @@
 				}
 			]
 			size: 1.0d
-			x: 4.6d
-			y: 23.4d
+			x: 19.2d
+			y: 0.0d
 			description: [
 				"A mix of fire and air. Made in the imbuement chamber. It is the base of everything in this element."
 			]
@@ -1789,8 +1789,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 21.1d
+			x: 23.25d
+			y: 4.5d
 			description: [
 				"A focus that strengthens ash element spells."
 			]
@@ -1833,8 +1833,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 23.4d
+			x: 26.25d
+			y: 6.0d
 			description: [
 				"Ash element mage robes. Evolves from two Ars Elemental robes."
 			]
@@ -1877,8 +1877,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 25.7d
+			x: 26.25d
+			y: 7.5d
 			description: [
 				"Heavy armor of the ash element. Evolves from two Ars Elemental armors."
 			]
@@ -1921,8 +1921,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 28.0d
+			x: 26.25d
+			y: 9.0d
 			description: [
 				"A bracelet of the ash element."
 			]
@@ -1965,8 +1965,8 @@
 				}
 			]
 			size: 1.0d
-			x: 4.6d
-			y: 25.7d
+			x: 19.2d
+			y: 1.5d
 			description: [
 				"A mix of water and air. Made in the imbuement chamber. It is the base of everything in this element."
 			]
@@ -2009,8 +2009,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 28.0d
+			x: 27.75d
+			y: 9.0d
 			description: [
 				"A focus that strengthens storm element spells."
 			]
@@ -2053,8 +2053,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 30.3d
+			x: 27.75d
+			y: 10.5d
 			description: [
 				"Storm element mage robes. Evolves from two Ars Elemental robes."
 			]
@@ -2097,8 +2097,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 21.1d
+			x: 26.25d
+			y: 4.5d
 			description: [
 				"Heavy armor of the storm element. Evolves from two Ars Elemental armors."
 			]
@@ -2141,8 +2141,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 23.4d
+			x: 29.25d
+			y: 6.0d
 			description: [
 				"A bracelet of the storm element."
 			]
@@ -2185,8 +2185,8 @@
 				}
 			]
 			size: 1.0d
-			x: 4.6d
-			y: 28.0d
+			x: 19.2d
+			y: 3.0d
 			description: [
 				"A mix of water and fire. Made in the imbuement chamber. It is the base of everything in this element."
 			]
@@ -2229,8 +2229,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 23.4d
+			x: 23.25d
+			y: 7.5d
 			description: [
 				"A focus that strengthens steam element spells."
 			]
@@ -2273,8 +2273,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 25.7d
+			x: 23.25d
+			y: 9.0d
 			description: [
 				"Steam element mage robes. Evolves from two Ars Elemental robes."
 			]
@@ -2317,8 +2317,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 28.0d
+			x: 23.25d
+			y: 10.5d
 			description: [
 				"Heavy armor of the steam element. Evolves from two Ars Elemental armors."
 			]
@@ -2361,8 +2361,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 30.3d
+			x: 23.25d
+			y: 12.0d
 			description: [
 				"A bracelet of the steam element."
 			]
@@ -2405,8 +2405,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 23.4d
+			x: 20.7d
+			y: 0.0d
 			description: [
 				"A mix of water and earth. Made in the imbuement chamber. It is the base of everything in this element."
 			]
@@ -2449,8 +2449,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.8d
-			y: 30.3d
+			x: 26.25d
+			y: 10.5d
 			description: [
 				"A focus that strengthens swamp element spells."
 			]
@@ -2493,8 +2493,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 21.1d
+			x: 24.75d
+			y: 4.5d
 			description: [
 				"Swamp element mage robes. Evolves from two Ars Elemental robes."
 			]
@@ -2537,8 +2537,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 23.4d
+			x: 27.75d
+			y: 6.0d
 			description: [
 				"Heavy armor of the swamp element. Evolves from two Ars Elemental armors."
 			]
@@ -2581,8 +2581,8 @@
 				}
 			]
 			size: 1.0d
-			x: 12.4d
-			y: 25.7d
+			x: 27.75d
+			y: 7.5d
 			description: [
 				"A bracelet of the swamp element."
 			]
@@ -2625,8 +2625,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 25.7d
+			x: 20.7d
+			y: 1.5d
 			description: [
 				"A mix of fire and earth. Made in the imbuement chamber. It is the base of everything in this element."
 			]
@@ -2669,8 +2669,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 25.7d
+			x: 29.25d
+			y: 7.5d
 			description: [
 				"A focus that strengthens lava element spells."
 			]
@@ -2713,8 +2713,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 28.0d
+			x: 29.25d
+			y: 9.0d
 			description: [
 				"Lava element mage robes. Evolves from two Ars Elemental robes."
 			]
@@ -2757,8 +2757,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.0d
-			y: 30.3d
+			x: 29.25d
+			y: 10.5d
 			description: [
 				"Heavy armor of the lava element. Evolves from two Ars Elemental armors."
 			]
@@ -2801,8 +2801,8 @@
 				}
 			]
 			size: 1.0d
-			x: 17.6d
-			y: 21.1d
+			x: 27.75d
+			y: 4.5d
 			description: [
 				"A bracelet of the lava element."
 			]
@@ -2845,8 +2845,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.2d
-			y: 28.0d
+			x: 20.7d
+			y: 3.0d
 			description: [
 				"A mix of earth and air. Made in the imbuement chamber. It is the base of everything in this element."
 			]
@@ -2889,8 +2889,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 22.2d
+			x: 23.25d
+			y: 6.0d
 			description: [
 				"A focus that strengthens sand element spells."
 			]
@@ -2933,8 +2933,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 24.5d
+			x: 24.75d
+			y: 7.5d
 			description: [
 				"Sand element mage robes. Evolves from two Ars Elemental robes."
 			]
@@ -2977,8 +2977,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 26.8d
+			x: 24.75d
+			y: 9.0d
 			description: [
 				"Heavy armor of the sand element. Evolves from two Ars Elemental armors."
 			]
@@ -3021,8 +3021,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.2d
-			y: 29.1d
+			x: 24.75d
+			y: 10.5d
 			description: [
 				"A bracelet of the sand element."
 			]
@@ -3065,8 +3065,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 38.5d
+			x: 19.2d
+			y: 4.5d
 			description: [
 				"Unites the four elements. Made in the imbuement chamber."
 			]
@@ -3113,8 +3113,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 35.1d
+			x: 24.75d
+			y: 12.0d
 			description: [
 				"Final evolution: combines two items of different elements."
 			]
@@ -3161,8 +3161,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 37.4d
+			x: 26.25d
+			y: 12.0d
 			description: [
 				"Final evolution: combines two items of different elements."
 			]
@@ -3209,8 +3209,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 39.7d
+			x: 27.75d
+			y: 12.0d
 			description: [
 				"Final evolution: combines two items of different elements."
 			]
@@ -3257,8 +3257,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 42.0d
+			x: 29.25d
+			y: 12.0d
 			description: [
 				"Final evolution: combines two items of different elements."
 			]
@@ -3310,8 +3310,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 45.0d
+			x: 20.7d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -3350,8 +3350,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 46.5d
+			x: 19.2d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -3390,8 +3390,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 48.0d
+			x: 20.7d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -3430,8 +3430,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 49.5d
+			x: 19.2d
+			y: 7.5d
 		}
 		{
 			dependencies: [
@@ -3469,8 +3469,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 51.0d
+			x: 19.2d
+			y: 9.45d
 		}
 		{
 			dependencies: [
@@ -3509,8 +3509,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 51.0d
+			x: 20.7d
+			y: 9.45d
 		}
 		{
 			dependencies: [
@@ -3548,8 +3548,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 52.5d
+			x: 1.5d
+			y: 3.45d
 		}
 		{
 			dependencies: [
@@ -3587,8 +3587,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 54.0d
+			x: 1.5d
+			y: 4.95d
 		}
 		{
 			dependencies: [
@@ -3626,8 +3626,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 55.5d
+			x: 1.5d
+			y: 6.9d
 		}
 		{
 			dependencies: [
@@ -3665,8 +3665,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 55.5d
+			x: 3.0d
+			y: 6.9d
 		}
 		{
 			dependencies: [
@@ -3704,8 +3704,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 57.0d
+			x: 3.0d
+			y: 8.4d
 		}
 		{
 			dependencies: [
@@ -3743,8 +3743,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 57.0d
+			x: 19.2d
+			y: 11.4d
 		}
 		{
 			dependencies: [
@@ -3782,8 +3782,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 58.5d
+			x: 20.7d
+			y: 11.4d
 		}
 		{
 			dependencies: [
@@ -3822,8 +3822,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 60.0d
+			x: 20.7d
+			y: 12.9d
 		}
 		{
 			dependencies: [
@@ -3861,8 +3861,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 63.0d
+			x: 11.1d
+			y: 1.5d
 		}
 	]
 }

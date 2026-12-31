@@ -15,266 +15,266 @@
 		{
 			id: "5A04000000000106"
 			linked_quest: "1000000000007420"
-			x: -1.0d
-			y: 12.95d
+			x: 30.75d
+			y: 13.65d
 		}
 		{
 			id: "5A04000000000107"
 			linked_quest: "1000000000007507"
-			x: -1.0d
-			y: 14.45d
+			x: 30.75d
+			y: 15.6d
 		}
 		{
 			id: "5A04000000000108"
 			linked_quest: "1000000000007463"
-			x: -1.0d
-			y: 15.95d
+			x: 30.75d
+			y: 17.55d
 		}
 		{
 			id: "5A04000000000109"
 			linked_quest: "1000000000007464"
-			x: -1.0d
-			y: 17.45d
+			x: 37.8d
+			y: 0.0d
 		}
 		{
 			id: "5A0400000000010A"
 			linked_quest: "1000000000007477"
-			x: -1.0d
-			y: 18.95d
+			x: 37.8d
+			y: 1.95d
 		}
 		{
 			id: "4000000000000009"
 			linked_quest: "1000000000007425"
-			x: 34.5d
-			y: 3.5d
+			x: 7.05d
+			y: 0.0d
 		}
 		{
 			id: "400000000000000B"
 			linked_quest: "1000000000007407"
-			x: -1.5d
-			y: 4.9d
+			x: 26.7d
+			y: 3.45d
 		}
 		{
 			id: "400000000000000D"
 			linked_quest: "1000000000007410"
-			x: 50.3d
-			y: 3.7d
+			x: 18.15d
+			y: 0.0d
 		}
 		{
 			id: "400000000000000E"
 			linked_quest: "1000000000007413"
-			x: 6.5d
-			y: 4.6d
+			x: 26.7d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000010"
 			linked_quest: "2000000000093001"
-			x: -0.9d
-			y: 9.5d
+			x: 30.75d
+			y: 5.85d
 		}
 		{
 			id: "4000000000000011"
 			linked_quest: "1000000000007513"
-			x: 0.9d
-			y: 9.5d
+			x: 30.75d
+			y: 7.8d
 		}
 		{
 			id: "4000000000000013"
 			linked_quest: "1000000000007415"
-			x: -1.5d
-			y: 7.1d
+			x: 37.8d
+			y: 8.4d
 		}
 		{
 			id: "4000000000000014"
 			linked_quest: "1000000000007408"
-			x: -1.8d
-			y: 8.3d
+			x: 39.3d
+			y: 8.4d
 		}
 		{
 			id: "4000000000000015"
 			linked_quest: "1000000000007435"
-			x: 11.5d
-			y: 0.2d
+			x: 0.0d
+			y: 3.9d
 		}
 		{
 			id: "4000000000000016"
 			linked_quest: "1000000000007471"
-			x: 13.9d
-			y: -0.4d
+			x: 39.3d
+			y: 3.9d
 		}
 		{
 			id: "4000000000000018"
 			linked_quest: "1000000000007475"
-			x: 22.5d
-			y: 1.9d
+			x: 39.3d
+			y: 6.9d
 		}
 		{
 			id: "4000000000000019"
 			linked_quest: "1000000000007401"
-			x: 1.7d
-			y: -0.4d
+			x: 0.0d
+			y: 1.95d
 		}
 		{
 			id: "400000000000001A"
 			linked_quest: "1000000000007458"
-			x: 9.8d
-			y: 8.5d
+			x: 30.75d
+			y: 3.9d
 		}
 		{
 			id: "400000000000001B"
 			linked_quest: "1000000000007434"
-			x: 17.3d
-			y: 10.7d
+			x: 37.8d
+			y: 11.4d
 		}
 		{
 			id: "400000000000001C"
 			linked_quest: "1000000000007440"
-			x: 21.7d
-			y: 8.4d
+			x: 30.75d
+			y: 1.95d
 		}
 		{
 			id: "400000000000001D"
 			linked_quest: "1000000000007418"
-			x: 19.6d
-			y: 1.0d
+			x: 0.0d
+			y: 5.85d
 		}
 		{
 			id: "4000000000000020"
 			linked_quest: "1000000000007411"
-			x: 39.7d
-			y: 3.5d
+			x: 12.6d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000022"
 			linked_quest: "1000000000007453"
-			x: 29.1d
-			y: 7.8d
+			x: 26.7d
+			y: 17.25d
 		}
 		{
 			id: "4000000000000023"
 			linked_quest: "1000000000007445"
-			x: 11.3d
-			y: 8.4d
+			x: 30.75d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000024"
 			linked_quest: "1000000000000004"
-			x: 8.6d
-			y: 8.7d
+			x: 37.8d
+			y: 9.9d
 		}
 		{
 			id: "4000000000000025"
 			linked_quest: "1000000000007405"
-			x: 3.5d
-			y: 9.5d
+			x: 39.3d
+			y: 9.9d
 		}
 		{
 			id: "4000000000000026"
 			linked_quest: "1000000000007446"
-			x: 7.3d
-			y: 7.5d
+			x: 26.7d
+			y: 15.3d
 		}
 		{
 			id: "4000000000000028"
 			linked_quest: "1000000000007443"
-			x: 37.1d
-			y: 5.8d
+			x: 26.7d
+			y: 5.4d
 		}
 		{
 			id: "4000000000000029"
 			linked_quest: "1000000000007442"
-			x: 6.1d
-			y: -0.4d
+			x: 37.8d
+			y: 3.9d
 		}
 		{
 			id: "400000000000002B"
 			linked_quest: "1000000000007412"
-			x: 39.7d
-			y: 1.1d
+			x: 0.0d
+			y: 9.3d
 		}
 		{
 			id: "400000000000002C"
 			linked_quest: "1000000000000007"
-			x: 6.1d
-			y: 9.5d
+			x: 30.75d
+			y: 9.75d
 		}
 		{
 			id: "400000000000002E"
 			linked_quest: "1000000000007451"
-			x: 20.3d
-			y: -0.1d
+			x: 40.8d
+			y: 3.9d
 		}
 		{
 			id: "400000000000002F"
 			linked_quest: "1000000000007505"
-			x: 21.5d
-			y: 0.5d
+			x: 39.3d
+			y: 5.4d
 		}
 		{
 			id: "4000000000000030"
 			linked_quest: "1000000000007462"
-			x: 16.9d
-			y: 5.7d
+			x: 40.8d
+			y: 6.9d
 		}
 		{
 			id: "4000000000000031"
 			linked_quest: "1000000000007510"
-			x: 14.1d
-			y: 10.1d
+			x: 40.8d
+			y: 9.9d
 		}
 		{
 			id: "4000000000000032"
 			linked_quest: "1000000000007409"
-			x: 29.1d
-			y: 1.4d
+			x: 0.0d
+			y: 15.75d
 		}
 		{
 			id: "4000000000000033"
 			linked_quest: "1000000000007438"
-			x: 45.3d
-			y: 0.8d
+			x: 37.8d
+			y: 6.9d
 		}
 		{
 			id: "4000000000000034"
 			linked_quest: "1000000000007452"
-			x: 31.5d
-			y: 10.7d
+			x: 30.75d
+			y: 11.7d
 		}
 		{
 			id: "4000000000000035"
 			linked_quest: "1000000000007429"
-			x: 34.1d
-			y: -1.5d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000036"
 			linked_quest: "1000000000007441"
-			x: 42.3d
-			y: 5.8d
+			x: 26.7d
+			y: 10.35d
 		}
 		{
 			id: "4000000000000037"
 			linked_quest: "1000000000007444"
-			x: 42.5d
-			y: 0.8d
+			x: 40.8d
+			y: 5.4d
 		}
 		{
 			id: "4000000000000038"
 			linked_quest: "1000000000007508"
-			x: 41.9d
-			y: 10.7d
+			x: 39.3d
+			y: 11.4d
 		}
 		{
 			id: "4000000000000039"
 			linked_quest: "1000000000007433"
-			x: 42.5d
-			y: 8.3d
+			x: 40.8d
+			y: 8.4d
 		}
 		{
 			id: "400000000000003A"
 			linked_quest: "1000000000007454"
-			x: 43.9d
-			y: 0.4d
+			x: 37.8d
+			y: 5.4d
 		}
 	]
 	quests: [
@@ -306,8 +306,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 1.1d
+			x: 8.55d
+			y: 14.85d
 			description: [
 				"Base material of Advanced AE. Every quantum part is made from it."
 				""
@@ -352,8 +352,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 3.4d
+			x: 10.05d
+			y: 1.5d
 			description: [
 				"A dust made in the inscriber that goes into the quantum processor."
 				""
@@ -398,8 +398,8 @@
 				}
 			]
 			size: 1.0d
-			x: 0.0d
-			y: 5.8d
+			x: 28.2d
+			y: 3.45d
 			description: [
 				"The inscriber mold used to print quantum circuits."
 				""
@@ -445,8 +445,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 3.4d
+			x: 10.05d
+			y: 14.85d
 			description: [
 				"The printed circuit that becomes the quantum processor."
 				""
@@ -493,8 +493,8 @@
 				}
 			]
 			size: 1.5d
-			x: 10.4d
-			y: 2.3d
+			x: 19.65d
+			y: 0.0d
 			description: [
 				"The most advanced processor of the line. It goes into the quantum computer parts and the advanced machines."
 				""
@@ -542,8 +542,8 @@
 				}
 			]
 			size: 1.5d
-			x: 0.0d
-			y: 8.0d
+			x: 32.25d
+			y: 5.85d
 			description: [
 				"An Advanced AE machine that makes reactions using energy and fluids."
 				""
@@ -590,8 +590,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 1.1d
+			x: 1.5d
+			y: 3.9d
 			description: [
 				"A storage part of the quantum computer."
 				""
@@ -639,8 +639,8 @@
 				}
 			]
 			size: 1.5d
-			x: 23.4d
-			y: 3.4d
+			x: 22.65d
+			y: 14.85d
 			description: [
 				"The core of the quantum crafting computer, a multiblock that replaces the AE2 crafting CPU with a much bigger one."
 				""
@@ -685,8 +685,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 1.1d
+			x: 1.5d
+			y: 1.95d
 			description: [
 				"The wall block of the quantum crafting computer."
 				""
@@ -733,8 +733,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 4.6d
+			x: 32.25d
+			y: 3.9d
 			description: [
 				"Adds capacity to the quantum crafting computer."
 				""
@@ -780,8 +780,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 8.0d
+			x: 21.15d
+			y: 11.4d
 			description: [
 				"Speeds up crafting in the quantum computer."
 				""
@@ -828,8 +828,8 @@
 				}
 			]
 			size: 1.0d
-			x: 26.0d
-			y: 5.8d
+			x: 22.65d
+			y: 11.4d
 			description: [
 				"Lets the quantum computer run several crafts at the same time."
 				""
@@ -875,8 +875,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 0.0d
+			x: 3.0d
+			y: 3.9d
 			description: [
 				"A very large crafting storage for the quantum computer."
 				""
@@ -922,8 +922,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.8d
-			y: 2.3d
+			x: 4.5d
+			y: 3.9d
 			description: [
 				"The largest crafting storage of the quantum computer."
 				""
@@ -970,8 +970,8 @@
 				}
 			]
 			size: 1.0d
-			x: 26.0d
-			y: 3.4d
+			x: 24.15d
+			y: 14.85d
 			description: [
 				"Connects quantum computers into a network."
 				""
@@ -1018,8 +1018,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 9.2d
+			x: 22.65d
+			y: 12.9d
 			description: [
 				"A crafting block of the quantum line that works directly on the ME network."
 				""
@@ -1066,8 +1066,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.8d
-			y: 6.9d
+			x: 32.25d
+			y: 1.95d
 			description: [
 				"The terminal that controls the quantum crafter."
 				""
@@ -1113,8 +1113,8 @@
 				}
 			]
 			size: 1.0d
-			x: 23.4d
-			y: 5.8d
+			x: 1.5d
+			y: 5.85d
 			description: [
 				"A portable version of the quantum crafter terminal."
 				""
@@ -1159,8 +1159,8 @@
 				}
 			]
 			size: 1.0d
-			x: 7.8d
-			y: 5.8d
+			x: 15.6d
+			y: 7.95d
 			description: [
 				"A pattern provider with many more pattern slots than the AE2 one."
 				""
@@ -1206,8 +1206,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 3.4d
+			x: 14.1d
+			y: 7.95d
 			description: [
 				"A compact version of the advanced pattern provider."
 				""
@@ -1252,8 +1252,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 5.8d
+			x: 14.1d
+			y: 4.5d
 			description: [
 				"Upgrades a regular pattern provider to the advanced one."
 				""
@@ -1300,8 +1300,8 @@
 				}
 			]
 			size: 1.0d
-			x: 10.4d
-			y: 6.9d
+			x: 32.25d
+			y: 0.0d
 			description: [
 				"Increases the number of slots of an advanced provider."
 				""
@@ -1347,8 +1347,8 @@
 				}
 			]
 			size: 1.0d
-			x: 2.6d
-			y: 8.0d
+			x: 28.2d
+			y: 1.5d
 			description: [
 				"A pattern encoder with more options than the AE2 one."
 				""
@@ -1396,8 +1396,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 5.8d
+			x: 28.2d
+			y: 15.3d
 			description: [
 				"A bus with more speed and filters than the AE2 bus."
 				""
@@ -1444,8 +1444,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 1.1d
+			x: 28.2d
+			y: 5.4d
 			description: [
 				"A dual bus that imports and exports in the same part."
 				""
@@ -1492,8 +1492,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 3.4d
+			x: 1.5d
+			y: 12.3d
 			description: [
 				"Exports only until a set amount is reached."
 				""
@@ -1538,8 +1538,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 5.8d
+			x: 1.5d
+			y: 13.8d
 			description: [
 				"Shows how many items pass through the network per second."
 				""
@@ -1585,8 +1585,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.2d
-			y: 8.0d
+			x: 32.25d
+			y: 9.75d
 			description: [
 				"A tool that adjusts the throughput monitor."
 				""
@@ -1631,8 +1631,8 @@
 				}
 			]
 			size: 1.0d
-			x: 13.0d
-			y: 3.4d
+			x: 21.15d
+			y: 6.45d
 			description: [
 				"The base of the plates that give powers to quantum weapons and armor."
 				""
@@ -1682,8 +1682,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 2.3d
+			x: 22.65d
+			y: 6.45d
 			description: [
 				"A plate that recharges items from the network."
 				""
@@ -1731,7 +1731,7 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
+			x: 21.15d
 			y: 0.0d
 			description: [
 				"Quantum armor helmet. It takes upgrade plates."
@@ -1780,8 +1780,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 2.3d
+			x: 21.15d
+			y: 1.5d
 			description: [
 				"Quantum armor chestplate. It takes upgrade plates."
 				""
@@ -1829,8 +1829,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 4.6d
+			x: 21.15d
+			y: 3.0d
 			description: [
 				"Quantum armor leggings. It takes upgrade plates."
 				""
@@ -1878,8 +1878,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 6.9d
+			x: 21.15d
+			y: 4.5d
 			description: [
 				"Quantum armor boots. They take upgrade plates."
 				""
@@ -1925,8 +1925,8 @@
 				}
 			]
 			size: 1.0d
-			x: 20.8d
-			y: 4.6d
+			x: 22.65d
+			y: 7.95d
 			description: [
 				"A plate that lets you fly while wearing the quantum armor."
 				""
@@ -1973,8 +1973,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 4.6d
+			x: 10.05d
+			y: 16.35d
 			description: [
 				"A plate that attracts nearby items to you."
 				""
@@ -2019,8 +2019,8 @@
 				}
 			]
 			size: 1.0d
-			x: 18.2d
-			y: 6.9d
+			x: 22.65d
+			y: 9.45d
 			description: [
 				"A plate that lets you see in the dark."
 				""
@@ -2069,8 +2069,8 @@
 				}
 			]
 			size: 1.0d
-			x: 15.6d
-			y: 9.2d
+			x: 10.05d
+			y: 17.85d
 			description: [
 				"A plate that puts a crafting table in your armor."
 				""
@@ -2115,8 +2115,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 0.0d
+			x: 8.55d
+			y: 9.45d
 			description: [
 				"The frame used to build ExtendedAE machines."
 				""
@@ -2161,8 +2161,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 2.3d
+			x: 1.5d
+			y: 15.75d
 			description: [
 				"A block of silicon, for storage and crafting."
 				""
@@ -2207,8 +2207,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 4.6d
+			x: 8.55d
+			y: 3.0d
 			description: [
 				"The printed circuit that becomes the concurrent processor."
 				""
@@ -2255,8 +2255,8 @@
 				}
 			]
 			size: 1.5d
-			x: 48.8d
-			y: 4.6d
+			x: 19.65d
+			y: 11.4d
 			description: [
 				"The processor used in ExtendedAE machines."
 				""
@@ -2303,8 +2303,8 @@
 				}
 			]
 			size: 1.5d
-			x: 46.2d
-			y: 2.3d
+			x: 14.1d
+			y: 3.0d
 			description: [
 				"Assembles crystals and larger parts on the network."
 				""
@@ -2349,8 +2349,8 @@
 				}
 			]
 			size: 1.5d
-			x: 30.6d
-			y: 6.9d
+			x: 28.2d
+			y: 17.25d
 			description: [
 				"A pattern provider with more pattern slots than the AE2 one."
 				""
@@ -2395,8 +2395,8 @@
 				}
 			]
 			size: 1.0d
-			x: 30.6d
-			y: 9.2d
+			x: 32.25d
+			y: 11.7d
 			description: [
 				"An interface with more slots than the AE2 one."
 				""
@@ -2441,8 +2441,8 @@
 				}
 			]
 			size: 1.0d
-			x: 48.8d
-			y: 6.9d
+			x: 33.75d
+			y: 11.7d
 			description: [
 				"An interface with even more slots than the extended one."
 				""
@@ -2487,7 +2487,7 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
+			x: 1.5d
 			y: 0.0d
 			description: [
 				"Stores ingredients for crafting."
@@ -2533,8 +2533,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 2.3d
+			x: 10.05d
+			y: 0.0d
 			description: [
 				"Upgrades import and export buses."
 				""
@@ -2579,8 +2579,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 4.6d
+			x: 10.05d
+			y: 3.0d
 			description: [
 				"Increases the drive's slots."
 				""
@@ -2625,8 +2625,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 6.9d
+			x: 10.05d
+			y: 4.5d
 			description: [
 				"Upgrades the pattern access terminal."
 				""
@@ -2671,8 +2671,8 @@
 				}
 			]
 			size: 1.0d
-			x: 33.2d
-			y: 9.2d
+			x: 1.5d
+			y: 7.35d
 			description: [
 				"A wireless terminal for patterns."
 				""
@@ -2717,7 +2717,7 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
+			x: 8.55d
 			y: 0.0d
 			description: [
 				"Links wireless networks."
@@ -2763,8 +2763,8 @@
 				}
 			]
 			size: 1.0d
-			x: 46.2d
-			y: 4.6d
+			x: 10.05d
+			y: 9.45d
 			description: [
 				"The structure of the assembler matrix."
 				""
@@ -2809,8 +2809,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 2.3d
+			x: 8.55d
+			y: 1.5d
 			description: [
 				"The glass of the assembler matrix."
 				""
@@ -2855,8 +2855,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 4.6d
+			x: 8.55d
+			y: 4.5d
 			description: [
 				"The wall of the assembler matrix."
 				""
@@ -2901,8 +2901,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 6.9d
+			x: 8.55d
+			y: 6.0d
 			description: [
 				"A dust that feeds the Entro crystal line."
 				""
@@ -2947,8 +2947,8 @@
 				}
 			]
 			size: 1.0d
-			x: 35.8d
-			y: 9.2d
+			x: 8.55d
+			y: 7.5d
 			description: [
 				"A seed that grows into Entro crystal."
 				""
@@ -2993,8 +2993,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 0.0d
+			x: 8.55d
+			y: 11.4d
 			description: [
 				"The crystal used in the advanced ExtendedAE parts."
 				""
@@ -3039,8 +3039,8 @@
 				}
 			]
 			size: 1.0d
-			x: 46.2d
-			y: 6.9d
+			x: 10.05d
+			y: 12.9d
 			description: [
 				"An ingot made from Entro crystal."
 				""
@@ -3085,8 +3085,8 @@
 				}
 			]
 			size: 1.0d
-			x: 48.8d
-			y: 2.3d
+			x: 10.05d
+			y: 11.4d
 			description: [
 				"A block of Entro crystal."
 				""
@@ -3131,8 +3131,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 2.3d
+			x: 1.5d
+			y: 9.3d
 			description: [
 				"Exports exact amounts of an item."
 				""
@@ -3178,8 +3178,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 4.6d
+			x: 28.2d
+			y: 10.35d
 			description: [
 				"A storage bus with exact filtering."
 				""
@@ -3225,7 +3225,7 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
+			x: 28.2d
 			y: 6.9d
 			description: [
 				"Exports items by tag."
@@ -3272,8 +3272,8 @@
 				}
 			]
 			size: 1.0d
-			x: 38.4d
-			y: 9.2d
+			x: 28.2d
+			y: 13.35d
 			description: [
 				"Filters storage by tag."
 				""
@@ -3320,7 +3320,7 @@
 				}
 			]
 			size: 1.0d
-			x: 41.0d
+			x: 14.1d
 			y: 0.0d
 			description: [
 				"Exports once a threshold is reached."
@@ -3367,8 +3367,8 @@
 				}
 			]
 			size: 1.0d
-			x: 41.0d
-			y: 2.3d
+			x: 1.5d
+			y: 10.8d
 			description: [
 				"Emits a redstone signal across a range of amounts."
 				""
@@ -3414,8 +3414,8 @@
 				}
 			]
 			size: 1.0d
-			x: 41.0d
-			y: 4.6d
+			x: 28.2d
+			y: 11.85d
 			description: [
 				"A storage bus that filters by source mod."
 				""
@@ -3461,8 +3461,8 @@
 				}
 			]
 			size: 1.0d
-			x: 41.0d
-			y: 6.9d
+			x: 28.2d
+			y: 8.4d
 			description: [
 				"Exports everything from one mod."
 				""
@@ -3509,8 +3509,8 @@
 				}
 			]
 			size: 1.0d
-			x: 41.0d
-			y: 9.2d
+			x: 32.25d
+			y: 7.8d
 			description: [
 				"A cell that destroys whatever goes into it."
 				""
@@ -3556,8 +3556,8 @@
 				}
 			]
 			size: 1.0d
-			x: 43.6d
-			y: 2.3d
+			x: 14.1d
+			y: 1.5d
 			description: [
 				"Edits patterns in bulk."
 				""
@@ -3603,8 +3603,8 @@
 				}
 			]
 			size: 1.0d
-			x: 43.6d
-			y: 4.6d
+			x: 28.2d
+			y: 0.0d
 			description: [
 				"Copies the settings of one AE2 part and pastes them into another."
 				""
@@ -3649,8 +3649,8 @@
 				}
 			]
 			size: 1.0d
-			x: 43.6d
-			y: 6.9d
+			x: 10.05d
+			y: 6.0d
 			description: [
 				"Moves network parts without losing their contents."
 				""
@@ -3703,8 +3703,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 13.7d
+			x: 32.25d
+			y: 13.65d
 		}
 		{
 			dependencies: [
@@ -3743,8 +3743,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 13.7d
+			x: 33.75d
+			y: 13.65d
 		}
 		{
 			dependencies: [
@@ -3783,8 +3783,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 13.7d
+			x: 35.25d
+			y: 13.65d
 		}
 		{
 			dependencies: [
@@ -3822,8 +3822,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 15.2d
+			x: 32.25d
+			y: 15.6d
 		}
 		{
 			dependencies: [
@@ -3862,8 +3862,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 16.7d
+			x: 32.25d
+			y: 17.55d
 		}
 		{
 			dependencies: [
@@ -3901,8 +3901,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 18.2d
+			x: 39.3d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -3941,8 +3941,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 19.7d
+			x: 39.3d
+			y: 1.95d
 		}
 		{
 			dependencies: [
@@ -3980,8 +3980,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 22.7d
+			x: 14.1d
+			y: 6.0d
 		}
 	]
 }

@@ -87,8 +87,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 3.0d
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			title: "Blue Fuel"
@@ -121,7 +121,7 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
+			x: 2.0d
 			y: 0.0d
 		}
 		{
@@ -160,8 +160,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 6.0d
+			x: 29.0d
+			y: 0.0d
 		}
 		{
 			title: "End Library"
@@ -199,8 +199,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 9.0d
+			x: 31.0d
+			y: 0.0d
 		}
 		{
 			title: "Scrap Tome"
@@ -237,8 +237,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 3.0d
+			x: 2.0d
+			y: 5.2d
 		}
 		{
 			title: "Improved Scrap Tome"
@@ -275,8 +275,8 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: 3.0d
+			x: 4.0d
+			y: 7.8d
 		}
 		{
 			title: "Extraction Tome"
@@ -312,8 +312,8 @@
 					type: "item"
 				}
 			]
-			x: -9.0d
-			y: 3.0d
+			x: 6.0d
+			y: 7.8d
 		}
 		{
 			title: "Armor Tomes"
@@ -360,8 +360,8 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: 6.0d
+			x: 6.0d
+			y: 11.8d
 		}
 		{
 			title: "Combat and Tool Tomes"
@@ -413,8 +413,8 @@
 					type: "item"
 				}
 			]
-			x: -9.0d
-			y: 6.0d
+			x: 6.0d
+			y: 9.8d
 		}
 		{
 			title: "Universal Tome"
@@ -446,8 +446,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 6.0d
+			x: 4.0d
+			y: 5.2d
 		}
 		{
 			title: "Fragile Leash"
@@ -479,8 +479,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 9.0d
+			x: 31.0d
+			y: 2.6d
 		}
 		{
 			title: "End Leash"
@@ -512,8 +512,8 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: 9.0d
+			x: 33.0d
+			y: 2.6d
 		}
 		{
 			title: "Hidden Leash"
@@ -549,8 +549,8 @@
 					type: "item"
 				}
 			]
-			x: -9.0d
-			y: 9.0d
+			x: 35.0d
+			y: 2.6d
 		}
 		{
 			title: "Gem Case"
@@ -582,8 +582,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -3.0d
+			x: 2.0d
+			y: 2.6d
 		}
 		{
 			title: "End Gem Case"
@@ -621,8 +621,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -3.0d
+			x: 4.0d
+			y: 2.6d
 		}
 		{
 			title: "Curious Shelves"
@@ -669,8 +669,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.0d
+			x: 11.0d
+			y: 0.0d
 		}
 		{
 			title: "Infernal Shelf"
@@ -708,8 +708,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.5d
+			x: 11.0d
+			y: 2.6d
 		}
 		{
 			title: "Infused Infernal Shelf"
@@ -742,8 +742,8 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 3.0d
+			x: 13.0d
+			y: 2.6d
 		}
 		{
 			title: "Blazing Infernal Shelf"
@@ -775,8 +775,8 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 4.5d
+			x: 13.0d
+			y: 4.6d
 		}
 		{
 			title: "Glowing Infernal Shelf"
@@ -809,8 +809,8 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 6.0d
+			x: 13.0d
+			y: 8.6d
 		}
 		{
 			title: "Sight Shelf"
@@ -852,8 +852,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 4.5d
+			x: 13.0d
+			y: 6.6d
 		}
 		{
 			title: "Sea Shelf"
@@ -891,8 +891,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 9.0d
+			x: 29.0d
+			y: 5.2d
 		}
 		{
 			title: "Infused Sea Shelf"
@@ -924,8 +924,8 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 7.5d
+			x: 31.0d
+			y: 5.2d
 		}
 		{
 			title: "Filtering Shelf"
@@ -957,8 +957,8 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 9.0d
+			x: 31.0d
+			y: 7.2d
 		}
 		{
 			title: "Heart Sea Shelf"
@@ -989,8 +989,8 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 10.5d
+			x: 31.0d
+			y: 11.2d
 		}
 		{
 			title: "Crystal Sea Shelf"
@@ -1028,8 +1028,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 9.0d
+			x: 31.0d
+			y: 9.2d
 		}
 		{
 			title: "Deep Shelf"
@@ -1068,8 +1068,8 @@
 					type: "item"
 				}
 			]
-			x: 13.0d
-			y: 6.5d
+			x: 16.0d
+			y: 2.6d
 		}
 		{
 			title: "Soul-Touched Deep"
@@ -1101,8 +1101,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 5.0d
+			x: 18.0d
+			y: 2.6d
 		}
 		{
 			title: "Echoing Deep"
@@ -1134,8 +1134,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 8.0d
+			x: 18.0d
+			y: 11.8d
 		}
 		{
 			title: "Soul-Touched Sculk Shelf"
@@ -1171,8 +1171,8 @@
 					type: "item"
 				}
 			]
-			x: 19.0d
-			y: 5.0d
+			x: 20.0d
+			y: 2.6d
 		}
 		{
 			title: "Echoing Sculk Shelf"
@@ -1208,8 +1208,8 @@
 					type: "item"
 				}
 			]
-			x: 19.0d
-			y: 8.0d
+			x: 20.0d
+			y: 11.8d
 		}
 		{
 			title: "End Shelf"
@@ -1247,8 +1247,8 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
-			y: 6.5d
+			x: 18.0d
+			y: 5.2d
 		}
 		{
 			title: "Pearl End Shelf"
@@ -1280,8 +1280,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 5.0d
+			x: 20.0d
+			y: 5.2d
 		}
 		{
 			title: "Draconic End Shelf"
@@ -1313,8 +1313,8 @@
 					type: "item"
 				}
 			]
-			x: 25.0d
-			y: 8.0d
+			x: 20.0d
+			y: 7.2d
 		}
 		{
 			title: "Infused Breath"
@@ -1346,8 +1346,8 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
-			y: 9.5d
+			x: 20.0d
+			y: 9.2d
 		}
 		{
 			title: "Treasure Shelf"
@@ -1387,8 +1387,8 @@
 					type: "item"
 				}
 			]
-			x: 28.0d
-			y: 6.5d
+			x: 22.0d
+			y: 2.6d
 		}
 		{
 			title: "Divine Pearl"
@@ -1426,8 +1426,8 @@
 					type: "item"
 				}
 			]
-			x: 31.0d
-			y: 6.5d
+			x: 24.0d
+			y: 2.6d
 		}
 		{
 			title: "The Raven's Table"
@@ -1464,8 +1464,8 @@
 					type: "item"
 				}
 			]
-			x: 34.0d
-			y: 6.5d
+			x: 26.0d
+			y: 2.6d
 		}
 	]
 }
