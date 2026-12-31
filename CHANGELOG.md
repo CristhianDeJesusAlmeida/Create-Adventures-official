@@ -16,7 +16,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Capítulo Create Addons (sem teste no jogo): Stock Bridge, Trading Floor, Pattern Schematics, Cobblestone, Slice and Dice, Jetpack, Offroad, Dreams and Desires, Dragons Plus, Flight Control, Confectionery e Deco.
 - Quests para os mods que não tinham nenhuma (sem teste no jogo): capítulos novos Alex's Caves e Sobrevivência (Legendary Survival Overhaul), e adições em Armas, Aventura, Aeronautics, Ars Nouveau: Addons, Oritech, Addons do AE2, Culinária, Iron's Spells, Armazenamento e O Começo.
 - Livro de quests organizado em grupos: Create, Tecnologia e Energia, Armazenamento e ME, Magia, Aventura e Combate, Culinária e Decoração. Introdução e os capítulos do Minecraft ficam no topo, fora de grupo.
-- Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Smooth Loading Screen.
+- Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Dreams Menu (menu principal 3D, com cutscenes ao entrar e sair do mundo; ainda sem teste no jogo).
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
 - Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.
 - Resource packs opcionais e shader Complementary Unbound, que começa desligado.

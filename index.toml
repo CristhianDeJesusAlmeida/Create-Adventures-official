@@ -1247,6 +1247,11 @@ hash = "d025359648bc99d4eec57a159fe07ba3638c519a7b568b414041fe15fb196066"
 metafile = true
 
 [[files]]
+file = "mods/dreams-menu.pw.toml"
+hash = "d9de8b4dadcfc22d50c5d55feb02dca42f3ecd61bd2bec487a4452da3176f4e9"
+metafile = true
+
+[[files]]
 file = "mods/duplicationless.pw.toml"
 hash = "981fb9251bce1e694272d49e0fc0f6b4632bd7ddc2f9f5396b61a365f2ab73bd"
 metafile = true
@@ -1919,11 +1924,6 @@ metafile = true
 [[files]]
 file = "mods/smooth-chunk-save.pw.toml"
 hash = "234a971a73102ad879aae250250ec29a2562b879134380427e9626ae895949b4"
-metafile = true
-
-[[files]]
-file = "mods/smooth-loading-screen.pw.toml"
-hash = "039ecf57b608bf3bf63240e46f5ce7d437096ddcc8b2fc6a2406b5f5d894e46a"
 metafile = true
 
 [[files]]
