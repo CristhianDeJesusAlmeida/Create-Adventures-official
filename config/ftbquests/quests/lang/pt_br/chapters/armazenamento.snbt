@@ -485,4 +485,12 @@
 		"Junte o tanque de cobre com o molde de upgrade de tanque. Ótimo para quem mergulha muito e não quer ocupar o slot do peito com o tanque."
 	]
 	quest.5A01000000001003.title: "Ar na Mochila"
+	quest.2000000000820950.quest_desc: [
+		"§eDo normal ao Sophisticated§r"
+		""
+		"Uma alavanca com quatro gravetos em volta. Transforma o baú ou barril comum do Minecraft na versão Sophisticated."
+		""
+		"§eUso:§r Clique com o botão direito no baú ou barril já colocado, sem precisar tirar os itens."
+	]
+	quest.2000000000820950.title: "Upgrade Básico"
 }

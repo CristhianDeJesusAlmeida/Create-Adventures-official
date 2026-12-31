@@ -373,6 +373,50 @@
 			]
 		}
 		{
+			title: "Basic Tier Upgrade"
+			dependencies: [
+				"2000000000820001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "sophisticatedstorage:basic_tier_upgrade"
+			}
+			id: "2000000000820950"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000082100950"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000082100951"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 1.5d
+			y: 14.85d
+			description: [
+				"Turns a vanilla chest or barrel into its Sophisticated version."
+			]
+			tasks: [
+				{
+					id: "3000000082000950"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:basic_tier_upgrade"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
 			title: "Copper Upgrade"
 			dependencies: [
 				"2000000000820001"

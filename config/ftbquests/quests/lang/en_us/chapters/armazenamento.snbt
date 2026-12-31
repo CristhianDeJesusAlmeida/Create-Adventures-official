@@ -485,4 +485,12 @@
 		"Combine a copper backtank with the tank upgrade item. Great for frequent divers who want their chest slot free."
 	]
 	quest.5A01000000001003.title: "Air in a Backpack"
+	quest.2000000000820950.quest_desc: [
+		"§eFrom vanilla to Sophisticated§r"
+		""
+		"A lever with four sticks around it. It turns a vanilla Minecraft chest or barrel into the Sophisticated version."
+		""
+		"§eUse:§r Right-click a placed chest or barrel; no need to empty it."
+	]
+	quest.2000000000820950.title: "Basic Tier Upgrade"
 }
