@@ -13,6 +13,10 @@ file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 
 [[files]]
+file = "config/backpacked.backpack.toml"
+hash = "0e09acc960b2b24fb364d7fe0b5018738042e943f2f7e03cef50f167058241bd"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "b648b8f6e9c57bd3e72b87612a6acf19aee55761390d11cee2a9dfd8ffcc6cf0"
 
@@ -562,7 +566,7 @@ hash = "a71ec548450c35afe98707f944b273dda0807e227697faacb53ad57444531ad8"
 
 [[files]]
 file = "kubejs/server_scripts/recipes_add.js"
-hash = "2e4cf9e02e05050696a8604ab431ee0474683dc669becbb3cb40fcb74cdf136b"
+hash = "1a022d03e34ee379e9310d6c33db3c21122f1ccc068b05a14b80098657bef4e1"
 
 [[files]]
 file = "kubejs/server_scripts/recipes_remove.js"

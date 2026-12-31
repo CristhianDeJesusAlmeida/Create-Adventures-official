@@ -18,6 +18,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Livro de quests organizado em grupos: Create, Tecnologia e Energia, Armazenamento e ME, Magia, Aventura e Combate, Culinária e Decoração. Introdução e os capítulos do Minecraft ficam no topo, fora de grupo.
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Dreams Menu (menu principal 3D, com cutscenes ao entrar e sair do mundo; ainda sem teste no jogo).
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
+- Mochila do Backpacked ampliada para 15 × 8 (120 slots), liberados com XP (até 30 níveis por slot) ou com a Ficha de Desbloqueio, que ganhou receita (ainda sem teste no jogo).
 - Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.
 - Resource packs opcionais e shader Complementary Unbound, que começa desligado.
 - Receitas do KubeJS: osmium gerado de forma justa e ajustes no Rose Quartz.

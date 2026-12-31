@@ -121,4 +121,14 @@ ServerEvents.recipes(event => {
     // A lixa também vale no Bulk Sanding (ventilador atrás de Quicksand, do Create Dragons Plus), que reaproveita as receitas de lixa.
     event.recipes.create.sandpaper_polishing('minecraft:ender_pearl', 'minecraft:ender_eye');
 
+    // Ficha de Desbloqueio do Backpacked: alternativa ao XP para liberar slots (o preço em fichas é igual ao preço em níveis).
+    event.shaped('16x backpacked:unlock_token', [
+        ' L ',
+        'LPL',
+        ' L '
+    ], {
+        L: 'minecraft:leather',
+        P: 'create:precision_mechanism'
+    });
+
 });
