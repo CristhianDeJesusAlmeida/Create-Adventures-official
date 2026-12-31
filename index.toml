@@ -562,7 +562,7 @@ hash = "cd0e8e1ccf13d7300b752604faf2b2ad8d7edd64dc6e5f4c33a9d7d04952b2f8"
 
 [[files]]
 file = "kubejs/server_scripts/epicfight_roll.js"
-hash = "700563d6d6001fed2aa70cdbf8b50096c480d21453ed37348a5ddcccaf6c94dd"
+hash = "189b5f0b5766d3ae83da70859ea28b398b10af78249d1a07bb6ecebf3e003d51"
 
 [[files]]
 file = "kubejs/server_scripts/lantern_belt_tag.js"
