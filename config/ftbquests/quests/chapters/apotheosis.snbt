@@ -8,7 +8,7 @@
 		id: "minecraft:spawner"
 	}
 	id: "1000000000007001"
-	order_index: 5
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [
 		{
@@ -894,6 +894,625 @@
 			]
 			x: -4.5d
 			y: 0.0d
+		}
+		{
+			title: "The Power of Starry Gems"
+			icon: {
+				components: {
+					"apotheosis:gem": "apotheosis:core/solar"
+					"apotheosis:purity": "perfect"
+				}
+				id: "apotheosis:gem"
+			}
+			id: "1000000000001090"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 5
+					id: "2000000000001203"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000001204"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			description: [
+				"Apotheosis gems can be socketed into armor, weapons and tools to grant extraordinary attribute bonuses, drastically improving your combat ability."
+			]
+			tasks: [
+				{
+					id: "2000000000001205"
+					item: {
+						components: {
+							"ftbfiltersystem:filter": "item(apotheosis:gem)"
+						}
+						count: 1
+						id: "ftbfiltersystem:smart_filter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			title: "Crystalline Dust"
+			dependencies: [
+				"1000000000001090"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001091"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "2000000000001206"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			size: 1.2d
+			description: [
+				"Grind flawed gems to get gem dust, essential for refining rituals and crafting advanced gear components."
+			]
+			tasks: [
+				{
+					id: "2000000000001207"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			title: "Gem-Fused Slate"
+			dependencies: [
+				"1000000000001091"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001092"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "2000000000001208"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "2000000000001209"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 0.9d
+			description: [
+				"Stabilized plates infused with pure gem energy, used in high-precision procedures at the processing tables."
+			]
+			tasks: [
+				{
+					id: "2000000000001210"
+					item: {
+						count: 1
+						id: "apotheosis:gem_fused_slate"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			title: "Relic Recycling"
+			dependencies: [
+				"1000000000001091"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001093"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 2
+					id: "2000000000001211"
+					item: {
+						count: 1
+						id: "apotheosis:mysterious_scrap_metal"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000001212"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			shape: "square"
+			size: 1.1d
+			description: [
+				"The Salvaging Table lets you break down unwanted rare and magical gear to extract pure rarity materials and gem dust."
+			]
+			tasks: [
+				{
+					id: "2000000000001213"
+					item: {
+						count: 1
+						id: "apotheosis:salvaging_table"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			title: "Mysterious Scrap"
+			dependencies: [
+				"1000000000001093"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001094"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "2000000000001214"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			description: [
+				"Recycling gear at the table returns materials such as §aMysterious Scrap§r, as well as Gem Dust. They pay for reforging and other Apotheosis crafts."
+			]
+			tasks: [
+				{
+					id: "2000000000001215"
+					item: {
+						count: 1
+						id: "apotheosis:mysterious_scrap_metal"
+					}
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: 3.5d
+			icon: {
+				id: "apotheosis:mysterious_scrap_metal"
+			}
+		}
+		{
+			title: "The Art of Reforging"
+			dependencies: [
+				"1000000000001091"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001095"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "2000000000001217"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "2000000000001218"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			description: [
+				"Use the Reforging Table to randomly change the prefixed and suffixed attributes of any tool, weapon or armor."
+				""
+				"It consumes rarity materials, gem dust and experience levels."
+			]
+			tasks: [
+				{
+					id: "2000000000001219"
+					item: {
+						count: 1
+						id: "apotheosis:reforging_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			title: "Reforging Fuel"
+			dependencies: [
+				"1000000000001095"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001096"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "2000000000001220"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			description: [
+				"The §aSigil of Rebirth§r is the fuel used at reforging tables. Made from Gem-Fused Slate and Gem Dust."
+			]
+			tasks: [
+				{
+					id: "2000000000001221"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_rebirth"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.5d
+			icon: {
+				id: "apotheosis:sigil_of_rebirth"
+			}
+		}
+		{
+			title: "Sigil of Sockets"
+			dependencies: [
+				"1000000000001095"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001097"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 16
+					id: "3A00000000000014"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000001222"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			shape: "diamond"
+			size: 1.2d
+			description: [
+				"The §eSigil of Socketing§r lets you drill an extra socket into your gear, making room to socket one more starry gem."
+				""
+				"It can be used up to the maximum number of sockets allowed by the item's rarity."
+			]
+			tasks: [
+				{
+					id: "2000000000001223"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_socketing"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			title: "Gem Cutting Table"
+			dependencies: [
+				"1000000000001097"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001098"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 6
+					id: "2000000000001224"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			description: [
+				"At the §aGem Cutting Table§r you combine two identical gems with Gem Dust and rarity materials to increase the gem's purity."
+			]
+			tasks: [
+				{
+					id: "2000000000001225"
+					item: {
+						count: 1
+						id: "apotheosis:gem_cutting_table"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 6.5d
+			icon: {
+				id: "apotheosis:gem_cutting_table"
+			}
+		}
+		{
+			title: "Safe Gem Extraction"
+			dependencies: [
+				"1000000000001095"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001099"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 16
+					id: "3A00000000000015"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000001226"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"The §3Sigil of Withdrawal§r removes all gems from an item, returning both the item and the gems."
+			]
+			tasks: [
+				{
+					id: "2000000000001227"
+					item: {
+						count: 1
+						id: "apotheosis:sigil_of_withdrawal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				id: "apotheosis:sigil_of_withdrawal"
+			}
+		}
+		{
+			title: "Simple Reforging"
+			dependencies: [
+				"1000000000001095"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001100"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3A00000000000016"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000001228"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			description: [
+				"The §aSimple Reforging Table§r reforges items up to Rare rarity. It is made from an enchanting table, Gem Dust, smooth stone and an iron ingot."
+			]
+			tasks: [
+				{
+					id: "2000000000001229"
+					item: {
+						count: 1
+						id: "apotheosis:simple_reforging_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+			icon: {
+				id: "apotheosis:simple_reforging_table"
+			}
+		}
+		{
+			title: "Keeping Your Gems"
+			dependencies: [
+				"1000000000001095"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001101"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "2000000000001230"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.2d
+			description: [
+				"The §aGem Case§r stores and organizes your cut gems."
+			]
+			tasks: [
+				{
+					id: "2000000000001231"
+					item: {
+						count: 1
+						id: "apotheosis:gem_case"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+			icon: {
+				id: "apotheosis:gem_case"
+			}
+		}
+		{
+			title: "The Pearl Forged by the Gods"
+			dependencies: [
+				"1000000000001101"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001102"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "2000000000001232"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					count: 8
+					id: "2000000000001233"
+					item: {
+						count: 1
+						id: "apotheosis:gem_dust"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			description: [
+				"The §eGodforged Pearl§r is an extremely rare Apotheosis material, tied to the top of the rarity progression (Mythic)."
+			]
+			tasks: [
+				{
+					id: "2000000000001234"
+					item: {
+						count: 1
+						id: "apotheosis:godforged_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			title: "Summoning Raiders"
+			dependencies: [
+				"1000000000001102"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001103"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 2
+					id: "3A00000000000017"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "2000000000001235"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			shape: "circle"
+			size: 1.1d
+			description: [
+				"The §aRaider Summoner§r calls the Apothic Raiders, which have better chances of dropping gems and gear."
+			]
+			tasks: [
+				{
+					id: "2000000000001236"
+					item: {
+						count: 1
+						id: "apotheosis:boss_summoner"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.5d
+			icon: {
+				id: "apotheosis:boss_summoner"
+			}
+		}
+		{
+			title: "Absolute Mastery of Gear"
+			dependencies: [
+				"1000000000001102"
+			]
+			dependency_requirement: "all_completed"
+			id: "1000000000001104"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					id: "2000000000001237"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+			]
+			shape: "star"
+			size: 1.3d
+			description: [
+				"Congratulations! You have mastered all of Apotheosis's reforging, extraction, socketing and gem alignment mechanics."
+				""
+				"Your gear now rivals the power of the gods themselves!"
+			]
+			tasks: [
+				{
+					id: "2000000000001238"
+					title: "Master of Divine Forging"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 9.5d
 		}
 	]
 }

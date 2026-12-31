@@ -9,7 +9,7 @@
 	}
 	id: "1000000000008400"
 	images: [ ]
-	order_index: 5
+	order_index: 4
 	progression_mode: "flexible"
 	quest_links: [
 		{
@@ -77,6 +77,108 @@
 			linked_quest: "2000000000003043"
 			x: 16.5d
 			y: 0.8d
+		}
+		{
+			id: "40000000000000FE"
+			linked_quest: "2000000000003009"
+			x: 4.2d
+			y: 0.3d
+		}
+		{
+			id: "4000000000000101"
+			linked_quest: "2000000000003037"
+			x: 4.4d
+			y: 8.4d
+		}
+		{
+			id: "4000000000000102"
+			linked_quest: "2000000000093004"
+			x: 6.0d
+			y: -0.7d
+		}
+		{
+			id: "4000000000000105"
+			linked_quest: "2000000000090034"
+			x: 1.7d
+			y: -0.4d
+		}
+		{
+			id: "4000000000000107"
+			linked_quest: "2000000000003022"
+			x: 4.8d
+			y: -0.8d
+		}
+		{
+			id: "4000000000000108"
+			linked_quest: "2000000000003061"
+			x: 6.5d
+			y: 3.4d
+		}
+		{
+			id: "4000000000000109"
+			linked_quest: "2000000000090013"
+			x: -1.3d
+			y: 4.6d
+		}
+		{
+			id: "400000000000010A"
+			linked_quest: "1000000000001102"
+			x: 3.9d
+			y: 9.6d
+		}
+		{
+			id: "400000000000010B"
+			linked_quest: "1000000000001091"
+			x: 1.7d
+			y: 9.5d
+		}
+		{
+			id: "400000000000010C"
+			linked_quest: "1000000000001094"
+			x: 1.3d
+			y: 2.3d
+		}
+		{
+			id: "400000000000013E"
+			linked_quest: "2000000000092003"
+			x: -1.5d
+			y: 0.2d
+		}
+		{
+			id: "4000000000000142"
+			linked_quest: "2000000000003020"
+			x: 1.3d
+			y: 3.5d
+		}
+		{
+			id: "4000000000000146"
+			linked_quest: "2000000000003030"
+			x: 11.6d
+			y: -0.6d
+		}
+		{
+			id: "4000000000000149"
+			linked_quest: "2000000000093002"
+			x: 10.7d
+			y: 3.8d
+		}
+		{
+			id: "400000000000014A"
+			linked_quest: "2000000000091011"
+			x: 13.9d
+			y: 0.2d
+		}
+		{
+			id: "400000000000014B"
+			linked_quest: "2000000000003038"
+			x: -1.5d
+			y: 6.2d
+		}
+		{
+			id: "400000000000014C"
+			linked_quest: "2000000000003054"
+			x: 1.5d
+			y: 6.2d
 		}
 	]
 	quests: [
@@ -1387,6 +1489,1537 @@
 					item: {
 						count: 1
 						id: "createdieselgenerators:track_layers_bag"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Mechanical Grindstone"
+			dependencies: [
+				"2000000000003001"
+				"2000000000003002"
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:mechanical_grindstone"
+			}
+			id: "2000000000810001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100001"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 1.1d
+			description: [
+				"Spins on kinetic force and grinds items that carry experience, turning them into liquid experience."
+			]
+			tasks: [
+				{
+					id: "3000000081000000"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:mechanical_grindstone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Experience Block"
+			dependencies: [
+				"2000000000810001"
+				"2000000000003011"
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create:experience_block"
+			}
+			id: "2000000000810002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 0.0d
+			description: [
+				"Compress liquid experience in a basin with the press to get the solid block."
+			]
+			tasks: [
+				{
+					id: "3000000081000001"
+					item: {
+						count: 1
+						id: "create:experience_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Experience Cake Base"
+			dependencies: [
+				"2000000000003011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_cake_base"
+			}
+			id: "2000000000810003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 3.4d
+			description: [
+				"Eggs, sugar and lapis lazuli compacted in the basin."
+			]
+			tasks: [
+				{
+					id: "3000000081000002"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake_base"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Experience Cake"
+			dependencies: [
+				"2000000000810003"
+				"2000000000003037"
+				"2000000000810001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_cake"
+			}
+			id: "2000000000810004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.8d
+			y: 6.9d
+			description: [
+				"Fill the base with liquid experience using the spout."
+			]
+			tasks: [
+				{
+					id: "3000000081000003"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Experience Cake Slice"
+			dependencies: [
+				"2000000000810004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_cake_slice"
+			}
+			id: "2000000000810005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100009"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 9.2d
+			description: [
+				"Cut the cake into slices. Each one returns experience when eaten."
+			]
+			tasks: [
+				{
+					id: "3000000081000004"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_cake_slice"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Printer"
+			dependencies: [
+				"2000000000003037"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:printer"
+			}
+			id: "2000000000810006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 5.8d
+			description: [
+				"Copies the enchantment from a book onto another item. Needs a spout."
+			]
+			tasks: [
+				{
+					id: "3000000081000005"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:printer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Blaze Enchanter"
+			dependencies: [
+				"2000000000093004"
+				"2000000000003012"
+				"2000000000810001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "2000000000810007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100013"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.8d
+			y: 2.3d
+			description: [
+				"A blaze burner with an enchanting table: enchants items using liquid experience."
+			]
+			tasks: [
+				{
+					id: "3000000081000006"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Blaze Forger"
+			dependencies: [
+				"2000000000003012"
+				"2000000000810001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:blaze_forger"
+			}
+			id: "2000000000810008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.8d
+			y: 4.6d
+			description: [
+				"A blaze burner with an anvil: repairs and combines items using liquid experience."
+			]
+			tasks: [
+				{
+					id: "3000000081000007"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Experience Lantern"
+			dependencies: [
+				"2000000000810002"
+				"2000000000003025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_lantern"
+			}
+			id: "2000000000810009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 0.0d
+			description: [
+				"A lantern that stores liquid experience."
+			]
+			tasks: [
+				{
+					id: "3000000081000008"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_lantern"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Experience Hatch"
+			dependencies: [
+				"2000000000810002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:experience_hatch"
+			}
+			id: "2000000000810010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 2.3d
+			description: [
+				"A fluid hatch used to connect experience to the machines."
+			]
+			tasks: [
+				{
+					id: "3000000081000009"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:experience_hatch"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Enchantment Mold"
+			dependencies: [
+				"2000000000810002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:enchanting_template"
+			}
+			id: "2000000000810011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 4.6d
+			description: [
+				"Press an experience block to get the mold used in the printer."
+			]
+			tasks: [
+				{
+					id: "3000000081000010"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:enchanting_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Hyper Experience Block"
+			dependencies: [
+				"2000000000810002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:super_experience_block"
+			}
+			id: "2000000000810012"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100023"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 10.4d
+			y: 6.9d
+			description: [
+				"A rare block of concentrated experience, used in advanced molds."
+			]
+			tasks: [
+				{
+					id: "3000000081000011"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_block"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Hyper Experience Nugget"
+			dependencies: [
+				"2000000000810012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:super_experience_nugget"
+			}
+			id: "2000000000810013"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100025"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 13.0d
+			y: 3.4d
+			description: [
+				"Each hyper experience block turns into 9 nuggets."
+			]
+			tasks: [
+				{
+					id: "3000000081000012"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_experience_nugget"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Hyper Enchantment Mold"
+			dependencies: [
+				"2000000000810012"
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:super_enchanting_template"
+			}
+			id: "2000000000810014"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100027"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 13.0d
+			y: 5.8d
+			description: [
+				"Press a hyper experience block to get the mold."
+			]
+			tasks: [
+				{
+					id: "3000000081000013"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:super_enchanting_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Infuser"
+			dependencies: [
+				"2000000000003037"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:infuser"
+			}
+			id: "2000000000810015"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100029"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 0.0d
+			y: 8.0d
+			description: [
+				"Infuses fluids into Apothic Enchanting items."
+			]
+			tasks: [
+				{
+					id: "3000000081000014"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:infuser"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Brass Bookshelf"
+			dependencies: [
+				"2000000000090034"
+				"2000000000003062"
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:brass_bookshelf"
+			}
+			id: "2000000000810016"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100031"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 2.6d
+			y: 1.1d
+			description: [
+				"Sequenced assembly starting from the pearl End shelf."
+			]
+			tasks: [
+				{
+					id: "3000000081000015"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:brass_bookshelf"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Ender Woven Bag"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003062"
+				"2000000000090013"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:ender_woven_bag"
+			}
+			id: "2000000000810017"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100033"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 3.4d
+			description: [
+				"A bag that stores items and ties into Apothic Enchanting."
+			]
+			tasks: [
+				{
+					id: "3000000081000016"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:ender_woven_bag"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Affix Amplifier"
+			dependencies: [
+				"1000000000001102"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:affix_augmentor"
+			}
+			id: "2000000000810018"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100034"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100035"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 5.8d
+			description: [
+				"Central piece of the Apotheosis affix machines."
+			]
+			tasks: [
+				{
+					id: "3000000081000017"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:affix_augmentor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Blaze Composer"
+			dependencies: [
+				"2000000000810018"
+				"2000000000003012"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:blaze_composer"
+			}
+			id: "2000000000810019"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000081100036"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100037"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 7.8d
+			y: 9.2d
+			description: [
+				"Blaze burner upgrade for working Apotheosis affixes."
+			]
+			tasks: [
+				{
+					id: "3000000081000018"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_composer"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Gem Cutter"
+			dependencies: [
+				"1000000000001091"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:gem_cutter"
+			}
+			id: "2000000000810020"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100038"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100039"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 8.0d
+			description: [
+				"Cuts Apotheosis gems using crystalline dust."
+			]
+			tasks: [
+				{
+					id: "3000000081000019"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:gem_cutter"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Brass Affix Mold"
+			dependencies: [
+				"1000000000001094"
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:brass_affix_template"
+			}
+			id: "2000000000810021"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100040"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100041"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 2.3d
+			description: [
+				"Sequenced assembly for the first affix tier."
+			]
+			tasks: [
+				{
+					id: "3000000081000020"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:brass_affix_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Crystal Affix Mold"
+			dependencies: [
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:crystal_affix_template"
+			}
+			id: "2000000000810022"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100042"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100043"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 4.6d
+			description: [
+				"Sequenced assembly for the middle affix tier."
+			]
+			tasks: [
+				{
+					id: "3000000081000021"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:crystal_affix_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Apotheotic Affix Mold"
+			dependencies: [
+				"1000000000001102"
+				"2000000000003022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_enchantment_industry:apotheotic_affix_template"
+			}
+			id: "2000000000810023"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000081100044"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000081100045"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 5.2d
+			y: 6.9d
+			description: [
+				"Sequenced assembly for the highest affix tier."
+			]
+			tasks: [
+				{
+					id: "3000000081000022"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:apotheotic_affix_template"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vein Finder"
+			dependencies: [
+				"2000000000092003"
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:vein_finder"
+			}
+			id: "20000000990001"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000099100000"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 1.1d
+			description: [
+				"Points toward the nearest ore vein. It is the first step to excavating."
+			]
+			tasks: [
+				{
+					id: "3000000099000000"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_finder"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Vein Atlas"
+			dependencies: [
+				"20000000990001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:vein_atlas"
+			}
+			id: "20000000990002"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 0.0d
+			description: [
+				"Keeps track of the veins you have already found, for later reference."
+			]
+			tasks: [
+				{
+					id: "3000000099000001"
+					item: {
+						count: 1
+						id: "createoreexcavation:vein_atlas"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Sample Drill"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003020"
+				"2000000000003062"
+				"20000000990001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:sample_drill"
+			}
+			id: "20000000990003"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100004"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100005"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 2.6d
+			y: 2.3d
+			description: [
+				"Shows what a vein holds and how much is left in it. Works with rotational force."
+			]
+			tasks: [
+				{
+					id: "3000000099000002"
+					item: {
+						count: 1
+						id: "createoreexcavation:sample_drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Iron Drill Bit"
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:drill"
+			}
+			id: "20000000990004"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100006"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100007"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 7.2d
+			y: 1.1d
+			description: [
+				"The basic bit for the drilling machine. Good for most veins."
+			]
+			tasks: [
+				{
+					id: "3000000099000003"
+					item: {
+						count: 1
+						id: "createoreexcavation:drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Drilling Machine"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003020"
+				"2000000000003030"
+				"2000000000003037"
+				"2000000000003062"
+				"2000000000003025"
+				"20000000990004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:drilling_machine"
+			}
+			id: "20000000990005"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000099100008"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100009"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 9.8d
+			y: 0.0d
+			description: [
+				"A multiblock that drills a vein and delivers the ores. It needs a drill bit and plenty of power."
+			]
+			tasks: [
+				{
+					id: "3000000099000004"
+					item: {
+						count: 1
+						id: "createoreexcavation:drilling_machine"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Diamond Drill Bit"
+			dependencies: [
+				"20000000990004"
+				"2000000000093002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:diamond_drill"
+			}
+			id: "20000000990006"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100010"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100011"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 9.8d
+			y: 2.3d
+			description: [
+				"A stronger bit, for the hardest veins."
+			]
+			tasks: [
+				{
+					id: "3000000099000005"
+					item: {
+						count: 1
+						id: "createoreexcavation:diamond_drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Netherite Drill Bit"
+			dependencies: [
+				"20000000990006"
+				"2000000000091011"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:netherite_drill"
+			}
+			id: "20000000990007"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100012"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100013"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 12.4d
+			y: 1.1d
+			description: [
+				"The best bit. Netherite and hardened veins also require lava alongside it."
+			]
+			tasks: [
+				{
+					id: "3000000099000006"
+					item: {
+						count: 1
+						id: "createoreexcavation:netherite_drill"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Fluid Extractor"
+			dependencies: [
+				"2000000000003061"
+				"2000000000003020"
+				"2000000000003038"
+				"2000000000003054"
+				"2000000000003062"
+				"20000000990004"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:extractor"
+			}
+			id: "20000000990008"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 8
+					id: "3000000099100014"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.5d
+			x: 0.0d
+			y: 7.1d
+			description: [
+				"A multiblock that pumps fluids from underground veins, such as water."
+			]
+			tasks: [
+				{
+					id: "3000000099000007"
+					item: {
+						count: 1
+						id: "createoreexcavation:extractor"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Raw Redstone"
+			dependencies: [
+				"20000000990005"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:raw_redstone"
+			}
+			id: "20000000990009"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100016"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100017"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 7.1d
+			description: [
+				"Comes out of redstone veins in the drilling machine."
+			]
+			tasks: [
+				{
+					id: "3000000099000008"
+					item: {
+						count: 1
+						id: "createoreexcavation:raw_redstone"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Raw Diamond"
+			dependencies: [
+				"20000000990006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:raw_diamond"
+			}
+			id: "20000000990010"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100018"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100019"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 9.4d
+			description: [
+				"Comes out of diamond veins. It must be processed to become diamond."
+			]
+			tasks: [
+				{
+					id: "3000000099000009"
+					item: {
+						count: 1
+						id: "createoreexcavation:raw_diamond"
+					}
+					type: "item"
+				}
+			]
+		}
+		{
+			title: "Raw Emerald"
+			dependencies: [
+				"20000000990006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createoreexcavation:raw_emerald"
+			}
+			id: "20000000990011"
+			hide_dependency_lines: true
+			rewards: [
+				{
+					count: 4
+					id: "3000000099100020"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "3000000099100021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			x: 4.6d
+			y: 11.7d
+			description: [
+				"Comes out of emerald veins. It must be processed to become emerald."
+			]
+			tasks: [
+				{
+					id: "3000000099000010"
+					item: {
+						count: 1
+						id: "createoreexcavation:raw_emerald"
 					}
 					type: "item"
 				}
