@@ -83,8 +83,11 @@
 				{
 					id: "3000000082000000"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:chest))"
+						}
 						count: 1
-						id: "sophisticatedstorage:chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -129,8 +132,11 @@
 				{
 					id: "3000000082000001"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:barrel))"
+						}
 						count: 1
-						id: "sophisticatedstorage:barrel"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -451,8 +457,11 @@
 				{
 					id: "3000000082000008"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:copper_chest))"
+						}
 						count: 1
-						id: "sophisticatedstorage:copper_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -497,8 +506,11 @@
 				{
 					id: "3000000082000009"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:iron_chest))"
+						}
 						count: 1
-						id: "sophisticatedstorage:iron_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -543,8 +555,11 @@
 				{
 					id: "3000000082000010"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:gold_chest))"
+						}
 						count: 1
-						id: "sophisticatedstorage:gold_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -589,8 +604,11 @@
 				{
 					id: "3000000082000011"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:diamond_chest))"
+						}
 						count: 1
-						id: "sophisticatedstorage:diamond_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -635,8 +653,11 @@
 				{
 					id: "3000000082000012"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:netherite_chest))"
+						}
 						count: 1
-						id: "sophisticatedstorage:netherite_chest"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -681,8 +702,11 @@
 				{
 					id: "3000000082000013"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:shulker_box))"
+						}
 						count: 1
-						id: "sophisticatedstorage:shulker_box"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -727,8 +751,11 @@
 				{
 					id: "3000000082000014"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:tank))"
+						}
 						count: 1
-						id: "sophisticatedstorage:tank"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -773,8 +800,11 @@
 				{
 					id: "3000000082000015"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedstorage:limited_barrel_1))"
+						}
 						count: 1
-						id: "sophisticatedstorage:limited_barrel_1"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -1003,8 +1033,11 @@
 				{
 					id: "3000000082000020"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:backpack))"
+						}
 						count: 1
-						id: "sophisticatedbackpacks:backpack"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -1095,8 +1128,11 @@
 				{
 					id: "3000000082000022"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:copper_backpack))"
+						}
 						count: 1
-						id: "sophisticatedbackpacks:copper_backpack"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -1141,8 +1177,11 @@
 				{
 					id: "3000000082000023"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:iron_backpack))"
+						}
 						count: 1
-						id: "sophisticatedbackpacks:iron_backpack"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -1187,8 +1226,11 @@
 				{
 					id: "3000000082000024"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:gold_backpack))"
+						}
 						count: 1
-						id: "sophisticatedbackpacks:gold_backpack"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -1233,8 +1275,11 @@
 				{
 					id: "3000000082000025"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:diamond_backpack))"
+						}
 						count: 1
-						id: "sophisticatedbackpacks:diamond_backpack"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
@@ -1279,8 +1324,11 @@
 				{
 					id: "3000000082000026"
 					item: {
+						components: {
+							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:netherite_backpack))"
+						}
 						count: 1
-						id: "sophisticatedbackpacks:netherite_backpack"
+						id: "ftbfiltersystem:smart_filter"
 					}
 					type: "item"
 				}
