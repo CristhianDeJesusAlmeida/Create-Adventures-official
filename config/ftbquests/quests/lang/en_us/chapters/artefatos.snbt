@@ -3,294 +3,392 @@
 		"§eExtra breath§r"
 		""
 		"The §aSnorkel§r is an optional relic from loot and mimics that helps you stay underwater longer."
+		""
+		"Head slot. Helps with wrecks, ruins and underwater builds before you own a diving suit."
 	]
 	quest.5A01000000000014.title: "Relic: Snorkel"
 	quest.5A01000000000015.quest_desc: [
 		"§eFast legs§r"
 		""
 		"§aRunning Shoes§r boost your sprinting speed. Wear them in an accessory slot if you find a pair."
+		""
+		"Feet slot. Great for covering long distances on foot before you have a ship or mount."
 	]
 	quest.5A01000000000015.title: "Relic: Running Shoes"
 	quest.5A01000000000016.quest_desc: [
 		"§eMid-air jump§r"
 		""
 		"The §aCloud in a Bottle§r grants a second jump in mid-air. One of the best relics for exploring."
+		""
+		"Belt slot. Reaches high spots and can save a fall if you time the second jump."
 	]
 	quest.5A01000000000016.title: "Relic: Cloud in a Bottle"
 	quest.5A01000000000017.quest_desc: [
 		"§eDig better§r"
 		""
 		"§aDigging Claws§r raise the mining level of your bare hands. An optional loot relic."
+		""
+		"Hands slot. Useful when your pickaxe breaks far from home."
 	]
 	quest.5A01000000000017.title: "Relic: Digging Claws"
 	quest.5A01000000000018.quest_desc: [
 		"§eEndless beef§r"
 		""
 		"§aEverlasting Beef§r is not used up when eaten. Find one and you will never go hungry."
+		""
+		"It takes no accessory slot: it is food. Cook it into the eternal steak, which is even better."
 	]
 	quest.5A01000000000018.title: "Relic: Everlasting Beef"
 	quest.6A01000000000000.quest_desc: [
 		"§eSome chests bite§r"
 		""
 		"§aDefeat a Mimic§r to complete this. Artifacts come from underground campsites, chests and Mimics, at random: wear them in accessory slots."
+		""
+		"Be careful opening lone chests in underground campsites. Wear armour and leave room to back off, as the Mimic jumps at you."
 	]
 	quest.6A01000000000000.title: "Mimic"
 	quest.6A01000000000001.quest_desc: [
 		"§eQuick sips§r"
 		""
 		"You drink and eat in less time. Useful mid-fight with potions and food."
+		""
+		"Head slot. It suits anyone who drinks a lot, from canteens to juices."
 	]
 	quest.6A01000000000001.title: "Plastic Drinking Hat"
 	quest.6A01000000000002.quest_desc: [
 		"§eWith more style§r"
 		""
 		"Same effect as the plastic hat, in a far flashier look."
+		""
+		"Head slot. The effect is the same, so wear whichever you find first and keep the other for show."
 	]
 	quest.6A01000000000002.title: "Novelty Drinking Hat"
 	quest.6A01000000000003.quest_desc: [
 		"§eSmooth talker§r"
 		""
 		"Villagers sell to you for less. Wear it before trading."
+		""
+		"Head slot. Pair it with a trading hall and buy the enchantments you lack."
 	]
 	quest.6A01000000000003.title: "Villager Hat"
 	quest.6A01000000000004.quest_desc: [
 		"§eLucky loot§r"
 		""
 		"Mobs drop more, like an extra level of Looting. Great for farming materials."
+		""
+		"Head slot. Put it on before fighting mobs with rare drops or visiting a farm."
 	]
 	quest.6A01000000000004.title: "Superstitious Hat"
 	quest.6A01000000000005.quest_desc: [
 		"§eGallop§r"
 		""
 		"Your mounts run faster. Worth it on long trips."
+		""
+		"Head slot. It helps even horses you have already bred for speed."
 	]
 	quest.6A01000000000005.title: "Cowboy Hat"
 	quest.6A01000000000006.quest_desc: [
 		"§eFishing day§r"
 		""
 		"Fishing gets faster with better odds of treasure."
+		""
+		"Head slot. Keep it in a chest by the lake and wear it only while fishing."
 	]
 	quest.6A01000000000006.title: "Angler's Hat"
 	quest.6A01000000000007.quest_desc: [
 		"§eNight eyes§r"
 		""
 		"See in the dark without potions or torches. The effect can be toggled."
+		""
+		"Head slot. It has its own key in the controls to toggle. Excellent in caves and deep water."
 	]
 	quest.6A01000000000007.title: "Night Vision Goggles"
 	quest.6A01000000000008.quest_desc: [
 		"§eMining luck§r"
 		""
 		"Mined blocks yield more, like an extra level of Fortune."
+		""
+		"Necklace slot. Wear it on mining trips, especially for valuable ores."
 	]
 	quest.6A01000000000008.title: "Lucky Scarf"
 	quest.6A01000000000009.quest_desc: [
 		"§eVanish§r"
 		""
 		"You turn invisible. Handy for slipping past crowds of mobs."
+		""
+		"Necklace slot. It has a toggle key. Remember that what you hold and wear may still show."
 	]
 	quest.6A01000000000009.title: "Scarf of Invisibility"
 	quest.6A0100000000000A.quest_desc: [
 		"§eBreathing room§r"
 		""
 		"You stay invulnerable longer after a hit, which helps against rapid attacks."
+		""
+		"Necklace slot. Very good against hordes and creatures that strike repeatedly."
 	]
 	quest.6A0100000000000A.title: "Cross Necklace"
 	quest.6A0100000000000B.quest_desc: [
 		"§eRun!§r"
 		""
 		"Taking damage gives you a speed burst to escape or reposition."
+		""
+		"Necklace slot. Pair it with the roll to get out of danger and heal."
 	]
 	quest.6A0100000000000B.title: "Panic Necklace"
 	quest.6A0100000000000C.quest_desc: [
 		"§eSky's wrath§r"
 		""
 		"Attackers may be struck by lightning, and lightning cannot hurt you."
+		""
+		"Necklace slot. Lightning can set things alight, so think before wearing it indoors."
 	]
 	quest.6A0100000000000C.title: "Shock Pendant"
 	quest.6A0100000000000D.quest_desc: [
 		"§eTouch and burn§r"
 		""
 		"Those who attack you may catch fire."
+		""
+		"Necklace slot. Good for melee fighters surrounded by mobs."
 	]
 	quest.6A0100000000000D.title: "Flame Pendant"
 	quest.6A0100000000000E.quest_desc: [
 		"§eThorns§r"
 		""
 		"Sometimes whoever hits you gets hurt too."
+		""
+		"Necklace slot. It works on its own: just get hit. It adds well to sturdy armour."
 	]
 	quest.6A0100000000000E.title: "Thorn Pendant"
 	quest.6A0100000000000F.quest_desc: [
 		"§eDown you go§r"
 		""
 		"You move freely in water, as if walking on the bottom."
+		""
+		"Necklace slot. It has a toggle key. It helps with building and exploring the sea floor."
 	]
 	quest.6A0100000000000F.title: "Charm of Sinking"
 	quest.6A01000000000010.quest_desc: [
 		"§eSmall and nimble§r"
 		""
 		"You shrink and fit through tight spaces."
+		""
+		"Necklace slot. It has a toggle key. Return to normal before fighting if you miss the reach."
 	]
 	quest.6A01000000000010.title: "Charm of Shrinking"
 	quest.6A01000000000011.quest_desc: [
 		"§eFast claws§r"
 		""
 		"Your attacks speed up. Pairs well with heavy weapons."
+		""
+		"Hands slot. With the Creator Sword weapons your strikes feel quicker."
 	]
 	quest.6A01000000000011.title: "Feral Claws"
 	quest.6A01000000000012.quest_desc: [
 		"§eStrong fist§r"
 		""
 		"Increases your attack damage."
+		""
+		"Hands slot. A simple, strong pick for any boss."
 	]
 	quest.6A01000000000012.title: "Power Glove"
 	quest.6A01000000000013.quest_desc: [
 		"§eBurning hands§r"
 		""
 		"Your melee hits deal fire damage."
+		""
+		"Hands slot. Fire also cooks meat from animals you slay. Take care near wood and wool."
 	]
 	quest.6A01000000000013.title: "Fire Gauntlet"
 	quest.6A01000000000014.quest_desc: [
 		"§eShove§r"
 		""
 		"Your hits knock foes further away, good for keeping distance."
+		""
+		"Hands slot. Careful near ledges: the drops may fall with the mob."
 	]
 	quest.6A01000000000014.title: "Pocket Piston"
 	quest.6A01000000000015.quest_desc: [
 		"§eLife thirst§r"
 		""
 		"Your hits may restore your health."
+		""
+		"Hands slot. In long fights it can save food and bandages."
 	]
 	quest.6A01000000000015.title: "Vampiric Glove"
 	quest.6A01000000000016.quest_desc: [
 		"§eMore experience§r"
 		""
 		"Creatures drop more XP. It even helps unlock backpack slots."
+		""
+		"Hands slot. Wear it at farms and on expeditions to level faster."
 	]
 	quest.6A01000000000016.title: "Golden Hook"
 	quest.6A01000000000017.quest_desc: [
 		"§eEat, then mine§r"
 		""
 		"After eating you mine faster for a while."
+		""
+		"Hands slot. Have a snack before starting a tunnel."
 	]
 	quest.6A01000000000017.title: "Onion Ring"
 	quest.6A01000000000018.quest_desc: [
 		"§eInstant smelting§r"
 		""
 		"Mined ores come out already smelted, saving furnace time."
+		""
+		"Hands slot. If you need raw ore for processing machines, take it off before mining."
 	]
 	quest.6A01000000000018.title: "Pickaxe Heater"
 	quest.6A01000000000019.quest_desc: [
 		"§eWithering touch§r"
 		""
 		"Your hits may inflict Wither on the target."
+		""
+		"Hands slot. Wither keeps dealing damage after the hit. It only fails on immune foes such as the Wither and wither skeletons."
 	]
 	quest.6A01000000000019.title: "Withered Bracelet"
 	quest.6A0100000000001A.quest_desc: [
 		"§eNo more burns§r"
 		""
 		"Taking fire damage grants temporary fire resistance."
+		""
+		"Belt slot. Useful in the Nether and against fire bosses, but it does not replace a resistance potion."
 	]
 	quest.6A0100000000001A.title: "Obsidian Skull"
 	quest.6A0100000000001B.quest_desc: [
 		"§eAntidote§r"
 		""
 		"Negative effects wear off much faster."
+		""
+		"Belt slot. Great against poison, slowness and other boss effects."
 	]
 	quest.6A0100000000001B.title: "Antidote Vessel"
 	quest.6A0100000000001C.quest_desc: [
 		"§eItem magnet§r"
 		""
 		"Nearby items come to you. The effect can be toggled."
+		""
+		"Belt slot. It has a toggle key. Turn it off near things you do not want to collect."
 	]
 	quest.6A0100000000001C.title: "Universal Attractor"
 	quest.6A0100000000001D.quest_desc: [
 		"§eExtra hearts§r"
 		""
 		"Raises your maximum health. One of the best artifacts against bosses."
+		""
+		"Belt slot. Leave it on your belt; nothing to activate."
 	]
 	quest.6A0100000000001D.title: "Crystal Heart"
 	quest.6A0100000000001E.quest_desc: [
 		"§eSky swim§r"
 		""
 		"Press the key shown on the item to swim through the air for a short time."
+		""
+		"Belt slot. The key is set in the controls. Plan your landing, as the time runs out."
 	]
 	quest.6A0100000000001E.title: "Helium Flamingo"
 	quest.6A0100000000001F.quest_desc: [
 		"§eSecond chance§r"
 		""
 		"A fatal hit may teleport you away instead of killing you."
+		""
+		"Belt slot. It is not guaranteed: keep carrying a totem for hard fights."
 	]
 	quest.6A0100000000001F.title: "Chorus Totem"
 	quest.6A01000000000020.quest_desc: [
 		"§eWarp freely§r"
 		""
 		"Ender Pearls are not consumed and deal no damage, but cost hunger."
+		""
+		"Belt slot. Great for moving fast in the End and escaping falls. Bring plenty of food."
 	]
 	quest.6A01000000000020.title: "Warp Drive"
 	quest.6A01000000000021.quest_desc: [
 		"§eOn the water§r"
 		""
 		"Sprint to run across fluids without sinking."
+		""
+		"Feet slot. Cross rivers and lakes without a boat. Stop sprinting and you sink, so beware over lava."
 	]
 	quest.6A01000000000021.title: "Aqua-Dashers"
 	quest.6A01000000000022.quest_desc: [
 		"§eBunny style§r"
 		""
 		"Jump higher and take less fall damage."
+		""
+		"Feet slot. Pairs well with the cloud in a bottle for mountains."
 	]
 	quest.6A01000000000022.title: "Bunny Hoppers"
 	quest.6A01000000000023.quest_desc: [
 		"§eMeow§r"
 		""
 		"Creepers keep their distance. A relief for builders."
+		""
+		"Feet slot. It protects your builds while you work at night."
 	]
 	quest.6A01000000000023.title: "Kitty Slippers"
 	quest.6A01000000000024.quest_desc: [
 		"§eFirm snow§r"
 		""
 		"Walk on powder snow and move faster on snow."
+		""
+		"Feet slot. Perfect for icy biomes and mountains, where powder snow is a trap."
 	]
 	quest.6A01000000000024.title: "Snowshoes"
 	quest.6A01000000000025.quest_desc: [
 		"§eSure footing§r"
 		""
 		"You resist knockback and slip less on ice."
+		""
+		"Feet slot. Very handy when fighting on ledges or a ship deck."
 	]
 	quest.6A01000000000025.title: "Steadfast Spikes"
 	quest.6A01000000000026.quest_desc: [
 		"§eSwimmer§r"
 		""
 		"You swim with more agility. Great for exploring the ocean."
+		""
+		"Feet slot. Combine with the snorkel for long sea exploration."
 	]
 	quest.6A01000000000026.title: "Flippers"
 	quest.6A01000000000027.quest_desc: [
 		"§eDown to earth§r"
 		""
 		"Walking on grass slowly restores hunger, and eating makes plants grow."
+		""
+		"Feet slot. Great for time spent on the farm."
 	]
 	quest.6A01000000000027.title: "Rooted Boots"
 	quest.6A01000000000028.quest_desc: [
 		"§eWalking on lava§r"
 		""
 		"Sneak to stand on lava, and hot floors no longer burn you."
+		""
+		"Feet slot. Stop sneaking and you fall in: carry fire resistance too."
 	]
 	quest.6A01000000000028.title: "Strider Shoes"
 	quest.6A01000000000029.quest_desc: [
 		"§eJust for laughs§r"
 		""
 		"Purely for fun. It does exactly what you think."
+		""
+		"It gives no advantage. Use it to laugh with friends."
 	]
 	quest.6A01000000000029.title: "Whoopee Cushion"
 	quest.6A0100000000002A.quest_desc: [
 		"§eUseful umbrella§r"
 		""
 		"While held it slows your fall and can also block like a shield."
+		""
+		"No slot: hold it in either hand. Saves you from ship and cliff falls."
 	]
 	quest.6A0100000000002A.title: "Umbrella"
 	quest.6A0100000000002B.quest_desc: [
 		"§eEternal steak§r"
 		""
 		"Cook §aEverlasting Beef§r into a steak that is never used up."
+		""
+		"Keep one on the hotbar and forget about running out of food on trips."
 	]
 	quest.6A0100000000002B.title: "Eternal Steak"
 }

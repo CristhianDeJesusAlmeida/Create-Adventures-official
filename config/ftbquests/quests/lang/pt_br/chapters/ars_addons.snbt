@@ -279,90 +279,120 @@
 		"§eCaminho do Fogo§r"
 		""
 		"Os focos fortalecem um elemento. O §aFoco Menor do Fogo§r é feito na câmara de imbuição com essência de fogo, ametista e ouro."
+		""
+		"Use no slot de acessório e escolha o elemento que você mais usa. A essência de fogo é o ingrediente que define este foco."
 	]
 	quest.5A01000000000038.title: "Foco Menor do Fogo"
 	quest.5A01000000000039.quest_desc: [
 		"§eCaminho da Água§r"
 		""
 		"O §aFoco Menor da Água§r reforça feitiços aquáticos. Mesma receita, com essência de água."
+		""
+		"Bom para quem explora o mar e usa feitiços ligados à água. Só faz diferença se os seus feitiços forem desse elemento."
 	]
 	quest.5A01000000000039.title: "Foco Menor da Água"
 	quest.5A0100000000003A.quest_desc: [
 		"§eCaminho do Ar§r"
 		""
 		"O §aFoco Menor do Ar§r favorece feitiços de vento e movimento. Use essência de ar na imbuição."
+		""
+		"Combina com feitiços de salto, deslocamento e empurrão. Ótimo para quem gosta de mobilidade."
 	]
 	quest.5A0100000000003A.title: "Foco Menor do Ar"
 	quest.5A0100000000003B.quest_desc: [
 		"§eCaminho da Terra§r"
 		""
 		"O §aFoco Menor da Terra§r favorece feitiços de terra. Use essência de terra na imbuição."
+		""
+		"Combina com feitiços de quebra e controle de terreno. Útil para mineração mágica."
 	]
 	quest.5A0100000000003B.title: "Foco Menor da Terra"
 	quest.5A0100000000003C.quest_desc: [
 		"§eDomine os elementos§r"
 		""
 		"A §aMarca da Maestria§r junta o tributo Wilden e todas as essências. Ela libera os focos maiores e as armaduras elementais."
+		""
+		"O tributo Wilden sai do chefe Wilden do Ars Nouveau, então prepare a luta. As essências vêm da imbuição, uma de cada tipo."
 	]
 	quest.5A0100000000003C.title: "Marca da Maestria"
 	quest.5A0100000000003D.quest_desc: [
 		"§eFoco maior§r"
 		""
 		"Com a Marca da Maestria, eleve o foco no aparato de encantamento. Os outros elementos seguem a mesma receita."
+		""
+		"Coloque o foco menor no aparato com a marca nos pedestais. A versão maior substitui a menor, então não precisa usar as duas."
 	]
 	quest.5A0100000000003D.title: "Foco do Fogo"
 	quest.5A0100000000003E.quest_desc: [
 		"§eMenos bagunça§r"
 		""
 		"A §aBolsa de Acessórios§r guarda os acessórios que você não está usando. Barata: baú e fibra de magebloom."
+		""
+		"Um jeito prático de levar peças para situações diferentes, como mergulho e combate, e trocar quando precisar."
 	]
 	quest.5A0100000000003E.title: "Bolsa de Acessórios"
 	quest.5A0100000000003F.quest_desc: [
 		"§eEspelho mágico§r"
 		""
 		"O §aEspelho de Feitiços§r é feito no aparato de encantamento com madeira archwood, quartzo, ouro e source."
+		""
+		"Prepare o aparato de encantamento com os pedestais ao redor antes de começar. Leia a dica do item no inventário para ver como ativá-lo."
 	]
 	quest.5A0100000000003F.title: "Espelho de Feitiços"
 	quest.5A01000000000040.quest_desc: [
 		"§eModa starbuncle§r"
 		""
 		"O §aChapéu de Starbuncle§r veste o seu ajudante. Puramente estiloso e fácil de fazer."
+		""
+		"Feito com fibra de magebloom e lã preta. Use para diferenciar os starbuncles que fazem tarefas diferentes."
 	]
 	quest.5A01000000000040.title: "Chapéu de Starbuncle"
 	quest.5A01000000000041.quest_desc: [
 		"§eStarbuncle minerador§r"
 		""
 		"Dê o §aCapacete Minerador§r a um starbuncle para mudar o trabalho dele e colocá-lo para minerar."
+		""
+		"A base é um capacete de couro com ferro e ouro. Depois de equipar, observe o ajudante por um tempo para conferir se a área de trabalho está certa."
 	]
 	quest.5A01000000000041.title: "Capacete Minerador"
 	quest.5A01000000000042.quest_desc: [
 		"§eStarbuncle construtor§r"
 		""
 		"Com o item §aConstrutor§r, o starbuncle passa a colocar blocos para você."
+		""
+		"Leva um ejetor e pepitas de ouro. Forneça os blocos num baú acessível e comece com construções simples."
 	]
 	quest.5A01000000000042.title: "Construtor"
 	quest.5A01000000000043.quest_desc: [
 		"§eFluidos mágicos§r"
 		""
 		"O §aJarro de Fluidos§r armazena líquidos no estilo do Ars Nouveau. É a base das peças de fluidos."
+		""
+		"Feito com tronco de archwood azul, vidro, ouro e essência de água. Faça alguns, porque o balde e o condensador usam o jarro na receita."
 	]
 	quest.5A01000000000043.title: "Jarro de Fluidos"
 	quest.5A01000000000044.quest_desc: [
 		"§eTransporte vivo§r"
 		""
 		"O §aBalde Estrelado§r faz os starbuncles levarem fluidos entre recipientes."
+		""
+		"É criado no aparato de encantamento a partir do jarro e pepitas de ouro. Ligue a origem e o destino como faz com outras tarefas de starbuncle."
 	]
 	quest.5A01000000000044.title: "Balde Estrelado"
 	quest.5A01000000000045.quest_desc: [
 		"§eSource líquido§r"
 		""
 		"O §aCondensador de Source§r transforma o Source dos jarros em um fluido estável e o despeja nos tanques abaixo. A Varinha do Domínio liga um jarro específico."
+		""
+		"Sem um jarro ligado, ele puxa de todos os jarros próximos. Coloque um tanque logo abaixo para receber o fluido."
 	]
 	quest.5A01000000000045.title: "Condensador de Source"
 	quest.5A01000000001007.quest_desc: [
 		"§eMagia vira rotação§r"
 		""
 		"A §aRoda de Starbuncle§r faz um starbuncle gerar rotação para o Create. Uma ponte simpática entre os dois mods."
+		""
+		"A receita junta o amuleto de starbuncle e uma roda d'água. Serve para máquinas pequenas em lugares sem água nem vento."
 	]
 	quest.5A01000000001007.title: "Roda de Starbuncle"
 }

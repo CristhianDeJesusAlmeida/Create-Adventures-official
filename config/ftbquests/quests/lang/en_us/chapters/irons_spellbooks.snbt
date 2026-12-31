@@ -227,30 +227,40 @@
 		"§eThe bard's path§r"
 		""
 		"The §aMelody Rune§r joins a blank rune and note blocks. It opens the way to sound magic."
+		""
+		"The blank rune comes from Iron's Spells. Make a few, since harp, armour and orb depend on it."
 	]
 	quest.5A0100000000005B.title: "Melodic Rune"
 	quest.5A0100000000005C.quest_desc: [
 		"§eEnchanted instrument§r"
 		""
 		"Craft the §aHarp§r with the melody rune, string and an arcane ingot."
+		""
+		"The instrument of the bard path. Try it in the open to learn its reach before taking it to battle."
 	]
 	quest.5A0100000000005C.title: "Harp"
 	quest.5A0100000000005D.quest_desc: [
 		"§eDress as a bard§r"
 		""
 		"At the smithing table, upgrade the wizard chestplate with arcane essence and the melody rune."
+		""
+		"You first need the wizard chestplate, consumed by the upgrade. Apply enchantments beforehand."
 	]
 	quest.5A0100000000005D.title: "Bard Robe"
 	quest.5A0100000000005E.quest_desc: [
 		"§eMusical spellbook§r"
 		""
 		"The §aSymphonic Spell Book§r combines music discs, goat horns and the diamond spell book. A big step for a bard."
+		""
+		"It builds on the diamond spell book, so progress through the earlier ones first. Move any spells you want to keep before crafting."
 	]
 	quest.5A0100000000005E.title: "Symphonic Grimoire"
 	quest.5A0100000000005F.quest_desc: [
 		"§eMusical boost§r"
 		""
 		"The §aMelody Upgrade Orb§r joins an upgrade orb with the rune to strengthen bard gear."
+		""
+		"Upgrade orbs are applied at the Iron's Spells arcane anvil. Choose the piece you use most."
 	]
 	quest.5A0100000000005F.title: "Melodic Orb"
 }

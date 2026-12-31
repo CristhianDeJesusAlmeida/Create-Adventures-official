@@ -181,198 +181,272 @@
 		"§ePropulsion metal§r"
 		""
 		"§aPlatinum§r is mined and smelted. It is the base of the advanced parts, so keep a stock."
+		""
+		"It becomes sheets in the press and nuggets for the vector thruster. If you plan several ships, a processing line for the ore pays off."
 	]
 	quest.5A01000000000019.title: "Platinum"
 	quest.5A0100000000001A.quest_desc: [
 		"§eInto the press§r"
 		""
 		"Run the ingot through a §aMechanical Press§r to get a §aPlatinum Sheet§r, used in the vector thruster."
+		""
+		"The Create mechanical press does the work by itself if you feed ingots by belt or depot. Keep a few, since the next step needs platinum as sheet and nugget."
 	]
 	quest.5A0100000000001A.title: "Platinum Sheet"
 	quest.5A0100000000001B.quest_desc: [
 		"§eLift§r"
 		""
 		"§aWings§r are cheap: iron sheet, andesite alloy and nuggets. Use several to shape your aircraft."
+		""
+		"Spread wings on both sides so the ship does not lean. They are a cheap way to try shapes before spending on costly engines."
 	]
 	quest.5A0100000000001B.title: "Wings"
 	quest.5A0100000000001C.quest_desc: [
 		"§eFluid thrust§r"
 		""
 		"The §aThruster§r burns liquid fuel fed by pipes and a pump. It is your ship's first real engine."
+		""
+		"It takes iron and copper sheets, a fluid pipe, a mechanical pump and a brass casing. Plan the fuel tank together with the engine and leave room for pipes."
 	]
 	quest.5A0100000000001C.title: "Thruster"
 	quest.5A0100000000001D.quest_desc: [
 		"§eSolid thruster§r"
 		""
 		"The §aSolid Fuel Thruster§r is the option if you would rather not burn liquids."
+		""
+		"Made of copper and iron sheets, andesite alloy, a chute and a pipe. The chute in the recipe is the hint: feed it burnable items."
 	]
 	quest.5A0100000000001D.title: "Solid Fuel"
 	quest.5A0100000000001E.quest_desc: [
 		"§eHeat power§r"
 		""
 		"The §aStirling Engine§r is made of copper sheets, a cogwheel and a shaft. A compact rotation source to carry on board."
+		""
+		"It is cheap and works as a first mobile power source. Test it on land with shafts and cogs before boarding to see how much load it handles."
 	]
 	quest.5A0100000000001E.title: "Stirling Engine"
 	quest.5A0100000000001F.quest_desc: [
 		"§eAdvanced thruster§r"
 		""
 		"The §aIon Thruster§r needs the Simulated redstone accumulator and inductor plus a precision mechanism. An expensive, late step."
+		""
+		"It also takes brass sheets, a sturdy sheet and a chute. Leave it until precision production is automated, as it is the base of the vector thruster."
 	]
 	quest.5A0100000000001F.title: "Ion Thruster"
 	quest.5A01000000000020.quest_desc: [
 		"§eAimed thrust§r"
 		""
 		"The §aVector Thruster§r builds on the ion thruster and uses a gimbal sensor to steer its thrust, handy for fine maneuvers."
+		""
+		"It needs platinum sheet and nugget, a finished ion thruster and a gimbal sensor. Place it where a small change of direction matters."
 	]
 	quest.5A01000000000020.title: "Vector Thrust"
 	quest.5A01000000000021.quest_desc: [
 		"§eTilt by signal§r"
 		""
 		"The §aTilt Adapter§r controls an angle with redstone. Pair it with analog levers for gradual adjustment."
+		""
+		"It uses a gantry shaft, a cogwheel, an andesite casing, redstone and an iron sheet. Test it while grounded before wiring it to an important surface."
 	]
 	quest.5A01000000000021.title: "Tilt Adapter"
 	quest.5A01000000000022.quest_desc: [
 		"§eYour command panel§r"
 		""
 		"The §aControl Desk§r holds modules and sends their commands by redstone link. Start your cockpit here."
+		""
+		"It needs a redstone link, a brass casing, an electron tube, a transmitter and a precision mechanism. Pick a spot with a good view, since you will fly from there."
 	]
 	quest.5A01000000000022.title: "Control Desk"
 	quest.5A01000000000023.quest_desc: [
 		"§eCompact cockpit§r"
 		""
 		"The §aControl Stand§r is the smaller version, made with a copper casing. It fits small vehicles."
+		""
+		"It takes almost the same parts as the desk, with a copper casing instead of brass. A good choice for a simple boat or car with few commands."
 	]
 	quest.5A01000000000023.title: "Control Stand"
 	quest.5A01000000000024.quest_desc: [
 		"§ePlug-in lever§r"
 		""
 		"The §aLever Module§r plugs into the control desk and gives you an analog command for the ship."
+		""
+		"Made with an analog lever, a brass casing and a transmitter. Each module drives one thing, so decide what each does: power, lift, brake."
 	]
 	quest.5A01000000000024.title: "Lever Module"
 	quest.5A01000000000025.quest_desc: [
 		"§eThrottle quadrant§r"
 		""
 		"Four lever modules make the §aThrottle Quadrant§r. Great for running several thrusters at once."
+		""
+		"The recipe only uses lever modules, so it is a cheap upgrade. With four side by side it is easy to balance left and right engines."
 	]
 	quest.5A01000000000025.title: "Throttle Quadrant"
 	quest.5A01000000000026.quest_desc: [
 		"§eHands-on piloting§r"
 		""
 		"The §aJoystick§r is built in mechanical crafters with brass and a precision mechanism. It makes piloting feel natural."
+		""
+		"Take a redstone link, a precision mechanism, a shaft and brass to your mechanical crafters. Once built, place it within reach in the cockpit."
 	]
 	quest.5A01000000000026.title: "Joystick"
 	quest.5A01000000000027.quest_desc: [
 		"§eMoving parts§r"
 		""
 		"The §aMechanical Servo§r turns to a set angle. Use it for rudders, flaps and other moving pieces."
+		""
+		"It uses a precision mechanism, a sequenced gearshift, an electron tube and brass. Its screen shows the current angle, which makes tuning each part easy."
 	]
 	quest.5A01000000000027.title: "Mechanical Servo"
 	quest.5A01000000000028.quest_desc: [
 		"§eStability§r"
 		""
 		"A flywheel plus a gimbal sensor make the §aGyroscope§r, which helps keep the ship stable."
+		""
+		"It reports its stability status when you check it. Place it near the centre of the ship and verify the result on a short, low flight."
 	]
 	quest.5A01000000000028.title: "Gyroscope"
 	quest.5A01000000000029.quest_desc: [
 		"§eSet sail§r"
 		""
 		"The §aSail§r is where sailing begins: a regular sail plus string. The wind does the work and burns no fuel."
+		""
+		"Build the mast first and keep the wind path clear. To know where it blows from, the wind vane later on helps a lot."
 	]
 	quest.5A01000000000029.title: "Ship Sail"
 	quest.5A0100000000002A.quest_desc: [
 		"§eSteering§r"
 		""
 		"Place the §aRudder§r at the stern; sails use it to find the bow. On a swivel bearing it steers the boat."
+		""
+		"The recipe takes a copycat panel and a sail. A boat moves without a rudder, but precise turns near a dock get hard."
 	]
 	quest.5A0100000000002A.title: "Rudder"
 	quest.5A0100000000002B.quest_desc: [
 		"§eWhen the wind drops§r"
 		""
 		"The §aBoat Engine§r burns fuel to spin a propeller. Mount it at the stern with the propeller in the water."
+		""
+		"Made of a lever, a blast furnace and a propeller. Use it to leave port, dock and cross calm water, and save fuel when the wind helps."
 	]
 	quest.5A0100000000002B.title: "Boat Engine"
 	quest.5A0100000000002C.quest_desc: [
 		"§eStay put§r"
 		""
 		"The §aAnchor§r weighs 20 kilos and becomes 1 ton once it touches the bottom, holding the boat."
+		""
+		"The recipe uses iron sheet, chain, an iron block and an ingot. Right-click it with a steel cable to connect it and never leave a ship at sea without it."
 	]
 	quest.5A0100000000002C.title: "Anchor"
 	quest.5A0100000000002D.quest_desc: [
 		"§eRead the wind§r"
 		""
 		"The §aWind Vane§r shows the wind direction. Sail along the arrow; with Engineer's Goggles you also see the alignment percentage."
+		""
+		"Very cheap: an arrow and a copper ingot. Put it in view of the helm so you can adjust course at a glance."
 	]
 	quest.5A0100000000002D.title: "Wind Vane"
 	quest.5A0100000000002E.quest_desc: [
 		"§eMade of kelp§r"
 		""
 		"Press kelp into §aPhycological Membrane§r. It can be filled with air and goes into diving gear."
+		""
+		"A press and a kelp farm cover the supply. Make several, as diving and ballast depend on it."
 	]
 	quest.5A0100000000002E.title: "Membrane"
 	quest.5A0100000000002F.quest_desc: [
 		"§eUp and down§r"
 		""
 		"The §aBallast Tank§r keeps a submarine afloat; fill it with water to sink. Engineer's Goggles show its capacity."
+		""
+		"It takes andesite alloy, iron sheets and a fluid tank. Spread tanks evenly so the hull rises and sinks level."
 	]
 	quest.5A0100000000002F.title: "Ballast Tank"
 	quest.5A01000000000030.quest_desc: [
 		"§eBallast outlet§r"
 		""
 		"The §aBallast Vent§r is a cheap copper outlet for the tank system."
+		""
+		"It only needs a copper block and nugget. Try your ballast system in shallow water before taking the submarine deep."
 	]
 	quest.5A01000000000030.title: "Ballast Vent"
 	quest.5A01000000000031.quest_desc: [
 		"§eWindows that hold§r"
 		""
 		"§aPressurized Glass§r stands up to deep water pressure. Plain glass is a poor choice on a submarine."
+		""
+		"Made of glass and an industrial iron block. Use it for every hull window: one weak pane can ruin the trip."
 	]
 	quest.5A01000000000031.title: "Pressure Glass"
 	quest.5A01000000000032.quest_desc: [
 		"§eUnderwater drive§r"
 		""
 		"The §aWater Thruster§r combines a pump, copper and a propeller to move a submarine underwater."
+		""
+		"The recipe joins a mechanical pump, a copper block and a propeller. Place them facing opposite ways if you also want to reverse and turn."
 	]
 	quest.5A01000000000032.title: "Water Thruster"
 	quest.5A01000000000033.quest_desc: [
 		"§eAir from water§r"
 		""
 		"The §aElectrolyzer§r gets oxygen out of water, essential for long dives."
+		""
+		"It takes glass, a spring, a copper block and an electron tube. Keep power and water supplied on board so it never stops mid-dive."
 	]
 	quest.5A01000000000033.title: "Electrolyzer"
 	quest.5A01000000000034.quest_desc: [
 		"§eBreathe on board§r"
 		""
 		"The §aOxygen Diffuser§r spreads air inside the vessel so you need not surface."
+		""
+		"It works with the electrolyzer that makes the oxygen. Place it in the room the crew uses most and test it before going deep."
 	]
 	quest.5A01000000000034.title: "Oxygen Diffuser"
 	quest.5A01000000000035.quest_desc: [
 		"§eAgainst the pressure§r"
 		""
 		"The §aDiving Chestplate§r is part of the copper suit. The full suit holds to 280 m; without it pressure hurts past 120 m."
+		""
+		"Made of copper and andesite alloy. Gather all four suit pieces before diving and check the air in your backtank."
 	]
 	quest.5A01000000000035.title: "Diving Suit"
 	quest.5A01000000000036.quest_desc: [
 		"§eSee in the dark§r"
 		""
 		"The §aSonar§r reveals what hides in the dark sea. Bring it before exploring the deep."
+		""
+		"It uses an amethyst shard, a transmitter, brass and copper sheets and a precision mechanism. Turn to it when hunting wrecks and ruins, where sight is short."
 	]
 	quest.5A01000000000036.title: "Sonar"
 	quest.5A01000000000037.quest_desc: [
 		"§eInto the Abyss§r"
 		""
 		"§aReach the abyssal biome§r to complete this. The §aBarometer§r helps you watch your depth; take the full suit and a working ballast."
+		""
+		"The barometer is made of pressurized glass, a water bucket and industrial iron. Note your coordinates so you can get back to your surface ship."
 	]
 	quest.5A01000000000037.title: "The Abyss"
 	quest.5A0100000000008E.quest_desc: [
+		"§eHook and pull§r"
+		""
 		"Left-click fires. Stuck in a block, hold it again to haul yourself up; right-click drags in your catch."
+		""
+		"The hook also helps retrieve things and close in on another ship. Practise your aim near the ground before using it over the sea."
 	]
 	quest.5A0100000000008E.title: "Harpoon"
 	quest.5A0100000000008F.quest_desc: [
+		"§eRope bridge§r"
+		""
 		"Wind it with rotation, fire with redstone. The rope can be walked on to board another ship."
+		""
+		"Think of it as a bridge fired from afar: ideal for boarding. Reel the rope in before manoeuvring so the two boats do not snag."
 	]
 	quest.5A0100000000008F.title: "Plunger Cannon"
 	quest.5A01000000000090.quest_desc: [
+		"§eLight ahead§r"
+		""
 		"Power it with redstone to light the way. Right-click to set colour, brightness, angle and range."
+		""
+		"Mount it on the bow to sail at night and spot rocks and shores in time. A redstone switch saves effort."
 	]
 	quest.5A01000000000090.title: "Headlight"
 }

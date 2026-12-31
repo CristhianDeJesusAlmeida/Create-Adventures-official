@@ -435,48 +435,64 @@
 		"§eArmazenamento DISK§r"
 		""
 		"A §aCarcaça DISK§r é a base dos discos do AE2 Things. Leva vidro de quartzo, netherita e ametista: planeje o material antes."
+		""
+		"Feita na bancada com vidro de quartzo, redstone, netherita e ametista. Uma carcaça vira a base de qualquer tamanho de disco, então faça conforme for precisando."
 	]
 	quest.5A0100000000004C.title: "Carcaça DISK"
 	quest.5A0100000000004D.quest_desc: [
 		"§eO primeiro disco§r"
 		""
 		"Junte a carcaça a um componente de 1k. O §aDISK 1k§r vai no drive do ME como uma célula e é um bom teste do sistema."
+		""
+		"Use um componente de armazenamento de 1k do AE2 na montagem. Comece guardando nele itens variados de pouca quantidade e veja como a rede se comporta antes de investir nos maiores."
 	]
 	quest.5A0100000000004D.title: "DISK 1k"
 	quest.5A0100000000004E.quest_desc: [
 		"§eMuito mais espaço§r"
 		""
 		"O §aDISK 64k§r usa o componente de 64k. Vale quando a sua rede já acumula grandes quantidades."
+		""
+		"Pede o componente de 64k, que já exige uma produção organizada de processadores. Deixe os itens em massa, como pedra e minérios, nos discos maiores."
 	]
 	quest.5A0100000000004E.title: "DISK 64k"
 	quest.5A0100000000004F.quest_desc: [
 		"§ePadrões à distância§r"
 		""
 		"O §aTerminal de Codificação sem Fio§r deixa você criar padrões de autocrafting sem voltar até a base."
+		""
+		"Junte o receptor sem fio, o terminal de codificação e uma célula de energia densa. Depois é só vinculá-lo à rede e manter a bateria carregada."
 	]
 	quest.5A0100000000004F.title: "Codificação sem Fio"
 	quest.5A01000000000050.quest_desc: [
 		"§eProvedores no bolso§r"
 		""
 		"O §aTerminal de Acesso a Padrões sem Fio§r mostra os provedores da rede para você trocar padrões de onde estiver."
+		""
+		"A receita usa o receptor sem fio, o terminal de acesso a padrões e uma célula de energia densa. Muito útil quando as máquinas de autocrafting ficam longe de onde você está."
 	]
 	quest.5A01000000000050.title: "Acesso a Padrões"
 	quest.5A01000000000051.quest_desc: [
 		"§eColeta automática§r"
 		""
 		"O §aCartão Ímã§r é uma melhoria do terminal de crafting sem fio: os itens do chão vêm até você. Ótimo para minerar."
+		""
+		"É feito com bloco de redstone, plano de aniquilação, lápis, ferro e um cartão avançado. Coloque o cartão no terminal e ajuste o que ele deve recolher para não encher a rede de lixo."
 	]
 	quest.5A01000000000051.title: "Cartão Ímã"
 	quest.5A01000000000052.quest_desc: [
 		"§eSem limite de alcance§r"
 		""
 		"Com o §aCartão de Ponte Quântica§r, o terminal sem fio se conecta a uma ponte quântica e funciona em qualquer distância."
+		""
+		"Precisa de um anel quântico, um elo quântico e um cartão avançado. Monte antes a ponte quântica na base, porque o cartão só funciona ligado a ela."
 	]
 	quest.5A01000000000052.title: "Ponte Quântica"
 	quest.5A01000000001006.quest_desc: [
 		"§eEntenda a sua rede§r"
 		""
 		"O §aAnalisador de Rede§r mostra canais e conexões da rede ME. Use quando um aparelho fica sem canal e você não sabe o motivo."
+		""
+		"Leve o analisador na mão quando a rede crescer. Ver as ligações ajuda a achar cabos sobrecarregados e a planejar onde colocar o próximo controlador ou cabo denso."
 	]
 	quest.5A01000000001006.title: "Analisador de Rede"
 }

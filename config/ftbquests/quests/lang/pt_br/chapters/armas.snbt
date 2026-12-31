@@ -259,66 +259,88 @@
 		"§eCataclysm vira arsenal§r"
 		""
 		"Os lingotes de metal antigo agora fazem armas do Simply Swords, em 15 formatos. A §aespada longa§r é um bom começo."
+		""
+		"Basta cabo de madeira e lingote de metal antigo, conforme o formato da arma. Veja no JEI os 15 desenhos e escolha alcance, velocidade ou dano."
 	]
 	quest.5A01000000000001.title: "Lâmina de Metal Antigo"
 	quest.5A01000000000002.quest_desc: [
 		"§eAço Negro§r"
 		""
 		"O aço negro do Cataclysm também serve para os 15 formatos. Escolha o que combina com o seu jeito de lutar."
+		""
+		"O aço negro vem do conteúdo do Cataclysm. Vale testar um formato diferente do anterior para descobrir com qual o Epic Fight agrada mais."
 	]
 	quest.5A01000000000002.title: "Aço Negro"
 	quest.5A01000000000003.quest_desc: [
 		"§eWitherita§r"
 		""
 		"Com lingotes de §awitherita§r e cabos você forja outra linha de armas. Exige material de chefe, então planeje a luta."
+		""
+		"A receita usa cabos de madeira e lingotes de witherita. Guarde alguns lingotes para reparos antes de gastar todos."
 	]
 	quest.5A01000000000003.title: "Witherita"
 	quest.5A01000000000004.quest_desc: [
 		"§eMelhoria de Cúrsio§r"
 		""
 		"Na mesa de ferraria junte a arma de §anetherita§r, o lingote de cúrsio e o molde de cúrsio."
+		""
+		"A arma base de netherita é consumida e vira a versão de cúrsio. Confira os encantamentos antes e use o molde com cuidado, porque ele é raro."
 	]
 	quest.5A01000000000004.title: "Cúrsio"
 	quest.5A01000000000005.quest_desc: [
 		"§eMelhoria de Ignício§r"
 		""
 		"Na mesa de ferraria junte a arma de §anetherita§r, o lingote de ignício e o molde de ignício."
+		""
+		"Mesma lógica do cúrsio, com o ignício do chefe de fogo. Escolha com calma qual formato de arma vai receber a melhoria."
 	]
 	quest.5A01000000000005.title: "Ignício"
 	quest.5A01000000000006.quest_desc: [
 		"§eChave que corta§r"
 		""
 		"A §aEspada do Criador§r sai de uma linha de montagem sequencial a partir da chave inglesa e ainda funciona como chave. Ao atacar, ela repõe ar no tanque das costas."
+		""
+		"A base é a chave inglesa mais chapas de latão, passando pela esteira várias vezes. Também tem golpes próprios no modo de combate do Epic Fight."
 	]
 	quest.5A01000000000006.title: "Espada do Criador"
 	quest.5A01000000000007.quest_desc: [
 		"§eVersão de netherita§r"
 		""
 		"Leve a espada do criador à mesa de ferraria com netherita: mais forte, mantendo as funções de chave."
+		""
+		"Precisa do molde de netherita como qualquer melhoria desse tipo. Faça depois de ter encantado a original, para não refazer o trabalho."
 	]
 	quest.5A01000000000007.title: "Criador de Netherita"
 	quest.5A01000000000008.quest_desc: [
 		"§eEscudo que gira§r"
 		""
 		"O §aEscudo Engrenagem§r é feito de tábuas e eixo. A tecla de rotação o faz girar cada vez mais rápido; um tanque nas costas acelera isso."
+		""
+		"Receita barata, boa para começar. Arremesse ou gire para manter inimigos longe enquanto recupera fôlego."
 	]
 	quest.5A01000000000008.title: "Escudo Engrenagem"
 	quest.5A01000000000009.quest_desc: [
 		"§eGuarde energia e esmague§r"
 		""
 		"A §aMaça de Volante§r nasce da maça vanilla. Segure o botão direito para acumular energia e solte para avançar esmagando quem estiver no caminho."
+		""
+		"Junte a maça, o núcleo pesado e um volante de inércia na linha de montagem. Carregue antes de pular no meio dos inimigos e cuide para não avançar em um buraco."
 	]
 	quest.5A01000000000009.title: "Maça de Volante"
 	quest.5A0100000000000A.quest_desc: [
 		"§eGancho de sapo§r"
 		""
 		"O §aGancho Sapo§r puxa você até blocos distantes com o botão direito. Feito com frogport, óculos, linha e slime."
+		""
+		"Serve para subir penhascos, atravessar vãos e voltar a bordo de uma nave. Pratique em lugar baixo antes de confiar nele nas alturas."
 	]
 	quest.5A0100000000000A.title: "Gancho Sapo"
 	quest.5A0100000000000B.quest_desc: [
 		"§eExiba sua lâmina§r"
 		""
 		"O §aPedestal§r guarda e mostra a sua espada. Ótimo para decorar a oficina."
+		""
+		"Feito de liga de andesito, carcaça e engrenagem. Coloque vários em fila para montar um arsenal com as armas que você já venceu."
 	]
 	quest.5A0100000000000B.title: "Pedestal"
 }

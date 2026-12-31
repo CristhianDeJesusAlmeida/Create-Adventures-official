@@ -323,48 +323,64 @@
 		"§eIce and claws§r"
 		""
 		"§aDefeat Skor the Yeti§r in his hideout. The ice gauntlet freezes targets on hit."
+		""
+		"The fight is easier with good armour, strong food and room to retreat. The gauntlet also has a sneak and right-click release effect."
 	]
 	quest.5A0100000000000C.title: "Skor, the Yeti"
 	quest.5A0100000000000D.quest_desc: [
 		"§eUnder the sand§r"
 		""
 		"§aDefeat Sirok the Sandworm§r in its nest. The sandworm gauntlet shoots poison while right-click is held."
+		""
+		"Bring a cure for poison and do not fight cornered. The worm vanishes into the sand, so keep moving."
 	]
 	quest.5A0100000000000D.title: "Sirok, the Sandworm"
 	quest.5A0100000000000E.quest_desc: [
 		"§eDuel below§r"
 		""
 		"§aDefeat Helvar§r in the underworld arena. His sword throws a powerful slash on right-click."
+		""
+		"It is a sword duel: watch the swings, dodge and strike in the opening. The Tab roll helps a lot here."
 	]
 	quest.5A0100000000000E.title: "Helvar, the Knight"
 	quest.5A0100000000000F.quest_desc: [
 		"§eSea monster§r"
 		""
 		"§aDefeat Nerakyss the Kraken§r; look for its ship at sea. The teeth become special weapons."
+		""
+		"Go by boat or submarine with supplies and a return point. Keep the teeth: three make the trident and others the tentacle."
 	]
 	quest.5A0100000000000F.title: "Nerakyss, the Kraken"
 	quest.5A01000000000010.quest_desc: [
 		"§eThe dragon tower§r"
 		""
 		"§aDefeat Ashlord§r in the dragon tower. Bring fire resistance."
+		""
+		"A bow or magic helps while it flies. Take blocks to climb the tower and a totem if you have one."
 	]
 	quest.5A01000000000010.title: "Ashlord, the Dragon"
 	quest.5A01000000000011.quest_desc: [
 		"§eBone armor§r"
 		""
 		"Use dragon bones to make the §achestplate§r. A prize worthy of the fight."
+		""
+		"The bones come from beating the dragon. Enchant the chestplate with protection and keep it repaired."
 	]
 	quest.5A01000000000011.title: "Dragon Bones"
 	quest.5A01000000000012.quest_desc: [
 		"§eLegendary trident§r"
 		""
 		"Three teeth and two sticks make the §aKraken Trident§r, which damages and pulls nearby foes on impact."
+		""
+		"Throw it into a group to pull foes together and hit them all after."
 	]
 	quest.5A01000000000012.title: "Kraken Trident"
 	quest.5A01000000000013.quest_desc: [
 		"§eLiving pull§r"
 		""
 		"The §aUndying Tentacle§r hooks you to a block, or drags a creature to you."
+		""
+		"It works as a climbing and combat hook. Sneak to use the other function listed in its tooltip."
 	]
 	quest.5A01000000000013.title: "Undying Tentacle"
 }

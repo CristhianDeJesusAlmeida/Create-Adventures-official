@@ -279,90 +279,120 @@
 		"§ePath of Fire§r"
 		""
 		"Foci strengthen one element. The §aLesser Fire Focus§r is imbued with fire essence, amethyst and gold."
+		""
+		"Wear it in an accessory slot and pick the element you use most. Fire essence is what defines this focus."
 	]
 	quest.5A01000000000038.title: "Lesser Fire Focus"
 	quest.5A01000000000039.quest_desc: [
 		"§ePath of Water§r"
 		""
 		"The §aLesser Water Focus§r boosts water spells. Same recipe, with water essence."
+		""
+		"Good for sea explorers who use water spells. It only matters if your spells belong to that element."
 	]
 	quest.5A01000000000039.title: "Lesser Water Focus"
 	quest.5A0100000000003A.quest_desc: [
 		"§ePath of Air§r"
 		""
 		"The §aLesser Air Focus§r favors wind and movement spells. Imbue it with air essence."
+		""
+		"It pairs with leap, movement and push spells. Great if you like mobility."
 	]
 	quest.5A0100000000003A.title: "Lesser Air Focus"
 	quest.5A0100000000003B.quest_desc: [
 		"§ePath of Earth§r"
 		""
 		"The §aLesser Earth Focus§r favors earth spells. Imbue it with earth essence."
+		""
+		"It pairs with breaking and terrain spells. Handy for magical mining."
 	]
 	quest.5A0100000000003B.title: "Lesser Earth Focus"
 	quest.5A0100000000003C.quest_desc: [
 		"§eMaster the elements§r"
 		""
 		"The §aMark of Mastery§r combines the Wilden tribute and every essence. It unlocks the greater foci and elemental armors."
+		""
+		"The Wilden tribute comes from the Ars Nouveau Wilden boss, so prepare for the fight. The essences come from imbuement, one of each."
 	]
 	quest.5A0100000000003C.title: "Mark of Mastery"
 	quest.5A0100000000003D.quest_desc: [
 		"§eGreater focus§r"
 		""
 		"With the Mark of Mastery, upgrade your focus in the enchanting apparatus. The other elements follow the same recipe."
+		""
+		"Put the lesser focus in the apparatus with the mark on the pedestals. The greater one replaces the lesser, so you do not need both."
 	]
 	quest.5A0100000000003D.title: "Focus of Fire"
 	quest.5A0100000000003E.quest_desc: [
 		"§eLess clutter§r"
 		""
 		"The §aCurio Bag§r stores the curios you are not wearing. Cheap: a chest and magebloom fiber."
+		""
+		"A practical way to carry pieces for different situations, such as diving and combat, and swap when needed."
 	]
 	quest.5A0100000000003E.title: "Trinkets Pouch"
 	quest.5A0100000000003F.quest_desc: [
 		"§eMagic mirror§r"
 		""
 		"The §aSpell Mirror§r is made in the enchanting apparatus with archwood, quartz, gold and source."
+		""
+		"Set up the enchanting apparatus with pedestals around it first. Read the item tooltip to see how to use it."
 	]
 	quest.5A0100000000003F.title: "Spell Mirror"
 	quest.5A01000000000040.quest_desc: [
 		"§eStarbuncle fashion§r"
 		""
 		"The §aStar Hat§r dresses up your helper. Pure style and easy to make."
+		""
+		"Made with magebloom fiber and black wool. Use it to tell apart starbuncles with different jobs."
 	]
 	quest.5A01000000000040.title: "Starbuncle Hat"
 	quest.5A01000000000041.quest_desc: [
 		"§eMining starbuncle§r"
 		""
 		"Give a starbuncle the §aMiner Helmet§r to change its job and put it to mine."
+		""
+		"The base is a leather helmet with iron and gold. After equipping it, watch the helper for a while to check its work area."
 	]
 	quest.5A01000000000041.title: "Starminer"
 	quest.5A01000000000042.quest_desc: [
 		"§eBuilder starbuncle§r"
 		""
 		"With the §aBuilder§r item, a starbuncle places blocks for you."
+		""
+		"It takes a dispenser and gold nuggets. Supply blocks in a reachable chest and start with simple builds."
 	]
 	quest.5A01000000000042.title: "Starbuilder"
 	quest.5A01000000000043.quest_desc: [
 		"§eMagic fluids§r"
 		""
 		"The §aFluid Jar§r stores liquids the Ars Nouveau way. It is the base of the fluid pieces."
+		""
+		"Made with blue archwood log, glass, gold and water essence. Make a few, since the bucket and condenser use the jar."
 	]
 	quest.5A01000000000043.title: "Fluid Jar"
 	quest.5A01000000000044.quest_desc: [
 		"§eLiving transport§r"
 		""
 		"The §aStar Bucket§r makes starbuncles carry fluids between containers."
+		""
+		"It is made in the enchanting apparatus from the jar and gold nuggets. Set source and destination as with other starbuncle jobs."
 	]
 	quest.5A01000000000044.title: "Starbucket"
 	quest.5A01000000000045.quest_desc: [
 		"§eLiquid source§r"
 		""
 		"The §aSource Condenser§r turns Source from jars into a stable fluid and fills tanks below. The Dominion Wand links a specific jar."
+		""
+		"Without a linked jar it pulls from all nearby jars. Put a tank right below it to receive the fluid."
 	]
 	quest.5A01000000000045.title: "Source Condenser"
 	quest.5A01000000001007.quest_desc: [
 		"§eMagic into rotation§r"
 		""
 		"The §aStarbuncle Wheel§r has a starbuncle generate rotation for Create. A friendly bridge between both mods."
+		""
+		"The recipe joins a starbuncle charm and a water wheel. Good for small machines where there is no water or wind."
 	]
 	quest.5A01000000001007.title: "Starbuncle Wheel"
 }

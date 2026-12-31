@@ -357,42 +357,56 @@
 		"§eMonte sem trabalho§r"
 		""
 		"O §aPosicionador de Moldura§r constrói a estrutura de máquinas compatíveis: agachado, clique com o botão direito na máquina."
+		""
+		"Junte um bloco de moldura de máquina e um motor. Ter as molduras no inventário é o que permite completar a estrutura."
 	]
 	quest.5A01000000000046.title: "Posicionador de Moldura"
 	quest.5A01000000000047.quest_desc: [
 		"§eMais velocidade§r"
 		""
 		"O §aAddon de Velocidade Nível 2§r é montado no assembler a partir do addon comum. Os níveis vão até 9."
+		""
+		"Montado no assembler com o addon comum, bloco de bioaço e extensor. Cuidado: mais velocidade costuma pedir mais energia."
 	]
 	quest.5A01000000000047.title: "Velocidade Nível 2"
 	quest.5A01000000000048.quest_desc: [
 		"§eMenos energia§r"
 		""
 		"O §aAddon de Eficiência Nível 2§r reduz o consumo da máquina. Útil quando os geradores não dão conta."
+		""
+		"Usa extensor, addon de eficiência, bloco de electrum, chapa plástica e silício. Priorize nas máquinas que ficam ligadas o tempo todo."
 	]
 	quest.5A01000000000048.title: "Eficiência Nível 2"
 	quest.5A01000000000049.quest_desc: [
 		"§eVárias de uma vez§r"
 		""
 		"O §aAddon de Processamento Nível 2§r faz a máquina processar mais por ciclo."
+		""
+		"Leva o addon comum, electrum e extensor no assembler. Garanta entrada e saída rápidas, ou a máquina vai esperar item."
 	]
 	quest.5A01000000000049.title: "Processamento Nível 2"
 	quest.5A0100000000004A.quest_desc: [
 		"§eMais reserva§r"
 		""
 		"O §aAddon Capacitor Nível 2§r aumenta a energia que a máquina guarda."
+		""
+		"Feito com o capacitor comum, bloco de energite e extensor. Útil quando a geração oscila."
 	]
 	quest.5A0100000000004A.title: "Capacitor Nível 2"
 	quest.5A0100000000004B.quest_desc: [
 		"§eEntre dimensões§r"
 		""
 		"Encaixe o §aAddon Interdimensional§r num porto de drones para que eles viajem entre dimensões. É peça de fim de jogo."
+		""
+		"Pede electrum, compensador de Heisenberg, motor de computação avançada e pérola do Fim. Teste com uma carga pequena antes de confiar tudo aos drones."
 	]
 	quest.5A0100000000004B.title: "Entre Dimensões"
 	quest.5A01000000001008.quest_desc: [
 		"§eApague um buraco negro§r"
 		""
 		"O §aDeslocador§r é caro. Segure um em cada mão e clique com o botão direito num buraco negro para removê-lo."
+		""
+		"Um bloco de netherita entra na receita. Use longe da base e pense bem, porque o buraco negro some."
 	]
 	quest.5A01000000001008.title: "Deslocador de Buraco Negro"
 }

@@ -3,84 +3,112 @@
 		"§eFind biomes§r"
 		""
 		"The §aNature's Compass§r lists biomes and points the way to the one you pick."
+		""
+		"After picking a biome, follow the needle and note the coordinates. Great for finding specific resources."
 	]
 	quest.5A01000000000068.title: "Nature's Compass"
 	quest.5A01000000000069.quest_desc: [
 		"§eFind structures§r"
 		""
 		"The §aExplorer's Compass§r searches for structures, bosses included. Essential for adventuring."
+		""
+		"It works like the biome compass, but for buildings. Use it to locate the boss lairs of the Adventure chapter."
 	]
 	quest.5A01000000000069.title: "Explorer's Compass"
 	quest.5A01000000001004.quest_desc: [
 		"§eSmarter woodwork§r"
 		""
 		"The §aSawmill§r is a dedicated station for cutting wood into planks, stairs and more."
+		""
+		"It takes slabs, fences, a stick and iron. It uses less wood than a crafting table for many pieces, great for builders."
 	]
 	quest.5A01000000001004.title: "Sawmill"
 	quest.5A01000000001005.quest_desc: [
 		"§eChart the roads§r"
 		""
 		"Use the §aCharting Map§r to record a path by walking it. Build the route from road blocks (dirt path, bricks, polished stone) or the mod reports an underdeveloped region. Then link a sign near it."
+		""
+		"The charting map is cheap: a map, ink sac, feather and string. After travelling there is a short fatigue before the next trip."
 	]
 	quest.5A01000000001005.title: "Road Map"
 	quest.5A01000000000060.quest_desc: [
 		"§eYour backpack§r"
 		""
 		"Leather, string and iron make the §aBackpack§r. Extra slots are unlocked on its screen with XP levels or Unlock Tokens."
+		""
+		"The recipe is leather around an iron ingot with string on the sides. It can grow a lot, so unlock it little by little."
 	]
 	quest.5A01000000000060.title: "Plain Backpack"
 	quest.5A01000000000061.quest_desc: [
 		"§eHang it up§r"
 		""
 		"The §aBackpack Shelf§r holds your backpack at home. One craft gives four."
+		""
+		"Made with oak slabs and sticks. The backpack stays there and you take it when you head out again."
 	]
 	quest.5A01000000000061.title: "Backpack Shelf"
 	quest.5A01000000000062.quest_desc: [
 		"§eAutomate it§r"
 		""
 		"The §aBackpack Dock§r takes copper and a hopper and hooks the backpack into your automation."
+		""
+		"It takes planks at the corners, copper and a hopper. Use it to unload ores automatically when you get home."
 	]
 	quest.5A01000000000062.title: "Backpack Dock"
 	quest.5A01000000000063.quest_desc: [
 		"§eBuild fast§r"
 		""
 		"The §aIron Stick§r places many blocks at once, extending the face you look at."
+		""
+		"Cheap: an iron ingot and two sticks. Keep blocks in your inventory; the undo key fixes mistakes."
 	]
 	quest.5A01000000000063.title: "Construction Stick"
 	quest.5A01000000000064.quest_desc: [
 		"§eMore reach§r"
 		""
 		"The §aDiamond Stick§r places more blocks per click than the iron one."
+		""
+		"Same recipe as the iron one, with a diamond. Worth it once walls and floors get large."
 	]
 	quest.5A01000000000064.title: "Diamond Stick"
 	quest.5A01000000000065.quest_desc: [
 		"§eThe best stick§r"
 		""
 		"The §aNetherite Stick§r places the most blocks. For big builds."
+		""
+		"It uses a netherite ingot. Only make it if building is one of your main activities."
 	]
 	quest.5A01000000000065.title: "Netherite Stick"
 	quest.5A01000000000066.quest_desc: [
 		"§eBuild in mid-air§r"
 		""
 		"Apply the §aAngel Template§r to your stick at the smithing table. It places on the far side and, with the block in your off hand, in mid-air."
+		""
+		"Glass, feathers and gold make the template. Very handy for starting bridges without scaffolding."
 	]
 	quest.5A01000000000066.title: "Angel Template"
 	quest.5A01000000000067.quest_desc: [
 		"§ePortable workbench§r"
 		""
 		"The §aCrafting Table on a Stick§r opens crafting anywhere. Other stations have versions too."
+		""
+		"A crafting table and a stick. Keep it on the hotbar to craft in caves and on board."
 	]
 	quest.5A01000000000067.title: "Table on a Stick"
 	quest.5A01000000001001.quest_desc: [
 		"§eNo clutter§r"
 		""
 		"The §aItem Trash Can§r voids spare items and has a filter for up to 9. Mind what you put in."
+		""
+		"Stone, cobblestone and a wooden chest. Put it at a farm output so the overflow does not clog things."
 	]
 	quest.5A01000000001001.title: "Trash Can"
 	quest.5A01000000001002.quest_desc: [
 		"§eAll in one§r"
 		""
 		"The §aUltimate Trash Can§r merges the three cans and voids items, fluids and energy."
+		""
+		"Just combine the three finished cans. Saves room in machine halls."
 	]
 	quest.5A01000000001002.title: "Ultimate Trash Can"
 }

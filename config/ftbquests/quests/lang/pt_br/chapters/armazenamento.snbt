@@ -477,6 +477,8 @@
 		"§eFôlego na mochila§r"
 		""
 		"O §aUpgrade de Ar Pressurizado§r transforma um tanque de cobre em melhoria de mochila. Ocupa parte do inventário e é recarregado com a mochila colocada e ligada à rotação."
+		""
+		"Junte o tanque de cobre com o molde de upgrade de tanque. Ótimo para quem mergulha muito e não quer ocupar o slot do peito com o tanque."
 	]
 	quest.5A01000000001003.title: "Ar na Mochila"
 }

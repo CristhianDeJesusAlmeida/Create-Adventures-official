@@ -259,48 +259,64 @@
 		"§eCozinha de chefe§r"
 		""
 		"O Cataclysm Delight leva os chefes para a mesa. Comece pela §aFaca de Metal Antigo§r."
+		""
+		"Feita com um graveto e lingote de metal antigo. A faca do Farmer's Delight é útil para cortar ingredientes e colher mais."
 	]
 	quest.5A01000000000053.title: "Faca de Metal Antigo"
 	quest.5A01000000000054.quest_desc: [
 		"§eCarne de ametista§r"
 		""
 		"Asse a carne do caranguejo de ametista. Ela serve de comida e de ingrediente."
+		""
+		"Uma fornalha comum resolve. Guarde algumas prontas, pois o sanduíche é o passo seguinte."
 	]
 	quest.5A01000000000054.title: "Caranguejo de Ametista"
 	quest.5A01000000000055.quest_desc: [
 		"§eLanche reforçado§r"
 		""
 		"Pão, caranguejo cozido, folha verde e tomate formam um §asanduíche§r ótimo para levar em expedições."
+		""
+		"É montado na bancada, sem panela. Precisa de horta de tomate e folhas, boa razão para começar uma plantação."
 	]
 	quest.5A01000000000055.title: "Sanduíche de Caranguejo"
 	quest.5A01000000000056.quest_desc: [
 		"§eDo mar para a panela§r"
 		""
 		"O §aPeixe-leão Grelhado§r vai na panela com frutas vermelhas e repolho."
+		""
+		"Use a panela de cozimento sobre fogo, como nas outras receitas do Farmer's Delight. O peixe-leão vem do mar."
 	]
 	quest.5A01000000000056.title: "Peixe-leão Grelhado"
 	quest.5A01000000000057.quest_desc: [
 		"§eSopa de coral§r"
 		""
 		"Cozinhe um pedaço de coral com molho de tomate para o §aEnsopado de Coral§r."
+		""
+		"O molho de tomate é feito antes, então prepare alguns de reserva. O pedaço de coral vem do Cataclysm."
 	]
 	quest.5A01000000000057.title: "Ensopado de Coral"
 	quest.5A01000000000058.quest_desc: [
 		"§eSobremesa sombria§r"
 		""
 		"A mandíbula do vazio, com gelo e açúcar, vira o §aPicolé do Vazio§r."
+		""
+		"Gelo e açúcar são fáceis; o difícil é a mandíbula. Faça quando já estiver enfrentando as criaturas do vazio."
 	]
 	quest.5A01000000000058.title: "Picolé do Vazio"
 	quest.5A01000000000059.quest_desc: [
 		"§eBanquete monstruoso§r"
 		""
 		"O §aChifre Glaceado§r leva o chifre monstruoso, mel, frutas e arroz. Um prato para comemorar a vitória."
+		""
+		"Precisa também de tigela. Coma antes da próxima luta grande, e não como lanche qualquer."
 	]
 	quest.5A01000000000059.title: "Chifre Glaceado"
 	quest.5A0100000000005A.quest_desc: [
 		"§ePrato dos campeões§r"
 		""
 		"O §aEnsopado do Coração de Maledictus§r exige ter vencido o chefe. Cozinhe com molho de tomate."
+		""
+		"O coração é único para quem derrota o Maledictus, então cozinhe quando for realmente usar o bônus."
 	]
 	quest.5A0100000000005A.title: "Coração de Maledictus"
 }

@@ -3,132 +3,176 @@
 		"§eUnderground clues§r"
 		""
 		"The §aCave Tablet§r is found in structures such as underground cabins and points to a rare cave."
+		""
+		"Without a tablet you may search for hours, so check underground cabins while mining. It is also an ingredient of the compendium."
 	]
 	quest.5A0100000000006A.title: "Cave Tablet"
 	quest.5A0100000000006B.quest_desc: [
 		"§eRecord your finds§r"
 		""
 		"A book, a tablet and a gold nugget make the §aCave Compendium§r, where your knowledge of rare biomes is recorded."
+		""
+		"Once crafted, open it to read about each rare cave before going. Knowing what lives there avoids nasty surprises."
 	]
 	quest.5A0100000000006B.title: "Cave Compendium"
 	quest.5A0100000000006C.quest_desc: [
 		"§eMagnetic Caves§r"
 		""
 		"§aFind the Magnetic Caves.§r Neodymium comes from there and becomes an ingot with iron."
+		""
+		"Use a cave tablet to learn the direction. Keep an eye on your metal gear and mark the way back."
 	]
 	quest.5A0100000000006C.title: "Magnetic Caves"
 	quest.5A0100000000006D.quest_desc: [
 		"§eThe red magnet§r"
 		""
 		"§aScarlet Neodymium§r is one half of the magnetic pair. Keep it for gear that plays with pull and push."
+		""
+		"Raw scarlet ore comes from the Magnetic Caves. Gather plenty, since the resistor shield uses this one and the azure one."
 	]
 	quest.5A0100000000006D.title: "Scarlet Neodymium"
 	quest.5A0100000000006E.quest_desc: [
 		"§eThe blue magnet§r"
 		""
 		"§aAzure Neodymium§r pairs with the scarlet one and is made the same way, with an iron ingot."
+		""
+		"Raw azure ore also comes from the Magnetic Caves. Keep the two in separate chests so you do not mix them up when crafting."
 	]
 	quest.5A0100000000006E.title: "Azure Neodymium"
 	quest.5A0100000000006F.quest_desc: [
 		"§eMagnetic pulse§r"
 		""
 		"The §aResistor Shield§r releases a magnetic pulse on use. Sneak to reverse its polarity."
+		""
+		"The recipe needs both neodymium ingots and a heart of iron. The pulse helps push back anything that gets too close."
 	]
 	quest.5A0100000000006F.title: "Resistor Shield"
 	quest.5A01000000000070.quest_desc: [
 		"§eLand of dinosaurs§r"
 		""
 		"§aFind the Primordial Caves.§r It is a lost world, so go prepared."
+		""
+		"Find them with a cave tablet. The creatures there are large: have shelter, food and good armour before exploring."
 	]
 	quest.5A01000000000070.title: "Primordial Caves"
 	quest.5A01000000000071.quest_desc: [
 		"§eStone age hit§r"
 		""
 		"The §aPrimitive Club§r is slow but can stun its target. Made of heavy bone and cycad."
+		""
+		"Strike, step back and strike again, using the stun. Not ideal against groups, but good at holding one strong foe."
 	]
 	quest.5A01000000000071.title: "Primitive Club"
 	quest.5A01000000000072.quest_desc: [
 		"§eHead protection§r"
 		""
 		"The §aPrimordial Helmet§r uses tough hide and bones from the primordial creatures."
+		""
+		"It uses tough hide, a bone block and heavy bone, all tied to primordial creatures. Enchant it before hard fights."
 	]
 	quest.5A01000000000072.title: "Primordial Helmet"
 	quest.5A01000000000073.quest_desc: [
 		"§eThe volcanic giant§r"
 		""
 		"§aDefeat the Luxtructosaurus.§r Take fire resistance and plenty of food."
+		""
+		"Prepare open ground and an escape route, since the beast is huge. Fight from range when you can and bring a totem if you have one."
 	]
 	quest.5A01000000000073.title: "Luxtructosaurus"
 	quest.5A01000000000074.quest_desc: [
 		"§eRadioactive zone§r"
 		""
 		"§aFind the Toxic Caves.§r Radiation is the danger there, so bring protection."
+		""
+		"Enter carefully and do not linger near pools and waste. Your first goal is gathering material for the suit."
 	]
 	quest.5A01000000000074.title: "Toxic Caves"
 	quest.5A01000000000075.quest_desc: [
 		"§eRaw material§r"
 		""
 		"§aPolymer§r takes toxic paste, a radon bottle, sulfur dust and iron. It is the base of this biome's gear."
+		""
+		"Toxic paste and radon come from the Toxic Caves themselves. Make many plates at once, as the suit and the gun use a lot."
 	]
 	quest.5A01000000000075.title: "Polymer"
 	quest.5A01000000000076.quest_desc: [
 		"§eHazmat suit§r"
 		""
 		"Start with the §amask§r, made of polymer plates, and finish the suit before staying long."
+		""
+		"The other pieces also use polymer, so gather enough for the whole set. An incomplete suit protects less than you think."
 	]
 	quest.5A01000000000076.title: "Hazmat"
 	quest.5A01000000000077.quest_desc: [
 		"§eUranium shot§r"
 		""
 		"The §aRaygun§r combines polymer, a uranium rod and a fissile core. One of the flashiest weapons in the caves."
+		""
+		"It drains charge when fired, so carry spare uranium. Avoid using it inside your base or near things you care about."
 	]
 	quest.5A01000000000077.title: "Raygun"
 	quest.5A01000000000078.quest_desc: [
 		"§eThe biggest monster§r"
 		""
 		"§aDefeat Tremorzilla.§r A huge optional challenge: only go with endgame gear."
+		""
+		"Study its behaviour from a distance before starting. Take potions, plenty of arrows and a prepared return point."
 	]
 	quest.5A01000000000078.title: "Tremorzilla"
 	quest.5A01000000000079.quest_desc: [
 		"§eDeep down§r"
 		""
 		"§aFind the Abyssal Chasm.§r A diving helmet helps you stay down there."
+		""
+		"Use a cave tablet to locate it. A way to breathe and see underwater is essential."
 	]
 	quest.5A01000000000079.title: "Abyssal Chasm"
 	quest.5A0100000000007A.quest_desc: [
 		"§eDeep predator§r"
 		""
 		"§aDefeat the Hullbreaker.§r It is huge and optional; do not go without diving gear and a good weapon."
+		""
+		"Fight near a way out and do not get pinned against walls. A nearby submarine makes a good place to rest."
 	]
 	quest.5A0100000000007A.title: "Hullbreaker"
 	quest.5A0100000000007B.quest_desc: [
 		"§eRealm without light§r"
 		""
 		"§aFind the Forlorn Hollows.§r It is nearly pitch dark: bring torches, food and a way out."
+		""
+		"Place torches in a line to mark your route and stay away from ledges. The pure darkness gathered there becomes gear."
 	]
 	quest.5A0100000000007B.title: "Forlorn Hollows"
 	quest.5A0100000000007C.quest_desc: [
 		"§eOne arrow, many§r"
 		""
 		"The §aDreadbow§r turns a single arrow into a volley of dark arrows. Great against groups."
+		""
+		"Carry enough arrows and keep some distance so the volley spreads. It pairs well with the cloak of darkness."
 	]
 	quest.5A0100000000007C.title: "Dreadbow"
 	quest.5A0100000000007D.quest_desc: [
 		"§eWear the shadow§r"
 		""
 		"The §aCloak of Darkness§r is made of shadow silk and an occult gem. For those who master the Hollows."
+		""
+		"Shadow silk comes from Hollows creatures and the gem is rare, so make the cloak once you command the area."
 	]
 	quest.5A0100000000007D.title: "Cloak of Darkness"
 	quest.5A0100000000007E.quest_desc: [
 		"§eAll sweet§r"
 		""
 		"§aFind the Candy Cavity.§r Almost everything there is edible."
+		""
+		"Collect frostmint and candy canes while there, which make the spear. It is also a nice place for a screenshot."
 	]
 	quest.5A0100000000007E.title: "Candy Cavity"
 	quest.5A0100000000007F.quest_desc: [
 		"§eFrosty spear§r"
 		""
 		"The §aFrostmint Spear§r combines frostmint and candy canes and can chill several foes on impact."
+		""
+		"Throw it into a group to chill several at once, then finish with your melee weapon."
 	]
 	quest.5A0100000000007F.title: "Frostmint Spear"
 }

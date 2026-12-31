@@ -181,198 +181,272 @@
 		"§eMetal de propulsão§r"
 		""
 		"A §aPlatina§r é minerada e fundida. Ela é a base das peças avançadas, então vale guardar um estoque."
+		""
+		"Ela vira chapa na prensa e pepitas para o propulsor vetorial. Se for montar várias naves, vale montar uma linha de processamento para o minério."
 	]
 	quest.5A01000000000019.title: "Platina"
 	quest.5A0100000000001A.quest_desc: [
 		"§ePara a prensa§r"
 		""
 		"Passe o lingote na §aPrensa Mecânica§r para obter a §aChapa de Platina§r, usada no propulsor vetorial."
+		""
+		"A prensa mecânica do Create faz o trabalho sozinha se você levar os lingotes por esteira ou depósito. Guarde algumas, porque o passo seguinte pede platina em chapa e em pepita."
 	]
 	quest.5A0100000000001A.title: "Chapa de Platina"
 	quest.5A0100000000001B.quest_desc: [
 		"§eSustentação§r"
 		""
 		"As §aAsas§r são baratas: chapa de ferro, liga de andesito e pepitas. Use várias para dar forma à aeronave."
+		""
+		"Distribua as asas dos dois lados para a nave não pender. Elas são um bom lugar para testar formatos antes de gastar em motores caros."
 	]
 	quest.5A0100000000001B.title: "Asas"
 	quest.5A0100000000001C.quest_desc: [
 		"§eEmpuxo a fluido§r"
 		""
 		"O §aPropulsor§r queima combustível líquido levado por canos e bomba. É o primeiro motor de verdade da sua nave."
+		""
+		"Leva chapas de ferro e cobre, cano de fluido, bomba mecânica e carcaça de latão. Planeje o tanque de combustível junto com o motor e deixe espaço para os canos."
 	]
 	quest.5A0100000000001C.title: "Propulsor"
 	quest.5A0100000000001D.quest_desc: [
 		"§ePropulsor sólido§r"
 		""
 		"O §aPropulsor de Combustível Sólido§r é a alternativa para quem não quer queimar líquidos."
+		""
+		"Feito com chapas de cobre e ferro, liga de andesito, calha e cano. A calha na receita é a dica: alimente o propulsor com itens combustíveis."
 	]
 	quest.5A0100000000001D.title: "Combustível Sólido"
 	quest.5A0100000000001E.quest_desc: [
 		"§eForça a calor§r"
 		""
 		"O §aMotor Stirling§r é feito de chapas de cobre, engrenagem e eixo. Uma fonte compacta de rotação para levar a bordo."
+		""
+		"Ele é barato e serve como primeira fonte de força móvel. Teste em terra com eixos e engrenagens antes de embarcar, para conferir quanta carga ele aguenta."
 	]
 	quest.5A0100000000001E.title: "Motor Stirling"
 	quest.5A0100000000001F.quest_desc: [
 		"§ePropulsor avançado§r"
 		""
 		"O §aPropulsor Iônico§r pede acumulador e indutor de redstone do Simulated, além de um mecanismo de precisão. É um passo caro e avançado."
+		""
+		"Leva também chapas de latão, chapa reforçada e calha. Deixe para quando a produção de precisão já estiver automatizada, porque ele é a base do propulsor vetorial."
 	]
 	quest.5A0100000000001F.title: "Propulsor Iônico"
 	quest.5A01000000000020.quest_desc: [
 		"§eEmpuxo que aponta§r"
 		""
 		"O §aPropulsor Vetorial§r parte do iônico e usa um sensor gimbal para direcionar o empuxo, útil para manobras finas."
+		""
+		"Precisa de chapa e pepita de platina, um propulsor iônico pronto e um sensor gimbal. Coloque em pontos onde uma pequena correção de direção faça diferença."
 	]
 	quest.5A01000000000020.title: "Empuxo Vetorial"
 	quest.5A01000000000021.quest_desc: [
 		"§eInclinação por sinal§r"
 		""
 		"O §aAdaptador de Inclinação§r controla o ângulo com redstone. Combine com alavancas analógicas para ajustar aos poucos."
+		""
+		"A receita usa eixo de guindaste, engrenagem, carcaça de andesito, redstone e chapa de ferro. Faça testes parado no chão antes de ligar em uma superfície importante da nave."
 	]
 	quest.5A01000000000021.title: "Adaptador de Inclinação"
 	quest.5A01000000000022.quest_desc: [
 		"§eSeu painel de comando§r"
 		""
 		"A §aMesa de Controle§r recebe módulos e transmite os comandos por redstone link. Comece a cabine por ela."
+		""
+		"Pede redstone link, carcaça de latão, válvula eletrônica, transmissor e mecanismo de precisão. Escolha um lugar com boa visão, porque é dali que você vai pilotar."
 	]
 	quest.5A01000000000022.title: "Mesa de Controle"
 	quest.5A01000000000023.quest_desc: [
 		"§eCabine compacta§r"
 		""
 		"O §aSuporte de Controle§r é a versão menor, feita com carcaça de cobre. Cabe bem em veículos pequenos."
+		""
+		"Leva quase as mesmas peças da mesa, trocando a carcaça de latão pela de cobre. Boa escolha para um barco simples ou um carro que só precisa de poucos comandos."
 	]
 	quest.5A01000000000023.title: "Suporte de Controle"
 	quest.5A01000000000024.quest_desc: [
 		"§eAlavanca de encaixe§r"
 		""
 		"O §aMódulo de Alavanca§r se encaixa na mesa de controle e dá a você um comando analógico para a nave."
+		""
+		"É feito com uma alavanca analógica, carcaça de latão e transmissor. Cada módulo controla uma coisa, então dê um nome mental a cada um: potência, subida, freio."
 	]
 	quest.5A01000000000024.title: "Módulo de Alavanca"
 	quest.5A01000000000025.quest_desc: [
 		"§eQuadrante de potência§r"
 		""
 		"Quatro módulos de alavanca formam as §aManetes§r. Ótimo para controlar vários propulsores de uma vez."
+		""
+		"A receita só usa módulos de alavanca, então é uma evolução barata. Com os quatro lado a lado fica fácil equilibrar motores da esquerda e da direita."
 	]
 	quest.5A01000000000025.title: "Manetes"
 	quest.5A01000000000026.quest_desc: [
 		"§ePilotagem na mão§r"
 		""
 		"O §aJoystick§r é montado na bancada mecânica com latão e um mecanismo de precisão. Deixa a pilotagem bem mais natural."
+		""
+		"Leve redstone link, mecanismo de precisão, eixo e latão para as prensas mecânicas em grade. Depois de montado, encaixe na cabine onde a mão alcança."
 	]
 	quest.5A01000000000026.title: "Joystick"
 	quest.5A01000000000027.quest_desc: [
 		"§ePartes que se mexem§r"
 		""
 		"O §aServo Mecânico§r gira até um ângulo definido. Use para lemes, flaps e outras peças móveis."
+		""
+		"Usa mecanismo de precisão, câmbio sequencial, válvula eletrônica e latão. A tela dele mostra o ângulo atual, o que facilita acertar o curso de cada peça."
 	]
 	quest.5A01000000000027.title: "Servo Mecânico"
 	quest.5A01000000000028.quest_desc: [
 		"§eEstabilidade§r"
 		""
 		"Volante de inércia mais sensor gimbal formam o §aGiroscópio§r, que ajuda a manter a nave estável."
+		""
+		"Ele informa o estado de estabilidade quando você o consulta. Coloque perto do centro da nave e confira o resultado num voo curto e baixo."
 	]
 	quest.5A01000000000028.title: "Giroscópio"
 	quest.5A01000000000029.quest_desc: [
 		"§eAo mar§r"
 		""
 		"A §aVela de Navio§r é o começo da navegação: uma vela comum com linha. O vento faz o trabalho e não gasta combustível."
+		""
+		"Monte o mastro antes e deixe o caminho do vento livre. Para saber de onde ele sopra, o cata-vento mais adiante ajuda bastante."
 	]
 	quest.5A01000000000029.title: "Vela de Navio"
 	quest.5A0100000000002A.quest_desc: [
 		"§eDireção§r"
 		""
 		"Coloque o §aLeme§r na popa; as velas o usam para saber onde é a frente. Num mancal giratório, ele passa a virar o barco."
+		""
+		"A receita leva painel do Create Copycats e uma vela. Sem leme o barco anda, mas fica difícil fazer curvas com precisão perto do porto."
 	]
 	quest.5A0100000000002A.title: "Leme"
 	quest.5A0100000000002B.quest_desc: [
 		"§eQuando o vento falha§r"
 		""
 		"O §aMotor de Barco§r queima combustível para girar a hélice. Instale na popa, com a hélice dentro da água."
+		""
+		"Feito com alavanca, alto forno e hélice. Use para sair do porto, atracar e atravessar calmarias, e economize combustível quando o vento ajudar."
 	]
 	quest.5A0100000000002B.title: "Motor de Barco"
 	quest.5A0100000000002C.quest_desc: [
 		"§eParado no lugar§r"
 		""
 		"A §aÂncora§r pesa 20 quilos e passa a pesar 1 tonelada ao tocar o fundo, segurando o barco."
+		""
+		"A receita usa chapa de ferro, corrente, bloco e lingote de ferro. Clique com um cabo de aço para ligá-la e nunca desembarque em alto mar sem ela."
 	]
 	quest.5A0100000000002C.title: "Âncora"
 	quest.5A0100000000002D.quest_desc: [
 		"§eLeia o vento§r"
 		""
 		"O §aCata-vento§r aponta a direção do vento. Navegue seguindo a seta; com os óculos de engenheiro aparece o aproveitamento em porcentagem."
+		""
+		"É muito barato: uma flecha e um lingote de cobre. Coloque à vista do leme para ajustar a rota olhando de relance."
 	]
 	quest.5A0100000000002D.title: "Cata-vento"
 	quest.5A0100000000002E.quest_desc: [
 		"§eFeita de algas§r"
 		""
 		"Prense kelp para fazer a §aMembrana Ficológica§r. Ela pode ser enchida de ar e entra nos equipamentos de mergulho."
+		""
+		"Uma prensa e uma fazenda de kelp resolvem o fornecimento. Faça várias, porque o mergulho e o lastro dependem dela."
 	]
 	quest.5A0100000000002E.title: "Membrana"
 	quest.5A0100000000002F.quest_desc: [
 		"§eSobe e desce§r"
 		""
 		"O §aTanque de Lastro§r faz o submarino flutuar; encha de água para afundar. Os óculos de engenheiro mostram a capacidade."
+		""
+		"Leva liga de andesito, chapas de ferro e um tanque de fluido. Distribua os tanques por igual para o casco subir e descer sem inclinar."
 	]
 	quest.5A0100000000002F.title: "Tanque de Lastro"
 	quest.5A01000000000030.quest_desc: [
 		"§eSaída do lastro§r"
 		""
 		"A §aVentilação de Lastro§r é uma saída barata para o sistema de tanques, feita com cobre."
+		""
+		"Só precisa de bloco e pepita de cobre. Monte o sistema de lastro num tanque de teste em água rasa antes de levar o submarino para o fundo."
 	]
 	quest.5A01000000000030.title: "Ventilação"
 	quest.5A01000000000031.quest_desc: [
 		"§eJanelas que aguentam§r"
 		""
 		"O §aVidro Pressurizado§r suporta a pressão das profundezas. Vidro comum não é uma boa ideia num submarino."
+		""
+		"Feito com vidro e bloco de ferro industrial. Use em todas as janelas do casco: um único vidro fraco compromete a viagem."
 	]
 	quest.5A01000000000031.title: "Vidro Pressurizado"
 	quest.5A01000000000032.quest_desc: [
 		"§eImpulso submerso§r"
 		""
 		"O §aPropulsor Aquático§r junta bomba, cobre e hélice para mover o submarino debaixo da água."
+		""
+		"A receita junta bomba mecânica, bloco de cobre e hélice. Coloque em posições opostas se quiser também dar ré e girar no lugar."
 	]
 	quest.5A01000000000032.title: "Propulsor Aquático"
 	quest.5A01000000000033.quest_desc: [
 		"§eAr a partir da água§r"
 		""
 		"O §aEletrolisador§r usa a água para conseguir oxigênio, essencial em viagens longas no fundo."
+		""
+		"Leva vidro, mola, bloco de cobre e válvula eletrônica. Deixe energia e água garantidas a bordo para ele nunca parar no meio do mergulho."
 	]
 	quest.5A01000000000033.title: "Eletrolisador"
 	quest.5A01000000000034.quest_desc: [
 		"§eRespire a bordo§r"
 		""
 		"O §aDifusor de Oxigênio§r leva o ar para dentro da nave, para você respirar sem subir."
+		""
+		"Ele trabalha junto com o eletrolisador, que produz o oxigênio. Posicione no compartimento onde a tripulação passa mais tempo e teste antes de descer muito."
 	]
 	quest.5A01000000000034.title: "Difusor de Oxigênio"
 	quest.5A01000000000035.quest_desc: [
 		"§eContra a pressão§r"
 		""
 		"O §aPeitoral de Mergulho§r faz parte do traje de cobre. Com o traje completo você aguenta até 280 m; sem ele a pressão machuca a partir de 120 m."
+		""
+		"Feito de cobre e liga de andesito. Monte as quatro peças do traje antes de descer e confira o ar do tanque nas costas."
 	]
 	quest.5A01000000000035.title: "Traje de Mergulho"
 	quest.5A01000000000036.quest_desc: [
 		"§eVer no escuro§r"
 		""
 		"O §aSonar§r revela o que está escondido na escuridão do mar. Leve antes de explorar o fundo."
+		""
+		"Usa fragmento de ametista, transmissor, chapas de latão e cobre e mecanismo de precisão. Ligue-o nas buscas por naufrágios e ruínas, onde a visão é curta."
 	]
 	quest.5A01000000000036.title: "Sonar"
 	quest.5A01000000000037.quest_desc: [
 		"§eDesça ao Abismo§r"
 		""
 		"§aChegue ao bioma abissal§r para completar. O §aBarômetro§r ajuda a acompanhar a profundidade; vá com traje completo e lastro funcionando."
+		""
+		"O barômetro é feito com vidro pressurizado, balde de água e ferro industrial. Guarde as coordenadas do mergulho para voltar ao barco na superfície."
 	]
 	quest.5A01000000000037.title: "O Abismo"
 	quest.5A0100000000008E.quest_desc: [
+		"§eFisgue e puxe§r"
+		""
 		"Clique esquerdo dispara. Preso num bloco, segure de novo para se puxar; o direito arrasta o que foi fisgado."
+		""
+		"O gancho também serve para recuperar coisas e se aproximar de outro navio. Treine a mira perto do chão antes de usar sobre o mar."
 	]
 	quest.5A0100000000008E.title: "Arpão"
 	quest.5A0100000000008F.quest_desc: [
+		"§ePonte de corda§r"
+		""
 		"Dê rotação para armar e redstone para disparar. A corda serve de ponte até outro navio."
+		""
+		"Pense nele como uma ponte lançada à distância: ideal para abordagens. Recolha a corda antes de manobrar para não prender os dois barcos."
 	]
 	quest.5A0100000000008F.title: "Canhão de Desentupidor"
 	quest.5A01000000000090.quest_desc: [
+		"§eLuz à frente§r"
+		""
 		"Ligue na redstone para iluminar à frente. Clique direito muda cor, brilho, ângulo e alcance."
+		""
+		"Monte na proa para navegar à noite e ver rochas e costas a tempo. Um interruptor na redstone economiza trabalho."
 	]
 	quest.5A01000000000090.title: "Farol"
 }

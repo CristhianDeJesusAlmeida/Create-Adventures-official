@@ -3,294 +3,392 @@
 		"§eFôlego extra§r"
 		""
 		"O §aSnorkel§r é uma relíquia opcional, achada em saques e mímicos, que ajuda a ficar mais tempo debaixo da água."
+		""
+		"Vai no slot da cabeça. Ajuda em naufrágios, ruínas e construções submarinas quando você ainda não tem traje de mergulho."
 	]
 	quest.5A01000000000014.title: "Relíquia: Snorkel"
 	quest.5A01000000000015.quest_desc: [
 		"§ePernas rápidas§r"
 		""
 		"Os §aTênis de Corrida§r aumentam a velocidade ao correr. Equipe num slot de acessório se achar um par."
+		""
+		"Vai no slot dos pés. Ótimo para cobrir grandes distâncias a pé antes de ter nave ou montaria."
 	]
 	quest.5A01000000000015.title: "Relíquia: Tênis"
 	quest.5A01000000000016.quest_desc: [
 		"§ePulo no ar§r"
 		""
 		"A §aNuvem na Garrafa§r permite dar um segundo pulo em pleno ar. Uma das melhores relíquias para explorar."
+		""
+		"Vai no slot do cinto. Alcança lugares altos e pode salvar uma queda se o segundo pulo for no momento certo."
 	]
 	quest.5A01000000000016.title: "Relíquia: Nuvem na Garrafa"
 	quest.5A01000000000017.quest_desc: [
 		"§eCave melhor§r"
 		""
 		"As §aGarras de Escavação§r elevam o nível de mineração das suas mãos. Relíquia opcional de saque."
+		""
+		"Vão no slot das mãos. Úteis quando a picareta quebra longe de casa."
 	]
 	quest.5A01000000000017.title: "Relíquia: Garras de Escavação"
 	quest.5A01000000000018.quest_desc: [
 		"§eBife sem fim§r"
 		""
 		"A §aCarne Eterna§r não é consumida ao comer. Se achar uma, nunca mais passe fome."
+		""
+		"Não ocupa slot de acessório: é comida. Asse para virar o bife eterno, ainda melhor."
 	]
 	quest.5A01000000000018.title: "Relíquia: Carne Eterna"
 	quest.6A01000000000000.quest_desc: [
 		"§eAlguns baús mordem§r"
 		""
 		"§aDerrote um Mímico§r para completar. Artefatos vêm de acampamentos subterrâneos, baús e Mímicos, ao acaso: equipe nos slots de acessório."
+		""
+		"Cuidado ao abrir baús isolados em acampamentos subterrâneos. Vá com armadura e espaço para recuar, pois o Mímico salta em você."
 	]
 	quest.6A01000000000000.title: "Mímico"
 	quest.6A01000000000001.quest_desc: [
 		"§eSede rápida§r"
 		""
 		"Você bebe e come em menos tempo. Útil no meio de uma luta, com poções e comida."
+		""
+		"Vai no slot da cabeça. Combina com quem usa muitos frascos, como o cantil e os sucos."
 	]
 	quest.6A01000000000001.title: "Chapéu de Bebidas de Plástico"
 	quest.6A01000000000002.quest_desc: [
 		"§eCom mais estilo§r"
 		""
 		"Mesmo efeito do chapéu de plástico, num visual muito mais chamativo."
+		""
+		"Vai no slot da cabeça. Como o efeito é igual, escolha o que achar primeiro e guarde o outro de enfeite."
 	]
 	quest.6A01000000000002.title: "Chapéu de Bebidas Divertido"
 	quest.6A01000000000003.quest_desc: [
 		"§eBom de conversa§r"
 		""
 		"Os aldeões vendem mais barato para você. Use antes de negociar."
+		""
+		"Vai no slot da cabeça. Junte com um salão de trocas e compre os encantamentos que faltam."
 	]
 	quest.6A01000000000003.title: "Chapéu de Aldeão"
 	quest.6A01000000000004.quest_desc: [
 		"§eSorte no saque§r"
 		""
 		"Os mobs largam mais itens, como com um nível de Pilhagem. Ótimo para farmar materiais."
+		""
+		"Vai no slot da cabeça. Coloque antes de enfrentar mobs que largam itens raros ou ao visitar uma farm."
 	]
 	quest.6A01000000000004.title: "Chapéu Supersticioso"
 	quest.6A01000000000005.quest_desc: [
 		"§eGalope§r"
 		""
 		"Suas montarias correm mais. Vale a pena em viagens longas."
+		""
+		"Vai no slot da cabeça. Vale também em cavalos que você já criou para velocidade."
 	]
 	quest.6A01000000000005.title: "Chapéu de Cowboy"
 	quest.6A01000000000006.quest_desc: [
 		"§eDia de pesca§r"
 		""
 		"A pesca fica mais rápida e com mais chance de tesouro."
+		""
+		"Vai no slot da cabeça. Deixe no baú perto do lago e vista só na hora de pescar."
 	]
 	quest.6A01000000000006.title: "Chapéu de Pescador"
 	quest.6A01000000000007.quest_desc: [
 		"§eOlhos na noite§r"
 		""
 		"Enxergue no escuro sem poção nem tocha. O efeito pode ser ligado e desligado."
+		""
+		"Vai no slot da cabeça. Tem tecla própria nos controles para ligar e desligar. Excelente em cavernas e no fundo do mar."
 	]
 	quest.6A01000000000007.title: "Óculos de Visão Noturna"
 	quest.6A01000000000008.quest_desc: [
 		"§eSorte na mina§r"
 		""
 		"Os blocos minerados rendem mais, como com um nível de Fortuna."
+		""
+		"Vai no slot do pescoço. Use nas idas de mineração, principalmente com minérios valiosos."
 	]
 	quest.6A01000000000008.title: "Cachecol da Sorte"
 	quest.6A01000000000009.quest_desc: [
 		"§eSumiço§r"
 		""
 		"Você fica invisível. Bom para atravessar um lugar cheio de mobs."
+		""
+		"Vai no slot do pescoço. Tem tecla para ligar e desligar. Lembre que o que você segura e veste ainda pode aparecer."
 	]
 	quest.6A01000000000009.title: "Cachecol da Invisibilidade"
 	quest.6A0100000000000A.quest_desc: [
 		"§eRespiro extra§r"
 		""
 		"Depois de levar dano você fica invulnerável por mais tempo, o que ajuda contra ataques em sequência."
+		""
+		"Vai no slot do pescoço. Muito bom contra hordas e criaturas que atacam várias vezes seguidas."
 	]
 	quest.6A0100000000000A.title: "Colar da Cruz"
 	quest.6A0100000000000B.quest_desc: [
 		"§eCorra!§r"
 		""
 		"Ao levar dano você ganha velocidade para escapar ou reposicionar."
+		""
+		"Vai no slot do pescoço. Combine com o rolamento para sair do perigo e se curar."
 	]
 	quest.6A0100000000000B.title: "Colar do Pânico"
 	quest.6A0100000000000C.quest_desc: [
 		"§eFúria do céu§r"
 		""
 		"Quem atacar você pode levar um raio, e você fica protegido de raios."
+		""
+		"Vai no slot do pescoço. O raio pode acender coisas ao redor, então pense antes de usar dentro de casa."
 	]
 	quest.6A0100000000000C.title: "Pingente de Choque"
 	quest.6A0100000000000D.quest_desc: [
 		"§eToque e queime§r"
 		""
 		"Quem atacar você pode pegar fogo."
+		""
+		"Vai no slot do pescoço. Bom para quem luta no corpo a corpo cercado de mobs."
 	]
 	quest.6A0100000000000D.title: "Pingente de Chamas"
 	quest.6A0100000000000E.quest_desc: [
 		"§eEspinhos§r"
 		""
 		"Parte das vezes, quem atacar você também leva dano."
+		""
+		"Vai no slot do pescoço. Funciona sozinho: basta ser atacado. Soma bem com armadura resistente."
 	]
 	quest.6A0100000000000E.title: "Pingente de Espinhos"
 	quest.6A0100000000000F.quest_desc: [
 		"§ePara o fundo§r"
 		""
 		"Você se move livremente dentro da água, como se andasse no fundo."
+		""
+		"Vai no slot do pescoço. Tem tecla para alternar o efeito. Ajuda a construir e explorar no fundo do mar."
 	]
 	quest.6A0100000000000F.title: "Amuleto do Afundamento"
 	quest.6A01000000000010.quest_desc: [
 		"§ePequeno e ágil§r"
 		""
 		"Você diminui de tamanho e passa por lugares apertados."
+		""
+		"Vai no slot do pescoço. Tem tecla para alternar. Volte ao normal antes de lutar se o alcance fizer falta."
 	]
 	quest.6A01000000000010.title: "Amuleto do Encolhimento"
 	quest.6A01000000000011.quest_desc: [
 		"§eGarras rápidas§r"
 		""
 		"Seus ataques ficam mais rápidos. Combina com armas de golpe forte."
+		""
+		"Vai no slot das mãos. Junto com as armas do Creator Sword, deixa os golpes mais ágeis."
 	]
 	quest.6A01000000000011.title: "Garras Ferais"
 	quest.6A01000000000012.quest_desc: [
 		"§ePunho forte§r"
 		""
 		"Aumenta o dano dos seus ataques."
+		""
+		"Vai no slot das mãos. Escolha simples e forte para qualquer chefe."
 	]
 	quest.6A01000000000012.title: "Luva do Poder"
 	quest.6A01000000000013.quest_desc: [
 		"§eMãos em chamas§r"
 		""
 		"Seus golpes corpo a corpo causam dano de fogo."
+		""
+		"Vai no slot das mãos. O fogo também cozinha a carne de animais abatidos. Cuidado perto de madeira e lã."
 	]
 	quest.6A01000000000013.title: "Manopla de Fogo"
 	quest.6A01000000000014.quest_desc: [
 		"§eEmpurrão§r"
 		""
 		"Seus golpes jogam os inimigos mais longe, bom para manter distância."
+		""
+		"Vai no slot das mãos. Perigoso para saques em beiradas: os itens podem cair junto com o mob."
 	]
 	quest.6A01000000000014.title: "Pistão de Bolso"
 	quest.6A01000000000015.quest_desc: [
 		"§eSede de vida§r"
 		""
 		"Seus golpes podem devolver vida a você."
+		""
+		"Vai no slot das mãos. Em lutas longas pode poupar comida e bandagens."
 	]
 	quest.6A01000000000015.title: "Luva Vampírica"
 	quest.6A01000000000016.quest_desc: [
 		"§eMais experiência§r"
 		""
 		"As criaturas largam mais XP. Ajuda até a liberar espaços da mochila."
+		""
+		"Vai no slot das mãos. Use em farms e expedições para juntar níveis mais depressa."
 	]
 	quest.6A01000000000016.title: "Gancho Dourado"
 	quest.6A01000000000017.quest_desc: [
 		"§eComeu, minerou§r"
 		""
 		"Depois de comer, você minera mais rápido por um tempo."
+		""
+		"Vai no slot das mãos. Coma um lanche antes de começar um túnel."
 	]
 	quest.6A01000000000017.title: "Anel de Cebola"
 	quest.6A01000000000018.quest_desc: [
 		"§eFundição na hora§r"
 		""
 		"Os minérios minerados já saem fundidos, poupando fornalha."
+		""
+		"Vai no slot das mãos. Se precisar do minério bruto para processar em máquinas, tire antes de minerar."
 	]
 	quest.6A01000000000018.title: "Aquecedor de Picareta"
 	quest.6A01000000000019.quest_desc: [
 		"§eToque sombrio§r"
 		""
 		"Seus golpes podem causar Decomposição no alvo."
+		""
+		"Vai no slot das mãos. A Decomposição continua causando dano mesmo depois do golpe. Só não afeta quem é imune a ela, como o Wither e o esqueleto Wither."
 	]
 	quest.6A01000000000019.title: "Pulseira da Decomposição"
 	quest.6A0100000000001A.quest_desc: [
 		"§eSem queimaduras§r"
 		""
 		"Ao sofrer dano de fogo, você ganha resistência ao fogo por um tempo."
+		""
+		"Vai no slot do cinto. Útil no Nether e contra chefes de fogo, mas não substitui uma poção de resistência."
 	]
 	quest.6A0100000000001A.title: "Crânio de Obsidiana"
 	quest.6A0100000000001B.quest_desc: [
 		"§eAntídoto§r"
 		""
 		"Efeitos negativos passam muito mais rápido."
+		""
+		"Vai no slot do cinto. Ótimo contra veneno, lentidão e outros efeitos de chefes."
 	]
 	quest.6A0100000000001B.title: "Receptáculo de Antídoto"
 	quest.6A0100000000001C.quest_desc: [
 		"§eÍmã de itens§r"
 		""
 		"Os itens próximos vêm até você. O efeito pode ser ligado e desligado."
+		""
+		"Vai no slot do cinto. Tem tecla para alternar. Desligue perto de coisas que você não quer recolher."
 	]
 	quest.6A0100000000001C.title: "Atraidor Universal"
 	quest.6A0100000000001D.quest_desc: [
 		"§eCoração extra§r"
 		""
 		"Aumenta a sua vida máxima. Um dos artefatos mais úteis contra chefes."
+		""
+		"Vai no slot do cinto. Fica no cinto o tempo todo sem precisar ativar nada."
 	]
 	quest.6A0100000000001D.title: "Coração de Cristal"
 	quest.6A0100000000001E.quest_desc: [
 		"§eNade no céu§r"
 		""
 		"Use a tecla indicada no item para nadar pelo ar por um tempo limitado."
+		""
+		"Vai no slot do cinto. A tecla é configurada nos controles. Planeje o pouso, porque o tempo acaba."
 	]
 	quest.6A0100000000001E.title: "Flamingo de Hélio"
 	quest.6A0100000000001F.quest_desc: [
 		"§eSegunda chance§r"
 		""
 		"Um golpe fatal pode teleportar você para longe em vez de matar."
+		""
+		"Vai no slot do cinto. Não é garantia: continue levando um totem nas lutas difíceis."
 	]
 	quest.6A0100000000001F.title: "Totem do Coro"
 	quest.6A01000000000020.quest_desc: [
 		"§eTeleporte à vontade§r"
 		""
 		"Pérolas do Fim não são consumidas nem causam dano, mas gastam fome."
+		""
+		"Vai no slot do cinto. Ótimo para se mover rápido no Fim e escapar de quedas. Leve comida de sobra."
 	]
 	quest.6A01000000000020.title: "Motor de Dobra"
 	quest.6A01000000000021.quest_desc: [
 		"§eSobre as águas§r"
 		""
 		"Corra e passe por cima de líquidos sem afundar."
+		""
+		"Vai no slot dos pés. Atravessa rios e lagos sem barco. Pare de correr e você afunda, atenção sobre a lava."
 	]
 	quest.6A01000000000021.title: "Corredores Aquáticos"
 	quest.6A01000000000022.quest_desc: [
 		"§eCoelhinho§r"
 		""
 		"Pule mais alto e sofra menos dano de queda."
+		""
+		"Vai no slot dos pés. Combina bem com a nuvem na garrafa para explorar montanhas."
 	]
 	quest.6A01000000000022.title: "Saltadores de Coelho"
 	quest.6A01000000000023.quest_desc: [
 		"§eMiau§r"
 		""
 		"Os creepers evitam chegar perto de você. Alívio para quem constrói."
+		""
+		"Vai no slot dos pés. Protege suas construções enquanto você trabalha à noite."
 	]
 	quest.6A01000000000023.title: "Pantufas de Gatinho"
 	quest.6A01000000000024.quest_desc: [
 		"§eNeve firme§r"
 		""
 		"Ande sobre neve fofa sem afundar e mais rápido na neve."
+		""
+		"Vai no slot dos pés. Perfeito para biomas gelados e montanhas, onde a neve fofa engana."
 	]
 	quest.6A01000000000024.title: "Raquetes de Neve"
 	quest.6A01000000000025.quest_desc: [
 		"§ePés firmes§r"
 		""
 		"Você não é empurrado e escorrega menos no gelo."
+		""
+		"Vai no slot dos pés. Muito útil ao lutar em beiradas e no convés de uma nave."
 	]
 	quest.6A01000000000025.title: "Espinhos Firmes"
 	quest.6A01000000000026.quest_desc: [
 		"§eNadador§r"
 		""
 		"Você nada com mais agilidade. Ótimo para explorar o oceano."
+		""
+		"Vai no slot dos pés. Combine com o snorkel para longas explorações no mar."
 	]
 	quest.6A01000000000026.title: "Pés de Pato"
 	quest.6A01000000000027.quest_desc: [
 		"§ePés na terra§r"
 		""
 		"Andando na grama você recupera fome aos poucos, e comer faz as plantas crescerem."
+		""
+		"Vai no slot dos pés. Ótimo para quem passa o tempo na fazenda."
 	]
 	quest.6A01000000000027.title: "Botas Enraizadas"
 	quest.6A01000000000028.quest_desc: [
 		"§ePisando em lava§r"
 		""
 		"Agachado, você fica em pé sobre a lava e não se queima no chão quente."
+		""
+		"Vai no slot dos pés. Solte o agachar e você cai na lava: leve também resistência ao fogo."
 	]
 	quest.6A01000000000028.title: "Sapatos de Lavagante"
 	quest.6A01000000000029.quest_desc: [
 		"§eSó pela risada§r"
 		""
 		"Puramente por diversão. Faz exatamente o que você imagina."
+		""
+		"Não dá vantagem nenhuma. Use para rir com os amigos."
 	]
 	quest.6A01000000000029.title: "Almofada de Pum"
 	quest.6A0100000000002A.quest_desc: [
 		"§eGuarda-chuva útil§r"
 		""
 		"Segurando na mão, você cai devagar e ainda pode usá-lo como escudo."
+		""
+		"Não vai em slot: segure na mão principal ou secundária. Salva quedas de naves e penhascos."
 	]
 	quest.6A0100000000002A.title: "Guarda-chuva"
 	quest.6A0100000000002B.quest_desc: [
 		"§eBife eterno§r"
 		""
 		"Asse a §aCarne Eterna§r para obter um bife que não acaba quando você come."
+		""
+		"Deixe um na barra rápida e dê adeus à falta de comida em expedições."
 	]
 	quest.6A0100000000002B.title: "Bife Eterno"
 }

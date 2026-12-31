@@ -357,42 +357,56 @@
 		"§eBuild the easy way§r"
 		""
 		"The §aFrame Placer§r builds the frame for compatible machines: sneak and right-click the machine."
+		""
+		"Combine a machine frame block and a motor. Keeping frames in your inventory lets it complete the structure."
 	]
 	quest.5A01000000000046.title: "Frame Placer"
 	quest.5A01000000000047.quest_desc: [
 		"§eMore speed§r"
 		""
 		"The §aSpeed Addon Tier 2§r is assembled from the basic addon. Tiers go up to 9."
+		""
+		"Assembled with the basic addon, a biosteel block and an extender. Note that more speed usually needs more power."
 	]
 	quest.5A01000000000047.title: "Speed Tier 2"
 	quest.5A01000000000048.quest_desc: [
 		"§eLess power§r"
 		""
 		"The §aEfficiency Addon Tier 2§r lowers machine power use. Handy when generators cannot keep up."
+		""
+		"It uses an extender, the efficiency addon, electrum, plastic and silicon. Give priority to machines that run all the time."
 	]
 	quest.5A01000000000048.title: "Efficiency Tier 2"
 	quest.5A01000000000049.quest_desc: [
 		"§eSeveral at once§r"
 		""
 		"The §aProcessing Addon Tier 2§r makes a machine process more per cycle."
+		""
+		"It takes the basic addon, electrum and an extender in the assembler. Ensure fast input and output or the machine will wait."
 	]
 	quest.5A01000000000049.title: "Processing Tier 2"
 	quest.5A0100000000004A.quest_desc: [
 		"§eMore reserve§r"
 		""
 		"The §aCapacitor Addon Tier 2§r increases the energy a machine stores."
+		""
+		"Made with the basic capacitor, an energite block and an extender. Useful when generation is uneven."
 	]
 	quest.5A0100000000004A.title: "Capacitor Tier 2"
 	quest.5A0100000000004B.quest_desc: [
 		"§eAcross dimensions§r"
 		""
 		"Attach the §aCross Dimensional Addon§r to a drone port so drones travel between dimensions. An endgame part."
+		""
+		"It needs electrum, a Heisenberg compensator, an advanced computing engine and an ender pearl. Try a small load before trusting the drones with everything."
 	]
 	quest.5A0100000000004B.title: "Cross Dimensional"
 	quest.5A01000000001008.quest_desc: [
 		"§eRemove a black hole§r"
 		""
 		"The §aDislocator§r is expensive. Hold one in each hand and right-click a black hole to remove it."
+		""
+		"A netherite block goes into the recipe. Use it away from base and think first, since the black hole is gone for good."
 	]
 	quest.5A01000000001008.title: "Black Hole Dislocator"
 }

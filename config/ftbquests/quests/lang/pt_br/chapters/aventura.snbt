@@ -323,48 +323,64 @@
 		"§eGelo e garras§r"
 		""
 		"§aDerrote Skor, o Yeti§r, no esconderijo dele. A manopla de gelo congela o alvo nos golpes."
+		""
+		"A luta é mais fácil com armadura boa, comida forte e resistência a congelamento ou espaço para recuar. A manopla também solta um efeito ao agachar e soltar o botão direito."
 	]
 	quest.5A0100000000000C.title: "Skor, o Yeti"
 	quest.5A0100000000000D.quest_desc: [
 		"§eDebaixo da areia§r"
 		""
 		"§aDerrote Sirok, o Verme§r, no ninho dele. A manopla do verme dispara veneno enquanto você segura o botão direito."
+		""
+		"Leve antídoto para veneno e não lute encurralado. O verme some na areia, então fique em movimento."
 	]
 	quest.5A0100000000000D.title: "Sirok, o Verme"
 	quest.5A0100000000000E.quest_desc: [
 		"§eDuelo no submundo§r"
 		""
 		"§aDerrote Helvar§r na arena do submundo. A espada dele lança um corte poderoso com o botão direito."
+		""
+		"É um duelo de espada: observe os golpes, esquive e ataque na abertura. O rolamento com Tab ajuda muito aqui."
 	]
 	quest.5A0100000000000E.title: "Helvar, o Cavaleiro"
 	quest.5A0100000000000F.quest_desc: [
 		"§eMonstro do mar§r"
 		""
 		"§aDerrote Nerakyss, o Kraken§r; procure o navio dele no mar. Os dentes viram armas especiais."
+		""
+		"Vá de barco ou submarino com suprimentos e um ponto de retorno. Junte os dentes: três fazem o tridente e outros o tentáculo."
 	]
 	quest.5A0100000000000F.title: "Nerakyss, o Kraken"
 	quest.5A01000000000010.quest_desc: [
 		"§eA torre do dragão§r"
 		""
 		"§aDerrote Ashlord§r na torre do dragão. Vá com resistência ao fogo."
+		""
+		"Arco ou magia ajudam enquanto ele voa. Leve blocos para subir na torre e um totem se tiver."
 	]
 	quest.5A01000000000010.title: "Ashlord, o Dragão"
 	quest.5A01000000000011.quest_desc: [
 		"§eArmadura de ossos§r"
 		""
 		"Use ossos do dragão para fazer o §apeitoral§r. Um prêmio à altura da luta."
+		""
+		"Os ossos vêm da vitória sobre o dragão. Encante o peitoral com proteção e cuide do conserto."
 	]
 	quest.5A01000000000011.title: "Ossos de Dragão"
 	quest.5A01000000000012.quest_desc: [
 		"§eArpão lendário§r"
 		""
 		"Três dentes e duas varetas formam o §aTridente do Kraken§r, que causa dano e puxa quem está perto do impacto."
+		""
+		"Arremesse no meio de um grupo para juntar os inimigos e acertar todos em seguida."
 	]
 	quest.5A01000000000012.title: "Tridente do Kraken"
 	quest.5A01000000000013.quest_desc: [
 		"§ePuxão vivo§r"
 		""
 		"O §aTentáculo Imortal§r prende você a um bloco, ou puxa uma criatura até você."
+		""
+		"Funciona como gancho de escalada e de combate. Use agachado para a outra função indicada na dica do item."
 	]
 	quest.5A01000000000013.title: "Tentáculo Imortal"
 }

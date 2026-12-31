@@ -259,66 +259,88 @@
 		"§eCataclysm arsenal§r"
 		""
 		"Ancient metal ingots now make Simply Swords weapons in 15 shapes. The §alongsword§r is a good start."
+		""
+		"It only needs wooden handles and ancient metal ingots, following the weapon shape. Check the 15 shapes in JEI and choose reach, speed or damage."
 	]
 	quest.5A01000000000001.title: "Ancient Metal Blade"
 	quest.5A01000000000002.quest_desc: [
 		"§eBlack Steel§r"
 		""
 		"Cataclysm black steel also works for all 15 shapes. Pick the one that suits how you fight."
+		""
+		"Black steel comes from Cataclysm content. Try a different shape than before to find which one feels best in Epic Fight."
 	]
 	quest.5A01000000000002.title: "Black Steel"
 	quest.5A01000000000003.quest_desc: [
 		"§eWitherite§r"
 		""
 		"§aWitherite§r ingots and sticks forge another weapon line. It needs boss material, so plan the fight."
+		""
+		"The recipe uses wooden handles and witherite ingots. Keep a few ingots for repairs before spending them all."
 	]
 	quest.5A01000000000003.title: "Witherite"
 	quest.5A01000000000004.quest_desc: [
 		"§eCursium upgrade§r"
 		""
 		"At the smithing table combine a §anetherite§r weapon, a cursium ingot and the cursium template."
+		""
+		"The netherite base weapon is consumed and becomes the cursium version. Check enchantments first and use the rare template carefully."
 	]
 	quest.5A01000000000004.title: "Cursium"
 	quest.5A01000000000005.quest_desc: [
 		"§eIgnitium upgrade§r"
 		""
 		"At the smithing table combine a §anetherite§r weapon, an ignitium ingot and the ignitium template."
+		""
+		"Same idea as cursium, using ignitium from the fire boss. Take your time choosing which weapon shape gets the upgrade."
 	]
 	quest.5A01000000000005.title: "Ignitium"
 	quest.5A01000000000006.quest_desc: [
 		"§eA wrench that cuts§r"
 		""
 		"The §aCreator's Sword§r comes from sequenced assembly starting with a wrench and still works as one. Attacking adds air to your backtank."
+		""
+		"The base is a wrench plus brass sheets, run along the belt several times. It also has its own moves in Epic Fight combat mode."
 	]
 	quest.5A01000000000006.title: "Creator's Sword"
 	quest.5A01000000000007.quest_desc: [
 		"§eNetherite version§r"
 		""
 		"Take the Creator's Sword to the smithing table with netherite: stronger, with the same wrench functions."
+		""
+		"It needs the netherite template like any such upgrade. Do it after enchanting the original so the work is not lost."
 	]
 	quest.5A01000000000007.title: "Netherite Creator"
 	quest.5A01000000000008.quest_desc: [
 		"§eSpinning shield§r"
 		""
 		"The §aCogwheel Shield§r is made of planks and a shaft. The rotation key spins it faster and faster; a backtank speeds that up."
+		""
+		"A cheap recipe, good to start with. Throw or spin it to keep foes away while you catch your breath."
 	]
 	quest.5A01000000000008.title: "Cogwheel Shield"
 	quest.5A01000000000009.quest_desc: [
 		"§eCharge and smash§r"
 		""
 		"The §aFlywheel Mace§r starts from the vanilla mace. Hold right-click to store energy, then release to dash and smash."
+		""
+		"Put the mace, heavy core and a flywheel through sequenced assembly. Charge before diving into foes and mind you do not dash into a pit."
 	]
 	quest.5A01000000000009.title: "Flywheel Mace"
 	quest.5A0100000000000A.quest_desc: [
 		"§eFrog hook§r"
 		""
 		"The §aFrogport Grapple§r pulls you to distant blocks with right-click. Made with a frogport, goggles, string and slime."
+		""
+		"Good for climbing cliffs, crossing gaps and getting back aboard a ship. Practise low before trusting it up high."
 	]
 	quest.5A0100000000000A.title: "Frogport Grapple"
 	quest.5A0100000000000B.quest_desc: [
 		"§eShow off your blade§r"
 		""
 		"The §aSword Pedestal§r holds and displays your sword. A nice piece for the workshop."
+		""
+		"Made of andesite alloy, casing and a cogwheel. Line up several to build an armoury of your trophies."
 	]
 	quest.5A0100000000000B.title: "Pedestal"
 }

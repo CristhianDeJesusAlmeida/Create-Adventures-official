@@ -3,84 +3,112 @@
 		"§eAche biomas§r"
 		""
 		"A §aBússola da Natureza§r abre uma lista de biomas e aponta o caminho até o escolhido."
+		""
+		"Depois de escolher o bioma, siga a agulha e anote as coordenadas. Ótima para achar lugares de recursos específicos."
 	]
 	quest.5A01000000000068.title: "Bússola da Natureza"
 	quest.5A01000000000069.quest_desc: [
 		"§eAche estruturas§r"
 		""
 		"A §aBússola do Explorador§r procura estruturas, inclusive as dos chefes. Essencial para a aventura."
+		""
+		"Funciona como a bússola de biomas, mas para construções. Use para localizar os esconderijos dos chefes do capítulo de Aventura."
 	]
 	quest.5A01000000000069.title: "Bússola do Explorador"
 	quest.5A01000000001004.quest_desc: [
 		"§eMadeira sem desperdício§r"
 		""
 		"A §aSerraria§r é uma bancada própria para cortar madeira em tábuas, escadas e outras peças."
+		""
+		"Leva lajes, cercas, graveto e ferro. Gasta menos madeira que a bancada em várias peças, ótima para construtores."
 	]
 	quest.5A01000000001004.title: "Serraria"
 	quest.5A01000000001005.quest_desc: [
 		"§eAbra estradas§r"
 		""
 		"Use o §aMapa de Estradas§r para registrar um caminho andando por ele. Faça a rota com blocos de estrada (terra batida, tijolo, pedra polida): sem eles o mod acusa região pouco desenvolvida. Depois ligue uma placa perto da rota."
+		""
+		"O mapa de traçado é barato: mapa, saco de tinta, pena e linha. Depois de muitas viagens seguidas há um tempo de cansaço antes da próxima."
 	]
 	quest.5A01000000001005.title: "Mapa de Estradas"
 	quest.5A01000000000060.quest_desc: [
 		"§eSua mochila§r"
 		""
 		"Couro, linha e ferro fazem a §aMochila§r. Os espaços extras são liberados na tela dela com níveis de XP ou Fichas de Desbloqueio."
+		""
+		"A receita é uma moldura de couro com um lingote de ferro no centro e linhas dos lados. Ela tem espaço para crescer muito, então vá liberando aos poucos."
 	]
 	quest.5A01000000000060.title: "Mochila Simples"
 	quest.5A01000000000061.quest_desc: [
 		"§eGuarde na parede§r"
 		""
 		"A §aPrateleira de Mochila§r pendura a mochila em casa. A receita já rende quatro."
+		""
+		"Feita com lajes de carvalho e gravetos. A mochila fica guardada ali e você pode tirar quando voltar a sair."
 	]
 	quest.5A01000000000061.title: "Prateleira de Mochila"
 	quest.5A01000000000062.quest_desc: [
 		"§eAutomatize§r"
 		""
 		"A §aDoca de Mochila§r leva cobre e funil e liga a mochila à sua automação."
+		""
+		"A receita leva tábuas nos cantos, cobre e um funil. Use para descarregar minérios automaticamente ao chegar em casa."
 	]
 	quest.5A01000000000062.title: "Doca de Mochila"
 	quest.5A01000000000063.quest_desc: [
 		"§eConstrua rápido§r"
 		""
 		"A §aVarinha de Ferro§r coloca vários blocos de uma vez, estendendo a face em que você mira."
+		""
+		"Barata: um lingote de ferro e dois gravetos. Tenha os blocos no inventário; a tecla de desfazer corrige erros."
 	]
 	quest.5A01000000000063.title: "Varinha de Construção"
 	quest.5A01000000000064.quest_desc: [
 		"§eMais alcance§r"
 		""
 		"A §aVarinha de Diamante§r coloca mais blocos por clique que a de ferro."
+		""
+		"Mesma receita da de ferro, com diamante. Vale quando as paredes e pisos ficam grandes."
 	]
 	quest.5A01000000000064.title: "Varinha de Diamante"
 	quest.5A01000000000065.quest_desc: [
 		"§eA melhor varinha§r"
 		""
 		"A §aVarinha de Netherita§r é a que coloca mais blocos. Para obras grandes."
+		""
+		"Usa um lingote de netherita. Só faça se construção for uma das suas atividades principais."
 	]
 	quest.5A01000000000065.title: "Varinha de Netherita"
 	quest.5A01000000000066.quest_desc: [
 		"§eConstrua no ar§r"
 		""
 		"Aplique o §aMolde do Anjo§r na varinha pela mesa de ferraria. Ele coloca blocos do lado oposto e, com o bloco na mão secundária, até no ar."
+		""
+		"Vidro, penas e ouro fazem o molde. Muito útil para começar pontes sem precisar de andaime."
 	]
 	quest.5A01000000000066.title: "Molde do Anjo"
 	quest.5A01000000000067.quest_desc: [
 		"§eBancada portátil§r"
 		""
 		"A §aBancada no Palito§r abre o crafting em qualquer lugar. Existem versões para outras estações."
+		""
+		"Uma bancada e um graveto. Guarde na barra rápida para craftar em cavernas e a bordo."
 	]
 	quest.5A01000000000067.title: "Bancada no Palito"
 	quest.5A01000000001001.quest_desc: [
 		"§eSem tralha§r"
 		""
 		"A §aLixeira§r apaga itens que sobram e tem filtro para até 9 itens. Cuidado com o que coloca nela."
+		""
+		"Pedra, pedregulho e um baú de madeira. Coloque na saída de uma farm para o excesso não entupir tudo."
 	]
 	quest.5A01000000001001.title: "Lixeira"
 	quest.5A01000000001002.quest_desc: [
 		"§eTudo numa só§r"
 		""
 		"A §aLixeira Suprema§r junta as três lixeiras e descarta itens, líquidos e energia."
+		""
+		"Basta juntar as três lixeiras prontas na bancada. Economiza espaço em salas de máquinas."
 	]
 	quest.5A01000000001002.title: "Lixeira Suprema"
 }

@@ -3,84 +3,112 @@
 		"§eSinta o clima§r"
 		""
 		"O §aTermômetro§r mostra a temperatura do ambiente no botão direito. Usado como acessório, mostra a temperatura do seu corpo."
+		""
+		"Vidro, ouro, ferro e redstone fazem um. Deixe no slot de acessório para acompanhar o corpo antes de o frio ou o calor começarem a ferir."
 	]
 	quest.5A01000000000080.title: "Termômetro"
 	quest.5A01000000000081.quest_desc: [
 		"§eNunca saia sem água§r"
 		""
 		"A sede conta aqui. Encha o §aCantil§r antes de viajar, principalmente rumo ao deserto."
+		""
+		"Couro e ferro bastam. Faça logo no começo: a água purificada é a melhor escolha para encher."
 	]
 	quest.5A01000000000081.title: "Cantil"
 	quest.5A01000000000082.quest_desc: [
 		"§eBeba limpo§r"
 		""
 		"Purifique a água antes de beber para não se dar mal. A §aÁgua Purificada§r também entra em receitas."
+		""
+		"Ferver ou filtrar a água evita efeitos ruins. Veja no JEI os jeitos disponíveis e deixe uma produção na base."
 	]
 	quest.5A01000000000082.title: "Água Limpa"
 	quest.5A01000000000083.quest_desc: [
 		"§eRefresco§r"
 		""
 		"Água purificada, açúcar e fruta viram §asuco§r, uma forma mais gostosa de matar a sede."
+		""
+		"Basta a água limpa, açúcar e maçã para o primeiro. Outras frutas fazem outros sabores, veja no JEI."
 	]
 	quest.5A01000000000083.title: "Sucos"
 	quest.5A01000000000084.quest_desc: [
 		"§eCantil grande§r"
 		""
 		"O §aCantil Grande§r guarda mais água, mas pede sucata de netherita."
+		""
+		"Couro e sucata de netherita na receita. Ideal para expedições longas no deserto ou no Nether."
 	]
 	quest.5A01000000000084.title: "Cantil Grande"
 	quest.5A01000000000085.quest_desc: [
 		"§eRemédio do campo§r"
 		""
 		"Flores e sementes viram §aErvas Curativas§r, a base dos itens de cura."
+		""
+		"Qualquer flor com sementes resolve. Faça em quantidade, porque bandagem e tônico dependem delas."
 	]
 	quest.5A01000000000085.title: "Ervas"
 	quest.5A01000000000086.quest_desc: [
 		"§ePrimeiro socorro§r"
 		""
 		"A §aBandagem§r junta ervas curativas e emplastro. Leve algumas em toda expedição."
+		""
+		"Além de ervas, leva um emplastro. Use depois de lutas para tratar os ferimentos sem gastar o kit médico."
 	]
 	quest.5A01000000000086.title: "Bandagem"
 	quest.5A01000000000087.quest_desc: [
 		"§eTratamento completo§r"
 		""
 		"O §aKit Médico§r parte da bandagem e recebe ouro, ferro e lã. Para quando a situação aperta."
+		""
+		"Deixe um na barra rápida para chefes. É caro o suficiente para não usar em arranhões."
 	]
 	quest.5A01000000000087.title: "Kit Médico"
 	quest.5A01000000000088.quest_desc: [
 		"§eTônico§r"
 		""
 		"Ouro e ervas numa garrafa formam o §aTônico§r, outro reforço para a sua saúde."
+		""
+		"Uma garrafa de vidro, ouro e ervas. Bom para beber antes de uma luta difícil."
 	]
 	quest.5A01000000000088.title: "Tônico"
 	quest.5A01000000000089.quest_desc: [
 		"§eCosture o conforto§r"
 		""
 		"Na §aMesa de Costura§r você faz a linha fria e a quente com folhas de samambaia, e aplica casacos nas roupas."
+		""
+		"A mesa é barata: ferro, tábuas e redstone. Plante ou colete as samambaias de gelo e de sol para nunca faltar linha."
 	]
 	quest.5A01000000000089.title: "Mesa de Costura"
 	quest.5A0100000000008A.quest_desc: [
 		"§eContra o calor§r"
 		""
 		"O §aCasaco Fresco§r usa linha fria e ajuda em biomas quentes."
+		""
+		"Feito com linha fria, ferro e graveto. Aplique na armadura que você usa em biomas quentes."
 	]
 	quest.5A0100000000008A.title: "Casaco Fresco"
 	quest.5A0100000000008B.quest_desc: [
 		"§eContra o frio§r"
 		""
 		"O §aCasaco Quente§r usa linha quente e protege na neve."
+		""
+		"Feito com linha quente, ferro e graveto. Vale fazer antes de viajar para montanhas e neve."
 	]
 	quest.5A0100000000008B.title: "Casaco Quente"
 	quest.5A0100000000008C.quest_desc: [
 		"§eDos dois lados§r"
 		""
 		"Junte os casacos fresco e quente no §aCasaco Térmico§r, que serve para qualquer clima."
+		""
+		"Economiza espaço para quem vive mudando de bioma. Precisa dos dois casacos prontos."
 	]
 	quest.5A0100000000008C.title: "Casaco Térmico"
 	quest.5A0100000000008D.quest_desc: [
 		"§eMais vida§r"
 		""
 		"Junte nove fragmentos achados pelo mundo num §aCoração de Cristal§r para ganhar vida."
+		""
+		"Os fragmentos aparecem explorando, então não jogue fora nenhum. Use o coração para ganhar vida de forma permanente."
 	]
 	quest.5A0100000000008D.title: "Coração de Cristal"
 }

@@ -227,30 +227,40 @@
 		"§eO caminho do bardo§r"
 		""
 		"A §aRuna Melódica§r une uma runa em branco a blocos musicais. É a porta de entrada da magia sonora."
+		""
+		"A runa em branco vem do Iron's Spells. Faça pelo menos algumas, porque harpa, traje e orbe dependem dela."
 	]
 	quest.5A0100000000005B.title: "Runa Melódica"
 	quest.5A0100000000005C.quest_desc: [
 		"§eInstrumento encantado§r"
 		""
 		"Faça a §aHarpa§r com a runa melódica, linha e lingote arcano."
+		""
+		"É o instrumento de quem segue o caminho do bardo. Teste num lugar aberto para entender o alcance antes de levar para a luta."
 	]
 	quest.5A0100000000005C.title: "Harpa"
 	quest.5A0100000000005D.quest_desc: [
 		"§eVista-se de bardo§r"
 		""
 		"Na mesa de ferraria, melhore o peitoral de mago com essência arcana e a runa melódica."
+		""
+		"Você precisa primeiro do peitoral de mago, que é consumido na melhoria. Aplique encantamentos antes."
 	]
 	quest.5A0100000000005D.title: "Traje de Bardo"
 	quest.5A0100000000005E.quest_desc: [
 		"§eGrimório musical§r"
 		""
 		"O §aGrimório Sinfônico§r reúne discos de música, chifres de cabra e o livro de diamante. Um grande passo para o bardo."
+		""
+		"Parte do grimório de diamante, então evolua os anteriores primeiro. Transfira os feitiços que quiser guardar antes de craftar."
 	]
 	quest.5A0100000000005E.title: "Grimório Sinfônico"
 	quest.5A0100000000005F.quest_desc: [
 		"§eReforço musical§r"
 		""
 		"O §aOrbe Melódico§r junta um orbe de melhoria à runa e fortalece o equipamento do bardo."
+		""
+		"Orbes de melhoria se aplicam na bigorna arcana do Iron's Spells. Escolha a peça que você mais usa."
 	]
 	quest.5A0100000000005F.title: "Orbe Melódico"
 }

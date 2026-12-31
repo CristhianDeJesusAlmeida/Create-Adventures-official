@@ -3,132 +3,176 @@
 		"§ePistas do subsolo§r"
 		""
 		"A §aTábua das Cavernas§r é achada em estruturas, como cabanas subterrâneas, e indica onde fica uma caverna rara."
+		""
+		"Sem a tábua você pode procurar por horas, então vasculhe cabanas subterrâneas enquanto minera. Ela também é ingrediente do compêndio."
 	]
 	quest.5A0100000000006A.title: "Tábua das Cavernas"
 	quest.5A0100000000006B.quest_desc: [
 		"§eAnote suas descobertas§r"
 		""
 		"Livro, tábua e pepita de ouro formam o §aCompêndio das Cavernas§r, onde você registra o que sabe sobre os biomas raros."
+		""
+		"Depois de craftado, abra para ler sobre cada caverna rara antes de ir. Saber o que mora lá evita surpresas desagradáveis."
 	]
 	quest.5A0100000000006B.title: "Compêndio das Cavernas"
 	quest.5A0100000000006C.quest_desc: [
 		"§eCavernas Magnéticas§r"
 		""
 		"§aEncontre as Cavernas Magnéticas.§r De lá vem o neodímio, que vira lingote junto com ferro."
+		""
+		"Use uma tábua das cavernas para saber a direção. Leve pouca coisa de metal que você não queira perder de vista e marque o caminho de volta."
 	]
 	quest.5A0100000000006C.title: "Cavernas Magnéticas"
 	quest.5A0100000000006D.quest_desc: [
 		"§eO ímã vermelho§r"
 		""
 		"O §aNeodímio Escarlate§r é metade do par magnético. Guarde para equipamentos que brincam com atração e repulsão."
+		""
+		"O minério bruto escarlate sai das Cavernas Magnéticas. Junte bastante, porque o escudo resistor usa este e o azul."
 	]
 	quest.5A0100000000006D.title: "Neodímio Escarlate"
 	quest.5A0100000000006E.quest_desc: [
 		"§eO ímã azul§r"
 		""
 		"O §aNeodímio Azul§r é o par do escarlate e se prepara do mesmo jeito, com um lingote de ferro."
+		""
+		"O bruto azul também sai das Cavernas Magnéticas. Separe os dois em baús diferentes para não se confundir na hora do craft."
 	]
 	quest.5A0100000000006E.title: "Neodímio Azul"
 	quest.5A0100000000006F.quest_desc: [
 		"§ePulso magnético§r"
 		""
 		"O §aEscudo Resistor§r solta um pulso magnético ao ser usado. Agachado, você inverte a polaridade."
+		""
+		"A receita pede os dois lingotes de neodímio e um coração de ferro. O pulso ajuda a afastar quem chega perto demais."
 	]
 	quest.5A0100000000006F.title: "Escudo Resistor"
 	quest.5A01000000000070.quest_desc: [
 		"§eTerra dos dinossauros§r"
 		""
 		"§aEncontre as Cavernas Primordiais.§r É um mundo perdido: vá preparado."
+		""
+		"Ache-as com a tábua das cavernas. Os animais de lá são grandes: tenha um abrigo, comida e uma boa armadura antes de explorar."
 	]
 	quest.5A01000000000070.title: "Cavernas Primordiais"
 	quest.5A01000000000071.quest_desc: [
 		"§ePorrada pré-histórica§r"
 		""
 		"O §aPorrete Primitivo§r é lento, mas pode atordoar o alvo. Feito de osso pesado e cicadácea."
+		""
+		"Bata, recue e bata de novo, aproveitando o atordoamento. Não é a melhor arma contra grupos, mas segura bem um inimigo forte."
 	]
 	quest.5A01000000000071.title: "Porrete Primitivo"
 	quest.5A01000000000072.quest_desc: [
 		"§eCabeça protegida§r"
 		""
 		"O §aCapacete Primordial§r usa couro duro e ossos das criaturas das cavernas primordiais."
+		""
+		"A receita usa couro duro, bloco de osso e osso pesado, tudo ligado às criaturas primordiais. Encante antes de levar para lutas difíceis."
 	]
 	quest.5A01000000000072.title: "Capacete Primordial"
 	quest.5A01000000000073.quest_desc: [
 		"§eO colosso vulcânico§r"
 		""
 		"§aDerrote o Luxtructossauro.§r Leve resistência ao fogo e comida de sobra."
+		""
+		"Prepare uma arena livre e uma rota de fuga, porque o bicho é enorme. Lute à distância sempre que puder e leve totem se tiver."
 	]
 	quest.5A01000000000073.title: "Luxtructossauro"
 	quest.5A01000000000074.quest_desc: [
 		"§eZona radioativa§r"
 		""
 		"§aEncontre as Cavernas Tóxicas.§r Lá a radiação é o perigo, então prepare proteção."
+		""
+		"Entre com cuidado e não fique parado perto de poças e resíduos. O primeiro objetivo é juntar material para o traje."
 	]
 	quest.5A01000000000074.title: "Cavernas Tóxicas"
 	quest.5A01000000000075.quest_desc: [
 		"§eMatéria-prima§r"
 		""
 		"O §aPolímero§r leva pasta tóxica, frasco de radônio, pó de enxofre e ferro. É a base do equipamento desse bioma."
+		""
+		"A pasta tóxica e o radônio saem das próprias Cavernas Tóxicas. Faça várias placas de uma vez, porque o traje e a arma usam bastante."
 	]
 	quest.5A01000000000075.title: "Polímero"
 	quest.5A01000000000076.quest_desc: [
 		"§eTraje antirradiação§r"
 		""
 		"Comece pela §amáscara§r, feita de placas de polímero, e complete o traje antes de ficar muito tempo lá."
+		""
+		"As outras peças também usam polímero, então junte material para o conjunto todo. Um traje incompleto protege menos do que você imagina."
 	]
 	quest.5A01000000000076.title: "Proteção"
 	quest.5A01000000000077.quest_desc: [
 		"§eTiro de urânio§r"
 		""
 		"A §aArma de Raios§r combina polímero, barra de urânio e núcleo físsil. Uma das armas mais chamativas das cavernas."
+		""
+		"Ela gasta carga ao atirar, então leve urânio de reserva. Evite usar dentro da base ou perto do que você quer preservar."
 	]
 	quest.5A01000000000077.title: "Arma de Raios"
 	quest.5A01000000000078.quest_desc: [
 		"§eO maior monstro§r"
 		""
 		"§aDerrote a Tremorzilla.§r É um desafio opcional e enorme: só vá com equipamento de fim de jogo."
+		""
+		"Estude o comportamento dela de longe antes de começar. Vá com poções, flechas de sobra e um ponto de retorno preparado."
 	]
 	quest.5A01000000000078.title: "Tremorzilla"
 	quest.5A01000000000079.quest_desc: [
 		"§eNo fundo do mar§r"
 		""
 		"§aEncontre a Fossa Abissal.§r Um capacete de mergulho ajuda você a ficar lá embaixo."
+		""
+		"Use a tábua das cavernas para localizar. Ter uma forma de respirar e enxergar debaixo da água é indispensável."
 	]
 	quest.5A01000000000079.title: "Fossa Abissal"
 	quest.5A0100000000007A.quest_desc: [
 		"§ePredador das profundezas§r"
 		""
 		"§aDerrote o Hullbreaker.§r É enorme e opcional; não vá sem equipamento de mergulho e uma boa arma."
+		""
+		"Lute perto de uma saída e não se deixe encurralar contra paredes. Um submarino por perto serve de ponto de descanso."
 	]
 	quest.5A0100000000007A.title: "Hullbreaker"
 	quest.5A0100000000007B.quest_desc: [
 		"§eReino sem luz§r"
 		""
 		"§aEncontre os Vazios Desolados.§r É escuridão quase total: leve tochas, comida e uma rota de volta."
+		""
+		"Coloque tochas em sequência para marcar o trajeto e evite andar na beirada de buracos. A escuridão pura obtida lá vira equipamento."
 	]
 	quest.5A0100000000007B.title: "Vazios Desolados"
 	quest.5A0100000000007C.quest_desc: [
 		"§eUma flecha vira muitas§r"
 		""
 		"O §aArco do Pavor§r transforma uma única flecha numa saraivada de flechas sombrias. Ótimo contra grupos."
+		""
+		"Leve flechas suficientes e guarde distância para a saraivada se espalhar. Combina bem com o manto das trevas para quem gosta do tema."
 	]
 	quest.5A0100000000007C.title: "Arco do Pavor"
 	quest.5A0100000000007D.quest_desc: [
 		"§eVista a sombra§r"
 		""
 		"O §aManto das Trevas§r é feito de seda sombria e uma gema oculta. Um item para quem domina os Vazios."
+		""
+		"A seda sombria vem das criaturas dos Vazios e a gema é rara, então faça o manto quando já dominar a região."
 	]
 	quest.5A0100000000007D.title: "Manto das Trevas"
 	quest.5A0100000000007E.quest_desc: [
 		"§eTudo doce§r"
 		""
 		"§aEncontre a Caverna de Doces.§r Quase tudo lá é comestível."
+		""
+		"Aproveite para coletar menta gelada e bengala doce, que fazem a lança. Também é um lugar bonito para tirar uma foto."
 	]
 	quest.5A0100000000007E.title: "Caverna de Doces"
 	quest.5A0100000000007F.quest_desc: [
 		"§eLança gelada§r"
 		""
 		"A §aLança de Menta§r junta menta gelada e bengala doce e pode resfriar vários inimigos no impacto."
+		""
+		"Arremesse no meio de um grupo para resfriar vários de uma vez e termine com a arma corpo a corpo."
 	]
 	quest.5A0100000000007F.title: "Lança de Menta"
 }

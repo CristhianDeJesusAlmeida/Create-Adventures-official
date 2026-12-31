@@ -11,22 +11,22 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Livro de quests em construção, um capítulo por commit. Completos: Create e Aeronautics. Capítulos novos, gerados das receitas dos mods e ainda sem teste no jogo: Create New Age, Create Enchantment Industry, Armazenamento (Sophisticated, Storage Drawers, Functional Storage e Ender Storage), Addons do AE2 (Advanced AE e ExtendedAE), Create Diesel Generators, Culinária (Farmer's Delight e Cooking for Blockheads), Actually Additions, Kaleidoscope Cookery, Occultism e Create Steam 'n' Rails. Em andamento (ordem e conteúdo ainda por revisar): Introdução, O Começo, O Nether, O Fim, Mekanism, Oritech, AE2, Electrodynamics, Nuclear Science, Ars Nouveau, Iron's Spells, Apotheosis, Apotheosis Gear, Apothic Enchanting, Powah! e Immersive Engineering.
 - Quests do jogo base ampliadas: O Começo (+14), O Nether (+8) e O Fim (+5), e a Introdução ganhou desempenho/shaders e um aviso de capítulos em construção.
 - Quests: ordem conferida pelas receitas em AE2, Create, Immersive Engineering, Mekanism, Nuclear Science, Oritech, Ars Nouveau e Iron's Spells; 381 quests de Mekanism, Powah e Immersive Engineering ganharam descrição.
-- Capítulos novos de quests (ainda sem teste no jogo): Create Crafts & Additions, Create: Extras, Armas (Simply Swords e Weapons of Miracles), Supplementaries, AppFlux e Aventura (Cataclysm, Alex's Mobs e Mowzie's).
+- Capítulos novos de quests: Create Crafts & Additions, Create: Extras, Armas (Simply Swords e Weapons of Miracles), Supplementaries, AppFlux e Aventura (Cataclysm, Alex's Mobs e Mowzie's).
 - Mais capítulos de quests (sem teste no jogo): Create Ore Excavation, Ars Nouveau: Addons (Additions, Elemancy, Energistique e Ocultas) e Epic Fight e Cavaleiros (Epic Fight e Epic Knights).
 - Capítulo Create Addons (sem teste no jogo): Stock Bridge, Trading Floor, Pattern Schematics, Cobblestone, Slice and Dice, Jetpack, Offroad, Dreams and Desires, Dragons Plus, Flight Control, Confectionery e Deco.
 - Quests para os mods que não tinham nenhuma (sem teste no jogo): capítulos novos Alex's Caves e Sobrevivência (Legendary Survival Overhaul), e adições em Armas, Aventura, Aeronautics, Ars Nouveau: Addons, Oritech, Addons do AE2, Culinária, Iron's Spells, Armazenamento e O Começo.
 - Resource pack Visual Traveler's Titles (títulos ilustrados ao entrar nas dimensões; ativar no menu de resource packs).
-- Epic Fight: Curios Compat, para os itens dos slots do Curios aparecerem no modelo do Epic Fight (ainda sem teste no jogo).
-- Golpes do Epic Fight para as 5 espadas e a maça do Creator Sword (ainda sem teste no jogo).
-- No modo de combate do Epic Fight, o rolamento do Bosses'Rise passa a usar a animação do Epic Fight, virando o corpo na diagonal (a diagonal ainda sem teste no jogo).
-- Aeronautics reorganizado em grade, um bloco por mod (ainda sem teste no jogo).
+- Epic Fight: Curios Compat, para os itens dos slots do Curios aparecerem no modelo do Epic Fight.
+- Golpes do Epic Fight para as 5 espadas e a maça do Creator Sword.
+- No modo de combate do Epic Fight, o rolamento do Bosses'Rise passa a usar a animação do Epic Fight, virando o corpo na diagonal.
+- Aeronautics reorganizado em grade, um bloco por mod.
 - Descrições das quests novas reescritas em português e inglês.
 - Livro de quests organizado em grupos: Create, Tecnologia e Energia, Armazenamento e ME, Magia, Aventura e Combate, Culinária e Decoração. Introdução e os capítulos do Minecraft ficam no topo, fora de grupo.
-- Capítulo Utils com os utilitários soltos (bússolas, serraria, Via Romana, bastões de construção, mesa portátil, lixeiras e Backpacked). Glifos entrou em Ars Nouveau, Apotheosis Gear em Apotheosis, e Ore Excavation, Enchantment Industry e Diesel Generators viraram Create: Indústria. Layout mais compacto em 14 capítulos (ainda sem teste no jogo).
-- Capítulo Artifacts no grupo Aventura e Combate: uma quest por artefato (48) mais a do Mímico, em colunas por slot com um ícone em cima de cada uma; as 5 que estavam em Aventura foram para ele (ainda sem teste no jogo).
+- Capítulo Utils com os utilitários soltos (bússolas, serraria, Via Romana, bastões de construção, mesa portátil, lixeiras e Backpacked). Glifos entrou em Ars Nouveau, Apotheosis Gear em Apotheosis, e Ore Excavation, Enchantment Industry e Diesel Generators viraram Create: Indústria. Layout mais compacto em 14 capítulos.
+- Capítulo Artifacts no grupo Aventura e Combate: uma quest por artefato (48) mais a do Mímico, em colunas por slot com um ícone em cima de cada uma; as 5 que estavam em Aventura foram para ele.
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Dreams Menu (menu principal 3D, com cutscenes ao entrar e sair do mundo; ainda sem teste no jogo).
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
-- Mochila do Backpacked ampliada para 15 × 8 (120 slots), liberados com XP (até 30 níveis por slot) ou com a Ficha de Desbloqueio, que ganhou receita (ainda sem teste no jogo).
+- Mochila do Backpacked ampliada para 15 × 8 (120 slots), liberados com XP (até 30 níveis por slot) ou com a Ficha de Desbloqueio, que ganhou receita.
 - Mods de qualidade de vida e desempenho: lambdynamiclights, e4mc, Extreme Sound Muffler, janela sem borda, Studious Keybinds, Nature's Compass, mais controle de voo e câmera.
 - Resource packs opcionais e shader Complementary Unbound, que começa desligado.
 - Receitas do KubeJS: osmium gerado de forma justa e ajustes no Rose Quartz.

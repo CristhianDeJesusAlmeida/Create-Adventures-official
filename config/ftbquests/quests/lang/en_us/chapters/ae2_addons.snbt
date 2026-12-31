@@ -435,48 +435,64 @@
 		"§eDISK storage§r"
 		""
 		"The §aDISK Housing§r is the base of the AE2 Things disks. It takes quartz glass, netherite and amethyst, so gather the materials first."
+		""
+		"Crafted with quartz glass, redstone, netherite and amethyst. A housing is the base of any disk size, so make them as you need them."
 	]
 	quest.5A0100000000004C.title: "DISK Housing"
 	quest.5A0100000000004D.quest_desc: [
 		"§eYour first disk§r"
 		""
 		"Combine the housing with a 1k component. The §aDISK 1k§r goes into an ME drive like a cell and is a good way to try the system."
+		""
+		"It is built around an AE2 1k storage component. Start by keeping assorted low volume items on it and see how your network behaves before investing in bigger ones."
 	]
 	quest.5A0100000000004D.title: "1k DISK"
 	quest.5A0100000000004E.quest_desc: [
 		"§eMuch more room§r"
 		""
 		"The §aDISK 64k§r uses the 64k component. Worth it once your network holds large amounts."
+		""
+		"It needs the 64k component, which already calls for an organised processor production. Keep bulk items such as stone and ores on the bigger disks."
 	]
 	quest.5A0100000000004E.title: "64k DISK"
 	quest.5A0100000000004F.quest_desc: [
 		"§ePatterns on the go§r"
 		""
 		"The §aWireless Pattern Encoding Terminal§r lets you write autocrafting patterns without walking back to base."
+		""
+		"Combine the wireless receiver, the pattern encoding terminal and a dense energy cell. Then link it to your network and keep it charged."
 	]
 	quest.5A0100000000004F.title: "Wireless Encoding"
 	quest.5A01000000000050.quest_desc: [
 		"§eProviders in your pocket§r"
 		""
 		"The §aWireless Pattern Access Terminal§r shows your network providers so you can swap patterns from anywhere."
+		""
+		"It uses the wireless receiver, the pattern access terminal and a dense energy cell. Very handy when your autocrafting machines are far from where you are."
 	]
 	quest.5A01000000000050.title: "Pattern Access"
 	quest.5A01000000000051.quest_desc: [
 		"§eAutomatic pickup§r"
 		""
 		"The §aMagnet Card§r upgrades the wireless crafting terminal so dropped items come to you. Great while mining."
+		""
+		"It takes a redstone block, an annihilation plane, lapis, iron and an advanced card. Put it in the terminal and set what it should pick up so you do not fill the network with junk."
 	]
 	quest.5A01000000000051.title: "Magnet Card"
 	quest.5A01000000000052.quest_desc: [
 		"§eNo range limit§r"
 		""
 		"With the §aQuantum Bridge Card§r, the wireless terminal links to a quantum bridge and works at any distance."
+		""
+		"It needs a quantum ring, a quantum link and an advanced card. Build the quantum bridge at base first, since the card only works connected to it."
 	]
 	quest.5A01000000000052.title: "Quantum Bridge"
 	quest.5A01000000001006.quest_desc: [
 		"§eRead your network§r"
 		""
 		"The §aNetwork Analyser§r shows the channels and connections of an ME network. Use it when a device lacks a channel and you cannot tell why."
+		""
+		"Carry the analyser once your network grows. Seeing the links helps find overloaded cables and plan where the next controller or dense cable should go."
 	]
 	quest.5A01000000001006.title: "Network Analyser"
 }

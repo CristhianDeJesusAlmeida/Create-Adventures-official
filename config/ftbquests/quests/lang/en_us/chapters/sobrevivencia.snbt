@@ -3,84 +3,112 @@
 		"§eFeel the weather§r"
 		""
 		"The §aThermometer§r shows the world temperature on right-click. Worn as an accessory, it shows your body temperature."
+		""
+		"Glass, gold, iron and redstone make one. Keep it in an accessory slot to watch your body before heat or cold start hurting."
 	]
 	quest.5A01000000000080.title: "Thermometer"
 	quest.5A01000000000081.quest_desc: [
 		"§eNever leave without water§r"
 		""
 		"Thirst matters here. Fill your §aCanteen§r before travelling, especially to deserts."
+		""
+		"Leather and iron are enough. Make it early: purified water is the best thing to fill it with."
 	]
 	quest.5A01000000000081.title: "Canteen"
 	quest.5A01000000000082.quest_desc: [
 		"§eDrink clean§r"
 		""
 		"Purify water before drinking to stay out of trouble. §aPurified Water§r is also an ingredient."
+		""
+		"Boiling or filtering water avoids bad effects. Check JEI for the available methods and set up a supply at base."
 	]
 	quest.5A01000000000082.title: "Clean Water"
 	quest.5A01000000000083.quest_desc: [
 		"§eRefreshment§r"
 		""
 		"Purified water, sugar and fruit make §ajuice§r, a tastier way to quench thirst."
+		""
+		"Clean water, sugar and an apple make the first. Other fruits make other flavours, see JEI."
 	]
 	quest.5A01000000000083.title: "Juices"
 	quest.5A01000000000084.quest_desc: [
 		"§eLarge canteen§r"
 		""
 		"The §aLarge Canteen§r holds more water but needs netherite scrap."
+		""
+		"Leather and netherite scrap. Ideal for long desert or Nether trips."
 	]
 	quest.5A01000000000084.title: "Large Canteen"
 	quest.5A01000000000085.quest_desc: [
 		"§eField medicine§r"
 		""
 		"Flowers and seeds make §aHealing Herbs§r, the base of healing items."
+		""
+		"Any flower with seeds works. Make plenty, as bandages and tonics depend on them."
 	]
 	quest.5A01000000000085.title: "Herbs"
 	quest.5A01000000000086.quest_desc: [
 		"§eFirst aid§r"
 		""
 		"A §aBandage§r combines healing herbs and plaster. Carry a few on every trip."
+		""
+		"Besides herbs it takes a plaster. Use it after fights to treat wounds without spending the medkit."
 	]
 	quest.5A01000000000086.title: "Bandage"
 	quest.5A01000000000087.quest_desc: [
 		"§eFull treatment§r"
 		""
 		"The §aMedkit§r builds on a bandage with gold, iron and wool. For when things get bad."
+		""
+		"Keep one on the hotbar for bosses. It costs enough not to waste on scratches."
 	]
 	quest.5A01000000000087.title: "Medkit"
 	quest.5A01000000000088.quest_desc: [
 		"§eTonic§r"
 		""
 		"Gold and herbs in a bottle make a §aTonic§r, another boost for your health."
+		""
+		"A glass bottle, gold and herbs. Good to drink before a tough fight."
 	]
 	quest.5A01000000000088.title: "Tonic"
 	quest.5A01000000000089.quest_desc: [
 		"§eSew your comfort§r"
 		""
 		"The §aSewing Table§r makes cold and warm thread from fern leaves, and applies coats to clothing."
+		""
+		"The table is cheap: iron, planks and redstone. Grow or gather ice and sun ferns so you never run out of thread."
 	]
 	quest.5A01000000000089.title: "Sewing Table"
 	quest.5A0100000000008A.quest_desc: [
 		"§eBeat the heat§r"
 		""
 		"The §aCooling Coat§r uses cold thread and helps in hot biomes."
+		""
+		"Made with cold thread, iron and a stick. Apply it to the armour you wear in hot biomes."
 	]
 	quest.5A0100000000008A.title: "Cooling Coat"
 	quest.5A0100000000008B.quest_desc: [
 		"§eBeat the cold§r"
 		""
 		"The §aHeating Coat§r uses warm thread and protects you in snow."
+		""
+		"Made with warm thread, iron and a stick. Worth making before heading to mountains and snow."
 	]
 	quest.5A0100000000008B.title: "Warming Coat"
 	quest.5A0100000000008C.quest_desc: [
 		"§eBoth ways§r"
 		""
 		"Merge the cooling and heating coats into the §aThermal Coat§r, good for any weather."
+		""
+		"It saves space if you keep changing biomes. You need both coats first."
 	]
 	quest.5A0100000000008C.title: "Thermal Coat"
 	quest.5A0100000000008D.quest_desc: [
 		"§eMore health§r"
 		""
 		"Combine nine fragments found around the world into a §aHeart Container§r to gain health."
+		""
+		"Fragments turn up while exploring, so never throw one away. Use the heart for a lasting health gain."
 	]
 	quest.5A0100000000008D.title: "Crystal Heart"
 }
