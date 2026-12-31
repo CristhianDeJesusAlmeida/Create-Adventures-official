@@ -1,0 +1,62 @@
+{
+  "mod_priorities": [
+    "minecraft",
+    "kubejs",
+    "create",
+    "createpropulsion",
+    "mekanism",
+    "immersiveengineering",
+    "electrodynamics",
+    "oritech",
+    "occultism",
+    "createaddition",
+    "nuclearscience",
+    "powah"
+  ],
+  "priority_overrides": {
+    "c:dusts/obsidian": "mekanism"
+  },
+  "stone_variants": [
+    "stone",
+    "andesite",
+    "deepslate",
+    "diorite",
+    "granite",
+    "netherrack",
+    "end_stone"
+  ],
+  "tags": [
+    "c:dusts/{material}",
+    "c:gears/{material}",
+    "c:gems/{material}",
+    "c:ingots/{material}",
+    "c:nuggets/{material}",
+    "c:ores/{material}",
+    "c:plates/{material}",
+    "c:raw_materials/{material}",
+    "c:rods/{material}",
+    "c:storage_blocks/{material}",
+    "c:wires/{material}",
+    "c:storage_blocks/raw_{material}",
+    "c:dusts/coal",
+    "c:dusts/lithium",
+    "c:dusts/salt",
+    "c:dusts/saltpeter",
+    "c:dusts/quartz",
+    "c:dusts/netherite_scrap"
+  ],
+  "ignored_tags": [],
+  "ignored_items": [
+    "oritech:biosteel_ingot",
+    "oritech:endstone_platinum_ore",
+    "electrodynamics:oresulfur",
+    "electrodynamics:deepslateoresulfur"
+  ],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [],
+  "recipe_viewer_hiding": true,
+  "loot_unification": true,
+  "ignored_loot_tables": []
+}

@@ -44,7 +44,7 @@
 		{
 			title: "Mining"
 			icon: {
-				id: "electrodynamics:raworetin"
+				id: "mekanism:raw_tin"
 			}
 			dependencies: [
 				"1000000000007601"
@@ -58,7 +58,7 @@
 					id: "2000000000010004"
 					item: {
 						count: 1
-						id: "electrodynamics:plateiron"
+						id: "create:iron_sheet"
 					}
 					type: "item"
 				}
@@ -77,7 +77,7 @@
 					id: "2000000000010006"
 					item: {
 						count: 1
-						id: "electrodynamics:raworetin"
+						id: "mekanism:raw_tin"
 					}
 					type: "item"
 				}
@@ -86,7 +86,7 @@
 					id: "2000000000010007"
 					item: {
 						count: 1
-						id: "electrodynamics:raworelead"
+						id: "mekanism:raw_lead"
 					}
 					type: "item"
 				}
@@ -95,7 +95,7 @@
 					id: "2000000000010008"
 					item: {
 						count: 1
-						id: "electrodynamics:raworesilver"
+						id: "immersiveengineering:raw_silver"
 					}
 					type: "item"
 				}
@@ -106,7 +106,7 @@
 		{
 			title: "Steel"
 			icon: {
-				id: "electrodynamics:ingotsteel"
+				id: "mekanism:ingot_steel"
 			}
 			dependencies: [
 				"1000000000007602"
@@ -139,7 +139,7 @@
 					id: "2000000000010011"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotsteel"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
@@ -208,7 +208,7 @@
 					id: "2000000000010015"
 					item: {
 						count: 1
-						id: "electrodynamics:ingottin"
+						id: "mekanism:ingot_tin"
 					}
 					type: "item"
 				}
@@ -340,7 +340,7 @@
 					id: "2000000000010024"
 					item: {
 						count: 1
-						id: "electrodynamics:platesteel"
+						id: "immersiveengineering:plate_steel"
 					}
 					type: "item"
 				}
@@ -429,7 +429,7 @@
 					id: "2000000000010030"
 					item: {
 						count: 1
-						id: "electrodynamics:plateiron"
+						id: "create:iron_sheet"
 					}
 					type: "item"
 				}
@@ -651,7 +651,7 @@
 					id: "2000000000010045"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotsilver"
+						id: "immersiveengineering:ingot_silver"
 					}
 					type: "item"
 				}
@@ -696,7 +696,7 @@
 					id: "2000000000010048"
 					item: {
 						count: 1
-						id: "electrodynamics:platesteel"
+						id: "immersiveengineering:plate_steel"
 					}
 					type: "item"
 				}
@@ -785,7 +785,7 @@
 					id: "2000000000010054"
 					item: {
 						count: 1
-						id: "electrodynamics:plateiron"
+						id: "create:iron_sheet"
 					}
 					type: "item"
 				}
@@ -1047,7 +1047,7 @@
 					id: "2000000000010073"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotsilver"
+						id: "immersiveengineering:ingot_silver"
 					}
 					type: "item"
 				}
@@ -1092,7 +1092,7 @@
 					id: "2000000000010076"
 					item: {
 						count: 1
-						id: "electrodynamics:platesteel"
+						id: "immersiveengineering:plate_steel"
 					}
 					type: "item"
 				}
@@ -1182,7 +1182,7 @@
 					id: "2000000000010082"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotbronze"
+						id: "mekanism:ingot_bronze"
 					}
 					type: "item"
 				}
@@ -1418,7 +1418,7 @@
 					id: "2000000000010098"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotsilver"
+						id: "immersiveengineering:ingot_silver"
 					}
 					type: "item"
 				}
@@ -1591,7 +1591,7 @@
 					id: "2000000000010111"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotbronze"
+						id: "mekanism:ingot_bronze"
 					}
 					type: "item"
 				}
@@ -1674,7 +1674,7 @@
 		{
 			title: "Bronze"
 			icon: {
-				id: "electrodynamics:ingotbronze"
+				id: "mekanism:ingot_bronze"
 			}
 			dependencies: [
 				"1000000000007626"
@@ -1707,7 +1707,7 @@
 					id: "2000000000010120"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotbronze"
+						id: "mekanism:ingot_bronze"
 					}
 					type: "item"
 				}
@@ -1718,7 +1718,7 @@
 		{
 			title: "Metal Plates"
 			icon: {
-				id: "electrodynamics:plateiron"
+				id: "create:iron_sheet"
 			}
 			dependencies: [
 				"1000000000007626"
@@ -1751,7 +1751,7 @@
 					id: "2000000000010123"
 					item: {
 						count: 1
-						id: "electrodynamics:plateiron"
+						id: "create:iron_sheet"
 					}
 					type: "item"
 				}
@@ -1760,7 +1760,7 @@
 					id: "2000000000010124"
 					item: {
 						count: 1
-						id: "electrodynamics:platecopper"
+						id: "create:copper_sheet"
 					}
 					type: "item"
 				}
@@ -1838,7 +1838,7 @@
 					id: "2000000000010129"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotsilver"
+						id: "immersiveengineering:ingot_silver"
 					}
 					type: "item"
 				}
@@ -1884,7 +1884,7 @@
 					id: "2000000000010132"
 					item: {
 						count: 1
-						id: "electrodynamics:platesteel"
+						id: "immersiveengineering:plate_steel"
 					}
 					type: "item"
 				}
@@ -1972,7 +1972,7 @@
 					id: "2000000000010138"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotbronze"
+						id: "mekanism:ingot_bronze"
 					}
 					type: "item"
 				}
@@ -2255,7 +2255,7 @@
 					id: "2000000000010157"
 					item: {
 						count: 1
-						id: "electrodynamics:platesteel"
+						id: "immersiveengineering:plate_steel"
 					}
 					type: "item"
 				}
@@ -2761,7 +2761,7 @@
 					id: "2000000000010193"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotbronze"
+						id: "mekanism:ingot_bronze"
 					}
 					type: "item"
 				}
@@ -2987,7 +2987,7 @@
 					id: "2000000000010208"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotsilver"
+						id: "immersiveengineering:ingot_silver"
 					}
 					type: "item"
 				}
@@ -3141,7 +3141,7 @@
 					id: "2000000000010219"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotbronze"
+						id: "mekanism:ingot_bronze"
 					}
 					type: "item"
 				}
@@ -3275,7 +3275,7 @@
 					id: "2000000000010228"
 					item: {
 						count: 1
-						id: "electrodynamics:ingottin"
+						id: "mekanism:ingot_tin"
 					}
 					type: "item"
 				}
@@ -3542,7 +3542,7 @@
 		{
 			title: "Aluminum"
 			icon: {
-				id: "electrodynamics:ingotaluminum"
+				id: "immersiveengineering:ingot_aluminum"
 			}
 			dependencies: [
 				"1000000000007628"
@@ -3576,7 +3576,7 @@
 					id: "2000000000010251"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotaluminum"
+						id: "immersiveengineering:ingot_aluminum"
 					}
 					type: "item"
 				}
@@ -3937,7 +3937,7 @@
 		{
 			title: "Radioactive Ores"
 			icon: {
-				id: "electrodynamics:raworeuranium"
+				id: "mekanism:raw_uranium"
 			}
 			dependencies: [
 				"1000000000007602"
@@ -3972,7 +3972,7 @@
 					id: "2000000000010278"
 					item: {
 						count: 1
-						id: "electrodynamics:raworeuranium"
+						id: "mekanism:raw_uranium"
 					}
 					type: "item"
 				}

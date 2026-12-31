@@ -69,7 +69,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:copper_wire"
+				id: "immersiveengineering:wire_copper"
 			}
 			id: "20000000900001"
 			hide_dependency_lines: true
@@ -100,7 +100,7 @@
 					id: "3000000090000000"
 					item: {
 						count: 1
-						id: "createaddition:copper_wire"
+						id: "immersiveengineering:wire_copper"
 					}
 					type: "item"
 				}
@@ -157,7 +157,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:iron_rod"
+				id: "immersiveengineering:stick_iron"
 			}
 			id: "20000000900003"
 			hide_dependency_lines: true
@@ -188,7 +188,7 @@
 					id: "3000000090000002"
 					item: {
 						count: 1
-						id: "createaddition:iron_rod"
+						id: "immersiveengineering:stick_iron"
 					}
 					type: "item"
 				}
@@ -377,7 +377,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:electrum_ingot"
+				id: "immersiveengineering:ingot_electrum"
 			}
 			id: "20000000900008"
 			hide_dependency_lines: true
@@ -408,7 +408,7 @@
 					id: "3000000090000007"
 					item: {
 						count: 1
-						id: "createaddition:electrum_ingot"
+						id: "immersiveengineering:ingot_electrum"
 					}
 					type: "item"
 				}
@@ -421,7 +421,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:electrum_nugget"
+				id: "immersiveengineering:nugget_electrum"
 			}
 			id: "20000000900009"
 			hide_dependency_lines: true
@@ -452,7 +452,7 @@
 					id: "3000000090000008"
 					item: {
 						count: 1
-						id: "createaddition:electrum_nugget"
+						id: "immersiveengineering:nugget_electrum"
 					}
 					type: "item"
 				}
@@ -465,7 +465,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:electrum_sheet"
+				id: "immersiveengineering:plate_electrum"
 			}
 			id: "20000000900010"
 			hide_dependency_lines: true
@@ -496,7 +496,7 @@
 					id: "3000000090000009"
 					item: {
 						count: 1
-						id: "createaddition:electrum_sheet"
+						id: "immersiveengineering:plate_electrum"
 					}
 					type: "item"
 				}
@@ -555,7 +555,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:electrum_wire"
+				id: "immersiveengineering:wire_electrum"
 			}
 			id: "20000000900012"
 			hide_dependency_lines: true
@@ -586,7 +586,7 @@
 					id: "3000000090000011"
 					item: {
 						count: 1
-						id: "createaddition:electrum_wire"
+						id: "immersiveengineering:wire_electrum"
 					}
 					type: "item"
 				}
@@ -1413,7 +1413,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "createaddition:diamond_grit"
+				id: "mekanism:dust_diamond"
 			}
 			id: "20000000900032"
 			hide_dependency_lines: true
@@ -1444,7 +1444,7 @@
 					id: "3000000090000031"
 					item: {
 						count: 1
-						id: "createaddition:diamond_grit"
+						id: "mekanism:dust_diamond"
 					}
 					type: "item"
 				}

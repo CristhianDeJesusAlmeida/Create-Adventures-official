@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/almostunified/startup.json"
+hash = "2c732058a0f232ab661c21c6a460ed44149a2e8136a0d31c73eb0c855269baa0"
+
+[[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "5d7c4ee5eddf64319c2a8ab59b214d62d5062418226f75d96743f6c65d700853"
+
+[[files]]
 file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 
@@ -38,7 +46,7 @@ hash = "a1f478c675c286d4b30fae2988e61b6e0f6e15655b0a601710d0acdf4d306f65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/appflux.snbt"
-hash = "25d30e0c0c93487affe8982e3409dc3e0e0d315b5d2a6bab76daf2c30e33f85f"
+hash = "97371af3ff378de68394af2ea3aacd1757d27060ae5511c8bdd75df799cc5df7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armas.snbt"
@@ -74,7 +82,7 @@ hash = "f661fac9fd65f670fbc091bdb5b79d8ba6d5736b7b4c1a99f5865ecec02c0b1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_crafts_additions.snbt"
-hash = "0f346b00fbd7d9ba1c24fdb9cca9c587f5e81ac41d5d13b2605ac77a4e1628ff"
+hash = "26547449b6be3044729f7a96abf26e6038347d991d03ed0ad1b75c71a82cf492"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_diesel_generators.snbt"
@@ -102,15 +110,15 @@ hash = "9d1f8a2cd87ed8b137ffc5b4ef8336a91f74fed25e8e458567263941e8fbf4ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electrodynamics.snbt"
-hash = "d66003ca3f4fe822d44a2d9b50cda75abc2fb291b606ccb7adf1fb92c6bd3040"
+hash = "ca319b4c651480bed4118824d82bc5b9ae72e41cca5c68aac38a258f453f3b09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/epic_fight.snbt"
-hash = "924dedcdcc589d0a43f83e1585b7bc5c6d3ded41d44182cff2a9cc7364a64c17"
+hash = "66ef1a39a02bc405797124a08aca58a934cf115a5b41e9024487ee34c978f7eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
-hash = "579e629ba27a2aea3c816f0a181a6218245833089f050b198d1093e9f0ba73fa"
+hash = "23b4f3bc73d003c04114fc9544508eb7ee7b7288d2fcded11b5faa56426631c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/introducao.snbt"
@@ -130,7 +138,7 @@ hash = "bd65dbbc4c231b6752bfa11b68c18a63240982b06036d8900e61a4cd783f6f7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nuclearscience.snbt"
-hash = "6c4b6df5eef596b4c65f69633d42ee927dfb51c2ff59fb2f9e62b4e7c8904a28"
+hash = "93a71ade017d398183cdcc074a37583d8b9d0e01bd705cddf85708464ca1000a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_comeco.snbt"
@@ -146,11 +154,11 @@ hash = "4dff30a92ff0c28edbaa169a5051bcdb832b859e54252b56d16e1769a24b37f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "bf22b74b8d679b4f4ae0a68107f604f2411abbb18fc3fafd4b52a01203f7f609"
+hash = "488d299c5d07a5abb3e0086fc3b5d6ac098f6c68dcf4a01e376e47239e4539cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
-hash = "d4ea98e4b103aa479c477cb22e6c1b34904cc340558b138937b98656d7dca712"
+hash = "3aabbc3e5ff8cd80797d7c97006f1a84708474637971b9689159f4c4ce751f6f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
@@ -270,7 +278,7 @@ hash = "ac9a1dce3d4486c5521d636d9c54807201b9659cc1b446dfec66254210176a0b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/electrodynamics.snbt"
-hash = "ff1a410ed4693c53c8f0fd42e471b89db07e2915965955ac80ba5cb5ba3ecf95"
+hash = "32e603fda1c8c54209cdc99fcdcfc1fa01b8fe1da08926709cf1a7172ac417f6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/epic_fight.snbt"
@@ -298,7 +306,7 @@ hash = "45d2bb9e52c574a4a6ed1d270d1cf8019362d217ce1c4e608389055c254bac96"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/nuclearscience.snbt"
-hash = "089d1a20f440d0f7dd3c844bfeba1f5c11d1b8966b42abf019fbd95d8e201ad3"
+hash = "2484328dad52aee9bc2fd6cd93e8f31bde9d6d7feb7ea96447c902d938b3c033"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_comeco.snbt"
@@ -314,11 +322,11 @@ hash = "0d978ddb4d52fa76ca805d7b6397439d16757af316ccc7403171e80e9f42d9fb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/occultism.snbt"
-hash = "e2222597381c72c87bfeb09d182b7c838a073f4187979c01db4847df68a89a5a"
+hash = "d6f6d2084f4b7ec687fdfb806e08722b6dd2eccfea19fb04279efc6b4d034cd9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/oritech.snbt"
-hash = "60dba637706cb483ed275a9c9f7bc6452402ed505f6575bd13ce7409d0fcdf29"
+hash = "b3a7c9c76a732b0063aad012a6956964cfa3ad20622888a145f31e9918e1e05d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt"
@@ -434,7 +442,7 @@ hash = "63757e7a5c69329f4b01354373ab9de3a4edda53e7632ea2a211706df94607b1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/electrodynamics.snbt"
-hash = "8e4e05e0a5a3985e0625f882b1c973a63498f90f31ced1226a830f25b71a9bae"
+hash = "dba76484218ec12acca21093eab4aeb117b1da7a1b5b10ba75e37346ac3f5bc1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/epic_fight.snbt"
@@ -462,7 +470,7 @@ hash = "5819a2a0f9c55524cfed92d36764daac0bd2bf1b7d45c26315880b32a258dfc8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/nuclearscience.snbt"
-hash = "b0055cef6b54f48abd13aa997e1deb6b50ec24805fde2beb2451452f0fba4c0b"
+hash = "9724bd3df7b79372f0cd1411e5d342f5cd0d2444a11bc34d995cb559d17e31cf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_comeco.snbt"
@@ -478,11 +486,11 @@ hash = "2a99291a92f21414dd15779db8bbcc8d29c4dfc17ef625b294822fd38e47b234"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/occultism.snbt"
-hash = "c7f9d7f1e8718eef0a116e07b177d1c3ad7fcdb7e56a3da7605b4fda86cd2653"
+hash = "e93ed4ba6749b06e8c8293a321a7a2e08b6de1350d7bff17178f977999b665de"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/oritech.snbt"
-hash = "95c5d718a0bf1a21dd360644fd7d3ed56d87fe8223af8f7927cb595f23e5e659"
+hash = "e9b08d77c3280906db551f37b9434774eae718315b5998855246e9e58fe8f9be"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/powah.snbt"
@@ -612,6 +620,11 @@ metafile = true
 [[files]]
 file = "mods/alexs-mobs(1.21.1).pw.toml"
 hash = "fb53bc6c0d543cd7e88a5faba1e3235dca6c556e0cf8c1a534bbdec581c3c2f8"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "3fd61ad58b5caa764fdfa5e6cbfbbd03d121b508dbc6158d36115cd77777e673"
 metafile = true
 
 [[files]]

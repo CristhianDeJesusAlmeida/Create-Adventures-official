@@ -14,7 +14,7 @@
 		{
 			title: "Nickel"
 			icon: {
-				id: "oritech:nickel_ingot"
+				id: "immersiveengineering:ingot_nickel"
 			}
 			id: "1000000000007201"
 			hide_dependency_lines: true
@@ -45,7 +45,7 @@
 					id: "2000000000008003"
 					item: {
 						count: 1
-						id: "oritech:nickel_ingot"
+						id: "immersiveengineering:ingot_nickel"
 					}
 					type: "item"
 				}
@@ -194,7 +194,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "oritech:steel_ingot"
+				id: "mekanism:ingot_steel"
 			}
 			id: "1000000000007205"
 			hide_dependency_lines: true
@@ -223,7 +223,7 @@
 					id: "2000000000008015"
 					item: {
 						count: 1
-						id: "oritech:steel_ingot"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
@@ -249,7 +249,7 @@
 					id: "2000000000008016"
 					item: {
 						count: 1
-						id: "oritech:steel_ingot"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
@@ -295,7 +295,7 @@
 					id: "2000000000008019"
 					item: {
 						count: 1
-						id: "oritech:electrum_ingot"
+						id: "immersiveengineering:ingot_electrum"
 					}
 					type: "item"
 				}
@@ -521,7 +521,7 @@
 					id: "2000000000008034"
 					item: {
 						count: 1
-						id: "oritech:nickel_ingot"
+						id: "immersiveengineering:ingot_nickel"
 					}
 					type: "item"
 				}
@@ -788,7 +788,7 @@
 					id: "2000000000008052"
 					item: {
 						count: 1
-						id: "oritech:steel_ingot"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
@@ -832,7 +832,7 @@
 					id: "2000000000008055"
 					item: {
 						count: 1
-						id: "oritech:electrum_ingot"
+						id: "immersiveengineering:ingot_electrum"
 					}
 					type: "item"
 				}
@@ -1053,7 +1053,7 @@
 					id: "2000000000008070"
 					item: {
 						count: 1
-						id: "oritech:steel_ingot"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
@@ -1175,7 +1175,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "oritech:electrum_ingot"
+				id: "immersiveengineering:ingot_electrum"
 			}
 			id: "1000000000007227"
 			hide_dependency_lines: true
@@ -1204,7 +1204,7 @@
 					id: "2000000000008081"
 					item: {
 						count: 1
-						id: "oritech:electrum_ingot"
+						id: "immersiveengineering:ingot_electrum"
 					}
 					type: "item"
 				}
@@ -1307,7 +1307,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "oritech:platinum_ingot"
+				id: "createpropulsion:platinum_ingot"
 			}
 			id: "1000000000007230"
 			hide_dependency_lines: true
@@ -1336,7 +1336,7 @@
 					id: "2000000000008090"
 					item: {
 						count: 1
-						id: "oritech:platinum_ingot"
+						id: "createpropulsion:platinum_ingot"
 					}
 					type: "item"
 				}
@@ -1362,7 +1362,7 @@
 					id: "2000000000008091"
 					item: {
 						count: 1
-						id: "oritech:electrum_ingot"
+						id: "immersiveengineering:ingot_electrum"
 					}
 					type: "item"
 				}
@@ -1852,7 +1852,7 @@
 					id: "2000000000008124"
 					item: {
 						count: 1
-						id: "oritech:steel_ingot"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
@@ -1896,7 +1896,7 @@
 					id: "2000000000008127"
 					item: {
 						count: 1
-						id: "oritech:electrum_ingot"
+						id: "immersiveengineering:ingot_electrum"
 					}
 					type: "item"
 				}

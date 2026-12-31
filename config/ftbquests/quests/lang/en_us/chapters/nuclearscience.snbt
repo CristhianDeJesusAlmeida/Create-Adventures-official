@@ -8,7 +8,7 @@
 	]
 	quest.1000000000007901.title: "Welcome to Nuclear Science"
 	quest.1000000000007902.quest_desc: [
-		"Uranium (uraninite) and thorium (thorianite) come from Electrodynamics and are this mod's raw material. Careful: radioactive items and blocks give off radiation."
+		"Uranium comes from Mekanism ore and thorium (thorianite) from Electrodynamics. They are this mod's raw material. Careful: radioactive items and blocks give off radiation."
 	]
 	quest.1000000000007902.title: "Radioactive Ores"
 	quest.1000000000007903.quest_desc: [

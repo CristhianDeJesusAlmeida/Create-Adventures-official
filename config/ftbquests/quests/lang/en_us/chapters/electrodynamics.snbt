@@ -8,7 +8,7 @@
 	]
 	quest.1000000000007601.title: "Welcome to Electrodynamics"
 	quest.1000000000007602.quest_desc: [
-		"Tin (cassiterite), lead (galena) and silver (acanthite) are the mod's first ores. For copper and iron you use the base game's."
+		"Tin, lead and silver are the first metals. In this pack duplicate ores were unified: tin and lead come from Mekanism ore, silver from Immersive Engineering ore. For copper and iron you use the base game's."
 	]
 	quest.1000000000007602.title: "Mining"
 	quest.1000000000007603.quest_desc: [
@@ -356,7 +356,7 @@
 	quest.1000000000007683.quest_desc: [
 		"§eRadiation§r"
 		""
-		"Uranium (uraninite) and thorium (thorianite) are radioactive, and the mod has radiation effects. They are the base of Nuclear Science."
+		"Uranium and thorium (thorianite) are radioactive, and the mod has radiation effects. They are the base of Nuclear Science."
 	]
 	quest.1000000000007683.title: "Radioactive Ores"
 	quest.1000000000007684.quest_desc: [

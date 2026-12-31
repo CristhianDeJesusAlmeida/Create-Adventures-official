@@ -234,13 +234,13 @@
 				{
 					count: 4L
 					id: "3000000009500018"
-					item: { count: 1, id: "immersiveengineering:plate_iron" }
+					item: { count: 1, id: "create:iron_sheet" }
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "3000000009500019"
-					item: { count: 1, id: "immersiveengineering:plate_copper" }
+					item: { count: 1, id: "create:copper_sheet" }
 					type: "item"
 				}
 			]
@@ -535,7 +535,7 @@
 				{
 					count: 4L
 					id: "3000000009500043"
-					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					item: { count: 1, id: "mekanism:ingot_steel" }
 					type: "item"
 				}
 			]
@@ -731,7 +731,7 @@
 				{
 					count: 2L
 					id: "3000000009500060"
-					item: { count: 1, id: "immersiveengineering:raw_lead" }
+					item: { count: 1, id: "mekanism:raw_lead" }
 					type: "item"
 				}
 				{
@@ -749,7 +749,7 @@
 				{
 					count: 2L
 					id: "3000000009500063"
-					item: { count: 1, id: "immersiveengineering:raw_uranium" }
+					item: { count: 1, id: "mekanism:raw_uranium" }
 					type: "item"
 				}
 			]
@@ -790,7 +790,7 @@
 				}
 				{
 					id: "3000000009500067"
-					item: { count: 1, id: "immersiveengineering:ingot_lead" }
+					item: { count: 1, id: "mekanism:ingot_lead" }
 					type: "item"
 				}
 				{
@@ -805,7 +805,7 @@
 				}
 				{
 					id: "3000000009500070"
-					item: { count: 1, id: "immersiveengineering:ingot_uranium" }
+					item: { count: 1, id: "mekanism:ingot_uranium" }
 					type: "item"
 				}
 			]

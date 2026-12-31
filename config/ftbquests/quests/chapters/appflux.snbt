@@ -305,7 +305,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "appflux:diamond_dust"
+				id: "mekanism:dust_diamond"
 			}
 			id: "20000000980006"
 			hide_dependency_lines: true
@@ -338,7 +338,7 @@
 					id: "3000000098000005"
 					item: {
 						count: 1
-						id: "appflux:diamond_dust"
+						id: "mekanism:dust_diamond"
 					}
 					type: "item"
 				}
@@ -351,7 +351,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "appflux:emerald_dust"
+				id: "mekanism:dust_emerald"
 			}
 			id: "20000000980007"
 			hide_dependency_lines: true
@@ -384,7 +384,7 @@
 					id: "3000000098000006"
 					item: {
 						count: 1
-						id: "appflux:emerald_dust"
+						id: "mekanism:dust_emerald"
 					}
 					type: "item"
 				}

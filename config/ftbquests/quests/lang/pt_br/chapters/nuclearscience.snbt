@@ -8,7 +8,7 @@
 	]
 	quest.1000000000007901.title: "Bem-vindo ao Nuclear Science"
 	quest.1000000000007902.quest_desc: [
-		"O urânio (uraninita) e o tório (torianita) vêm do Electrodynamics e são a matéria-prima deste mod. Cuidado: itens e blocos radioativos emitem radiação."
+		"O urânio vem do minério do Mekanism e o tório (torianita) do Electrodynamics. Eles são a matéria-prima deste mod. Cuidado: itens e blocos radioativos emitem radiação."
 	]
 	quest.1000000000007902.title: "Minérios Radioativos"
 	quest.1000000000007903.quest_desc: [

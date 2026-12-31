@@ -91,7 +91,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "electrodynamics:raworeuranium"
+				id: "mekanism:raw_uranium"
 			}
 			id: "1000000000007902"
 			hide_dependency_lines: true
@@ -101,7 +101,7 @@
 					id: "2000000000030004"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotlead"
+						id: "mekanism:ingot_lead"
 					}
 					type: "item"
 				}
@@ -120,7 +120,7 @@
 					id: "2000000000030006"
 					item: {
 						count: 1
-						id: "electrodynamics:raworeuranium"
+						id: "mekanism:raw_uranium"
 					}
 					type: "item"
 				}
@@ -201,7 +201,7 @@
 					id: "2000000000030011"
 					item: {
 						count: 1
-						id: "electrodynamics:platelead"
+						id: "immersiveengineering:plate_lead"
 					}
 					type: "item"
 				}
@@ -245,7 +245,7 @@
 					id: "2000000000030014"
 					item: {
 						count: 1
-						id: "electrodynamics:platelead"
+						id: "immersiveengineering:plate_lead"
 					}
 					type: "item"
 				}
@@ -451,7 +451,7 @@
 					id: "2000000000030031"
 					item: {
 						count: 1
-						id: "electrodynamics:ingotlead"
+						id: "mekanism:ingot_lead"
 					}
 					type: "item"
 				}
@@ -585,7 +585,7 @@
 					id: "2000000000030040"
 					item: {
 						count: 1
-						id: "electrodynamics:platelead"
+						id: "immersiveengineering:plate_lead"
 					}
 					type: "item"
 				}
@@ -723,7 +723,7 @@
 					id: "2000000000030049"
 					item: {
 						count: 1
-						id: "electrodynamics:platesteel"
+						id: "immersiveengineering:plate_steel"
 					}
 					type: "item"
 				}

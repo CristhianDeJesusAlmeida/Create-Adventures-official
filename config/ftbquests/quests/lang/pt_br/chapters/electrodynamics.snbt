@@ -8,7 +8,7 @@
 	]
 	quest.1000000000007601.title: "Bem-vindo ao Electrodynamics"
 	quest.1000000000007602.quest_desc: [
-		"Estanho (cassiterita), chumbo (galena) e prata (acantita) são os primeiros minérios do mod. Cobre e ferro você usa os do jogo base."
+		"Estanho, chumbo e prata são os primeiros metais. Neste pack os minérios repetidos foram unificados: estanho e chumbo vêm do minério do Mekanism, prata do Immersive Engineering. Cobre e ferro você usa os do jogo base."
 	]
 	quest.1000000000007602.title: "Mineração"
 	quest.1000000000007603.quest_desc: [
@@ -356,7 +356,7 @@
 	quest.1000000000007683.quest_desc: [
 		"§eRadiação§r"
 		""
-		"O urânio (uraninita) e o tório (torianita) são radioativos, e o mod tem efeitos de radiação. Eles são a base do Nuclear Science."
+		"O urânio e o tório (torianita) são radioativos, e o mod tem efeitos de radiação. Eles são a base do Nuclear Science."
 	]
 	quest.1000000000007683.title: "Minérios Radioativos"
 	quest.1000000000007684.quest_desc: [

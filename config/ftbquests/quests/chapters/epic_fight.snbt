@@ -1017,7 +1017,7 @@
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "magistuarmory:steel_ingot"
+				id: "mekanism:ingot_steel"
 			}
 			id: "20000000750023"
 			hide_dependency_lines: true
@@ -1048,7 +1048,7 @@
 					id: "3000000075000022"
 					item: {
 						count: 1
-						id: "magistuarmory:steel_ingot"
+						id: "mekanism:ingot_steel"
 					}
 					type: "item"
 				}
