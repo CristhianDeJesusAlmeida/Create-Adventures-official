@@ -177,4 +177,128 @@
 		"Valide uma aeronave com sensores de navegação para voos automáticos e estáveis."
 	]
 	quest.1000000000004010.title: "Montagem Concluída: Piloto Automático"
+	quest.5A01000000000019.quest_desc: [
+		"Minere platina e derreta o minério. É a base das peças avançadas de propulsão."
+	]
+	quest.5A01000000000019.title: "Platina"
+	quest.5A0100000000001A.quest_desc: [
+		"Prense os lingotes."
+	]
+	quest.5A0100000000001A.title: "Chapa de Platina"
+	quest.5A0100000000001B.quest_desc: [
+		"Asas de chapa de ferro para a sua aeronave."
+	]
+	quest.5A0100000000001B.title: "Asas"
+	quest.5A0100000000001C.quest_desc: [
+		"O primeiro propulsor movido a fluido."
+	]
+	quest.5A0100000000001C.title: "Propulsor"
+	quest.5A0100000000001D.quest_desc: [
+		"Um propulsor para combustível sólido."
+	]
+	quest.5A0100000000001D.title: "Combustível Sólido"
+	quest.5A0100000000001E.quest_desc: [
+		"Um motor de chapas de cobre."
+	]
+	quest.5A0100000000001E.title: "Motor Stirling"
+	quest.5A0100000000001F.quest_desc: [
+		"Peça avançada: acumulador e indutor de redstone do Simulated."
+	]
+	quest.5A0100000000001F.title: "Propulsor Iônico"
+	quest.5A01000000000020.quest_desc: [
+		"Um propulsor que aponta o empuxo."
+	]
+	quest.5A01000000000020.title: "Empuxo Vetorial"
+	quest.5A01000000000021.quest_desc: [
+		"Controla a inclinação por redstone."
+	]
+	quest.5A01000000000021.title: "Adaptador de Inclinação"
+	quest.5A01000000000022.quest_desc: [
+		"Monte o painel de comando da sua nave."
+	]
+	quest.5A01000000000022.title: "Mesa de Controle"
+	quest.5A01000000000023.quest_desc: [
+		"Uma estação de controle compacta."
+	]
+	quest.5A01000000000023.title: "Suporte de Controle"
+	quest.5A01000000000024.quest_desc: [
+		"Encaixe módulos na mesa para acionar a nave."
+	]
+	quest.5A01000000000024.title: "Módulo de Alavanca"
+	quest.5A01000000000025.quest_desc: [
+		"Quatro alavancas viram um quadrante de aceleração."
+	]
+	quest.5A01000000000025.title: "Manetes"
+	quest.5A01000000000026.quest_desc: [
+		"Feito na bancada mecânica."
+	]
+	quest.5A01000000000026.title: "Joystick"
+	quest.5A01000000000027.quest_desc: [
+		"Um atuador para mover partes da nave."
+	]
+	quest.5A01000000000027.title: "Servo Mecânico"
+	quest.5A01000000000028.quest_desc: [
+		"Volante mais sensor gimbal."
+	]
+	quest.5A01000000000028.title: "Giroscópio"
+	quest.5A01000000000029.quest_desc: [
+		"A base para navegar em alto mar."
+	]
+	quest.5A01000000000029.title: "Vela de Navio"
+	quest.5A0100000000002A.quest_desc: [
+		"Vire o seu barco."
+	]
+	quest.5A0100000000002A.title: "Leme"
+	quest.5A0100000000002B.quest_desc: [
+		"Para quando o vento não ajuda."
+	]
+	quest.5A0100000000002B.title: "Motor de Barco"
+	quest.5A0100000000002C.quest_desc: [
+		"Mantenha o navio parado."
+	]
+	quest.5A0100000000002C.title: "Âncora"
+	quest.5A0100000000002D.quest_desc: [
+		"Saiba de onde vem o vento."
+	]
+	quest.5A0100000000002D.title: "Cata-vento"
+	quest.5A0100000000002E.quest_desc: [
+		"Prense algas para os equipamentos submarinos."
+	]
+	quest.5A0100000000002E.title: "Membrana"
+	quest.5A0100000000002F.quest_desc: [
+		"O que faz o submarino afundar e subir."
+	]
+	quest.5A0100000000002F.title: "Tanque de Lastro"
+	quest.5A01000000000030.quest_desc: [
+		"Uma saída para o lastro."
+	]
+	quest.5A01000000000030.title: "Ventilação"
+	quest.5A01000000000031.quest_desc: [
+		"Janelas que aguentam a pressão."
+	]
+	quest.5A01000000000031.title: "Vidro Pressurizado"
+	quest.5A01000000000032.quest_desc: [
+		"Impulso debaixo d'água."
+	]
+	quest.5A01000000000032.title: "Propulsor Aquático"
+	quest.5A01000000000033.quest_desc: [
+		"Use a água para conseguir oxigênio."
+	]
+	quest.5A01000000000033.title: "Eletrolisador"
+	quest.5A01000000000034.quest_desc: [
+		"Respire dentro da nave."
+	]
+	quest.5A01000000000034.title: "Difusor de Oxigênio"
+	quest.5A01000000000035.quest_desc: [
+		"Peitoral de cobre para mergulhar."
+	]
+	quest.5A01000000000035.title: "Traje de Mergulho"
+	quest.5A01000000000036.quest_desc: [
+		"Enxergue o que está no escuro."
+	]
+	quest.5A01000000000036.title: "Sonar"
+	quest.5A01000000000037.quest_desc: [
+		"Desça até o bioma abissal. Vá preparado."
+	]
+	quest.5A01000000000037.title: "O Abismo"
 }

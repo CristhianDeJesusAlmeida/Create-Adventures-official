@@ -26,11 +26,15 @@ hash = "9208ff8a536aa6a511e2bb580cb2cb6ad3d012e900743f7953052edbc14df9ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2_addons.snbt"
-hash = "acd529ccb8db74d4f7b6d23909cf581b737155c2c1a1f2cca0d41656e62ac80e"
+hash = "ae444f5f7f2d9f9e32dfe3d9d9af2cc724363a215f715749568af399fe353f0d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "f7ab055380ca6d056212187e904fd7c39e8c41215df5b521c41b0b47e3c81ca0"
+hash = "03b4b95f12a12f144ddc5112f2ca6cf0058d3be4624701c243b7cd43fb155f8b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/alexscaves.snbt"
+hash = "e19077a2112603d493298db60d6e9bc2d23161630c98fff63cd68b5739e9ec74"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis.snbt"
@@ -50,15 +54,15 @@ hash = "97371af3ff378de68394af2ea3aacd1757d27060ae5511c8bdd75df799cc5df7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armas.snbt"
-hash = "fdeca2a921d79d70db9b0bddcb34fd1fb7f83be9fe9abc41c2716003eb75767f"
+hash = "83519eed78f7d3d44397d67e5fb642fc9b065027de9ce0c03de170f54aefdfbc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armazenamento.snbt"
-hash = "0b8c22cf1ea902630ba3b26ab0e1e7e298a5807cee5c6e235c5598cea0c58765"
+hash = "02bd8fe7972d1ada3d7d60ca6e145591d3977c2e31d21c638c5f0ad1de817b96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_addons.snbt"
-hash = "ae835a9cf860b010a217224b908797aa6ae52e8a481c20608de9723e5bceb019"
+hash = "983aff49e10c004254d388e0f2451feae594782d74f71b01b9bce2b48bf4f1e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
@@ -70,7 +74,7 @@ hash = "1f675507a048ebc2cf582bdc963a0f3a54ebbdf28caed605c6f09a6355cae914"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aventura.snbt"
-hash = "fc9b8d42b3fb03d24e5b2e75b69fe12066c424b76086074773c9a7034e51f2b6"
+hash = "859874f5d5162fafdb701bebd5a5a6cabca50b67b57fab33fde8518a688e9311"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -106,7 +110,7 @@ hash = "99770da812677fb2c9e7daf4b9c1e0062286ffac23ad014a35f159cd46cdb1ef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/culinaria.snbt"
-hash = "9d1f8a2cd87ed8b137ffc5b4ef8336a91f74fed25e8e458567263941e8fbf4ce"
+hash = "fd9eac0382d5a3d6f8850a5570575e3d1f503ad511c41d9787a7a435d25170b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electrodynamics.snbt"
@@ -126,7 +130,7 @@ hash = "1d9b765c3f6b9a8d50697b288fad314b2960b9cba17a9496f146e80cbf6ea000"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spellbooks.snbt"
-hash = "a6ea0f6979649747baa304252d5f48bf2337d02c1187624c8d1751f03e56963b"
+hash = "fedb7eeec2aab8798c59a3496650bee22e94228ac4328db7dd9ebbd99d24787c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kaleidoscope_cookery.snbt"
@@ -142,7 +146,7 @@ hash = "93a71ade017d398183cdcc074a37583d8b9d0e01bd705cddf85708464ca1000a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_comeco.snbt"
-hash = "52f3f2fbdb41960e8534d81bdda2bb1e131d5866b418ddd08418e354525b5e75"
+hash = "42a00f5c1d03bc5c5621f22d1cc5ca69f57d09fac6abc013f1bddaf718d563cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_fim.snbt"
@@ -158,11 +162,15 @@ hash = "488d299c5d07a5abb3e0086fc3b5d6ac098f6c68dcf4a01e376e47239e4539cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
-hash = "3aabbc3e5ff8cd80797d7c97006f1a84708474637971b9689159f4c4ce751f6f"
+hash = "b67194167836e03cbf00f308a2eb262032e2e1c2f578f266e0a482123538d0eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
 hash = "9b3223db83026388d2c5ea4793808b557ae634fbd010c22e665149a0c234d24e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/sobrevivencia.snbt"
+hash = "5b064401dc2c775f6e13fef6ba09aff469a510e438ce4d17c40bfa03f6c3bb2c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/steam_n_rails.snbt"
@@ -178,7 +186,7 @@ hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "8cb6a29a574e89457a965a3e2dcc6634b1b429209befc7ede9a297a606582dc8"
+hash = "7ccd614f4d888f4d0af3ed9eaf4dcb33b246f81e47ff19ed431b276a9875a097"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
@@ -194,11 +202,15 @@ hash = "472a0221f437ffa2ed46f30c911eb91c7fe55d70ba055298c9a14747d0cd31c6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ae2_addons.snbt"
-hash = "ffb17b4691e21a6fe4104132ee44e41cd98ca62dbc53bb3797d8b4459e52f4be"
+hash = "99c0402cbe353023ea1506abef607903c750432694751537a34800b49bc17ca1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aeronautics.snbt"
-hash = "1f2dd0e3c7ec0631f11fa216cf1aab825caf4e69c0589766645aa139a7dd6c15"
+hash = "ee92a16b73a792dbbb454d821f2ee79965dfc8ff36dd5e89108db0e83e0877b8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/alexscaves.snbt"
+hash = "8a0c3e532fb41c9f4b91b5510df025523a4287a81ad65e8d759aca544bf81082"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/apotheosis.snbt"
@@ -218,15 +230,15 @@ hash = "7fffa85f62164601ed8844c165a3ea856b1e7245e526dca8e0b0daca69a114da"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armas.snbt"
-hash = "10691ea025be3f83a027bd2fd2d5ed4d8cc3ba579b4fce9679337e79c40888b7"
+hash = "958cb617eb1cde70f4a83fd294e0284ae4cc4c5b8be8337dcdae386dbfa89198"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armazenamento.snbt"
-hash = "a92c61dda922a57e5102deb97bafb5c8b7137e0caaffb9df2985fe2a173d8907"
+hash = "090ff893103ae42ba6cffd89d1d25825ca677231214f422ca99043aba9f90004"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_addons.snbt"
-hash = "66b235a151df1b923b83a1be8375bd718b86b6899e741ed2adf41fe3a0a71f7f"
+hash = "aa62e16bedd399bb30a0442728cb3034d64604ecdfdf8486722af1f3906aa8fe"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_nouveau.snbt"
@@ -238,7 +250,7 @@ hash = "6e23395664f5c745f62b31e5498ac9c71ec0a13de92f49caeae259606732ac55"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aventura.snbt"
-hash = "c9c70e743a6d903c311b306b798bf72f6719c41a70477d0834094d155c357d3d"
+hash = "a4b4184819bf48d8dc0fd8f94eb204427632d0c426a539c84e954a62b200c06c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create.snbt"
@@ -274,7 +286,7 @@ hash = "af53581bbeb97d8b8a375683aaf6c403ff9ad06779f39ac52338491deecfe3be"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/culinaria.snbt"
-hash = "ac9a1dce3d4486c5521d636d9c54807201b9659cc1b446dfec66254210176a0b"
+hash = "f721b0c4c610ea7c56350d4321d182acde145386ed807e77c6e449e6476c6eeb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/electrodynamics.snbt"
@@ -294,7 +306,7 @@ hash = "a8bb6bc08e8b0b9a28dc92e2c3c07ac4e05527c524a3fb49c22cdaa2f3d3d1bc"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/irons_spellbooks.snbt"
-hash = "8c183f34988f6c55c8a6ff99fd5b0b72d908fe2ea29c855dcf906e4bb9661a80"
+hash = "c3c0eada44397a6d67b3c096102c0512e3ef7a22618de89d40d94fb1a53bae1c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/kaleidoscope_cookery.snbt"
@@ -310,7 +322,7 @@ hash = "2484328dad52aee9bc2fd6cd93e8f31bde9d6d7feb7ea96447c902d938b3c033"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_comeco.snbt"
-hash = "459c270b5f03156d6d09154f876606e0d3701773adf9280bb90ff878bc1bac53"
+hash = "74b7c18861ac5dd1a831457872453177cb9e33d2f5e7cf263734db8c7095dcfa"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_fim.snbt"
@@ -326,11 +338,15 @@ hash = "d6f6d2084f4b7ec687fdfb806e08722b6dd2eccfea19fb04279efc6b4d034cd9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/oritech.snbt"
-hash = "b3a7c9c76a732b0063aad012a6956964cfa3ad20622888a145f31e9918e1e05d"
+hash = "519823c5b94431cbf6ef045bf0be096f0046a93954fba649ac28225cede2ac0a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt"
 hash = "40a456d4debb20fb5c11fd1fae6f7fb3c407487a099034d3b7767bed49426dbb"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/sobrevivencia.snbt"
+hash = "f5bb2efe49c2e71a54f1af0e9ea3ce6a24d21a7cfb9403dd050cb75f57a77d32"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/steam_n_rails.snbt"
@@ -342,7 +358,7 @@ hash = "f922672adbbf4526fe94d4a612b9ace208b5124cc327d6ad539d314349668909"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt"
-hash = "4007ce7aabf330667ae1b9afd7fdd5a72f3886a74b5a784e72dfc5bae9269eb3"
+hash = "df8fcf49742b509c3ba6ad0296c48b5401124e64433d6c36d9e7d7ad1dba806e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter_group.snbt"
@@ -358,11 +374,15 @@ hash = "4076ad64da606d4ff3a6d2790f1cc481abafcb3b549ecbbf80fa05bad2447439"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ae2_addons.snbt"
-hash = "755034cf2d9b3d6aa76f807dc627ce122a1ceaf0c0f46147912864cbe0ce23cc"
+hash = "072557cef1d8dda0bd36f5415c71d0990d7651f8a58412a058378bc3ee16673d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aeronautics.snbt"
-hash = "f9fa96bf29d12e01a5853aa3f92ae812fe77ffe4dd5a7cd58376092a82a410a0"
+hash = "5ca0199c1e1378e57880667f9bae50e07bf55f0030f9c346cce44fcea8d7a655"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/alexscaves.snbt"
+hash = "9a086c170bcdacdeb4af0b188e3a51961e154c47dde2f503e411a262050ed902"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/apotheosis.snbt"
@@ -382,15 +402,15 @@ hash = "1a94ae68ac0130158bb84ee1b504ae9883218194e2ff7e093b285a550e5daf29"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armas.snbt"
-hash = "925c09d193c6cbb941204d555948d372f330705935a6e5c0ddbf0ca23d2cc27e"
+hash = "baf666831fa08fd767d26b8d90768aed37b574874111de3db25caa0cde9aca2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armazenamento.snbt"
-hash = "1a856c1f49a3e1e563500c87087a5b9b0c47d6d9e500faa2f336d7d7b794dba2"
+hash = "8b3cbeb54c47f0cc63f2a5dd68eab7be77b521550c6657659e4ff3e54537a630"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_addons.snbt"
-hash = "9d4bd0ec03a84a80a742b9a73e0cd17d218c73a150541cbab3a0e0ba9f985fc6"
+hash = "8d5812e7b7c4a2519fb4e649541c0f15e2b0c9fcbf0fe842b995a7e34499de11"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_nouveau.snbt"
@@ -402,7 +422,7 @@ hash = "2748f9f34245743a1096d0129d4a942366d7c34cae613854eaf9837bf63ff111"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aventura.snbt"
-hash = "63867b00e35ce48eb058b878e6f5b47694341d2e8f64ada6e187e4e5d9a703ec"
+hash = "75470026a9aa9d90d7d3fce2f246ecf3635c3dd0f82b53fdcd984b7fb75c6661"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create.snbt"
@@ -438,7 +458,7 @@ hash = "078ed9b0c35f6e2233d74f151c4d2f3d19d79a6fb75e0271d7674f6ba1dc0d8a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/culinaria.snbt"
-hash = "63757e7a5c69329f4b01354373ab9de3a4edda53e7632ea2a211706df94607b1"
+hash = "30c3fca99c378c4309200305b3fff77759db8c6168ab9b06dbfd799993edd1b3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/electrodynamics.snbt"
@@ -458,7 +478,7 @@ hash = "07d663d7b848ccd68f9fa050a06455ae9472d12f2a8347e708ec4fb4a8a32e2e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/irons_spellbooks.snbt"
-hash = "631623770657e950e3b62f88cd7e65977d0da290c761aa1dcd8c7b0d9f1ee74d"
+hash = "06383e3cab77dafce60c1a6c628ac2654cfcef8f85e0471795c9a6bad27407c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/kaleidoscope_cookery.snbt"
@@ -474,7 +494,7 @@ hash = "9724bd3df7b79372f0cd1411e5d342f5cd0d2444a11bc34d995cb559d17e31cf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_comeco.snbt"
-hash = "92b600914801b9a4af19ad8edda5f1e824334de78fa780898d9fb973fbfa5052"
+hash = "71d0e2ee8b9cd0e2a421a4c29baa7ce236c32f0a7f0d4b7149f05bdc050c8613"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_fim.snbt"
@@ -490,11 +510,15 @@ hash = "e93ed4ba6749b06e8c8293a321a7a2e08b6de1350d7bff17178f977999b665de"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/oritech.snbt"
-hash = "e9b08d77c3280906db551f37b9434774eae718315b5998855246e9e58fe8f9be"
+hash = "1e6ba8b48f38c03eecbe6af8c6a62c25b773934dbda38c2d6842f4b85f9cf91f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/powah.snbt"
 hash = "392f31d8fa0328b1834d8819c4170d3698980b6f06a150c4ce52ad0e95c04242"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/sobrevivencia.snbt"
+hash = "78a424dd8b31b6e76d49aed812dd4d8284a9bcf38873ad605761b220798c5615"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/steam_n_rails.snbt"

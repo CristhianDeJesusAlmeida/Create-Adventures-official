@@ -275,4 +275,60 @@
 		"Evolução final: junta dois itens de elementos diferentes."
 	]
 	quest.0020000000730069.title: "Bracelete do Elemancer"
+	quest.5A01000000000038.quest_desc: [
+		"Escolha um elemento. Os focos fortalecem a magia dele."
+	]
+	quest.5A01000000000038.title: "Foco Menor do Fogo"
+	quest.5A01000000000039.quest_desc: [
+		"O caminho da água."
+	]
+	quest.5A01000000000039.title: "Foco Menor da Água"
+	quest.5A0100000000003A.quest_desc: [
+		"O caminho do ar."
+	]
+	quest.5A0100000000003A.title: "Foco Menor do Ar"
+	quest.5A0100000000003B.quest_desc: [
+		"O caminho da terra."
+	]
+	quest.5A0100000000003B.title: "Foco Menor da Terra"
+	quest.5A0100000000003C.quest_desc: [
+		"Exige o tributo Wilden e as essências. Abre os focos maiores e as armaduras elementais."
+	]
+	quest.5A0100000000003C.title: "Marca da Maestria"
+	quest.5A0100000000003D.quest_desc: [
+		"A versão maior do foco. Os outros elementos seguem a mesma receita."
+	]
+	quest.5A0100000000003D.title: "Foco do Fogo"
+	quest.5A0100000000003E.quest_desc: [
+		"Guarde suas quinquilharias."
+	]
+	quest.5A0100000000003E.title: "Bolsa de Acessórios"
+	quest.5A0100000000003F.quest_desc: [
+		"Feito no aparato de encantamento."
+	]
+	quest.5A0100000000003F.title: "Espelho de Feitiços"
+	quest.5A01000000000040.quest_desc: [
+		"Os starbuncles também gostam de se vestir."
+	]
+	quest.5A01000000000040.title: "Chapéu de Starbuncle"
+	quest.5A01000000000041.quest_desc: [
+		"Dê uma nova função a um starbuncle."
+	]
+	quest.5A01000000000041.title: "Capacete Minerador"
+	quest.5A01000000000042.quest_desc: [
+		"Um starbuncle que coloca blocos."
+	]
+	quest.5A01000000000042.title: "Construtor"
+	quest.5A01000000000043.quest_desc: [
+		"Armazene e transporte fluidos com magia."
+	]
+	quest.5A01000000000043.title: "Jarro de Fluidos"
+	quest.5A01000000000044.quest_desc: [
+		"Starbuncles carregando fluidos."
+	]
+	quest.5A01000000000044.title: "Balde Estrelado"
+	quest.5A01000000000045.quest_desc: [
+		"Jarro de fluidos e um relé."
+	]
+	quest.5A01000000000045.title: "Condensador de Source"
 }

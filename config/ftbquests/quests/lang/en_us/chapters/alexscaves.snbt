@@ -1,0 +1,90 @@
+{
+	quest.5A0100000000006A.quest_desc: [
+		"Tablets are found in structures and point to the rare caves."
+	]
+	quest.5A0100000000006A.title: "Cave Tablet"
+	quest.5A0100000000006B.quest_desc: [
+		"A book, a tablet and a gold nugget."
+	]
+	quest.5A0100000000006B.title: "Cave Compendium"
+	quest.5A0100000000006C.quest_desc: [
+		"Find the magnetic caves."
+	]
+	quest.5A0100000000006C.title: "Magnetic Caves"
+	quest.5A0100000000006D.quest_desc: [
+		"The red magnet."
+	]
+	quest.5A0100000000006D.title: "Scarlet Neodymium"
+	quest.5A0100000000006E.quest_desc: [
+		"The blue magnet."
+	]
+	quest.5A0100000000006E.title: "Azure Neodymium"
+	quest.5A0100000000006F.quest_desc: [
+		"Both neodymiums and a heart of iron."
+	]
+	quest.5A0100000000006F.title: "Resistor Shield"
+	quest.5A01000000000070.quest_desc: [
+		"A world of dinosaurs."
+	]
+	quest.5A01000000000070.title: "Primordial Caves"
+	quest.5A01000000000071.quest_desc: [
+		"Heavy bone and cycads."
+	]
+	quest.5A01000000000071.title: "Primitive Club"
+	quest.5A01000000000072.quest_desc: [
+		"Tough hide and heavy bones."
+	]
+	quest.5A01000000000072.title: "Primordial Helmet"
+	quest.5A01000000000073.quest_desc: [
+		"The volcanic colossus of the primordial caves."
+	]
+	quest.5A01000000000073.title: "Luxtructosaurus"
+	quest.5A01000000000074.quest_desc: [
+		"Beware of radiation."
+	]
+	quest.5A01000000000074.title: "Toxic Caves"
+	quest.5A01000000000075.quest_desc: [
+		"Toxic paste, radon, sulfur and iron."
+	]
+	quest.5A01000000000075.title: "Polymer"
+	quest.5A01000000000076.quest_desc: [
+		"Start the hazmat suit with the mask."
+	]
+	quest.5A01000000000076.title: "Hazmat"
+	quest.5A01000000000077.quest_desc: [
+		"Polymer, uranium and a fissile core."
+	]
+	quest.5A01000000000077.title: "Raygun"
+	quest.5A01000000000078.quest_desc: [
+		"Optional: the biggest beast of the caves."
+	]
+	quest.5A01000000000078.title: "Tremorzilla"
+	quest.5A01000000000079.quest_desc: [
+		"Bring a way to breathe."
+	]
+	quest.5A01000000000079.title: "Abyssal Chasm"
+	quest.5A0100000000007A.quest_desc: [
+		"A huge deep sea predator. Optional."
+	]
+	quest.5A0100000000007A.title: "Hullbreaker"
+	quest.5A0100000000007B.quest_desc: [
+		"The realm of darkness."
+	]
+	quest.5A0100000000007B.title: "Forlorn Hollows"
+	quest.5A0100000000007C.quest_desc: [
+		"Pure darkness, vesper wings and shadow silk."
+	]
+	quest.5A0100000000007C.title: "Dreadbow"
+	quest.5A0100000000007D.quest_desc: [
+		"Shadow silk and an occult gem."
+	]
+	quest.5A0100000000007D.title: "Cloak of Darkness"
+	quest.5A0100000000007E.quest_desc: [
+		"Almost everything here is edible."
+	]
+	quest.5A0100000000007E.title: "Candy Cavity"
+	quest.5A0100000000007F.quest_desc: [
+		"Made of frostmint and candy canes."
+	]
+	quest.5A0100000000007F.title: "Frostmint Spear"
+}

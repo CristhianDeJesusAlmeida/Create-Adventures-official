@@ -255,4 +255,48 @@
 		"Arma única, de luz."
 	]
 	quest.0020000000920064.title: "Solar"
+	quest.5A01000000000001.quest_desc: [
+		"Os lingotes de metal antigo do Cataclysm agora viram armas do Simply Swords. Há 15 formatos; comece pela espada longa."
+	]
+	quest.5A01000000000001.title: "Lâmina de Metal Antigo"
+	quest.5A01000000000002.quest_desc: [
+		"O aço negro também vira qualquer um dos 15 formatos de arma."
+	]
+	quest.5A01000000000002.title: "Aço Negro"
+	quest.5A01000000000003.quest_desc: [
+		"Arma feita com lingotes de witherita."
+	]
+	quest.5A01000000000003.title: "Witherita"
+	quest.5A01000000000004.quest_desc: [
+		"Na mesa de ferraria: arma de netherita, lingote de cúrsio e o molde de melhoria de cúrsio."
+	]
+	quest.5A01000000000004.title: "Cúrsio"
+	quest.5A01000000000005.quest_desc: [
+		"Na mesa de ferraria: arma de netherita, lingote de ignício e o molde de melhoria de ignício."
+	]
+	quest.5A01000000000005.title: "Ignício"
+	quest.5A01000000000006.quest_desc: [
+		"Montada em linha de montagem sequencial a partir da chave inglesa do Create."
+	]
+	quest.5A01000000000006.title: "Espada do Criador"
+	quest.5A01000000000007.quest_desc: [
+		"Melhore a espada do criador na mesa de ferraria com netherita."
+	]
+	quest.5A01000000000007.title: "Criador de Netherita"
+	quest.5A01000000000008.quest_desc: [
+		"Um escudo de tábuas e eixo."
+	]
+	quest.5A01000000000008.title: "Escudo Engrenagem"
+	quest.5A01000000000009.quest_desc: [
+		"Transforme a maça vanilla em linha de montagem sequencial."
+	]
+	quest.5A01000000000009.title: "Maça de Volante"
+	quest.5A0100000000000A.quest_desc: [
+		"Um gancho feito com um frogport e óculos."
+	]
+	quest.5A0100000000000A.title: "Gancho Sapo"
+	quest.5A0100000000000B.quest_desc: [
+		"Um suporte para exibir a sua espada."
+	]
+	quest.5A0100000000000B.title: "Pedestal"
 }

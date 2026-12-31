@@ -2688,6 +2688,204 @@
 			x: 12.0d
 			y: 16.0d
 		}
+		{
+			dependencies: [
+				"2000000000014020"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "tunes_n_tomes:melody_rune"
+			}
+			id: "5A0100000000005B"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000125"
+					item: {
+						count: 1
+						id: "minecraft:note_block"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000126"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000124"
+					item: {
+						count: 1
+						id: "tunes_n_tomes:melody_rune"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"5A0100000000005B"
+				"2000000000014025"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "tunes_n_tomes:bard_harp"
+			}
+			id: "5A0100000000005C"
+			rewards: [
+				{
+					count: 2
+					id: "5A03000000000128"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000129"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000127"
+					item: {
+						count: 1
+						id: "tunes_n_tomes:bard_harp"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"5A0100000000005B"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "tunes_n_tomes:bard_chestplate"
+			}
+			id: "5A0100000000005D"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000012B"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000012C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000012A"
+					item: {
+						count: 1
+						id: "tunes_n_tomes:bard_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 20.5d
+		}
+		{
+			dependencies: [
+				"5A0100000000005B"
+				"2000000000014009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "tunes_n_tomes:melody_spell_book"
+			}
+			id: "5A0100000000005E"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000012E"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000012F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000012D"
+					item: {
+						count: 1
+						id: "tunes_n_tomes:melody_spell_book"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 22.0d
+		}
+		{
+			dependencies: [
+				"5A0100000000005B"
+				"2000000000014016"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "tunes_n_tomes:melody_upgrade_orb"
+			}
+			id: "5A0100000000005F"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000131"
+					item: {
+						count: 1
+						id: "irons_spellbooks:arcane_essence"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000132"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000130"
+					item: {
+						count: 1
+						id: "tunes_n_tomes:melody_upgrade_orb"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 23.5d
+		}
 	]
 	title: "Iron's Spells 'n Spellbooks"
 }

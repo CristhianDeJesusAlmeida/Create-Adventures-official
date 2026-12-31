@@ -3780,6 +3780,240 @@
 			x: 10.0d
 			y: 20.0d
 		}
+		{
+			dependencies: [
+				"1000000000007224"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "oritechthings:frame_placer"
+			}
+			id: "5A01000000000046"
+			rewards: [
+				{
+					count: 2
+					id: "5A030000000000E0"
+					item: {
+						count: 1
+						id: "oritech:motor"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000E1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000DF"
+					item: {
+						count: 1
+						id: "oritechthings:frame_placer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 23.0d
+		}
+		{
+			dependencies: [
+				"1000000000007245"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "oritechthings:addon_block_speed_tier_2"
+			}
+			id: "5A01000000000047"
+			rewards: [
+				{
+					count: 1
+					id: "5A030000000000E3"
+					item: {
+						count: 1
+						id: "oritech:machine_speed_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000E4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000E2"
+					item: {
+						count: 1
+						id: "oritechthings:addon_block_speed_tier_2"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"1000000000007246"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "oritechthings:addon_block_efficiency_tier_2"
+			}
+			id: "5A01000000000048"
+			rewards: [
+				{
+					count: 1
+					id: "5A030000000000E6"
+					item: {
+						count: 1
+						id: "oritech:machine_efficiency_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000E7"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000E5"
+					item: {
+						count: 1
+						id: "oritechthings:addon_block_efficiency_tier_2"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"1000000000007249"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "oritechthings:addon_block_processing_tier_2"
+			}
+			id: "5A01000000000049"
+			rewards: [
+				{
+					count: 1
+					id: "5A030000000000E9"
+					item: {
+						count: 1
+						id: "oritech:machine_processing_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000EA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000E8"
+					item: {
+						count: 1
+						id: "oritechthings:addon_block_processing_tier_2"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"1000000000007247"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "oritechthings:addon_block_capacitor_tier_2"
+			}
+			id: "5A0100000000004A"
+			rewards: [
+				{
+					count: 1
+					id: "5A030000000000EC"
+					item: {
+						count: 1
+						id: "oritech:machine_capacitor_addon"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000ED"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000EB"
+					item: {
+						count: 1
+						id: "oritechthings:addon_block_capacitor_tier_2"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"1000000000007224"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "oritechthings:addon_block_cross_dimensional"
+			}
+			id: "5A0100000000004B"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000EF"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000F0"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000EE"
+					item: {
+						count: 1
+						id: "oritechthings:addon_block_cross_dimensional"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 30.5d
+		}
 	]
 	title: "Oritech"
 }

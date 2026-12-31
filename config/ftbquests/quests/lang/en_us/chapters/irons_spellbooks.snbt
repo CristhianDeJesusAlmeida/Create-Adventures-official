@@ -223,4 +223,24 @@
 		"The §aDivine Soul Shard§r is a rare material, tied to the Holy school."
 	]
 	quest.2000000000014050.title: "Divine Soul Shard"
+	quest.5A0100000000005B.quest_desc: [
+		"Start the bard path with a blank rune and note blocks."
+	]
+	quest.5A0100000000005B.title: "Melodic Rune"
+	quest.5A0100000000005C.quest_desc: [
+		"The bard's instrument."
+	]
+	quest.5A0100000000005C.title: "Harp"
+	quest.5A0100000000005D.quest_desc: [
+		"Upgrade wizard armor on the smithing table."
+	]
+	quest.5A0100000000005D.title: "Bard Robe"
+	quest.5A0100000000005E.quest_desc: [
+		"Gather music discs and goat horns."
+	]
+	quest.5A0100000000005E.title: "Symphonic Grimoire"
+	quest.5A0100000000005F.quest_desc: [
+		"An upgrade for bard gear."
+	]
+	quest.5A0100000000005F.title: "Melodic Orb"
 }

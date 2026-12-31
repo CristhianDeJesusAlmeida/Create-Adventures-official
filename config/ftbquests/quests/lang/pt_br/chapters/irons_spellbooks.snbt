@@ -223,4 +223,24 @@
 		"O §aFragmento de Alma Divino§r é um material raro, ligado à escola Sagrada."
 	]
 	quest.2000000000014050.title: "Fragmento de Alma Divino"
+	quest.5A0100000000005B.quest_desc: [
+		"Comece o caminho do bardo com uma runa em branco e blocos musicais."
+	]
+	quest.5A0100000000005B.title: "Runa Melódica"
+	quest.5A0100000000005C.quest_desc: [
+		"O instrumento do bardo."
+	]
+	quest.5A0100000000005C.title: "Harpa"
+	quest.5A0100000000005D.quest_desc: [
+		"Melhore a armadura de mago na mesa de ferraria."
+	]
+	quest.5A0100000000005D.title: "Traje de Bardo"
+	quest.5A0100000000005E.quest_desc: [
+		"Junte discos e chifres de cabra."
+	]
+	quest.5A0100000000005E.title: "Grimório Sinfônico"
+	quest.5A0100000000005F.quest_desc: [
+		"Uma melhoria para o equipamento do bardo."
+	]
+	quest.5A0100000000005F.title: "Orbe Melódico"
 }

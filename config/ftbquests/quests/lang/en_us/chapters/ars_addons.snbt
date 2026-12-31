@@ -275,4 +275,60 @@
 		"Final evolution: combines two items of different elements."
 	]
 	quest.0020000000730069.title: "Elemancer Bracelet"
+	quest.5A01000000000038.quest_desc: [
+		"Pick an element. Focuses empower its magic."
+	]
+	quest.5A01000000000038.title: "Lesser Fire Focus"
+	quest.5A01000000000039.quest_desc: [
+		"The path of water."
+	]
+	quest.5A01000000000039.title: "Lesser Water Focus"
+	quest.5A0100000000003A.quest_desc: [
+		"The path of air."
+	]
+	quest.5A0100000000003A.title: "Lesser Air Focus"
+	quest.5A0100000000003B.quest_desc: [
+		"The path of earth."
+	]
+	quest.5A0100000000003B.title: "Lesser Earth Focus"
+	quest.5A0100000000003C.quest_desc: [
+		"Needs the Wilden Tribute and the essences. Unlocks greater focuses and elemental armor."
+	]
+	quest.5A0100000000003C.title: "Mark of Mastery"
+	quest.5A0100000000003D.quest_desc: [
+		"The greater focus. Other elements follow the same pattern."
+	]
+	quest.5A0100000000003D.title: "Focus of Fire"
+	quest.5A0100000000003E.quest_desc: [
+		"Keep your trinkets together."
+	]
+	quest.5A0100000000003E.title: "Trinkets Pouch"
+	quest.5A0100000000003F.quest_desc: [
+		"Made in the enchanting apparatus."
+	]
+	quest.5A0100000000003F.title: "Spell Mirror"
+	quest.5A01000000000040.quest_desc: [
+		"Starbuncles like to dress up too."
+	]
+	quest.5A01000000000040.title: "Starbuncle Hat"
+	quest.5A01000000000041.quest_desc: [
+		"Give a starbuncle a new job."
+	]
+	quest.5A01000000000041.title: "Starminer"
+	quest.5A01000000000042.quest_desc: [
+		"A starbuncle that places blocks."
+	]
+	quest.5A01000000000042.title: "Starbuilder"
+	quest.5A01000000000043.quest_desc: [
+		"Store and move fluids with magic."
+	]
+	quest.5A01000000000043.title: "Fluid Jar"
+	quest.5A01000000000044.quest_desc: [
+		"Starbuncles hauling fluids."
+	]
+	quest.5A01000000000044.title: "Starbucket"
+	quest.5A01000000000045.quest_desc: [
+		"A fluid jar and a relay."
+	]
+	quest.5A01000000000045.title: "Source Condenser"
 }

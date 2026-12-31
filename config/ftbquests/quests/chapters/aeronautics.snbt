@@ -11,6 +11,42 @@
 	order_index: 9
 	quest_links: [
 		{
+			id: "5A040000000000AE"
+			linked_quest: "2000000000003054"
+			x: -1.0d
+			y: 17.75d
+		}
+		{
+			id: "5A040000000000AF"
+			linked_quest: "2000000000003061"
+			x: -1.0d
+			y: 17.75d
+		}
+		{
+			id: "5A040000000000B0"
+			linked_quest: "2000000000003043"
+			x: -1.0d
+			y: 20.75d
+		}
+		{
+			id: "5A040000000000B1"
+			linked_quest: "2000000000003062"
+			x: 1.0d
+			y: 17.75d
+		}
+		{
+			id: "5A040000000000B2"
+			linked_quest: "2000000000003009"
+			x: -1.0d
+			y: 31.25d
+		}
+		{
+			id: "5A040000000000B3"
+			linked_quest: "2000000000003046"
+			x: -1.0d
+			y: 32.75d
+		}
+		{
 			id: "400000000000003B"
 			linked_quest: "2000000000003002"
 			x: 0.0d
@@ -1983,6 +2019,1215 @@
 			]
 			x: 1.5d
 			y: 12.5d
+		}
+		{
+			icon: {
+				id: "createpropulsion:platinum_ingot"
+			}
+			id: "5A01000000000019"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000052"
+					item: {
+						count: 1
+						id: "createpropulsion:platinum_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000053"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000051"
+					item: {
+						count: 1
+						id: "createpropulsion:platinum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000019"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:platinum_sheet"
+			}
+			id: "5A0100000000001A"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000055"
+					item: {
+						count: 1
+						id: "createpropulsion:platinum_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000056"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000054"
+					item: {
+						count: 1
+						id: "createpropulsion:platinum_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:wing"
+			}
+			id: "5A0100000000001B"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000058"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000059"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000057"
+					item: {
+						count: 1
+						id: "createpropulsion:wing"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"2000000000003054"
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:thruster"
+			}
+			id: "5A0100000000001C"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000005B"
+					item: {
+						count: 1
+						id: "create:fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000005C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000005A"
+					item: {
+						count: 1
+						id: "createpropulsion:thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:solid_fuel_thruster"
+			}
+			id: "5A0100000000001D"
+			rewards: [
+				{
+					count: 16
+					id: "5A0300000000005E"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000005F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000005D"
+					item: {
+						count: 1
+						id: "createpropulsion:solid_fuel_thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 20.0d
+		}
+		{
+			dependencies: [
+				"2000000000003043"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:stirling_engine"
+			}
+			id: "5A0100000000001E"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000061"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000062"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000060"
+					item: {
+						count: 1
+						id: "createpropulsion:stirling_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.5d
+		}
+		{
+			dependencies: [
+				"5A0100000000001C"
+				"2000000000003062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:ion_thruster"
+			}
+			id: "5A0100000000001F"
+			rewards: [
+				{
+					count: 2
+					id: "5A03000000000064"
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000065"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000063"
+					item: {
+						count: 1
+						id: "createpropulsion:ion_thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"5A0100000000001F"
+				"5A0100000000001A"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:vector_thruster"
+			}
+			id: "5A01000000000020"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000067"
+					item: {
+						count: 1
+						id: "createpropulsion:platinum_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000068"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000066"
+					item: {
+						count: 1
+						id: "createpropulsion:vector_thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"2000000000003044"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "createpropulsion:tilt_adapter"
+			}
+			id: "5A01000000000021"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000006A"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000006B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000069"
+					item: {
+						count: 1
+						id: "createpropulsion:tilt_adapter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 23.0d
+		}
+		{
+			dependencies: [
+				"2000000000003062"
+				"2000000000003061"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "aeroworks:control_desk"
+			}
+			id: "5A01000000000022"
+			rewards: [
+				{
+					count: 2
+					id: "5A0300000000006D"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000006E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000006C"
+					item: {
+						count: 1
+						id: "aeroworks:control_desk"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"2000000000003062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "aeroworks:control_stand"
+			}
+			id: "5A01000000000023"
+			rewards: [
+				{
+					count: 2
+					id: "5A03000000000070"
+					item: {
+						count: 1
+						id: "create:transmitter"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000071"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000006F"
+					item: {
+						count: 1
+						id: "aeroworks:control_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"5A01000000000022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "aeroworks:lever_module"
+			}
+			id: "5A01000000000024"
+			rewards: [
+				{
+					count: 2
+					id: "5A03000000000073"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000074"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000072"
+					item: {
+						count: 1
+						id: "aeroworks:lever_module"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000024"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "aeroworks:throttle_quadrant_module"
+			}
+			id: "5A01000000000025"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000076"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000077"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000075"
+					item: {
+						count: 1
+						id: "aeroworks:throttle_quadrant_module"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 24.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000022"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "aeroworks:joystick"
+			}
+			id: "5A01000000000026"
+			rewards: [
+				{
+					count: 1
+					id: "5A03000000000079"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000007A"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000078"
+					item: {
+						count: 1
+						id: "aeroworks:joystick"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"2000000000003062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "aeroworks:mechanical_servo"
+			}
+			id: "5A01000000000027"
+			rewards: [
+				{
+					count: 2
+					id: "5A0300000000007C"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000007D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000007B"
+					item: {
+						count: 1
+						id: "aeroworks:mechanical_servo"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"2000000000003002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "aeroworks:gyroscope"
+			}
+			id: "5A01000000000028"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000007F"
+					item: {
+						count: 1
+						id: "create:brass_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000080"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000007E"
+					item: {
+						count: 1
+						id: "aeroworks:gyroscope"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 29.0d
+		}
+		{
+			dependencies: [
+				"1000000000001036"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_high_seas:white_sail"
+			}
+			id: "5A01000000000029"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000082"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000083"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000081"
+					item: {
+						count: 1
+						id: "create_high_seas:white_sail"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_high_seas:rudder"
+			}
+			id: "5A0100000000002A"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000085"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000086"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000084"
+					item: {
+						count: 1
+						id: "create_high_seas:rudder"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 30.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_high_seas:boat_engine"
+			}
+			id: "5A0100000000002B"
+			rewards: [
+				{
+					count: 16
+					id: "5A03000000000088"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000089"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000087"
+					item: {
+						count: 1
+						id: "create_high_seas:boat_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"5A01000000000029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_high_seas:anchor"
+			}
+			id: "5A0100000000002C"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000008B"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000008C"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000008A"
+					item: {
+						count: 1
+						id: "create_high_seas:anchor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 33.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000029"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_high_seas:wind_vane"
+			}
+			id: "5A0100000000002D"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000008E"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000008F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000008D"
+					item: {
+						count: 1
+						id: "create_high_seas:wind_vane"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"2000000000003009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:phycological_membrane"
+			}
+			id: "5A0100000000002E"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000091"
+					item: {
+						count: 1
+						id: "minecraft:kelp"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000092"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000090"
+					item: {
+						count: 1
+						id: "create_submarine:phycological_membrane"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 32.0d
+		}
+		{
+			dependencies: [
+				"2000000000003046"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:ballast_tank"
+			}
+			id: "5A0100000000002F"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000094"
+					item: {
+						count: 1
+						id: "create:iron_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000095"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000093"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 33.5d
+		}
+		{
+			dependencies: [
+				"5A0100000000002F"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:ballast_vent"
+			}
+			id: "5A01000000000030"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000097"
+					item: {
+						count: 1
+						id: "create:copper_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000098"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000096"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_vent"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 36.5d
+		}
+		{
+			dependencies: [
+				"5A0100000000002F"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:iron_pressurizer"
+			}
+			id: "5A01000000000031"
+			rewards: [
+				{
+					count: 16
+					id: "5A0300000000009A"
+					item: {
+						count: 1
+						id: "minecraft:glass"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000009B"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000099"
+					item: {
+						count: 1
+						id: "create_submarine:iron_pressurizer"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 38.0d
+		}
+		{
+			dependencies: [
+				"2000000000003054"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:water_thruster"
+			}
+			id: "5A01000000000032"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000009D"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000009E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000009C"
+					item: {
+						count: 1
+						id: "create_submarine:water_thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 35.0d
+		}
+		{
+			dependencies: [
+				"5A0100000000002E"
+				"2000000000003043"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:electrolyzer"
+			}
+			id: "5A01000000000033"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000A0"
+					item: {
+						count: 1
+						id: "minecraft:copper_block"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000A1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000009F"
+					item: {
+						count: 1
+						id: "create_submarine:electrolyzer"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 39.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000033"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:oxygene_diffuser"
+			}
+			id: "5A01000000000034"
+			rewards: [
+				{
+					count: 2
+					id: "5A030000000000A3"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000A4"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000A2"
+					item: {
+						count: 1
+						id: "create_submarine:oxygene_diffuser"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 39.5d
+		}
+		{
+			dependencies: [
+				"2000000000003001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:diving_chestplate"
+			}
+			id: "5A01000000000035"
+			rewards: [
+				{
+					count: 8
+					id: "5A030000000000A6"
+					item: {
+						count: 1
+						id: "minecraft:copper_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000A7"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000A5"
+					item: {
+						count: 1
+						id: "create_submarine:diving_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 36.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000032"
+				"2000000000003062"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:sonar"
+			}
+			id: "5A01000000000036"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000A9"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000AA"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000A8"
+					item: {
+						count: 1
+						id: "create_submarine:sonar"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 41.0d
+		}
+		{
+			dependencies: [
+				"5A01000000000034"
+				"5A01000000000031"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "create_submarine:barometer"
+			}
+			id: "5A01000000000037"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000AC"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000AD"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000AB"
+					biome: "create_abyss:abyss"
+					type: "biome"
+				}
+			]
+			x: 6.0d
+			y: 39.5d
 		}
 	]
 }

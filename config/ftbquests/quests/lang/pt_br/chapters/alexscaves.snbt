@@ -1,0 +1,90 @@
+{
+	quest.5A0100000000006A.quest_desc: [
+		"As tábuas são achadas em estruturas e indicam onde ficam as cavernas raras."
+	]
+	quest.5A0100000000006A.title: "Tábua das Cavernas"
+	quest.5A0100000000006B.quest_desc: [
+		"Livro, tábua e uma pepita de ouro."
+	]
+	quest.5A0100000000006B.title: "Compêndio das Cavernas"
+	quest.5A0100000000006C.quest_desc: [
+		"Encontre as cavernas magnéticas."
+	]
+	quest.5A0100000000006C.title: "Cavernas Magnéticas"
+	quest.5A0100000000006D.quest_desc: [
+		"O ímã vermelho."
+	]
+	quest.5A0100000000006D.title: "Neodímio Escarlate"
+	quest.5A0100000000006E.quest_desc: [
+		"O ímã azul."
+	]
+	quest.5A0100000000006E.title: "Neodímio Azul"
+	quest.5A0100000000006F.quest_desc: [
+		"Os dois neodímios e um coração de ferro."
+	]
+	quest.5A0100000000006F.title: "Escudo Resistor"
+	quest.5A01000000000070.quest_desc: [
+		"Um mundo de dinossauros."
+	]
+	quest.5A01000000000070.title: "Cavernas Primordiais"
+	quest.5A01000000000071.quest_desc: [
+		"Osso pesado e cicadáceas."
+	]
+	quest.5A01000000000071.title: "Porrete Primitivo"
+	quest.5A01000000000072.quest_desc: [
+		"Couro duro e ossos pesados."
+	]
+	quest.5A01000000000072.title: "Capacete Primordial"
+	quest.5A01000000000073.quest_desc: [
+		"O colosso vulcânico das cavernas primordiais."
+	]
+	quest.5A01000000000073.title: "Luxtructossauro"
+	quest.5A01000000000074.quest_desc: [
+		"Cuidado com a radiação."
+	]
+	quest.5A01000000000074.title: "Cavernas Tóxicas"
+	quest.5A01000000000075.quest_desc: [
+		"Pasta tóxica, radônio, enxofre e ferro."
+	]
+	quest.5A01000000000075.title: "Polímero"
+	quest.5A01000000000076.quest_desc: [
+		"Comece o traje antirradiação pela máscara."
+	]
+	quest.5A01000000000076.title: "Proteção"
+	quest.5A01000000000077.quest_desc: [
+		"Polímero, urânio e um núcleo físsil."
+	]
+	quest.5A01000000000077.title: "Arma de Raios"
+	quest.5A01000000000078.quest_desc: [
+		"Opcional: o maior monstro das cavernas."
+	]
+	quest.5A01000000000078.title: "Tremorzilla"
+	quest.5A01000000000079.quest_desc: [
+		"Leve como respirar."
+	]
+	quest.5A01000000000079.title: "Fossa Abissal"
+	quest.5A0100000000007A.quest_desc: [
+		"Um predador enorme das profundezas. Opcional."
+	]
+	quest.5A0100000000007A.title: "Hullbreaker"
+	quest.5A0100000000007B.quest_desc: [
+		"O reino da escuridão."
+	]
+	quest.5A0100000000007B.title: "Vazios Desolados"
+	quest.5A0100000000007C.quest_desc: [
+		"Escuridão pura, asas de vesper e seda sombria."
+	]
+	quest.5A0100000000007C.title: "Arco do Pavor"
+	quest.5A0100000000007D.quest_desc: [
+		"Seda sombria e uma gema oculta."
+	]
+	quest.5A0100000000007D.title: "Manto das Trevas"
+	quest.5A0100000000007E.quest_desc: [
+		"Tudo aqui é comestível, quase."
+	]
+	quest.5A0100000000007E.title: "Caverna de Doces"
+	quest.5A0100000000007F.quest_desc: [
+		"Feita de menta gelada e bengala doce."
+	]
+	quest.5A0100000000007F.title: "Lança de Menta"
+}

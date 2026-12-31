@@ -353,4 +353,28 @@
 		"O §aColetor de Táquions§r faz parte do acelerador de partículas."
 	]
 	quest.1000000000007284.title: "Coletor de Táquions"
+	quest.5A01000000000046.quest_desc: [
+		"Uma ajuda para montar máquinas multibloco."
+	]
+	quest.5A01000000000046.title: "Posicionador de Moldura"
+	quest.5A01000000000047.quest_desc: [
+		"Os addons agora têm níveis até 9."
+	]
+	quest.5A01000000000047.title: "Velocidade Nível 2"
+	quest.5A01000000000048.quest_desc: [
+		"Gaste menos energia."
+	]
+	quest.5A01000000000048.title: "Eficiência Nível 2"
+	quest.5A01000000000049.quest_desc: [
+		"Processe mais de uma vez."
+	]
+	quest.5A01000000000049.title: "Processamento Nível 2"
+	quest.5A0100000000004A.quest_desc: [
+		"Guarde mais energia."
+	]
+	quest.5A0100000000004A.title: "Capacitor Nível 2"
+	quest.5A0100000000004B.quest_desc: [
+		"Um addon de fim de jogo."
+	]
+	quest.5A0100000000004B.title: "Entre Dimensões"
 }

@@ -353,4 +353,28 @@
 		"The §aTachyon Collector§r is part of the particle accelerator."
 	]
 	quest.1000000000007284.title: "Tachyon Collector"
+	quest.5A01000000000046.quest_desc: [
+		"A helper for multiblock machines."
+	]
+	quest.5A01000000000046.title: "Frame Placer"
+	quest.5A01000000000047.quest_desc: [
+		"Addons now go up to tier 9."
+	]
+	quest.5A01000000000047.title: "Speed Tier 2"
+	quest.5A01000000000048.quest_desc: [
+		"Spend less energy."
+	]
+	quest.5A01000000000048.title: "Efficiency Tier 2"
+	quest.5A01000000000049.quest_desc: [
+		"Process more at once."
+	]
+	quest.5A01000000000049.title: "Processing Tier 2"
+	quest.5A0100000000004A.quest_desc: [
+		"Store more energy."
+	]
+	quest.5A0100000000004A.title: "Capacitor Tier 2"
+	quest.5A0100000000004B.quest_desc: [
+		"An endgame addon."
+	]
+	quest.5A0100000000004B.title: "Cross Dimensional"
 }

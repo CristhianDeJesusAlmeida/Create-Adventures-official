@@ -255,4 +255,36 @@
 		"Guarda alimentos por mais tempo."
 	]
 	quest.2000000000850064.title: "Câmara de Conservação"
+	quest.5A01000000000053.quest_desc: [
+		"O Cataclysm Delight leva os chefes para a cozinha."
+	]
+	quest.5A01000000000053.title: "Faca de Metal Antigo"
+	quest.5A01000000000054.quest_desc: [
+		"Cozinhe a carne do caranguejo de ametista."
+	]
+	quest.5A01000000000054.title: "Caranguejo de Ametista"
+	quest.5A01000000000055.quest_desc: [
+		"Pão, caranguejo, folha verde e tomate."
+	]
+	quest.5A01000000000055.title: "Sanduíche de Caranguejo"
+	quest.5A01000000000056.quest_desc: [
+		"Na panela, com frutas e repolho."
+	]
+	quest.5A01000000000056.title: "Peixe-leão Grelhado"
+	quest.5A01000000000057.quest_desc: [
+		"Coral com molho de tomate."
+	]
+	quest.5A01000000000057.title: "Ensopado de Coral"
+	quest.5A01000000000058.quest_desc: [
+		"Sobremesa de mandíbula do vazio."
+	]
+	quest.5A01000000000058.title: "Picolé do Vazio"
+	quest.5A01000000000059.quest_desc: [
+		"Um prato de chefe: precisa do chifre monstruoso."
+	]
+	quest.5A01000000000059.title: "Chifre Glaceado"
+	quest.5A0100000000005A.quest_desc: [
+		"Só para quem já venceu o chefe."
+	]
+	quest.5A0100000000005A.title: "Coração de Maledictus"
 }

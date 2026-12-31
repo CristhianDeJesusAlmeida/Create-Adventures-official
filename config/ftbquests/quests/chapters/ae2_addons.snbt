@@ -13,6 +13,36 @@
 	progression_mode: "flexible"
 	quest_links: [
 		{
+			id: "5A04000000000106"
+			linked_quest: "1000000000007420"
+			x: -1.0d
+			y: 12.95d
+		}
+		{
+			id: "5A04000000000107"
+			linked_quest: "1000000000007507"
+			x: -1.0d
+			y: 14.45d
+		}
+		{
+			id: "5A04000000000108"
+			linked_quest: "1000000000007463"
+			x: -1.0d
+			y: 15.95d
+		}
+		{
+			id: "5A04000000000109"
+			linked_quest: "1000000000007464"
+			x: -1.0d
+			y: 17.45d
+		}
+		{
+			id: "5A0400000000010A"
+			linked_quest: "1000000000007477"
+			x: -1.0d
+			y: 18.95d
+		}
+		{
 			id: "4000000000000009"
 			linked_quest: "1000000000007425"
 			x: 34.5d
@@ -3636,6 +3666,283 @@
 					type: "item"
 				}
 			]
+		}
+		{
+			dependencies: [
+				"1000000000007420"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2things:disk_housing"
+			}
+			id: "5A0100000000004C"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000F2"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000F3"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000F1"
+					item: {
+						count: 1
+						id: "ae2things:disk_housing"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.7d
+		}
+		{
+			dependencies: [
+				"5A0100000000004C"
+				"1000000000007429"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2things:disk_drive_1k"
+			}
+			id: "5A0100000000004D"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000F5"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000F6"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000F4"
+					item: {
+						count: 1
+						id: "ae2things:disk_drive_1k"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 13.7d
+		}
+		{
+			dependencies: [
+				"5A0100000000004D"
+				"1000000000007434"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2things:disk_drive_64k"
+			}
+			id: "5A0100000000004E"
+			rewards: [
+				{
+					count: 2
+					id: "5A030000000000F8"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000F9"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000F7"
+					item: {
+						count: 1
+						id: "ae2things:disk_drive_64k"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 13.7d
+		}
+		{
+			dependencies: [
+				"1000000000007507"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2wtlib:wireless_pattern_encoding_terminal"
+			}
+			id: "5A0100000000004F"
+			rewards: [
+				{
+					count: 2
+					id: "5A030000000000FB"
+					item: {
+						count: 1
+						id: "ae2:engineering_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000FC"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000FA"
+					item: {
+						count: 1
+						id: "ae2wtlib:wireless_pattern_encoding_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.2d
+		}
+		{
+			dependencies: [
+				"1000000000007463"
+				"1000000000007440"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2wtlib:wireless_pattern_access_terminal"
+			}
+			id: "5A01000000000050"
+			rewards: [
+				{
+					count: 2
+					id: "5A030000000000FE"
+					item: {
+						count: 1
+						id: "ae2:logic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000FF"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000FD"
+					item: {
+						count: 1
+						id: "ae2wtlib:wireless_pattern_access_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.7d
+		}
+		{
+			dependencies: [
+				"1000000000007464"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2wtlib:magnet_card"
+			}
+			id: "5A01000000000051"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000101"
+					item: {
+						count: 1
+						id: "minecraft:iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000102"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000100"
+					item: {
+						count: 1
+						id: "ae2wtlib:magnet_card"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.2d
+		}
+		{
+			dependencies: [
+				"1000000000007477"
+				"1000000000007464"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2wtlib:quantum_bridge_card"
+			}
+			id: "5A01000000000052"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000104"
+					item: {
+						count: 1
+						id: "ae2:fluix_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000105"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000103"
+					item: {
+						count: 1
+						id: "ae2wtlib:quantum_bridge_card"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 19.7d
 		}
 	]
 }

@@ -13,6 +13,12 @@
 	progression_mode: "flexible"
 	quest_links: [
 		{
+			id: "5A04000000000123"
+			linked_quest: "20000000700002"
+			x: -1.0d
+			y: 23.15d
+		}
+		{
 			id: "400000000000014D"
 			linked_quest: "1000000000000004"
 			x: -1.5d
@@ -2864,6 +2870,294 @@
 					type: "item"
 				}
 			]
+		}
+		{
+			dependencies: [
+				"20000000700002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "lendersdelight:ancient_knife"
+			}
+			id: "5A01000000000053"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000010C"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000010D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000010B"
+					item: {
+						count: 1
+						id: "lendersdelight:ancient_knife"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 23.9d
+		}
+		{
+			icon: {
+				id: "lendersdelight:cooked_amethyst_crab_meat"
+			}
+			id: "5A01000000000054"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000010F"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000110"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000010E"
+					item: {
+						count: 1
+						id: "lendersdelight:cooked_amethyst_crab_meat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 25.4d
+		}
+		{
+			dependencies: [
+				"5A01000000000054"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "lendersdelight:amethyst_crab_sandwich"
+			}
+			id: "5A01000000000055"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000112"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000113"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000111"
+					item: {
+						count: 1
+						id: "lendersdelight:amethyst_crab_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 25.4d
+		}
+		{
+			icon: {
+				id: "lendersdelight:grilled_lionfish"
+			}
+			id: "5A01000000000056"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000115"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000116"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000114"
+					item: {
+						count: 1
+						id: "lendersdelight:grilled_lionfish"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 26.9d
+		}
+		{
+			icon: {
+				id: "lendersdelight:red_coral_stew"
+			}
+			id: "5A01000000000057"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000118"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato_sauce"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000119"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000117"
+					item: {
+						count: 1
+						id: "lendersdelight:red_coral_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 28.4d
+		}
+		{
+			icon: {
+				id: "lendersdelight:void_popsicle"
+			}
+			id: "5A01000000000058"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000011B"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000011C"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000011A"
+					item: {
+						count: 1
+						id: "lendersdelight:void_popsicle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 29.9d
+		}
+		{
+			icon: {
+				id: "lendersdelight:honey_glazed_horn"
+			}
+			id: "5A01000000000059"
+			rewards: [
+				{
+					count: 1
+					id: "5A0300000000011E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000011F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000011D"
+					item: {
+						count: 1
+						id: "lendersdelight:honey_glazed_horn"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 31.4d
+		}
+		{
+			icon: {
+				id: "lendersdelight:maledictus_heart_stew"
+			}
+			id: "5A0100000000005A"
+			rewards: [
+				{
+					count: 2
+					id: "5A03000000000121"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000122"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000120"
+					item: {
+						count: 1
+						id: "lendersdelight:maledictus_heart_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 32.9d
 		}
 	]
 }

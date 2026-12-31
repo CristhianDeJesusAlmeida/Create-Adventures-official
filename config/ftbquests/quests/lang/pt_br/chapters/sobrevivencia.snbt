@@ -1,0 +1,58 @@
+{
+	quest.5A01000000000080.quest_desc: [
+		"O clima importa: acompanhe a temperatura."
+	]
+	quest.5A01000000000080.title: "Termômetro"
+	quest.5A01000000000081.quest_desc: [
+		"Leve água com você."
+	]
+	quest.5A01000000000081.title: "Cantil"
+	quest.5A01000000000082.quest_desc: [
+		"Purifique a água antes de beber."
+	]
+	quest.5A01000000000082.title: "Água Limpa"
+	quest.5A01000000000083.quest_desc: [
+		"Água purificada, açúcar e fruta."
+	]
+	quest.5A01000000000083.title: "Sucos"
+	quest.5A01000000000084.quest_desc: [
+		"Precisa de sucata de netherita."
+	]
+	quest.5A01000000000084.title: "Cantil Grande"
+	quest.5A01000000000085.quest_desc: [
+		"Flores e sementes viram ervas curativas."
+	]
+	quest.5A01000000000085.title: "Ervas"
+	quest.5A01000000000086.quest_desc: [
+		"Ervas e curativos."
+	]
+	quest.5A01000000000086.title: "Bandagem"
+	quest.5A01000000000087.quest_desc: [
+		"O tratamento completo."
+	]
+	quest.5A01000000000087.title: "Kit Médico"
+	quest.5A01000000000088.quest_desc: [
+		"Ouro e ervas numa garrafa."
+	]
+	quest.5A01000000000088.title: "Tônico"
+	quest.5A01000000000089.quest_desc: [
+		"Onde se fazem as linhas quentes e frias."
+	]
+	quest.5A01000000000089.title: "Mesa de Costura"
+	quest.5A0100000000008A.quest_desc: [
+		"Contra o calor."
+	]
+	quest.5A0100000000008A.title: "Casaco Fresco"
+	quest.5A0100000000008B.quest_desc: [
+		"Contra o frio."
+	]
+	quest.5A0100000000008B.title: "Casaco Quente"
+	quest.5A0100000000008C.quest_desc: [
+		"Junte os dois casacos."
+	]
+	quest.5A0100000000008C.title: "Casaco Térmico"
+	quest.5A0100000000008D.quest_desc: [
+		"Junte nove fragmentos achados pelo mundo."
+	]
+	quest.5A0100000000008D.title: "Coração de Cristal"
+}

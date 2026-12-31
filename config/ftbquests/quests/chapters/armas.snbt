@@ -13,6 +13,54 @@
 	progression_mode: "flexible"
 	quest_links: [
 		{
+			id: "5A04000000000022"
+			linked_quest: "20000000700002"
+			x: -1.0d
+			y: 53.65d
+		}
+		{
+			id: "5A04000000000023"
+			linked_quest: "20000000700004"
+			x: -1.0d
+			y: 55.15d
+		}
+		{
+			id: "5A04000000000024"
+			linked_quest: "20000000700036"
+			x: -1.0d
+			y: 56.65d
+		}
+		{
+			id: "5A04000000000025"
+			linked_quest: "20000000700025"
+			x: -1.0d
+			y: 58.15d
+		}
+		{
+			id: "5A04000000000026"
+			linked_quest: "20000000700030"
+			x: -1.0d
+			y: 59.65d
+		}
+		{
+			id: "5A04000000000027"
+			linked_quest: "2000000000003055"
+			x: -1.0d
+			y: 61.15d
+		}
+		{
+			id: "5A04000000000028"
+			linked_quest: "2000000000003002"
+			x: -1.0d
+			y: 62.65d
+		}
+		{
+			id: "5A04000000000029"
+			linked_quest: "2000000000003057"
+			x: -1.0d
+			y: 65.65d
+		}
+		{
 			id: "400000000000004C"
 			linked_quest: "1000000000000007"
 			x: 6.7d
@@ -2909,6 +2957,440 @@
 					type: "item"
 				}
 			]
+		}
+		{
+			dependencies: [
+				"20000000700002"
+				"20000000920009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplycataclysm:ancient_metal_longsword"
+			}
+			id: "5A01000000000001"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000002"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000003"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000001"
+					item: {
+						count: 1
+						id: "simplycataclysm:ancient_metal_longsword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 54.4d
+		}
+		{
+			dependencies: [
+				"20000000700004"
+				"20000000920009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplycataclysm:black_steel_longsword"
+			}
+			id: "5A01000000000002"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000005"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000006"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000004"
+					item: {
+						count: 1
+						id: "simplycataclysm:black_steel_longsword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 55.9d
+		}
+		{
+			dependencies: [
+				"20000000700036"
+				"20000000920009"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplycataclysm:witherite_longsword"
+			}
+			id: "5A01000000000003"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000008"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000009"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000007"
+					item: {
+						count: 1
+						id: "simplycataclysm:witherite_longsword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 57.4d
+		}
+		{
+			dependencies: [
+				"20000000700025"
+				"20000000920026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplycataclysm:cursium_longsword"
+			}
+			id: "5A01000000000004"
+			rewards: [
+				{
+					count: 1
+					id: "5A0300000000000B"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000000C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000000A"
+					item: {
+						count: 1
+						id: "simplycataclysm:cursium_longsword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 58.9d
+		}
+		{
+			dependencies: [
+				"20000000700030"
+				"20000000920026"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "simplycataclysm:ignitium_longsword"
+			}
+			id: "5A01000000000005"
+			rewards: [
+				{
+					count: 1
+					id: "5A0300000000000E"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000000F"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000000D"
+					item: {
+						count: 1
+						id: "simplycataclysm:ignitium_longsword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 60.4d
+		}
+		{
+			dependencies: [
+				"2000000000003055"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "creatorsword:creator_sword"
+			}
+			id: "5A01000000000006"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000011"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000012"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000010"
+					item: {
+						count: 1
+						id: "creatorsword:creator_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 61.9d
+		}
+		{
+			dependencies: [
+				"5A01000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "creatorsword:netherite_creator_sword"
+			}
+			id: "5A01000000000007"
+			rewards: [
+				{
+					count: 1
+					id: "5A03000000000014"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000015"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000013"
+					item: {
+						count: 1
+						id: "creatorsword:netherite_creator_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 61.9d
+		}
+		{
+			dependencies: [
+				"2000000000003002"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "creatorsword:cogwheel_shield"
+			}
+			id: "5A01000000000008"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000017"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000018"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000016"
+					item: {
+						count: 1
+						id: "creatorsword:cogwheel_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 63.4d
+		}
+		{
+			dependencies: [
+				"2000000000003055"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "creatorsword:flywheel_mace"
+			}
+			id: "5A01000000000009"
+			rewards: [
+				{
+					count: 2
+					id: "5A0300000000001A"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000001B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000019"
+					item: {
+						count: 1
+						id: "creatorsword:flywheel_mace"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 64.9d
+		}
+		{
+			dependencies: [
+				"2000000000003057"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "creatorsword:frogport_grapple"
+			}
+			id: "5A0100000000000A"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000001D"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000001E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000001C"
+					item: {
+						count: 1
+						id: "creatorsword:frogport_grapple"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 66.4d
+		}
+		{
+			dependencies: [
+				"5A01000000000006"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "creatorsword:sword_pedestal"
+			}
+			id: "5A0100000000000B"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000020"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000021"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000001F"
+					item: {
+						count: 1
+						id: "creatorsword:sword_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 63.4d
 		}
 	]
 }

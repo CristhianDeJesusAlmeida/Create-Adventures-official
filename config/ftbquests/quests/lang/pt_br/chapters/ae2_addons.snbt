@@ -431,4 +431,32 @@
 		"§eUso:§r Use para mudar um drive ou uma interface de lugar mantendo o que está dentro."
 	]
 	quest.2000000000830072.title: "Fita de Empacotamento ME"
+	quest.5A0100000000004C.quest_desc: [
+		"O AE2 Things traz discos DISK, outra forma de armazenar no ME."
+	]
+	quest.5A0100000000004C.title: "Carcaça DISK"
+	quest.5A0100000000004D.quest_desc: [
+		"O primeiro disco."
+	]
+	quest.5A0100000000004D.title: "DISK 1k"
+	quest.5A0100000000004E.quest_desc: [
+		"Capacidade de sobra."
+	]
+	quest.5A0100000000004E.title: "DISK 64k"
+	quest.5A0100000000004F.quest_desc: [
+		"Grave padrões de qualquer lugar."
+	]
+	quest.5A0100000000004F.title: "Codificação sem Fio"
+	quest.5A01000000000050.quest_desc: [
+		"Gerencie os provedores à distância."
+	]
+	quest.5A01000000000050.title: "Acesso a Padrões"
+	quest.5A01000000000051.quest_desc: [
+		"Puxa os itens do chão para o terminal."
+	]
+	quest.5A01000000000051.title: "Cartão Ímã"
+	quest.5A01000000000052.quest_desc: [
+		"Alcance infinito para o terminal sem fio."
+	]
+	quest.5A01000000000052.title: "Ponte Quântica"
 }

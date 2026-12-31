@@ -431,4 +431,32 @@
 		"§eUse:§r Use it to relocate a drive or an interface and keep what is inside."
 	]
 	quest.2000000000830072.title: "ME Packing Tape"
+	quest.5A0100000000004C.quest_desc: [
+		"AE2 Things adds DISK drives, another ME storage option."
+	]
+	quest.5A0100000000004C.title: "DISK Housing"
+	quest.5A0100000000004D.quest_desc: [
+		"Your first disk."
+	]
+	quest.5A0100000000004D.title: "1k DISK"
+	quest.5A0100000000004E.quest_desc: [
+		"Plenty of room."
+	]
+	quest.5A0100000000004E.title: "64k DISK"
+	quest.5A0100000000004F.quest_desc: [
+		"Encode patterns from anywhere."
+	]
+	quest.5A0100000000004F.title: "Wireless Encoding"
+	quest.5A01000000000050.quest_desc: [
+		"Manage providers from afar."
+	]
+	quest.5A01000000000050.title: "Pattern Access"
+	quest.5A01000000000051.quest_desc: [
+		"Pulls items off the ground for your terminal."
+	]
+	quest.5A01000000000051.title: "Magnet Card"
+	quest.5A01000000000052.quest_desc: [
+		"Unlimited range for wireless terminals."
+	]
+	quest.5A01000000000052.title: "Quantum Bridge"
 }

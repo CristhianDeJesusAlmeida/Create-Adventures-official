@@ -255,4 +255,48 @@
 		"A unique weapon, made of light."
 	]
 	quest.0020000000920064.title: "Solar"
+	quest.5A01000000000001.quest_desc: [
+		"Cataclysm's ancient metal can now be forged into Simply Swords weapons. There are 15 shapes; start with the longsword."
+	]
+	quest.5A01000000000001.title: "Ancient Metal Blade"
+	quest.5A01000000000002.quest_desc: [
+		"Black steel also makes any of the 15 weapon shapes."
+	]
+	quest.5A01000000000002.title: "Black Steel"
+	quest.5A01000000000003.quest_desc: [
+		"A weapon made from witherite ingots."
+	]
+	quest.5A01000000000003.title: "Witherite"
+	quest.5A01000000000004.quest_desc: [
+		"Smithing table: a netherite weapon, a cursium ingot and the cursium upgrade template."
+	]
+	quest.5A01000000000004.title: "Cursium"
+	quest.5A01000000000005.quest_desc: [
+		"Smithing table: a netherite weapon, an ignitium ingot and the ignitium upgrade template."
+	]
+	quest.5A01000000000005.title: "Ignitium"
+	quest.5A01000000000006.quest_desc: [
+		"Built by sequenced assembly starting from Create's wrench."
+	]
+	quest.5A01000000000006.title: "Creator's Sword"
+	quest.5A01000000000007.quest_desc: [
+		"Upgrade the Creator's Sword with netherite on the smithing table."
+	]
+	quest.5A01000000000007.title: "Netherite Creator"
+	quest.5A01000000000008.quest_desc: [
+		"A shield made of planks and a shaft."
+	]
+	quest.5A01000000000008.title: "Cogwheel Shield"
+	quest.5A01000000000009.quest_desc: [
+		"Upgrade the vanilla mace through sequenced assembly."
+	]
+	quest.5A01000000000009.title: "Flywheel Mace"
+	quest.5A0100000000000A.quest_desc: [
+		"A grapple made from a frogport and goggles."
+	]
+	quest.5A0100000000000A.title: "Frogport Grapple"
+	quest.5A0100000000000B.quest_desc: [
+		"A stand to display your sword."
+	]
+	quest.5A0100000000000B.title: "Pedestal"
 }

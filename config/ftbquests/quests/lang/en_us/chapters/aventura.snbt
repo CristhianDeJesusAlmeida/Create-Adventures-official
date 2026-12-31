@@ -319,4 +319,56 @@
 		"An iron spear."
 	]
 	quest.0020000000700080.title: "Mowzie Spear"
+	quest.5A0100000000000C.quest_desc: [
+		"Find the yeti hideout and defeat Skor."
+	]
+	quest.5A0100000000000C.title: "Skor, the Yeti"
+	quest.5A0100000000000D.quest_desc: [
+		"Look for the sandworm nest."
+	]
+	quest.5A0100000000000D.title: "Sirok, the Sandworm"
+	quest.5A0100000000000E.quest_desc: [
+		"The knight waits in the underworld arena."
+	]
+	quest.5A0100000000000E.title: "Helvar, the Knight"
+	quest.5A0100000000000F.quest_desc: [
+		"Search the sea for the kraken ship."
+	]
+	quest.5A0100000000000F.title: "Nerakyss, the Kraken"
+	quest.5A01000000000010.quest_desc: [
+		"The infernal dragon lives in the dragon tower."
+	]
+	quest.5A01000000000010.title: "Ashlord, the Dragon"
+	quest.5A01000000000011.quest_desc: [
+		"Craft a chestplate from dragon bones."
+	]
+	quest.5A01000000000011.title: "Dragon Bones"
+	quest.5A01000000000012.quest_desc: [
+		"Three kraken teeth and two sticks."
+	]
+	quest.5A01000000000012.title: "Kraken Trident"
+	quest.5A01000000000013.quest_desc: [
+		"Made from kraken teeth."
+	]
+	quest.5A01000000000013.title: "Undying Tentacle"
+	quest.5A01000000000014.quest_desc: [
+		"Artifacts only come from loot and mimics. This quest is optional."
+	]
+	quest.5A01000000000014.title: "Relic: Snorkel"
+	quest.5A01000000000015.quest_desc: [
+		"If you find running shoes, equip them in an accessory slot."
+	]
+	quest.5A01000000000015.title: "Relic: Running Shoes"
+	quest.5A01000000000016.quest_desc: [
+		"Another optional loot relic."
+	]
+	quest.5A01000000000016.title: "Relic: Cloud in a Bottle"
+	quest.5A01000000000017.quest_desc: [
+		"Another optional loot relic."
+	]
+	quest.5A01000000000017.title: "Relic: Digging Claws"
+	quest.5A01000000000018.quest_desc: [
+		"An artifact that can be cooked on a campfire. Optional."
+	]
+	quest.5A01000000000018.title: "Relic: Everlasting Beef"
 }

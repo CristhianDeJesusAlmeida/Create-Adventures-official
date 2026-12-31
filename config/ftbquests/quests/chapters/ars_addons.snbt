@@ -13,6 +13,12 @@
 	progression_mode: "flexible"
 	quest_links: [
 		{
+			id: "5A040000000000DE"
+			linked_quest: "2000000000013023"
+			x: 1.0d
+			y: 59.25d
+		}
+		{
 			id: "4000000000000069"
 			linked_quest: "1000000000940001"
 			x: 4.1d
@@ -3266,6 +3272,558 @@
 					type: "item"
 				}
 			]
+		}
+		{
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:lesser_fire_focus"
+			}
+			id: "5A01000000000038"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000B5"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000B6"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000B4"
+					item: {
+						count: 1
+						id: "ars_elemental:lesser_fire_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 45.0d
+		}
+		{
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:lesser_water_focus"
+			}
+			id: "5A01000000000039"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000B8"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000B9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000B7"
+					item: {
+						count: 1
+						id: "ars_elemental:lesser_water_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 46.5d
+		}
+		{
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:lesser_air_focus"
+			}
+			id: "5A0100000000003A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000BB"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000BC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000BA"
+					item: {
+						count: 1
+						id: "ars_elemental:lesser_air_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 48.0d
+		}
+		{
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:lesser_earth_focus"
+			}
+			id: "5A0100000000003B"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000BE"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000BF"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000BD"
+					item: {
+						count: 1
+						id: "ars_elemental:lesser_earth_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 49.5d
+		}
+		{
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:mark_of_mastery"
+			}
+			id: "5A0100000000003C"
+			rewards: [
+				{
+					count: 8
+					id: "5A030000000000C1"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000C2"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000C0"
+					item: {
+						count: 1
+						id: "ars_elemental:mark_of_mastery"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 51.0d
+		}
+		{
+			dependencies: [
+				"5A0100000000003C"
+				"5A01000000000038"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:fire_focus"
+			}
+			id: "5A0100000000003D"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000C4"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000C5"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000C3"
+					item: {
+						count: 1
+						id: "ars_elemental:fire_focus"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 51.0d
+		}
+		{
+			dependencies: [
+				"2000000000013030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:curio_bag"
+			}
+			id: "5A0100000000003E"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000C7"
+					item: {
+						count: 1
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000C8"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000C6"
+					item: {
+						count: 1
+						id: "ars_elemental:curio_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 52.5d
+		}
+		{
+			dependencies: [
+				"2000000000013030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_elemental:spell_mirror"
+			}
+			id: "5A0100000000003F"
+			rewards: [
+				{
+					count: 8
+					id: "5A030000000000CA"
+					item: {
+						count: 1
+						id: "minecraft:quartz"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000CB"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000C9"
+					item: {
+						count: 1
+						id: "ars_elemental:spell_mirror"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 54.0d
+		}
+		{
+			dependencies: [
+				"2000000000013030"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "starbunclemania:star_hat"
+			}
+			id: "5A01000000000040"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000CD"
+					item: {
+						count: 1
+						id: "ars_nouveau:magebloom_fiber"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000CE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000CC"
+					item: {
+						count: 1
+						id: "starbunclemania:star_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000040"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "starbunclemania:star_miner"
+			}
+			id: "5A01000000000041"
+			rewards: [
+				{
+					count: 8
+					id: "5A030000000000D0"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000D1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000CF"
+					item: {
+						count: 1
+						id: "starbunclemania:star_miner"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 55.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000040"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "starbunclemania:star_build"
+			}
+			id: "5A01000000000042"
+			rewards: [
+				{
+					count: 8
+					id: "5A030000000000D3"
+					item: {
+						count: 1
+						id: "minecraft:gold_nugget"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000D4"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000D2"
+					item: {
+						count: 1
+						id: "starbunclemania:star_build"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 57.0d
+		}
+		{
+			dependencies: [
+				"2000000000013032"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "starbunclemania:fluid_jar"
+			}
+			id: "5A01000000000043"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000D6"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000D7"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000D5"
+					item: {
+						count: 1
+						id: "starbunclemania:fluid_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 57.0d
+		}
+		{
+			dependencies: [
+				"5A01000000000043"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "starbunclemania:star_bucket"
+			}
+			id: "5A01000000000044"
+			rewards: [
+				{
+					count: 4
+					id: "5A030000000000D9"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000DA"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000D8"
+					item: {
+						count: 1
+						id: "starbunclemania:star_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 58.5d
+		}
+		{
+			dependencies: [
+				"5A01000000000043"
+				"2000000000013023"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "starbunclemania:source_condenser"
+			}
+			id: "5A01000000000045"
+			rewards: [
+				{
+					count: 8
+					id: "5A030000000000DC"
+					item: {
+						count: 1
+						id: "ars_nouveau:source_gem"
+					}
+					type: "item"
+				}
+				{
+					id: "5A030000000000DD"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A020000000000DB"
+					item: {
+						count: 1
+						id: "starbunclemania:source_condenser"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 60.0d
 		}
 	]
 }

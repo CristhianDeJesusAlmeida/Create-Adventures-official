@@ -177,4 +177,12 @@
 		"§eUse:§r Place it in a room with space around it for bookshelves."
 	]
 	quest.2000000000093004.title: "Enchanting Table"
+	quest.5A01000000000068.quest_desc: [
+		"Find any biome."
+	]
+	quest.5A01000000000068.title: "Nature's Compass"
+	quest.5A01000000000069.quest_desc: [
+		"Find structures, including the boss lairs."
+	]
+	quest.5A01000000000069.title: "Explorer's Compass"
 }

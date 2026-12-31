@@ -177,4 +177,12 @@
 		"§eUso:§r Coloque em uma sala com espaço ao redor para as estantes."
 	]
 	quest.2000000000093004.title: "Mesa de Encantamento"
+	quest.5A01000000000068.quest_desc: [
+		"Ache qualquer bioma."
+	]
+	quest.5A01000000000068.title: "Bússola da Natureza"
+	quest.5A01000000000069.quest_desc: [
+		"Ache estruturas, inclusive as dos chefes."
+	]
+	quest.5A01000000000069.title: "Bússola do Explorador"
 }

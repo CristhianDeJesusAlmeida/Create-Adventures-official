@@ -177,4 +177,128 @@
 		"Validate an aircraft with navigation sensors for automatic, stable flights."
 	]
 	quest.1000000000004010.title: "Assembly Complete: Autopilot"
+	quest.5A01000000000019.quest_desc: [
+		"Mine platinum and smelt the ore. It is the base of the advanced propulsion parts."
+	]
+	quest.5A01000000000019.title: "Platinum"
+	quest.5A0100000000001A.quest_desc: [
+		"Press the ingots."
+	]
+	quest.5A0100000000001A.title: "Platinum Sheet"
+	quest.5A0100000000001B.quest_desc: [
+		"Iron sheet wings for your aircraft."
+	]
+	quest.5A0100000000001B.title: "Wings"
+	quest.5A0100000000001C.quest_desc: [
+		"The first fluid-powered thruster."
+	]
+	quest.5A0100000000001C.title: "Thruster"
+	quest.5A0100000000001D.quest_desc: [
+		"A thruster for solid fuel."
+	]
+	quest.5A0100000000001D.title: "Solid Fuel"
+	quest.5A0100000000001E.quest_desc: [
+		"An engine built from copper sheets."
+	]
+	quest.5A0100000000001E.title: "Stirling Engine"
+	quest.5A0100000000001F.quest_desc: [
+		"Advanced part: needs Simulated's redstone accumulator and inductor."
+	]
+	quest.5A0100000000001F.title: "Ion Thruster"
+	quest.5A01000000000020.quest_desc: [
+		"A thruster that can aim its thrust."
+	]
+	quest.5A01000000000020.title: "Vector Thrust"
+	quest.5A01000000000021.quest_desc: [
+		"Controls tilt with redstone."
+	]
+	quest.5A01000000000021.title: "Tilt Adapter"
+	quest.5A01000000000022.quest_desc: [
+		"Build the command panel of your ship."
+	]
+	quest.5A01000000000022.title: "Control Desk"
+	quest.5A01000000000023.quest_desc: [
+		"A compact control station."
+	]
+	quest.5A01000000000023.title: "Control Stand"
+	quest.5A01000000000024.quest_desc: [
+		"Slot modules into the desk to drive the ship."
+	]
+	quest.5A01000000000024.title: "Lever Module"
+	quest.5A01000000000025.quest_desc: [
+		"Four levers become a throttle quadrant."
+	]
+	quest.5A01000000000025.title: "Throttle Quadrant"
+	quest.5A01000000000026.quest_desc: [
+		"Made with mechanical crafting."
+	]
+	quest.5A01000000000026.title: "Joystick"
+	quest.5A01000000000027.quest_desc: [
+		"An actuator to move ship parts."
+	]
+	quest.5A01000000000027.title: "Mechanical Servo"
+	quest.5A01000000000028.quest_desc: [
+		"A flywheel plus a gimbal sensor."
+	]
+	quest.5A01000000000028.title: "Gyroscope"
+	quest.5A01000000000029.quest_desc: [
+		"The start of sailing the high seas."
+	]
+	quest.5A01000000000029.title: "Ship Sail"
+	quest.5A0100000000002A.quest_desc: [
+		"Steer your boat."
+	]
+	quest.5A0100000000002A.title: "Rudder"
+	quest.5A0100000000002B.quest_desc: [
+		"For when the wind does not help."
+	]
+	quest.5A0100000000002B.title: "Boat Engine"
+	quest.5A0100000000002C.quest_desc: [
+		"Keep the ship in place."
+	]
+	quest.5A0100000000002C.title: "Anchor"
+	quest.5A0100000000002D.quest_desc: [
+		"Know where the wind comes from."
+	]
+	quest.5A0100000000002D.title: "Wind Vane"
+	quest.5A0100000000002E.quest_desc: [
+		"Press kelp for underwater gear."
+	]
+	quest.5A0100000000002E.title: "Membrane"
+	quest.5A0100000000002F.quest_desc: [
+		"What makes a submarine dive and rise."
+	]
+	quest.5A0100000000002F.title: "Ballast Tank"
+	quest.5A01000000000030.quest_desc: [
+		"An outlet for the ballast."
+	]
+	quest.5A01000000000030.title: "Ballast Vent"
+	quest.5A01000000000031.quest_desc: [
+		"Windows that withstand pressure."
+	]
+	quest.5A01000000000031.title: "Pressure Glass"
+	quest.5A01000000000032.quest_desc: [
+		"Thrust underwater."
+	]
+	quest.5A01000000000032.title: "Water Thruster"
+	quest.5A01000000000033.quest_desc: [
+		"Use water to obtain oxygen."
+	]
+	quest.5A01000000000033.title: "Electrolyzer"
+	quest.5A01000000000034.quest_desc: [
+		"Breathe inside the hull."
+	]
+	quest.5A01000000000034.title: "Oxygen Diffuser"
+	quest.5A01000000000035.quest_desc: [
+		"A copper chestplate for diving."
+	]
+	quest.5A01000000000035.title: "Diving Suit"
+	quest.5A01000000000036.quest_desc: [
+		"See what lurks in the dark."
+	]
+	quest.5A01000000000036.title: "Sonar"
+	quest.5A01000000000037.quest_desc: [
+		"Descend into the abyss biome. Go prepared."
+	]
+	quest.5A01000000000037.title: "The Abyss"
 }

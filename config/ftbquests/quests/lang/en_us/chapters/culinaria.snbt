@@ -255,4 +255,36 @@
 		"Keeps food fresh for longer."
 	]
 	quest.2000000000850064.title: "Preservation Chamber"
+	quest.5A01000000000053.quest_desc: [
+		"Cataclysm Delight brings the bosses to the kitchen."
+	]
+	quest.5A01000000000053.title: "Ancient Knife"
+	quest.5A01000000000054.quest_desc: [
+		"Cook amethyst crab meat."
+	]
+	quest.5A01000000000054.title: "Amethyst Crab"
+	quest.5A01000000000055.quest_desc: [
+		"Bread, crab, greens and tomato."
+	]
+	quest.5A01000000000055.title: "Crab Sandwich"
+	quest.5A01000000000056.quest_desc: [
+		"Pot-cooked with berries and cabbage."
+	]
+	quest.5A01000000000056.title: "Grilled Lionfish"
+	quest.5A01000000000057.quest_desc: [
+		"Coral with tomato sauce."
+	]
+	quest.5A01000000000057.title: "Red Coral Stew"
+	quest.5A01000000000058.quest_desc: [
+		"A void jaw dessert."
+	]
+	quest.5A01000000000058.title: "Void Popsicle"
+	quest.5A01000000000059.quest_desc: [
+		"A boss dish: needs the monstrous horn."
+	]
+	quest.5A01000000000059.title: "Glazed Horn"
+	quest.5A0100000000005A.quest_desc: [
+		"Only for those who have beaten the boss."
+	]
+	quest.5A0100000000005A.title: "Maledictus Stew"
 }

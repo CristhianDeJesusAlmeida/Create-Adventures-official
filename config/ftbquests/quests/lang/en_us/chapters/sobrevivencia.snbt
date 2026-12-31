@@ -1,0 +1,58 @@
+{
+	quest.5A01000000000080.quest_desc: [
+		"Climate matters: watch the temperature."
+	]
+	quest.5A01000000000080.title: "Thermometer"
+	quest.5A01000000000081.quest_desc: [
+		"Carry water with you."
+	]
+	quest.5A01000000000081.title: "Canteen"
+	quest.5A01000000000082.quest_desc: [
+		"Purify water before drinking."
+	]
+	quest.5A01000000000082.title: "Clean Water"
+	quest.5A01000000000083.quest_desc: [
+		"Purified water, sugar and fruit."
+	]
+	quest.5A01000000000083.title: "Juices"
+	quest.5A01000000000084.quest_desc: [
+		"Needs netherite scrap."
+	]
+	quest.5A01000000000084.title: "Large Canteen"
+	quest.5A01000000000085.quest_desc: [
+		"Flowers and seeds make healing herbs."
+	]
+	quest.5A01000000000085.title: "Herbs"
+	quest.5A01000000000086.quest_desc: [
+		"Herbs and plasters."
+	]
+	quest.5A01000000000086.title: "Bandage"
+	quest.5A01000000000087.quest_desc: [
+		"The full treatment."
+	]
+	quest.5A01000000000087.title: "Medkit"
+	quest.5A01000000000088.quest_desc: [
+		"Gold and herbs in a bottle."
+	]
+	quest.5A01000000000088.title: "Tonic"
+	quest.5A01000000000089.quest_desc: [
+		"Where warm and cold strings are made."
+	]
+	quest.5A01000000000089.title: "Sewing Table"
+	quest.5A0100000000008A.quest_desc: [
+		"Against the heat."
+	]
+	quest.5A0100000000008A.title: "Cooling Coat"
+	quest.5A0100000000008B.quest_desc: [
+		"Against the cold."
+	]
+	quest.5A0100000000008B.title: "Warming Coat"
+	quest.5A0100000000008C.quest_desc: [
+		"Combine both coats."
+	]
+	quest.5A0100000000008C.title: "Thermal Coat"
+	quest.5A0100000000008D.quest_desc: [
+		"Collect nine fragments found around the world."
+	]
+	quest.5A0100000000008D.title: "Crystal Heart"
+}

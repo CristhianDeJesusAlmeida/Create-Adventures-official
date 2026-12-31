@@ -3680,5 +3680,467 @@
 				}
 			]
 		}
+		{
+			icon: {
+				id: "block_factorys_bosses:ice_gauntlet"
+			}
+			id: "5A0100000000000C"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000002B"
+					item: {
+						count: 1
+						id: "minecraft:packed_ice"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000002C"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000002A"
+					entity: "block_factorys_bosses:yeti"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 47.3d
+		}
+		{
+			icon: {
+				id: "block_factorys_bosses:sandworm_gauntlet"
+			}
+			id: "5A0100000000000D"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000002E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000002F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000002D"
+					entity: "block_factorys_bosses:sandworm"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 48.8d
+		}
+		{
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+			}
+			id: "5A0100000000000E"
+			rewards: [
+				{
+					count: 1
+					id: "5A03000000000031"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000032"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000030"
+					entity: "block_factorys_bosses:underworld_knight"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 50.3d
+		}
+		{
+			icon: {
+				id: "block_factorys_bosses:kraken_tooth"
+			}
+			id: "5A0100000000000F"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000034"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000035"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000033"
+					entity: "block_factorys_bosses:kraken"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 51.8d
+		}
+		{
+			icon: {
+				id: "block_factorys_bosses:dragon_skull"
+			}
+			id: "5A01000000000010"
+			rewards: [
+				{
+					count: 2
+					id: "5A03000000000037"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000038"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000036"
+					entity: "block_factorys_bosses:infernal_dragon"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 53.3d
+		}
+		{
+			dependencies: [
+				"5A01000000000010"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "block_factorys_bosses:dragon_bones_chestplate"
+			}
+			id: "5A01000000000011"
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000003A"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000003B"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000039"
+					item: {
+						count: 1
+						id: "block_factorys_bosses:dragon_bones_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 53.3d
+		}
+		{
+			dependencies: [
+				"5A0100000000000F"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "block_factorys_bosses:kraken_trident"
+			}
+			id: "5A01000000000012"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000003D"
+					item: {
+						count: 1
+						id: "minecraft:prismarine_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000003E"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000003C"
+					item: {
+						count: 1
+						id: "block_factorys_bosses:kraken_trident"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 51.8d
+		}
+		{
+			dependencies: [
+				"5A0100000000000F"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "block_factorys_bosses:undying_tentacle"
+			}
+			id: "5A01000000000013"
+			rewards: [
+				{
+					count: 1
+					id: "5A03000000000040"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000041"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000003F"
+					item: {
+						count: 1
+						id: "block_factorys_bosses:undying_tentacle"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 54.8d
+		}
+		{
+			icon: {
+				id: "artifacts:snorkel"
+			}
+			id: "5A01000000000014"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000043"
+					item: {
+						count: 1
+						id: "minecraft:kelp"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000044"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000042"
+					item: {
+						count: 1
+						id: "artifacts:snorkel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 54.8d
+		}
+		{
+			icon: {
+				id: "artifacts:running_shoes"
+			}
+			id: "5A01000000000015"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000046"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000047"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000045"
+					item: {
+						count: 1
+						id: "artifacts:running_shoes"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 56.3d
+		}
+		{
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			id: "5A01000000000016"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000049"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000004A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000048"
+					item: {
+						count: 1
+						id: "artifacts:cloud_in_a_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 57.8d
+		}
+		{
+			icon: {
+				id: "artifacts:digging_claws"
+			}
+			id: "5A01000000000017"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000004C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000004D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000004B"
+					item: {
+						count: 1
+						id: "artifacts:digging_claws"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 59.3d
+		}
+		{
+			icon: {
+				id: "artifacts:everlasting_beef"
+			}
+			id: "5A01000000000018"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000004F"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000050"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000004E"
+					item: {
+						count: 1
+						id: "artifacts:everlasting_beef"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 60.8d
+		}
 	]
 }

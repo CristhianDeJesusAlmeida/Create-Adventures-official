@@ -319,4 +319,56 @@
 		"Lança de ferro."
 	]
 	quest.0020000000700080.title: "Lança Mowzie"
+	quest.5A0100000000000C.quest_desc: [
+		"Encontre o esconderijo do yeti e derrote Skor."
+	]
+	quest.5A0100000000000C.title: "Skor, o Yeti"
+	quest.5A0100000000000D.quest_desc: [
+		"Procure o ninho do verme de areia."
+	]
+	quest.5A0100000000000D.title: "Sirok, o Verme"
+	quest.5A0100000000000E.quest_desc: [
+		"O cavaleiro espera na arena do submundo."
+	]
+	quest.5A0100000000000E.title: "Helvar, o Cavaleiro"
+	quest.5A0100000000000F.quest_desc: [
+		"Procure o navio do kraken no mar."
+	]
+	quest.5A0100000000000F.title: "Nerakyss, o Kraken"
+	quest.5A01000000000010.quest_desc: [
+		"O dragão infernal vive na torre do dragão."
+	]
+	quest.5A01000000000010.title: "Ashlord, o Dragão"
+	quest.5A01000000000011.quest_desc: [
+		"Faça um peitoral com os ossos do dragão."
+	]
+	quest.5A01000000000011.title: "Ossos de Dragão"
+	quest.5A01000000000012.quest_desc: [
+		"Três dentes de kraken e duas varetas."
+	]
+	quest.5A01000000000012.title: "Tridente do Kraken"
+	quest.5A01000000000013.quest_desc: [
+		"Feito com dentes de kraken."
+	]
+	quest.5A01000000000013.title: "Tentáculo Imortal"
+	quest.5A01000000000014.quest_desc: [
+		"Artefatos só aparecem em saques e em mímicos. Esta quest é opcional."
+	]
+	quest.5A01000000000014.title: "Relíquia: Snorkel"
+	quest.5A01000000000015.quest_desc: [
+		"Se achar tênis de corrida, equipe-os num slot de acessório."
+	]
+	quest.5A01000000000015.title: "Relíquia: Tênis"
+	quest.5A01000000000016.quest_desc: [
+		"Outra relíquia de saque, opcional."
+	]
+	quest.5A01000000000016.title: "Relíquia: Nuvem na Garrafa"
+	quest.5A01000000000017.quest_desc: [
+		"Outra relíquia de saque, opcional."
+	]
+	quest.5A01000000000017.title: "Relíquia: Garras de Escavação"
+	quest.5A01000000000018.quest_desc: [
+		"Um artefato que pode ser assado na fogueira. Opcional."
+	]
+	quest.5A01000000000018.title: "Relíquia: Carne Eterna"
 }

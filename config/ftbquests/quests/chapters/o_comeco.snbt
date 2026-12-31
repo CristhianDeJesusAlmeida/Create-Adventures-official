@@ -1236,6 +1236,76 @@
 				}
 			]
 		}
+		{
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "5A01000000000068"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000014C"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000014D"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000014B"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "5A01000000000069"
+			rewards: [
+				{
+					count: 8
+					id: "5A0300000000014F"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000150"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000014E"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.5d
+		}
 	]
 	icon: {
 		id: "minecraft:crafting_table"
