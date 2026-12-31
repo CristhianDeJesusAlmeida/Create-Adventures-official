@@ -26,11 +26,11 @@ hash = "9208ff8a536aa6a511e2bb580cb2cb6ad3d012e900743f7953052edbc14df9ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2_addons.snbt"
-hash = "ae444f5f7f2d9f9e32dfe3d9d9af2cc724363a215f715749568af399fe353f0d"
+hash = "6739d9940bc65f5467cebdf8d294c166b4ee44d15827e566b91dbbff9c38baf7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "03b4b95f12a12f144ddc5112f2ca6cf0058d3be4624701c243b7cd43fb155f8b"
+hash = "74ff9cf804ef28f477141f6dd1785b9f5e3b7edc3e7c709670a4f900b878e2f3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/alexscaves.snbt"
@@ -58,11 +58,11 @@ hash = "83519eed78f7d3d44397d67e5fb642fc9b065027de9ce0c03de170f54aefdfbc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/armazenamento.snbt"
-hash = "02bd8fe7972d1ada3d7d60ca6e145591d3977c2e31d21c638c5f0ad1de817b96"
+hash = "c87aea95e0108fa7d330b50019513767ee193f833fcce5bb6773e8434788ff9b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_addons.snbt"
-hash = "983aff49e10c004254d388e0f2451feae594782d74f71b01b9bce2b48bf4f1e6"
+hash = "07dea61c99149337c7a8ef14b2b4510e65f34392cb8631155e08f4fcdbec75f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
@@ -146,7 +146,7 @@ hash = "93a71ade017d398183cdcc074a37583d8b9d0e01bd705cddf85708464ca1000a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_comeco.snbt"
-hash = "42a00f5c1d03bc5c5621f22d1cc5ca69f57d09fac6abc013f1bddaf718d563cb"
+hash = "5d0bac17b90a61c99180afb3e4c5fe0c199bca5f43dd105b3ef3029fcfba5a3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/o_fim.snbt"
@@ -162,7 +162,7 @@ hash = "488d299c5d07a5abb3e0086fc3b5d6ac098f6c68dcf4a01e376e47239e4539cd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
-hash = "b67194167836e03cbf00f308a2eb262032e2e1c2f578f266e0a482123538d0eb"
+hash = "cd4552936a53d13d759708e3b3cab0c9690b1e27ee225b163f50bc68c5b9188c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
@@ -202,7 +202,7 @@ hash = "472a0221f437ffa2ed46f30c911eb91c7fe55d70ba055298c9a14747d0cd31c6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ae2_addons.snbt"
-hash = "99c0402cbe353023ea1506abef607903c750432694751537a34800b49bc17ca1"
+hash = "d3d8d82b064f0193e98b234ac7bf02dcc81f86328437767389ab4d45bc1f939f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aeronautics.snbt"
@@ -234,11 +234,11 @@ hash = "958cb617eb1cde70f4a83fd294e0284ae4cc4c5b8be8337dcdae386dbfa89198"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/armazenamento.snbt"
-hash = "090ff893103ae42ba6cffd89d1d25825ca677231214f422ca99043aba9f90004"
+hash = "7290742b1cf814d97954f7699b2b0086d57999e7d5dc67b61220c78b82c8b078"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_addons.snbt"
-hash = "aa62e16bedd399bb30a0442728cb3034d64604ecdfdf8486722af1f3906aa8fe"
+hash = "c3b6fd626998fee16d489734d68b37ab4cde4c326ea47751e883ba8036802462"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/ars_nouveau.snbt"
@@ -322,7 +322,7 @@ hash = "2484328dad52aee9bc2fd6cd93e8f31bde9d6d7feb7ea96447c902d938b3c033"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_comeco.snbt"
-hash = "74b7c18861ac5dd1a831457872453177cb9e33d2f5e7cf263734db8c7095dcfa"
+hash = "9824b1db5dc8e0d6995ab556a2df24c0bf81c9d59b856715b8939df818b34d8e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/o_fim.snbt"
@@ -338,7 +338,7 @@ hash = "d6f6d2084f4b7ec687fdfb806e08722b6dd2eccfea19fb04279efc6b4d034cd9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/oritech.snbt"
-hash = "519823c5b94431cbf6ef045bf0be096f0046a93954fba649ac28225cede2ac0a"
+hash = "f028446dd7b5c1be4fc87332b87ea80a92563a9b3010e04ca02358afa234ff39"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/powah.snbt"
@@ -374,7 +374,7 @@ hash = "4076ad64da606d4ff3a6d2790f1cc481abafcb3b549ecbbf80fa05bad2447439"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ae2_addons.snbt"
-hash = "072557cef1d8dda0bd36f5415c71d0990d7651f8a58412a058378bc3ee16673d"
+hash = "f112616367879c431c184cc6c73c05d6bf2e364a1c57dc920963366b0bb9709a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aeronautics.snbt"
@@ -406,11 +406,11 @@ hash = "baf666831fa08fd767d26b8d90768aed37b574874111de3db25caa0cde9aca2b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/armazenamento.snbt"
-hash = "8b3cbeb54c47f0cc63f2a5dd68eab7be77b521550c6657659e4ff3e54537a630"
+hash = "bd3b46e7b2d7889cf26616854b15baa119f84b6aed66d461abc9ecd466928f0c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_addons.snbt"
-hash = "8d5812e7b7c4a2519fb4e649541c0f15e2b0c9fcbf0fe842b995a7e34499de11"
+hash = "2dc3ac2a3998593889faaae74c4bc2fd23045a4a8deba20cf623fc0143ec5a33"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/ars_nouveau.snbt"
@@ -494,7 +494,7 @@ hash = "9724bd3df7b79372f0cd1411e5d342f5cd0d2444a11bc34d995cb559d17e31cf"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_comeco.snbt"
-hash = "71d0e2ee8b9cd0e2a421a4c29baa7ce236c32f0a7f0d4b7149f05bdc050c8613"
+hash = "53327c212ea993b5a9997a7f34da65d2eb766c051ab402575a840e811fcf8b09"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/o_fim.snbt"
@@ -510,7 +510,7 @@ hash = "e93ed4ba6749b06e8c8293a321a7a2e08b6de1350d7bff17178f977999b665de"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/oritech.snbt"
-hash = "1e6ba8b48f38c03eecbe6af8c6a62c25b773934dbda38c2d6842f4b85f9cf91f"
+hash = "60d30265e3629cbdf60215ad6c03e050ef7cff76643b565fb12f0a0b0f70c35c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/powah.snbt"

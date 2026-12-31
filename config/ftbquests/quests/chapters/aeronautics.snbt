@@ -20,7 +20,7 @@
 			id: "5A040000000000AF"
 			linked_quest: "2000000000003061"
 			x: -1.0d
-			y: 17.75d
+			y: 18.25d
 		}
 		{
 			id: "5A040000000000B0"
@@ -3037,7 +3037,6 @@
 		{
 			dependencies: [
 				"5A0100000000002E"
-				"2000000000003043"
 			]
 			dependency_requirement: "all_completed"
 			icon: {

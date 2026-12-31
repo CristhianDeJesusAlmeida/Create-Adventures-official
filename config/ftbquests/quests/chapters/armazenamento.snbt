@@ -3983,5 +3983,114 @@
 			x: 0.0d
 			y: 36.3d
 		}
+		{
+			icon: {
+				id: "trashcans:item_trash_can"
+			}
+			id: "5A01000000001001"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000001002"
+					item: {
+						count: 1
+						id: "minecraft:cobblestone"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000001003"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000001001"
+					item: {
+						count: 1
+						id: "trashcans:item_trash_can"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 40.8d
+		}
+		{
+			dependencies: [
+				"5A01000000001001"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "trashcans:ultimate_trash_can"
+			}
+			id: "5A01000000001002"
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000001005"
+					item: {
+						count: 1
+						id: "minecraft:redstone"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000001006"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000001004"
+					item: {
+						count: 1
+						id: "trashcans:ultimate_trash_can"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 40.8d
+		}
+		{
+			icon: {
+				id: "sophisticatedairtank:pressurized_air_upgrade"
+			}
+			id: "5A01000000001003"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000001008"
+					item: {
+						count: 1
+						id: "create:copper_sheet"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000001009"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000001007"
+					item: {
+						count: 1
+						id: "sophisticatedairtank:pressurized_air_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 42.3d
+		}
 	]
 }

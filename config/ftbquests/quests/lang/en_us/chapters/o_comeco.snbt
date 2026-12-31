@@ -185,4 +185,12 @@
 		"Find structures, including the boss lairs."
 	]
 	quest.5A01000000000069.title: "Explorer's Compass"
+	quest.5A01000000001004.quest_desc: [
+		"A dedicated block for cutting wood."
+	]
+	quest.5A01000000001004.title: "Sawmill"
+	quest.5A01000000001005.quest_desc: [
+		"Chart roads to fast travel along them."
+	]
+	quest.5A01000000001005.title: "Road Map"
 }

@@ -331,4 +331,8 @@
 		"A fluid jar and a relay."
 	]
 	quest.5A01000000000045.title: "Source Condenser"
+	quest.5A01000000001007.quest_desc: [
+		"A starbuncle producing rotation for Create."
+	]
+	quest.5A01000000001007.title: "Starbuncle Wheel"
 }

@@ -331,4 +331,8 @@
 		"Jarro de fluidos e um relé."
 	]
 	quest.5A01000000000045.title: "Condensador de Source"
+	quest.5A01000000001007.quest_desc: [
+		"Um starbuncle gerando rotação para o Create."
+	]
+	quest.5A01000000001007.title: "Roda de Starbuncle"
 }

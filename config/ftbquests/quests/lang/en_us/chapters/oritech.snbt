@@ -377,4 +377,8 @@
 		"An endgame addon."
 	]
 	quest.5A0100000000004B.title: "Cross Dimensional"
+	quest.5A01000000001008.quest_desc: [
+		"An expensive tool: it needs a netherite block."
+	]
+	quest.5A01000000001008.title: "Black Hole Dislocator"
 }

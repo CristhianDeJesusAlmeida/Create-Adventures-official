@@ -185,4 +185,12 @@
 		"Ache estruturas, inclusive as dos chefes."
 	]
 	quest.5A01000000000069.title: "Bússola do Explorador"
+	quest.5A01000000001004.quest_desc: [
+		"Um bloco próprio para cortar madeira."
+	]
+	quest.5A01000000001004.title: "Serraria"
+	quest.5A01000000001005.quest_desc: [
+		"Cartografe estradas para viajar rápido por elas."
+	]
+	quest.5A01000000001005.title: "Mapa de Estradas"
 }

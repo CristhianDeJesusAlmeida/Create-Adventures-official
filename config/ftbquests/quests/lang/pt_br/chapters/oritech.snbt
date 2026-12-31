@@ -377,4 +377,8 @@
 		"Um addon de fim de jogo."
 	]
 	quest.5A0100000000004B.title: "Entre Dimensões"
+	quest.5A01000000001008.quest_desc: [
+		"Ferramenta cara: precisa de um bloco de netherita."
+	]
+	quest.5A01000000001008.title: "Deslocador de Buraco Negro"
 }

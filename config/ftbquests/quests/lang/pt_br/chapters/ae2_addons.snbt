@@ -459,4 +459,8 @@
 		"Alcance infinito para o terminal sem fio."
 	]
 	quest.5A01000000000052.title: "Ponte Quântica"
+	quest.5A01000000001006.quest_desc: [
+		"Veja os canais e as conexões da sua rede ME."
+	]
+	quest.5A01000000001006.title: "Analisador de Rede"
 }

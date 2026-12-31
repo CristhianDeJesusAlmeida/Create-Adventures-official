@@ -3825,5 +3825,44 @@
 			x: 2.0d
 			y: 60.0d
 		}
+		{
+			dependencies: [
+				"2000000000013038"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ars_creo:starbuncle_wheel"
+			}
+			id: "5A01000000001007"
+			rewards: [
+				{
+					count: 1
+					id: "5A03000000001014"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000001015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000001013"
+					item: {
+						count: 1
+						id: "ars_creo:starbuncle_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 63.0d
+		}
 	]
 }

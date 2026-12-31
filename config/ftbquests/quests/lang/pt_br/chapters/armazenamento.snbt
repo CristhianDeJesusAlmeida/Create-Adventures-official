@@ -505,4 +505,16 @@
 		"Uma bancada na palma da mão. Há versões para outras estações."
 	]
 	quest.5A01000000000067.title: "Bancada no Palito"
+	quest.5A01000000001001.quest_desc: [
+		"Descarte os itens que sobram."
+	]
+	quest.5A01000000001001.title: "Lixeira"
+	quest.5A01000000001002.quest_desc: [
+		"Junte as lixeiras de itens, líquidos e energia."
+	]
+	quest.5A01000000001002.title: "Lixeira Suprema"
+	quest.5A01000000001003.quest_desc: [
+		"Um tanque de cobre vira uma melhoria de mochila."
+	]
+	quest.5A01000000001003.title: "Ar na Mochila"
 }

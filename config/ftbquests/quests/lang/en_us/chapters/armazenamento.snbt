@@ -505,4 +505,16 @@
 		"A crafting table in your hand. Other stations have versions too."
 	]
 	quest.5A01000000000067.title: "Table on a Stick"
+	quest.5A01000000001001.quest_desc: [
+		"Get rid of spare items."
+	]
+	quest.5A01000000001001.title: "Trash Can"
+	quest.5A01000000001002.quest_desc: [
+		"Combine the item, liquid and energy trash cans."
+	]
+	quest.5A01000000001002.title: "Ultimate Trash Can"
+	quest.5A01000000001003.quest_desc: [
+		"A copper backtank becomes a backpack upgrade."
+	]
+	quest.5A01000000001003.title: "Air in a Backpack"
 }

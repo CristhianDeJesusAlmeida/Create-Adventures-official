@@ -459,4 +459,8 @@
 		"Unlimited range for wireless terminals."
 	]
 	quest.5A01000000000052.title: "Quantum Bridge"
+	quest.5A01000000001006.quest_desc: [
+		"See the channels and links of your ME network."
+	]
+	quest.5A01000000001006.title: "Network Analyser"
 }

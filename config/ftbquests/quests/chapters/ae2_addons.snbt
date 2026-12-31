@@ -3944,5 +3944,44 @@
 			x: 0.0d
 			y: 19.7d
 		}
+		{
+			dependencies: [
+				"1000000000007411"
+			]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "ae2netanalyser:network_analyser"
+			}
+			id: "5A01000000001006"
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000001011"
+					item: {
+						count: 1
+						id: "ae2:certus_quartz_crystal"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000001012"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000001010"
+					item: {
+						count: 1
+						id: "ae2netanalyser:network_analyser"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.7d
+		}
 	]
 }
