@@ -533,6 +533,30 @@ file = "kubejs/config/packicon.png"
 hash = "61e4c8ff95de22dfb4078c1970f8662811af615a68a0a3a7159d2e13c1eb8127"
 
 [[files]]
+file = "kubejs/data/creatorsword/capabilities/weapons/cny_creator_sword.json"
+hash = "cc57571018c61d11c4906dd2b7c5f441f65409703b5a59e507d44f2f733d5b7a"
+
+[[files]]
+file = "kubejs/data/creatorsword/capabilities/weapons/creator_sword.json"
+hash = "17be72a590f321b0c49eaa6ed30dcbacbae51f95e383624d73e701ff8224912b"
+
+[[files]]
+file = "kubejs/data/creatorsword/capabilities/weapons/flywheel_mace.json"
+hash = "7b02a5766a0361ab3304b841031868f52774749d80225a0c7eb30586080f3b73"
+
+[[files]]
+file = "kubejs/data/creatorsword/capabilities/weapons/netherite_creator_sword.json"
+hash = "0f0a414f38d6fdc484b9009dc0c0f55383b22cb19e16cdccd8d7234eb793bab8"
+
+[[files]]
+file = "kubejs/data/creatorsword/capabilities/weapons/tidecrest_creator_sword.json"
+hash = "cc57571018c61d11c4906dd2b7c5f441f65409703b5a59e507d44f2f733d5b7a"
+
+[[files]]
+file = "kubejs/data/creatorsword/capabilities/weapons/trial_creator_sword.json"
+hash = "cc57571018c61d11c4906dd2b7c5f441f65409703b5a59e507d44f2f733d5b7a"
+
+[[files]]
 file = "kubejs/server_scripts/create_wrench.js"
 hash = "cd0e8e1ccf13d7300b752604faf2b2ad8d7edd64dc6e5f4c33a9d7d04952b2f8"
 
