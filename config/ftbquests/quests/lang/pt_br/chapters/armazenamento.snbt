@@ -1,16 +1,12 @@
 {
 	quest.2000000000820001.quest_desc: [
-		"Baú de madeira com slots de melhoria. É a base do Sophisticated Storage: todos os outros níveis e melhorias partem dele."
+		"§eDo normal ao Sophisticated§r"
 		""
-		"§eUso:§r Coloque no chão, abra a aba de melhorias na lateral e encaixe as melhorias de pilha, void ou hopper."
-	]
-	quest.2000000000820001.title: "Baú Sofisticado"
-	quest.2000000000820002.quest_desc: [
-		"Versão barril do baú. Mesmas melhorias e mesmos níveis, com visual mais compacto."
+		"Uma alavanca com quatro gravetos em volta. É a porta de entrada do Sophisticated Storage: transforma o baú ou barril comum do Minecraft na versão com slots de melhoria."
 		""
-		"§eUso:§r Bom para espaços apertados e bases que já usam barris."
+		"§eUso:§r Clique com o botão direito no baú ou barril já colocado. O mesmo upgrade serve para os dois."
 	]
-	quest.2000000000820002.title: "Barril Sofisticado"
+	quest.2000000000820001.title: "Upgrade Básico"
 	quest.2000000000820003.quest_desc: [
 		"Peça base de toda melhoria do Sophisticated Storage. Ela é combinada com outros itens para fazer cada melhoria."
 		""
@@ -485,12 +481,4 @@
 		"Junte o tanque de cobre com o molde de upgrade de tanque. Ótimo para quem mergulha muito e não quer ocupar o slot do peito com o tanque."
 	]
 	quest.5A01000000001003.title: "Ar na Mochila"
-	quest.2000000000820950.quest_desc: [
-		"§eDo normal ao Sophisticated§r"
-		""
-		"Uma alavanca com quatro gravetos em volta. Transforma o baú ou barril comum do Minecraft na versão Sophisticated."
-		""
-		"§eUso:§r Clique com o botão direito no baú ou barril já colocado, sem precisar tirar os itens."
-	]
-	quest.2000000000820950.title: "Upgrade Básico"
 }

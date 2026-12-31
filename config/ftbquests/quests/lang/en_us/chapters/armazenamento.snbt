@@ -1,16 +1,12 @@
 {
 	quest.2000000000820001.quest_desc: [
-		"Wooden chest with upgrade slots. It is the base of Sophisticated Storage: every other chest tier and upgrade builds on it."
+		"§eFrom vanilla to Sophisticated§r"
 		""
-		"§eUse:§r Place it, open the upgrade tab on the side and slot in stack, void or hopper upgrades."
-	]
-	quest.2000000000820001.title: "Sophisticated Chest"
-	quest.2000000000820002.quest_desc: [
-		"Barrel version of the chest. Same upgrades, same tiers, but with a more compact look."
+		"A lever with four sticks around it. It is the way into Sophisticated Storage: it turns a vanilla chest or barrel into the version with upgrade slots."
 		""
-		"§eUse:§r Good for tight spaces and for builds that already use barrels."
+		"§eUse:§r Right-click a placed chest or barrel. The same upgrade works on both."
 	]
-	quest.2000000000820002.title: "Sophisticated Barrel"
+	quest.2000000000820001.title: "Basic Tier Upgrade"
 	quest.2000000000820003.quest_desc: [
 		"Base part of every Sophisticated Storage upgrade. Crafted once, it is combined with other items to make each upgrade."
 		""
@@ -485,12 +481,4 @@
 		"Combine a copper backtank with the tank upgrade item. Great for frequent divers who want their chest slot free."
 	]
 	quest.5A01000000001003.title: "Air in a Backpack"
-	quest.2000000000820950.quest_desc: [
-		"§eFrom vanilla to Sophisticated§r"
-		""
-		"A lever with four sticks around it. It turns a vanilla Minecraft chest or barrel into the Sophisticated version."
-		""
-		"§eUse:§r Right-click a placed chest or barrel; no need to empty it."
-	]
-	quest.2000000000820950.title: "Basic Tier Upgrade"
 }
