@@ -1,0 +1,198 @@
+{
+	quest.5A01000000000014.quest_desc: [
+		"Artifacts only come from loot and mimics. This quest is optional."
+	]
+	quest.5A01000000000014.title: "Relic: Snorkel"
+	quest.5A01000000000015.quest_desc: [
+		"If you find running shoes, equip them in an accessory slot."
+	]
+	quest.5A01000000000015.title: "Relic: Running Shoes"
+	quest.5A01000000000016.quest_desc: [
+		"Another optional loot relic."
+	]
+	quest.5A01000000000016.title: "Relic: Cloud in a Bottle"
+	quest.5A01000000000017.quest_desc: [
+		"Another optional loot relic."
+	]
+	quest.5A01000000000017.title: "Relic: Digging Claws"
+	quest.5A01000000000018.quest_desc: [
+		"An artifact that can be cooked on a campfire. Optional."
+	]
+	quest.5A01000000000018.title: "Relic: Everlasting Beef"
+	quest.6A01000000000000.quest_desc: [
+		"Some chests bite back. Artifacts come from underground campsites, chests and Mimics, at random: finish them in any order."
+	]
+	quest.6A01000000000000.title: "Mimic"
+	quest.6A01000000000001.quest_desc: [
+		"Drink and eat faster."
+	]
+	quest.6A01000000000001.title: "Plastic Drinking Hat"
+	quest.6A01000000000002.quest_desc: [
+		"Drink and eat faster, in style."
+	]
+	quest.6A01000000000002.title: "Novelty Drinking Hat"
+	quest.6A01000000000003.quest_desc: [
+		"Improves your reputation with villagers."
+	]
+	quest.6A01000000000003.title: "Villager Hat"
+	quest.6A01000000000004.quest_desc: [
+		"Mobs drop more, as with Looting."
+	]
+	quest.6A01000000000004.title: "Superstitious Hat"
+	quest.6A01000000000005.quest_desc: [
+		"Your mounts run faster."
+	]
+	quest.6A01000000000005.title: "Cowboy Hat"
+	quest.6A01000000000006.quest_desc: [
+		"Faster and luckier fishing."
+	]
+	quest.6A01000000000006.title: "Angler's Hat"
+	quest.6A01000000000007.quest_desc: [
+		"See in the dark."
+	]
+	quest.6A01000000000007.title: "Night Vision Goggles"
+	quest.6A01000000000008.quest_desc: [
+		"More drops from blocks, as with Fortune."
+	]
+	quest.6A01000000000008.title: "Lucky Scarf"
+	quest.6A01000000000009.quest_desc: [
+		"Turns you invisible."
+	]
+	quest.6A01000000000009.title: "Scarf of Invisibility"
+	quest.6A0100000000000A.quest_desc: [
+		"Longer invulnerability after taking damage."
+	]
+	quest.6A0100000000000A.title: "Cross Necklace"
+	quest.6A0100000000000B.quest_desc: [
+		"Speed after taking damage."
+	]
+	quest.6A0100000000000B.title: "Panic Necklace"
+	quest.6A0100000000000C.quest_desc: [
+		"May strike attackers with lightning; protects from lightning."
+	]
+	quest.6A0100000000000C.title: "Shock Pendant"
+	quest.6A0100000000000D.quest_desc: [
+		"May set attackers on fire."
+	]
+	quest.6A0100000000000D.title: "Flame Pendant"
+	quest.6A0100000000000E.quest_desc: [
+		"May hurt whoever attacks you."
+	]
+	quest.6A0100000000000E.title: "Thorn Pendant"
+	quest.6A0100000000000F.quest_desc: [
+		"Sink in water, with more breath and safer dives."
+	]
+	quest.6A0100000000000F.title: "Charm of Sinking"
+	quest.6A01000000000010.quest_desc: [
+		"Makes you smaller."
+	]
+	quest.6A01000000000010.title: "Charm of Shrinking"
+	quest.6A01000000000011.quest_desc: [
+		"Faster attacks."
+	]
+	quest.6A01000000000011.title: "Feral Claws"
+	quest.6A01000000000012.quest_desc: [
+		"More melee damage."
+	]
+	quest.6A01000000000012.title: "Power Glove"
+	quest.6A01000000000013.quest_desc: [
+		"Your hits set enemies on fire."
+	]
+	quest.6A01000000000013.title: "Fire Gauntlet"
+	quest.6A01000000000014.quest_desc: [
+		"More knockback."
+	]
+	quest.6A01000000000014.title: "Pocket Piston"
+	quest.6A01000000000015.quest_desc: [
+		"Heal as you deal damage."
+	]
+	quest.6A01000000000015.title: "Vampiric Glove"
+	quest.6A01000000000016.quest_desc: [
+		"Mobs drop more experience."
+	]
+	quest.6A01000000000016.title: "Golden Hook"
+	quest.6A01000000000017.quest_desc: [
+		"Haste for a while after eating."
+	]
+	quest.6A01000000000017.title: "Onion Ring"
+	quest.6A01000000000018.quest_desc: [
+		"Mined ores come out smelted."
+	]
+	quest.6A01000000000018.title: "Pickaxe Heater"
+	quest.6A01000000000019.quest_desc: [
+		"Your hits may inflict Wither."
+	]
+	quest.6A01000000000019.title: "Withered Bracelet"
+	quest.6A0100000000001A.quest_desc: [
+		"Fire resistance after getting burned."
+	]
+	quest.6A0100000000001A.title: "Obsidian Skull"
+	quest.6A0100000000001B.quest_desc: [
+		"Cuts negative effects short."
+	]
+	quest.6A0100000000001B.title: "Antidote Vessel"
+	quest.6A0100000000001C.quest_desc: [
+		"Pulls nearby items to you."
+	]
+	quest.6A0100000000001C.title: "Universal Attractor"
+	quest.6A0100000000001D.quest_desc: [
+		"Extra health."
+	]
+	quest.6A0100000000001D.title: "Crystal Heart"
+	quest.6A0100000000001E.quest_desc: [
+		"Swim through the air for a while."
+	]
+	quest.6A0100000000001E.title: "Helium Flamingo"
+	quest.6A0100000000001F.quest_desc: [
+		"A fatal hit teleports you away."
+	]
+	quest.6A0100000000001F.title: "Chorus Totem"
+	quest.6A01000000000020.quest_desc: [
+		"Ender Pearls cost hunger instead of being used up."
+	]
+	quest.6A01000000000020.title: "Warp Drive"
+	quest.6A01000000000021.quest_desc: [
+		"Sprint across water."
+	]
+	quest.6A01000000000021.title: "Aqua-Dashers"
+	quest.6A01000000000022.quest_desc: [
+		"Jump higher and fall safer."
+	]
+	quest.6A01000000000022.title: "Bunny Hoppers"
+	quest.6A01000000000023.quest_desc: [
+		"Creepers avoid you."
+	]
+	quest.6A01000000000023.title: "Kitty Slippers"
+	quest.6A01000000000024.quest_desc: [
+		"Move faster on snow."
+	]
+	quest.6A01000000000024.title: "Snowshoes"
+	quest.6A01000000000025.quest_desc: [
+		"Resist knockback and slipping."
+	]
+	quest.6A01000000000025.title: "Steadfast Spikes"
+	quest.6A01000000000026.quest_desc: [
+		"Swim faster."
+	]
+	quest.6A01000000000026.title: "Flippers"
+	quest.6A01000000000027.quest_desc: [
+		"Restores hunger on grass; eating grows plants."
+	]
+	quest.6A01000000000027.title: "Rooted Boots"
+	quest.6A01000000000028.quest_desc: [
+		"Sneak to walk on lava; hot floors do not burn you."
+	]
+	quest.6A01000000000028.title: "Strider Shoes"
+	quest.6A01000000000029.quest_desc: [
+		"Just for fun. Does exactly what you expect."
+	]
+	quest.6A01000000000029.title: "Whoopee Cushion"
+	quest.6A0100000000002A.quest_desc: [
+		"Held, it slows your fall and works as a shield."
+	]
+	quest.6A0100000000002A.title: "Umbrella"
+	quest.6A0100000000002B.quest_desc: [
+		"Cook the Everlasting Beef into a steak that never runs out."
+	]
+	quest.6A0100000000002B.title: "Eternal Steak"
+}

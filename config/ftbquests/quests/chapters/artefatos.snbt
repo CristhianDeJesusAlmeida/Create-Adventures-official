@@ -1,0 +1,1778 @@
+{
+	default_hide_dependency_lines: true
+	default_quest_shape: "rsquare"
+	filename: "artefatos"
+	group: "21C0000000000005"
+	icon: {
+		id: "artifacts:cloud_in_a_bottle"
+	}
+	id: "6A00000000000001"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "artifacts:mimic_spawn_egg"
+			}
+			id: "6A01000000000000"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "6A03000000000000"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000001"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000000"
+					entity: "artifacts:mimic"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:plastic_drinking_hat"
+			}
+			id: "6A01000000000001"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000002"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000003"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000001"
+					item: {
+						count: 1
+						id: "artifacts:plastic_drinking_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:novelty_drinking_hat"
+			}
+			id: "6A01000000000002"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000004"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000005"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000002"
+					item: {
+						count: 1
+						id: "artifacts:novelty_drinking_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:villager_hat"
+			}
+			id: "6A01000000000003"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000006"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000007"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000003"
+					item: {
+						count: 1
+						id: "artifacts:villager_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:superstitious_hat"
+			}
+			id: "6A01000000000004"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000008"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000009"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000004"
+					item: {
+						count: 1
+						id: "artifacts:superstitious_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:cowboy_hat"
+			}
+			id: "6A01000000000005"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000000A"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000000B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000005"
+					item: {
+						count: 1
+						id: "artifacts:cowboy_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:anglers_hat"
+			}
+			id: "6A01000000000006"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000000C"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000000D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000006"
+					item: {
+						count: 1
+						id: "artifacts:anglers_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:snorkel"
+			}
+			id: "5A01000000000014"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000043"
+					item: {
+						count: 1
+						id: "minecraft:kelp"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000044"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000042"
+					item: {
+						count: 1
+						id: "artifacts:snorkel"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:night_vision_goggles"
+			}
+			id: "6A01000000000007"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000000E"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000000F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000007"
+					item: {
+						count: 1
+						id: "artifacts:night_vision_goggles"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:lucky_scarf"
+			}
+			id: "6A01000000000008"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000010"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000011"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000008"
+					item: {
+						count: 1
+						id: "artifacts:lucky_scarf"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:scarf_of_invisibility"
+			}
+			id: "6A01000000000009"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000012"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000013"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000009"
+					item: {
+						count: 1
+						id: "artifacts:scarf_of_invisibility"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:cross_necklace"
+			}
+			id: "6A0100000000000A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000014"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000015"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000000A"
+					item: {
+						count: 1
+						id: "artifacts:cross_necklace"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:panic_necklace"
+			}
+			id: "6A0100000000000B"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000016"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000017"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000000B"
+					item: {
+						count: 1
+						id: "artifacts:panic_necklace"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:shock_pendant"
+			}
+			id: "6A0100000000000C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000018"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000019"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000000C"
+					item: {
+						count: 1
+						id: "artifacts:shock_pendant"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:flame_pendant"
+			}
+			id: "6A0100000000000D"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000001A"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000001B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000000D"
+					item: {
+						count: 1
+						id: "artifacts:flame_pendant"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:thorn_pendant"
+			}
+			id: "6A0100000000000E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000001C"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000001D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000000E"
+					item: {
+						count: 1
+						id: "artifacts:thorn_pendant"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:charm_of_sinking"
+			}
+			id: "6A0100000000000F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000001E"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000001F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000000F"
+					item: {
+						count: 1
+						id: "artifacts:charm_of_sinking"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:charm_of_shrinking"
+			}
+			id: "6A01000000000010"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000020"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000021"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000010"
+					item: {
+						count: 1
+						id: "artifacts:charm_of_shrinking"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "artifacts:digging_claws"
+			}
+			id: "5A01000000000017"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000004C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000004D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000004B"
+					item: {
+						count: 1
+						id: "artifacts:digging_claws"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:feral_claws"
+			}
+			id: "6A01000000000011"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A03000000000022"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000023"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000011"
+					item: {
+						count: 1
+						id: "artifacts:feral_claws"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:power_glove"
+			}
+			id: "6A01000000000012"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A03000000000024"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000025"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000012"
+					item: {
+						count: 1
+						id: "artifacts:power_glove"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:fire_gauntlet"
+			}
+			id: "6A01000000000013"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A03000000000026"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000027"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000013"
+					item: {
+						count: 1
+						id: "artifacts:fire_gauntlet"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:pocket_piston"
+			}
+			id: "6A01000000000014"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A03000000000028"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000029"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000014"
+					item: {
+						count: 1
+						id: "artifacts:pocket_piston"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:vampiric_glove"
+			}
+			id: "6A01000000000015"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A0300000000002A"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000002B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000015"
+					item: {
+						count: 1
+						id: "artifacts:vampiric_glove"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:golden_hook"
+			}
+			id: "6A01000000000016"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A0300000000002C"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000002D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000016"
+					item: {
+						count: 1
+						id: "artifacts:golden_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:onion_ring"
+			}
+			id: "6A01000000000017"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A0300000000002E"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000002F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000017"
+					item: {
+						count: 1
+						id: "artifacts:onion_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:pickaxe_heater"
+			}
+			id: "6A01000000000018"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A03000000000030"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000031"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000018"
+					item: {
+						count: 1
+						id: "artifacts:pickaxe_heater"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:withered_bracelet"
+			}
+			id: "6A01000000000019"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "6A03000000000032"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000033"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000019"
+					item: {
+						count: 1
+						id: "artifacts:withered_bracelet"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			id: "5A01000000000016"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5A03000000000049"
+					item: {
+						count: 1
+						id: "minecraft:feather"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0300000000004A"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000048"
+					item: {
+						count: 1
+						id: "artifacts:cloud_in_a_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:obsidian_skull"
+			}
+			id: "6A0100000000001A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000034"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000035"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000001A"
+					item: {
+						count: 1
+						id: "artifacts:obsidian_skull"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:antidote_vessel"
+			}
+			id: "6A0100000000001B"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000036"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000037"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000001B"
+					item: {
+						count: 1
+						id: "artifacts:antidote_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:universal_attractor"
+			}
+			id: "6A0100000000001C"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000038"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000039"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000001C"
+					item: {
+						count: 1
+						id: "artifacts:universal_attractor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:crystal_heart"
+			}
+			id: "6A0100000000001D"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000003A"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000003B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000001D"
+					item: {
+						count: 1
+						id: "artifacts:crystal_heart"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:helium_flamingo"
+			}
+			id: "6A0100000000001E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000003C"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000003D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000001E"
+					item: {
+						count: 1
+						id: "artifacts:helium_flamingo"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:chorus_totem"
+			}
+			id: "6A0100000000001F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A0300000000003E"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000003F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000001F"
+					item: {
+						count: 1
+						id: "artifacts:chorus_totem"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:warp_drive"
+			}
+			id: "6A01000000000020"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "6A03000000000040"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000041"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000020"
+					item: {
+						count: 1
+						id: "artifacts:warp_drive"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "artifacts:aqua_dashers"
+			}
+			id: "6A01000000000021"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000042"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000043"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000021"
+					item: {
+						count: 1
+						id: "artifacts:aqua_dashers"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:bunny_hoppers"
+			}
+			id: "6A01000000000022"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000044"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000045"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000022"
+					item: {
+						count: 1
+						id: "artifacts:bunny_hoppers"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:kitty_slippers"
+			}
+			id: "6A01000000000023"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000046"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000047"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000023"
+					item: {
+						count: 1
+						id: "artifacts:kitty_slippers"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:running_shoes"
+			}
+			id: "5A01000000000015"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A03000000000046"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000047"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A02000000000045"
+					item: {
+						count: 1
+						id: "artifacts:running_shoes"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:snowshoes"
+			}
+			id: "6A01000000000024"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000048"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000049"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000024"
+					item: {
+						count: 1
+						id: "artifacts:snowshoes"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:steadfast_spikes"
+			}
+			id: "6A01000000000025"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A0300000000004A"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000004B"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000025"
+					item: {
+						count: 1
+						id: "artifacts:steadfast_spikes"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:flippers"
+			}
+			id: "6A01000000000026"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A0300000000004C"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000004D"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000026"
+					item: {
+						count: 1
+						id: "artifacts:flippers"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:rooted_boots"
+			}
+			id: "6A01000000000027"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A0300000000004E"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A0300000000004F"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000027"
+					item: {
+						count: 1
+						id: "artifacts:rooted_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:strider_shoes"
+			}
+			id: "6A01000000000028"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000050"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000051"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000028"
+					item: {
+						count: 1
+						id: "artifacts:strider_shoes"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "artifacts:whoopee_cushion"
+			}
+			id: "6A01000000000029"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000052"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000053"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A02000000000029"
+					item: {
+						count: 1
+						id: "artifacts:whoopee_cushion"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			icon: {
+				id: "artifacts:umbrella"
+			}
+			id: "6A0100000000002A"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000054"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000055"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000002A"
+					item: {
+						count: 1
+						id: "artifacts:umbrella"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			icon: {
+				id: "artifacts:everlasting_beef"
+			}
+			id: "5A01000000000018"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5A0300000000004F"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A03000000000050"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "5A0200000000004E"
+					item: {
+						count: 1
+						id: "artifacts:everlasting_beef"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5A01000000000018"]
+			dependency_requirement: "all_completed"
+			icon: {
+				id: "artifacts:eternal_steak"
+			}
+			id: "6A0100000000002B"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "6A03000000000056"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					id: "6A03000000000057"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			size: 1.0d
+			tasks: [
+				{
+					id: "6A0200000000002B"
+					item: {
+						count: 1
+						id: "artifacts:eternal_steak"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.5d
+		}
+	]
+}

@@ -69,8 +69,12 @@ file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
 hash = "57d5241dd8a580beeefc6ce2dd7c23f517e61e97fd2720dced14628ef2f5692a"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/artefatos.snbt"
+hash = "430b9871e10e3feeecd0eebbfd6fa11eef977402db86f55b01a9f5874985b604"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/aventura.snbt"
-hash = "fffd27451b684e70e78160896586a3fc225941a5a69248688fcc7c90c7bac8f3"
+hash = "e4431f9d10840fcf0639fce71253b211fe0ba66f98b972b002b3354c8babe89a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -178,7 +182,7 @@ hash = "3241d431a95975463e3af7b3f4045ede2508e9ee7e2f4c4d758421613c5e83d8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter.snbt"
-hash = "5ff61697f09a4290b300bc441eee04742945d282e7c0beab571e8391b1fb89fa"
+hash = "af5f58a8600dc3fd58cc0d6b93cfb964a663ccebc5d8264a00a14245a261a729"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapter_group.snbt"
@@ -233,8 +237,12 @@ file = "config/ftbquests/quests/lang/en_us/chapters/ars_nouveau.snbt"
 hash = "240872530f21c3a9f452e0782f5c7f30e2cf282ed6e29b606164638967b1be7a"
 
 [[files]]
+file = "config/ftbquests/quests/lang/en_us/chapters/artefatos.snbt"
+hash = "35e9b30365c3cd72b3f45e07af02b0d05a61a27553dff14e815a8db68d0decd1"
+
+[[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aventura.snbt"
-hash = "a4b4184819bf48d8dc0fd8f94eb204427632d0c426a539c84e954a62b200c06c"
+hash = "3b770663ff2f5cd98d57fe5071cb41d94af59a9487630b69bfe42df316529767"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create.snbt"
@@ -338,7 +346,7 @@ hash = "5e0703c2ac544416874835af3826335af245ccc20d9567a47b41b35047a7dec0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter.snbt"
-hash = "02e162c082f2728f26216c8344d8cd9641de83535cc7bf10a800e3c4a3efed2f"
+hash = "0d00a04d9e1f76874fb96fc11351a181f3e634457e3ae612f0b7ef1d4e88e109"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapter_group.snbt"
@@ -393,8 +401,12 @@ file = "config/ftbquests/quests/lang/pt_br/chapters/ars_nouveau.snbt"
 hash = "ab54fe306043c54409f3747aa95677fdf629511e5fa4e466aae372bcb28a5c99"
 
 [[files]]
+file = "config/ftbquests/quests/lang/pt_br/chapters/artefatos.snbt"
+hash = "51b482eca06df170189378af143cadb98b819dc460bd4351b1959c3bd4757bc0"
+
+[[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aventura.snbt"
-hash = "75470026a9aa9d90d7d3fce2f246ecf3635c3dd0f82b53fdcd984b7fb75c6661"
+hash = "b761c9319d1086e8aaaef9107fdb9365f63f4f8e235bbd2efbc7d7b6015d56fd"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create.snbt"

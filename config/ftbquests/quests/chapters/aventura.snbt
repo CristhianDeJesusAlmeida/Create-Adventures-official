@@ -16,7 +16,7 @@
 			id: "400000000000008F"
 			linked_quest: "1000000000950004"
 			x: 0.0d
-			y: 1.95d
+			y: 13.35d
 		}
 		{
 			id: "4000000000000090"
@@ -27,26 +27,26 @@
 		{
 			id: "4000000000000091"
 			linked_quest: "1000000000940014"
-			x: 0.0d
-			y: 14.85d
+			x: 8.1d
+			y: 8.85d
 		}
 		{
 			id: "4000000000000092"
 			linked_quest: "2000000000092003"
-			x: 0.0d
-			y: 6.9d
+			x: 4.05d
+			y: 5.4d
 		}
 		{
 			id: "4000000000000093"
 			linked_quest: "1000000000960003"
-			x: 0.0d
-			y: 16.8d
+			x: 8.1d
+			y: 12.75d
 		}
 		{
 			id: "4000000000000094"
 			linked_quest: "2000000000092002"
 			x: 4.05d
-			y: 3.45d
+			y: 0.0d
 		}
 		{
 			id: "4000000000000095"
@@ -63,26 +63,26 @@
 		{
 			id: "4000000000000097"
 			linked_quest: "1000000000000007"
-			x: 8.1d
-			y: 0.0d
+			x: 0.0d
+			y: 5.4d
 		}
 		{
 			id: "400000000000009B"
 			linked_quest: "2000000000091001"
-			x: 4.05d
-			y: 0.0d
+			x: 0.0d
+			y: 1.95d
 		}
 		{
 			id: "400000000000009C"
 			linked_quest: "1000000000940003"
-			x: 4.05d
-			y: 8.85d
+			x: 8.1d
+			y: 0.0d
 		}
 		{
 			id: "400000000000009E"
 			linked_quest: "2000000000091006"
 			x: 4.05d
-			y: 5.4d
+			y: 1.95d
 		}
 		{
 			id: "400000000000009F"
@@ -93,20 +93,20 @@
 		{
 			id: "40000000000000A0"
 			linked_quest: "1000000000000004"
-			x: 4.05d
-			y: 15.75d
+			x: 8.1d
+			y: 10.8d
 		}
 		{
 			id: "40000000000000A1"
 			linked_quest: "2000000000092001"
-			x: 4.05d
-			y: 13.8d
+			x: 8.1d
+			y: 6.9d
 		}
 		{
 			id: "40000000000000A2"
 			linked_quest: "1000000000940002"
-			x: 4.05d
-			y: 17.7d
+			x: 8.1d
+			y: 14.7d
 		}
 	]
 	quests: [
@@ -140,7 +140,7 @@
 			]
 			size: 1.5d
 			x: 1.5d
-			y: 3.45d
+			y: 14.85d
 			description: [
 				"Summoning item that opens the way to the Cataclysm bosses."
 			]
@@ -581,8 +581,8 @@
 				}
 			]
 			size: 1.5d
-			x: 1.5d
-			y: 14.85d
+			x: 9.6d
+			y: 8.85d
 			description: [
 				"An anvil that fuses boss items into gear."
 			]
@@ -672,7 +672,7 @@
 			]
 			size: 1.0d
 			x: 1.5d
-			y: 1.95d
+			y: 13.35d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -716,8 +716,8 @@
 				}
 			]
 			size: 1.0d
-			x: 1.5d
-			y: 8.4d
+			x: 5.55d
+			y: 6.9d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -762,8 +762,8 @@
 				}
 			]
 			size: 1.0d
-			x: 1.5d
-			y: 16.8d
+			x: 9.6d
+			y: 12.75d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -810,7 +810,7 @@
 			]
 			size: 1.0d
 			x: 5.55d
-			y: 3.45d
+			y: 0.0d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -901,8 +901,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.6d
-			y: 0.0d
+			x: 1.5d
+			y: 5.4d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -947,8 +947,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.55d
-			y: 0.0d
+			x: 1.5d
+			y: 1.95d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -994,7 +994,7 @@
 			]
 			size: 1.0d
 			x: 1.5d
-			y: 4.95d
+			y: 16.35d
 			description: [
 				"Summoning item for a Cataclysm boss. Prepare armor and an arena first."
 			]
@@ -1038,8 +1038,8 @@
 				}
 			]
 			size: 1.0d
-			x: 1.5d
-			y: 6.9d
+			x: 5.55d
+			y: 5.4d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1084,8 +1084,8 @@
 				}
 			]
 			size: 1.0d
-			x: 1.5d
-			y: 9.9d
+			x: 5.55d
+			y: 8.4d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1129,8 +1129,8 @@
 				}
 			]
 			size: 1.0d
-			x: 1.5d
-			y: 11.4d
+			x: 5.55d
+			y: 9.9d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1176,8 +1176,8 @@
 				}
 			]
 			size: 1.0d
-			x: 1.5d
-			y: 12.9d
+			x: 5.55d
+			y: 11.4d
 			description: [
 				"Summoning item from Mowzie's Cataclysm."
 			]
@@ -1750,7 +1750,7 @@
 			]
 			size: 1.0d
 			x: 5.55d
-			y: 5.4d
+			y: 1.95d
 			description: [
 				"Fire weapon from the Ignis boss."
 			]
@@ -1977,8 +1977,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.55d
-			y: 10.35d
+			x: 9.6d
+			y: 1.5d
 			description: [
 				"A cutting weapon."
 			]
@@ -2023,8 +2023,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.55d
-			y: 8.85d
+			x: 9.6d
+			y: 0.0d
 			description: [
 				"An electric weapon."
 			]
@@ -2160,7 +2160,7 @@
 			]
 			size: 1.0d
 			x: 5.55d
-			y: 6.9d
+			y: 3.45d
 			description: [
 				"A fire shield."
 			]
@@ -2381,8 +2381,8 @@
 				}
 			]
 			size: 1.5d
-			x: 5.55d
-			y: 15.75d
+			x: 9.6d
+			y: 10.8d
 			description: [
 				"A book that shows the creatures of Alex's Mobs and what they are used for."
 			]
@@ -2515,8 +2515,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.55d
-			y: 13.8d
+			x: 9.6d
+			y: 6.9d
 			description: [
 				"Locates things in the End."
 			]
@@ -2649,8 +2649,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.55d
-			y: 17.7d
+			x: 9.6d
+			y: 14.7d
 			description: [
 				"A hook that drags."
 			]
@@ -2782,8 +2782,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.55d
-			y: 1.5d
+			x: 1.5d
+			y: 3.45d
 			description: [
 				"Swaps items."
 			]
@@ -2916,8 +2916,8 @@
 				}
 			]
 			size: 1.0d
-			x: 5.55d
-			y: 11.85d
+			x: 9.6d
+			y: 3.0d
 			description: [
 				"Creates wind."
 			]
@@ -3532,8 +3532,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.6d
-			y: 1.5d
+			x: 1.5d
+			y: 6.9d
 			description: [
 				"A blowing weapon."
 			]
@@ -3576,8 +3576,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.6d
-			y: 3.0d
+			x: 1.5d
+			y: 8.4d
 			description: [
 				"Blowgun ammunition."
 			]
@@ -3620,8 +3620,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.6d
-			y: 4.5d
+			x: 1.5d
+			y: 9.9d
 			description: [
 				"A fast dagger."
 			]
@@ -3664,8 +3664,8 @@
 				}
 			]
 			size: 1.0d
-			x: 9.6d
-			y: 6.0d
+			x: 1.5d
+			y: 11.4d
 			description: [
 				"An iron spear."
 			]
@@ -3809,8 +3809,8 @@
 					value: 1L
 				}
 			]
-			x: 8.1d
-			y: 7.95d
+			x: 4.05d
+			y: 13.35d
 		}
 		{
 			icon: {
@@ -3843,7 +3843,7 @@
 				}
 			]
 			x: 8.1d
-			y: 11.4d
+			y: 4.95d
 		}
 		{
 			dependencies: [
@@ -3882,7 +3882,7 @@
 				}
 			]
 			x: 9.6d
-			y: 11.4d
+			y: 4.95d
 		}
 		{
 			dependencies: [
@@ -3920,8 +3920,8 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: 7.95d
+			x: 5.55d
+			y: 13.35d
 		}
 		{
 			dependencies: [
@@ -3959,188 +3959,8 @@
 					type: "item"
 				}
 			]
-			x: 9.6d
-			y: 9.45d
-		}
-		{
-			icon: {
-				id: "artifacts:snorkel"
-			}
-			id: "5A01000000000014"
-			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "5A03000000000043"
-					item: {
-						count: 1
-						id: "minecraft:kelp"
-					}
-					type: "item"
-				}
-				{
-					id: "5A03000000000044"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					id: "5A02000000000042"
-					item: {
-						count: 1
-						id: "artifacts:snorkel"
-					}
-					type: "item"
-				}
-			]
-			x: 18.15d
-			y: 16.5d
-		}
-		{
-			icon: {
-				id: "artifacts:running_shoes"
-			}
-			id: "5A01000000000015"
-			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "5A03000000000046"
-					item: {
-						count: 1
-						id: "minecraft:leather"
-					}
-					type: "item"
-				}
-				{
-					id: "5A03000000000047"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					id: "5A02000000000045"
-					item: {
-						count: 1
-						id: "artifacts:running_shoes"
-					}
-					type: "item"
-				}
-			]
-			x: 12.15d
-			y: 18.0d
-		}
-		{
-			icon: {
-				id: "artifacts:cloud_in_a_bottle"
-			}
-			id: "5A01000000000016"
-			optional: true
-			rewards: [
-				{
-					count: 8
-					id: "5A03000000000049"
-					item: {
-						count: 1
-						id: "minecraft:feather"
-					}
-					type: "item"
-				}
-				{
-					id: "5A0300000000004A"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					id: "5A02000000000048"
-					item: {
-						count: 1
-						id: "artifacts:cloud_in_a_bottle"
-					}
-					type: "item"
-				}
-			]
-			x: 13.65d
-			y: 18.0d
-		}
-		{
-			icon: {
-				id: "artifacts:digging_claws"
-			}
-			id: "5A01000000000017"
-			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "5A0300000000004C"
-					item: {
-						count: 1
-						id: "minecraft:diamond"
-					}
-					type: "item"
-				}
-				{
-					id: "5A0300000000004D"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					id: "5A0200000000004B"
-					item: {
-						count: 1
-						id: "artifacts:digging_claws"
-					}
-					type: "item"
-				}
-			]
-			x: 15.15d
-			y: 18.0d
-		}
-		{
-			icon: {
-				id: "artifacts:everlasting_beef"
-			}
-			id: "5A01000000000018"
-			optional: true
-			rewards: [
-				{
-					count: 4
-					id: "5A0300000000004F"
-					item: {
-						count: 1
-						id: "minecraft:golden_carrot"
-					}
-					type: "item"
-				}
-				{
-					id: "5A03000000000050"
-					type: "xp_levels"
-					xp_levels: 3
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					id: "5A0200000000004E"
-					item: {
-						count: 1
-						id: "artifacts:everlasting_beef"
-					}
-					type: "item"
-				}
-			]
-			x: 16.65d
-			y: 18.0d
+			x: 5.55d
+			y: 14.85d
 		}
 	]
 }

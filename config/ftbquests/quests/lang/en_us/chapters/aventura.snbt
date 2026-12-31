@@ -351,24 +351,4 @@
 		"Made from kraken teeth."
 	]
 	quest.5A01000000000013.title: "Undying Tentacle"
-	quest.5A01000000000014.quest_desc: [
-		"Artifacts only come from loot and mimics. This quest is optional."
-	]
-	quest.5A01000000000014.title: "Relic: Snorkel"
-	quest.5A01000000000015.quest_desc: [
-		"If you find running shoes, equip them in an accessory slot."
-	]
-	quest.5A01000000000015.title: "Relic: Running Shoes"
-	quest.5A01000000000016.quest_desc: [
-		"Another optional loot relic."
-	]
-	quest.5A01000000000016.title: "Relic: Cloud in a Bottle"
-	quest.5A01000000000017.quest_desc: [
-		"Another optional loot relic."
-	]
-	quest.5A01000000000017.title: "Relic: Digging Claws"
-	quest.5A01000000000018.quest_desc: [
-		"An artifact that can be cooked on a campfire. Optional."
-	]
-	quest.5A01000000000018.title: "Relic: Everlasting Beef"
 }

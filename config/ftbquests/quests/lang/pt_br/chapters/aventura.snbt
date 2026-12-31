@@ -351,24 +351,4 @@
 		"Feito com dentes de kraken."
 	]
 	quest.5A01000000000013.title: "Tentáculo Imortal"
-	quest.5A01000000000014.quest_desc: [
-		"Artefatos só aparecem em saques e em mímicos. Esta quest é opcional."
-	]
-	quest.5A01000000000014.title: "Relíquia: Snorkel"
-	quest.5A01000000000015.quest_desc: [
-		"Se achar tênis de corrida, equipe-os num slot de acessório."
-	]
-	quest.5A01000000000015.title: "Relíquia: Tênis"
-	quest.5A01000000000016.quest_desc: [
-		"Outra relíquia de saque, opcional."
-	]
-	quest.5A01000000000016.title: "Relíquia: Nuvem na Garrafa"
-	quest.5A01000000000017.quest_desc: [
-		"Outra relíquia de saque, opcional."
-	]
-	quest.5A01000000000017.title: "Relíquia: Garras de Escavação"
-	quest.5A01000000000018.quest_desc: [
-		"Um artefato que pode ser assado na fogueira. Opcional."
-	]
-	quest.5A01000000000018.title: "Relíquia: Carne Eterna"
 }
