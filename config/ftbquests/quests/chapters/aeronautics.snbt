@@ -3238,7 +3238,7 @@
 			rewards: [
 				{
 					count: 4
-					id: "5A03000000000100"
+					id: "5A03000000001019"
 					item: {
 						count: 1
 						id: "create:iron_sheet"
@@ -3246,7 +3246,7 @@
 					type: "item"
 				}
 				{
-					id: "5A03000000000101"
+					id: "5A0300000000101A"
 					type: "xp_levels"
 					xp_levels: 3
 				}
@@ -3254,7 +3254,7 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "5A020000000000FE"
+					id: "5A02000000001017"
 					item: {
 						count: 1
 						id: "create_high_seas:harpoon"
@@ -3275,7 +3275,7 @@
 			rewards: [
 				{
 					count: 4
-					id: "5A03000000000102"
+					id: "5A0300000000101B"
 					item: {
 						count: 1
 						id: "create:copper_sheet"
@@ -3283,7 +3283,7 @@
 					type: "item"
 				}
 				{
-					id: "5A03000000000103"
+					id: "5A0300000000101C"
 					type: "xp_levels"
 					xp_levels: 3
 				}
@@ -3291,7 +3291,7 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "5A020000000000FF"
+					id: "5A02000000001018"
 					item: {
 						count: 1
 						id: "create_high_seas:plunger_cannon"
@@ -3312,7 +3312,7 @@
 			rewards: [
 				{
 					count: 8
-					id: "5A03000000000104"
+					id: "5A0300000000101D"
 					item: {
 						count: 1
 						id: "minecraft:glass_pane"
@@ -3320,7 +3320,7 @@
 					type: "item"
 				}
 				{
-					id: "5A03000000000105"
+					id: "5A0300000000101E"
 					type: "xp_levels"
 					xp_levels: 3
 				}
@@ -3328,7 +3328,7 @@
 			size: 1.0d
 			tasks: [
 				{
-					id: "5A02000000000100"
+					id: "5A02000000001019"
 					item: {
 						count: 1
 						id: "create_submarine:headlight"
