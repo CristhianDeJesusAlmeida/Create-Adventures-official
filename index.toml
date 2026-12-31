@@ -1297,6 +1297,11 @@ hash = "ef756e81d0186b5fe3087cc431b4d90e23a6f8e0ff764f7d41a4393334546e3d"
 metafile = true
 
 [[files]]
+file = "mods/epicfightcurioscompat.pw.toml"
+hash = "eb6b8625628838c8f7ec21dc9ec39ef5032a25244f7d16d795a83f078f9bb315"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
 metafile = true
