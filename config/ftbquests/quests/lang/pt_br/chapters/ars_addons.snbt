@@ -276,63 +276,93 @@
 	]
 	quest.0020000000730069.title: "Bracelete do Elemancer"
 	quest.5A01000000000038.quest_desc: [
-		"Escolha um elemento. Os focos fortalecem a magia dele."
+		"§eCaminho do Fogo§r"
+		""
+		"Os focos fortalecem um elemento. O §aFoco Menor do Fogo§r é feito na câmara de imbuição com essência de fogo, ametista e ouro."
 	]
 	quest.5A01000000000038.title: "Foco Menor do Fogo"
 	quest.5A01000000000039.quest_desc: [
-		"O caminho da água."
+		"§eCaminho da Água§r"
+		""
+		"O §aFoco Menor da Água§r reforça feitiços aquáticos. Mesma receita, com essência de água."
 	]
 	quest.5A01000000000039.title: "Foco Menor da Água"
 	quest.5A0100000000003A.quest_desc: [
-		"O caminho do ar."
+		"§eCaminho do Ar§r"
+		""
+		"O §aFoco Menor do Ar§r favorece feitiços de vento e movimento. Use essência de ar na imbuição."
 	]
 	quest.5A0100000000003A.title: "Foco Menor do Ar"
 	quest.5A0100000000003B.quest_desc: [
-		"O caminho da terra."
+		"§eCaminho da Terra§r"
+		""
+		"O §aFoco Menor da Terra§r favorece feitiços de terra. Use essência de terra na imbuição."
 	]
 	quest.5A0100000000003B.title: "Foco Menor da Terra"
 	quest.5A0100000000003C.quest_desc: [
-		"Exige o tributo Wilden e as essências. Abre os focos maiores e as armaduras elementais."
+		"§eDomine os elementos§r"
+		""
+		"A §aMarca da Maestria§r junta o tributo Wilden e todas as essências. Ela libera os focos maiores e as armaduras elementais."
 	]
 	quest.5A0100000000003C.title: "Marca da Maestria"
 	quest.5A0100000000003D.quest_desc: [
-		"A versão maior do foco. Os outros elementos seguem a mesma receita."
+		"§eFoco maior§r"
+		""
+		"Com a Marca da Maestria, eleve o foco no aparato de encantamento. Os outros elementos seguem a mesma receita."
 	]
 	quest.5A0100000000003D.title: "Foco do Fogo"
 	quest.5A0100000000003E.quest_desc: [
-		"Guarde suas quinquilharias."
+		"§eMenos bagunça§r"
+		""
+		"A §aBolsa de Acessórios§r guarda os acessórios que você não está usando. Barata: baú e fibra de magebloom."
 	]
 	quest.5A0100000000003E.title: "Bolsa de Acessórios"
 	quest.5A0100000000003F.quest_desc: [
-		"Feito no aparato de encantamento."
+		"§eEspelho mágico§r"
+		""
+		"O §aEspelho de Feitiços§r é feito no aparato de encantamento com madeira archwood, quartzo, ouro e source."
 	]
 	quest.5A0100000000003F.title: "Espelho de Feitiços"
 	quest.5A01000000000040.quest_desc: [
-		"Os starbuncles também gostam de se vestir."
+		"§eModa starbuncle§r"
+		""
+		"O §aChapéu de Starbuncle§r veste o seu ajudante. Puramente estiloso e fácil de fazer."
 	]
 	quest.5A01000000000040.title: "Chapéu de Starbuncle"
 	quest.5A01000000000041.quest_desc: [
-		"Dê uma nova função a um starbuncle."
+		"§eStarbuncle minerador§r"
+		""
+		"Dê o §aCapacete Minerador§r a um starbuncle para mudar o trabalho dele e colocá-lo para minerar."
 	]
 	quest.5A01000000000041.title: "Capacete Minerador"
 	quest.5A01000000000042.quest_desc: [
-		"Um starbuncle que coloca blocos."
+		"§eStarbuncle construtor§r"
+		""
+		"Com o item §aConstrutor§r, o starbuncle passa a colocar blocos para você."
 	]
 	quest.5A01000000000042.title: "Construtor"
 	quest.5A01000000000043.quest_desc: [
-		"Armazene e transporte fluidos com magia."
+		"§eFluidos mágicos§r"
+		""
+		"O §aJarro de Fluidos§r armazena líquidos no estilo do Ars Nouveau. É a base das peças de fluidos."
 	]
 	quest.5A01000000000043.title: "Jarro de Fluidos"
 	quest.5A01000000000044.quest_desc: [
-		"Starbuncles carregando fluidos."
+		"§eTransporte vivo§r"
+		""
+		"O §aBalde Estrelado§r faz os starbuncles levarem fluidos entre recipientes."
 	]
 	quest.5A01000000000044.title: "Balde Estrelado"
 	quest.5A01000000000045.quest_desc: [
-		"Jarro de fluidos e um relé."
+		"§eCondense source§r"
+		""
+		"Jarro de fluidos e relé formam o §aCondensador de Source§r."
 	]
 	quest.5A01000000000045.title: "Condensador de Source"
 	quest.5A01000000001007.quest_desc: [
-		"Um starbuncle gerando rotação para o Create."
+		"§eMagia vira rotação§r"
+		""
+		"A §aRoda de Starbuncle§r faz um starbuncle gerar rotação para o Create. Uma ponte simpática entre os dois mods."
 	]
 	quest.5A01000000001007.title: "Roda de Starbuncle"
 }

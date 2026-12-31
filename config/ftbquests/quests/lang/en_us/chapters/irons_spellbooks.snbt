@@ -224,23 +224,33 @@
 	]
 	quest.2000000000014050.title: "Divine Soul Shard"
 	quest.5A0100000000005B.quest_desc: [
-		"Start the bard path with a blank rune and note blocks."
+		"§eThe bard's path§r"
+		""
+		"The §aMelody Rune§r joins a blank rune and note blocks. It opens the way to sound magic."
 	]
 	quest.5A0100000000005B.title: "Melodic Rune"
 	quest.5A0100000000005C.quest_desc: [
-		"The bard's instrument."
+		"§eEnchanted instrument§r"
+		""
+		"Craft the §aHarp§r with the melody rune, string and an arcane ingot."
 	]
 	quest.5A0100000000005C.title: "Harp"
 	quest.5A0100000000005D.quest_desc: [
-		"Upgrade wizard armor on the smithing table."
+		"§eDress as a bard§r"
+		""
+		"At the smithing table, upgrade the wizard chestplate with arcane essence and the melody rune."
 	]
 	quest.5A0100000000005D.title: "Bard Robe"
 	quest.5A0100000000005E.quest_desc: [
-		"Gather music discs and goat horns."
+		"§eMusical spellbook§r"
+		""
+		"The §aSymphonic Spell Book§r combines music discs, goat horns and the diamond spell book. A big step for a bard."
 	]
 	quest.5A0100000000005E.title: "Symphonic Grimoire"
 	quest.5A0100000000005F.quest_desc: [
-		"An upgrade for bard gear."
+		"§eMusical boost§r"
+		""
+		"The §aMelody Upgrade Orb§r joins an upgrade orb with the rune to strengthen bard gear."
 	]
 	quest.5A0100000000005F.title: "Melodic Orb"
 }

@@ -1,58 +1,86 @@
 {
 	quest.5A01000000000068.quest_desc: [
-		"Find any biome."
+		"§eFind biomes§r"
+		""
+		"The §aNature's Compass§r lists biomes and points the way to the one you pick."
 	]
 	quest.5A01000000000068.title: "Nature's Compass"
 	quest.5A01000000000069.quest_desc: [
-		"Find structures, including the boss lairs."
+		"§eFind structures§r"
+		""
+		"The §aExplorer's Compass§r searches for structures, bosses included. Essential for adventuring."
 	]
 	quest.5A01000000000069.title: "Explorer's Compass"
 	quest.5A01000000001004.quest_desc: [
-		"A dedicated block for cutting wood."
+		"§eSmarter woodwork§r"
+		""
+		"The §aSawmill§r is a dedicated station for cutting wood into planks, stairs and more."
 	]
 	quest.5A01000000001004.title: "Sawmill"
 	quest.5A01000000001005.quest_desc: [
-		"Chart roads to fast travel along them."
+		"§eChart the roads§r"
+		""
+		"Use the §aCharting Map§r to record a path by walking it. Then link a sign near the route for fast travel."
 	]
 	quest.5A01000000001005.title: "Road Map"
 	quest.5A01000000000060.quest_desc: [
-		"An alternative to sophisticated backpacks, made of leather, string and iron."
+		"§eYour backpack§r"
+		""
+		"Leather, string and iron make the §aBackpack§r. Extra slots are unlocked on its screen with XP levels or Unlock Tokens."
 	]
 	quest.5A01000000000060.title: "Plain Backpack"
 	quest.5A01000000000061.quest_desc: [
-		"Hang your backpack at home."
+		"§eHang it up§r"
+		""
+		"The §aBackpack Shelf§r holds your backpack at home. One craft gives four."
 	]
 	quest.5A01000000000061.title: "Backpack Shelf"
 	quest.5A01000000000062.quest_desc: [
-		"Automate your backpack with a dock."
+		"§eAutomate it§r"
+		""
+		"The §aBackpack Dock§r takes copper and a hopper and hooks the backpack into your automation."
 	]
 	quest.5A01000000000062.title: "Backpack Dock"
 	quest.5A01000000000063.quest_desc: [
-		"Place many blocks at once."
+		"§eBuild fast§r"
+		""
+		"The §aIron Stick§r places many blocks at once, extending the face you look at."
 	]
 	quest.5A01000000000063.title: "Construction Stick"
 	quest.5A01000000000064.quest_desc: [
-		"Reaches more blocks."
+		"§eMore reach§r"
+		""
+		"The §aDiamond Stick§r places more blocks per click than the iron one."
 	]
 	quest.5A01000000000064.title: "Diamond Stick"
 	quest.5A01000000000065.quest_desc: [
-		"The best stick."
+		"§eThe best stick§r"
+		""
+		"The §aNetherite Stick§r places the most blocks. For big builds."
 	]
 	quest.5A01000000000065.title: "Netherite Stick"
 	quest.5A01000000000066.quest_desc: [
-		"An upgrade to build in mid air."
+		"§eBuild in mid-air§r"
+		""
+		"Apply the §aAngel Template§r to your stick at the smithing table. It places on the far side and, with the block in your off hand, in mid-air."
 	]
 	quest.5A01000000000066.title: "Angel Template"
 	quest.5A01000000000067.quest_desc: [
-		"A crafting table in your hand. Other stations have versions too."
+		"§ePortable workbench§r"
+		""
+		"The §aCrafting Table on a Stick§r opens crafting anywhere. Other stations have versions too."
 	]
 	quest.5A01000000000067.title: "Table on a Stick"
 	quest.5A01000000001001.quest_desc: [
-		"Get rid of spare items."
+		"§eNo clutter§r"
+		""
+		"The §aItem Trash Can§r voids spare items and has a filter for up to 9. Mind what you put in."
 	]
 	quest.5A01000000001001.title: "Trash Can"
 	quest.5A01000000001002.quest_desc: [
-		"Combine the item, liquid and energy trash cans."
+		"§eAll in one§r"
+		""
+		"The §aUltimate Trash Can§r merges the three cans and voids items, fluids and energy."
 	]
 	quest.5A01000000001002.title: "Ultimate Trash Can"
 }

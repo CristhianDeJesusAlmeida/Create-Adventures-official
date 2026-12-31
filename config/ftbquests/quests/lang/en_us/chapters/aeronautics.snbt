@@ -178,127 +178,189 @@
 	]
 	quest.1000000000004010.title: "Assembly Complete: Autopilot"
 	quest.5A01000000000019.quest_desc: [
-		"Mine platinum and smelt the ore. It is the base of the advanced propulsion parts."
+		"§ePropulsion metal§r"
+		""
+		"§aPlatinum§r is mined and smelted. It is the base of the advanced parts, so keep a stock."
 	]
 	quest.5A01000000000019.title: "Platinum"
 	quest.5A0100000000001A.quest_desc: [
-		"Press the ingots."
+		"§eInto the press§r"
+		""
+		"Run the ingot through a §aMechanical Press§r to get a §aPlatinum Sheet§r, used in the vector thruster."
 	]
 	quest.5A0100000000001A.title: "Platinum Sheet"
 	quest.5A0100000000001B.quest_desc: [
-		"Iron sheet wings for your aircraft."
+		"§eLift§r"
+		""
+		"§aWings§r are cheap: iron sheet, andesite alloy and nuggets. Use several to shape your aircraft."
 	]
 	quest.5A0100000000001B.title: "Wings"
 	quest.5A0100000000001C.quest_desc: [
-		"The first fluid-powered thruster."
+		"§eFluid thrust§r"
+		""
+		"The §aThruster§r burns liquid fuel fed by pipes and a pump. It is your ship's first real engine."
 	]
 	quest.5A0100000000001C.title: "Thruster"
 	quest.5A0100000000001D.quest_desc: [
-		"A thruster for solid fuel."
+		"§eSolid fuel thrust§r"
+		""
+		"The §aSolid Fuel Thruster§r needs no tanks or pumps. A simple choice for early ships."
 	]
 	quest.5A0100000000001D.title: "Solid Fuel"
 	quest.5A0100000000001E.quest_desc: [
-		"An engine built from copper sheets."
+		"§eHeat power§r"
+		""
+		"The §aStirling Engine§r is made of copper sheets, a cogwheel and a shaft. A compact rotation source to carry on board."
 	]
 	quest.5A0100000000001E.title: "Stirling Engine"
 	quest.5A0100000000001F.quest_desc: [
-		"Advanced part: needs Simulated's redstone accumulator and inductor."
+		"§eElectric propulsion§r"
+		""
+		"The §aIon Thruster§r needs the Simulated redstone accumulator and inductor plus a precision mechanism. An expensive, late step."
 	]
 	quest.5A0100000000001F.title: "Ion Thruster"
 	quest.5A01000000000020.quest_desc: [
-		"A thruster that can aim its thrust."
+		"§eAimed thrust§r"
+		""
+		"The §aVector Thruster§r builds on the ion thruster and uses a gimbal sensor to steer its thrust, handy for fine maneuvers."
 	]
 	quest.5A01000000000020.title: "Vector Thrust"
 	quest.5A01000000000021.quest_desc: [
-		"Controls tilt with redstone."
+		"§eTilt by signal§r"
+		""
+		"The §aTilt Adapter§r controls an angle with redstone. Pair it with analog levers for gradual adjustment."
 	]
 	quest.5A01000000000021.title: "Tilt Adapter"
 	quest.5A01000000000022.quest_desc: [
-		"Build the command panel of your ship."
+		"§eYour command panel§r"
+		""
+		"The §aControl Desk§r holds modules and sends their commands by redstone link. Start your cockpit here."
 	]
 	quest.5A01000000000022.title: "Control Desk"
 	quest.5A01000000000023.quest_desc: [
-		"A compact control station."
+		"§eCompact cockpit§r"
+		""
+		"The §aControl Stand§r is the smaller version, made with a copper casing. It fits small vehicles."
 	]
 	quest.5A01000000000023.title: "Control Stand"
 	quest.5A01000000000024.quest_desc: [
-		"Slot modules into the desk to drive the ship."
+		"§ePlug-in lever§r"
+		""
+		"The §aLever Module§r plugs into the control desk and gives you an analog command for the ship."
 	]
 	quest.5A01000000000024.title: "Lever Module"
 	quest.5A01000000000025.quest_desc: [
-		"Four levers become a throttle quadrant."
+		"§eThrottle quadrant§r"
+		""
+		"Four lever modules make the §aThrottle Quadrant§r. Great for running several thrusters at once."
 	]
 	quest.5A01000000000025.title: "Throttle Quadrant"
 	quest.5A01000000000026.quest_desc: [
-		"Made with mechanical crafting."
+		"§eHands-on piloting§r"
+		""
+		"The §aJoystick§r is built in mechanical crafters with brass and a precision mechanism. It makes piloting feel natural."
 	]
 	quest.5A01000000000026.title: "Joystick"
 	quest.5A01000000000027.quest_desc: [
-		"An actuator to move ship parts."
+		"§eMoving parts§r"
+		""
+		"The §aMechanical Servo§r turns to a set angle. Use it for rudders, flaps and other moving pieces."
 	]
 	quest.5A01000000000027.title: "Mechanical Servo"
 	quest.5A01000000000028.quest_desc: [
-		"A flywheel plus a gimbal sensor."
+		"§eStability§r"
+		""
+		"A flywheel plus a gimbal sensor make the §aGyroscope§r, which helps keep the ship stable."
 	]
 	quest.5A01000000000028.title: "Gyroscope"
 	quest.5A01000000000029.quest_desc: [
-		"The start of sailing the high seas."
+		"§eSet sail§r"
+		""
+		"The §aSail§r is where sailing begins: a regular sail plus string. The wind does the work and burns no fuel."
 	]
 	quest.5A01000000000029.title: "Ship Sail"
 	quest.5A0100000000002A.quest_desc: [
-		"Steer your boat."
+		"§eSteering§r"
+		""
+		"Place the §aRudder§r at the stern; sails use it to find the bow. On a swivel bearing it steers the boat."
 	]
 	quest.5A0100000000002A.title: "Rudder"
 	quest.5A0100000000002B.quest_desc: [
-		"For when the wind does not help."
+		"§eWhen the wind drops§r"
+		""
+		"The §aBoat Engine§r burns fuel to spin a propeller. Mount it at the stern with the propeller in the water."
 	]
 	quest.5A0100000000002B.title: "Boat Engine"
 	quest.5A0100000000002C.quest_desc: [
-		"Keep the ship in place."
+		"§eStay put§r"
+		""
+		"The §aAnchor§r weighs 20 kilos and becomes 1 ton once it touches the bottom, holding the boat."
 	]
 	quest.5A0100000000002C.title: "Anchor"
 	quest.5A0100000000002D.quest_desc: [
-		"Know where the wind comes from."
+		"§eRead the wind§r"
+		""
+		"The §aWind Vane§r shows the wind direction. Sail along the arrow; with Engineer's Goggles you also see the alignment percentage."
 	]
 	quest.5A0100000000002D.title: "Wind Vane"
 	quest.5A0100000000002E.quest_desc: [
-		"Press kelp for underwater gear."
+		"§eMade of kelp§r"
+		""
+		"Press kelp into §aPhycological Membrane§r. It can be filled with air and goes into diving gear."
 	]
 	quest.5A0100000000002E.title: "Membrane"
 	quest.5A0100000000002F.quest_desc: [
-		"What makes a submarine dive and rise."
+		"§eUp and down§r"
+		""
+		"The §aBallast Tank§r keeps a submarine afloat; fill it with water to sink. Engineer's Goggles show its capacity."
 	]
 	quest.5A0100000000002F.title: "Ballast Tank"
 	quest.5A01000000000030.quest_desc: [
-		"An outlet for the ballast."
+		"§eBallast outlet§r"
+		""
+		"The §aBallast Vent§r is a cheap copper outlet for the tank system."
 	]
 	quest.5A01000000000030.title: "Ballast Vent"
 	quest.5A01000000000031.quest_desc: [
-		"Windows that withstand pressure."
+		"§eWindows that hold§r"
+		""
+		"§aPressurized Glass§r stands up to deep water pressure. Plain glass is a poor choice on a submarine."
 	]
 	quest.5A01000000000031.title: "Pressure Glass"
 	quest.5A01000000000032.quest_desc: [
-		"Thrust underwater."
+		"§eUnderwater drive§r"
+		""
+		"The §aWater Thruster§r combines a pump, copper and a propeller to move a submarine underwater."
 	]
 	quest.5A01000000000032.title: "Water Thruster"
 	quest.5A01000000000033.quest_desc: [
-		"Use water to obtain oxygen."
+		"§eAir from water§r"
+		""
+		"The §aElectrolyzer§r gets oxygen out of water, essential for long dives."
 	]
 	quest.5A01000000000033.title: "Electrolyzer"
 	quest.5A01000000000034.quest_desc: [
-		"Breathe inside the hull."
+		"§eBreathe on board§r"
+		""
+		"The §aOxygen Diffuser§r spreads air inside the vessel so you need not surface."
 	]
 	quest.5A01000000000034.title: "Oxygen Diffuser"
 	quest.5A01000000000035.quest_desc: [
-		"A copper chestplate for diving."
+		"§eAgainst the pressure§r"
+		""
+		"The §aDiving Chestplate§r is part of the copper suit. The full suit holds to 280 m; without it pressure hurts past 120 m."
 	]
 	quest.5A01000000000035.title: "Diving Suit"
 	quest.5A01000000000036.quest_desc: [
-		"See what lurks in the dark."
+		"§eSee in the dark§r"
+		""
+		"The §aSonar§r reveals what hides in the dark sea. Bring it before exploring the deep."
 	]
 	quest.5A01000000000036.title: "Sonar"
 	quest.5A01000000000037.quest_desc: [
-		"Descend into the abyss biome. Go prepared."
+		"§eInto the Abyss§r"
+		""
+		"Build the §aBarometer§r and watch your depth on the way to the abyssal biome. Take the full suit and a working ballast."
 	]
 	quest.5A01000000000037.title: "The Abyss"
 	quest.5A0100000000008E.quest_desc: [

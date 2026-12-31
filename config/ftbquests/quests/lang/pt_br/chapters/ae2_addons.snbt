@@ -432,35 +432,51 @@
 	]
 	quest.2000000000830072.title: "Fita de Empacotamento ME"
 	quest.5A0100000000004C.quest_desc: [
-		"O AE2 Things traz discos DISK, outra forma de armazenar no ME."
+		"§eArmazenamento DISK§r"
+		""
+		"A §aCarcaça DISK§r é a base dos discos do AE2 Things. Leva vidro de quartzo, netherita e ametista: planeje o material antes."
 	]
 	quest.5A0100000000004C.title: "Carcaça DISK"
 	quest.5A0100000000004D.quest_desc: [
-		"O primeiro disco."
+		"§eO primeiro disco§r"
+		""
+		"Junte a carcaça a um componente de 1k. O §aDISK 1k§r vai no drive do ME como uma célula e é um bom teste do sistema."
 	]
 	quest.5A0100000000004D.title: "DISK 1k"
 	quest.5A0100000000004E.quest_desc: [
-		"Capacidade de sobra."
+		"§eMuito mais espaço§r"
+		""
+		"O §aDISK 64k§r usa o componente de 64k. Vale quando a sua rede já acumula grandes quantidades."
 	]
 	quest.5A0100000000004E.title: "DISK 64k"
 	quest.5A0100000000004F.quest_desc: [
-		"Grave padrões de qualquer lugar."
+		"§ePadrões à distância§r"
+		""
+		"O §aTerminal de Codificação sem Fio§r deixa você criar padrões de autocrafting sem voltar até a base."
 	]
 	quest.5A0100000000004F.title: "Codificação sem Fio"
 	quest.5A01000000000050.quest_desc: [
-		"Gerencie os provedores à distância."
+		"§eProvedores no bolso§r"
+		""
+		"O §aTerminal de Acesso a Padrões sem Fio§r mostra os provedores da rede para você trocar padrões de onde estiver."
 	]
 	quest.5A01000000000050.title: "Acesso a Padrões"
 	quest.5A01000000000051.quest_desc: [
-		"Puxa os itens do chão para o terminal."
+		"§eColeta automática§r"
+		""
+		"O §aCartão Ímã§r é uma melhoria do terminal de crafting sem fio: os itens do chão vêm até você. Ótimo para minerar."
 	]
 	quest.5A01000000000051.title: "Cartão Ímã"
 	quest.5A01000000000052.quest_desc: [
-		"Alcance infinito para o terminal sem fio."
+		"§eSem limite de alcance§r"
+		""
+		"Com o §aCartão de Ponte Quântica§r, o terminal sem fio se conecta a uma ponte quântica e funciona em qualquer distância."
 	]
 	quest.5A01000000000052.title: "Ponte Quântica"
 	quest.5A01000000001006.quest_desc: [
-		"Veja os canais e as conexões da sua rede ME."
+		"§eEntenda a sua rede§r"
+		""
+		"O §aAnalisador de Rede§r mostra canais e conexões da rede ME. Use quando um aparelho fica sem canal e você não sabe o motivo."
 	]
 	quest.5A01000000001006.title: "Analisador de Rede"
 }

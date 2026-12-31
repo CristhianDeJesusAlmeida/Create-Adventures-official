@@ -1,90 +1,134 @@
 {
 	quest.5A0100000000006A.quest_desc: [
-		"As tábuas são achadas em estruturas e indicam onde ficam as cavernas raras."
+		"§ePistas do subsolo§r"
+		""
+		"A §aTábua das Cavernas§r é achada em estruturas, como cabanas subterrâneas, e indica onde fica uma caverna rara."
 	]
 	quest.5A0100000000006A.title: "Tábua das Cavernas"
 	quest.5A0100000000006B.quest_desc: [
-		"Livro, tábua e uma pepita de ouro."
+		"§eAnote suas descobertas§r"
+		""
+		"Livro, tábua e pepita de ouro formam o §aCompêndio das Cavernas§r, onde você registra o que sabe sobre os biomas raros."
 	]
 	quest.5A0100000000006B.title: "Compêndio das Cavernas"
 	quest.5A0100000000006C.quest_desc: [
-		"Encontre as cavernas magnéticas."
+		"§eCavernas Magnéticas§r"
+		""
+		"Explore o primeiro bioma raro e traga neodímio. Junte o minério bruto a um lingote de ferro para obter o §aLingote Escarlate§r."
 	]
 	quest.5A0100000000006C.title: "Cavernas Magnéticas"
 	quest.5A0100000000006D.quest_desc: [
-		"O ímã vermelho."
+		"§eO ímã vermelho§r"
+		""
+		"O §aNeodímio Escarlate§r é metade do par magnético. Guarde para equipamentos que brincam com atração e repulsão."
 	]
 	quest.5A0100000000006D.title: "Neodímio Escarlate"
 	quest.5A0100000000006E.quest_desc: [
-		"O ímã azul."
+		"§eO ímã azul§r"
+		""
+		"O §aNeodímio Azul§r é o par do escarlate e se prepara do mesmo jeito, com um lingote de ferro."
 	]
 	quest.5A0100000000006E.title: "Neodímio Azul"
 	quest.5A0100000000006F.quest_desc: [
-		"Os dois neodímios e um coração de ferro."
+		"§ePulso magnético§r"
+		""
+		"O §aEscudo Resistor§r solta um pulso magnético ao ser usado. Agachado, você inverte a polaridade."
 	]
 	quest.5A0100000000006F.title: "Escudo Resistor"
 	quest.5A01000000000070.quest_desc: [
-		"Um mundo de dinossauros."
+		"§eTerra dos dinossauros§r"
+		""
+		"As §aCavernas Primordiais§r são um mundo perdido. Vá preparado e procure §aOssos Pesados§r por lá."
 	]
 	quest.5A01000000000070.title: "Cavernas Primordiais"
 	quest.5A01000000000071.quest_desc: [
-		"Osso pesado e cicadáceas."
+		"§ePorrada pré-histórica§r"
+		""
+		"O §aPorrete Primitivo§r é lento, mas pode atordoar o alvo. Feito de osso pesado e cicadácea."
 	]
 	quest.5A01000000000071.title: "Porrete Primitivo"
 	quest.5A01000000000072.quest_desc: [
-		"Couro duro e ossos pesados."
+		"§eCabeça protegida§r"
+		""
+		"O §aCapacete Primordial§r usa couro duro e ossos das criaturas das cavernas primordiais."
 	]
 	quest.5A01000000000072.title: "Capacete Primordial"
 	quest.5A01000000000073.quest_desc: [
-		"O colosso vulcânico das cavernas primordiais."
+		"§eO colosso vulcânico§r"
+		""
+		"Enfrente o §aLuxtructossauro§r e traga o fragmento tectônico. Leve resistência ao fogo e comida de sobra."
 	]
 	quest.5A01000000000073.title: "Luxtructossauro"
 	quest.5A01000000000074.quest_desc: [
-		"Cuidado com a radiação."
+		"§eZona radioativa§r"
+		""
+		"Nas §aCavernas Tóxicas§r a radiação é o perigo. A §aMáscara Antirradiação§r é o primeiro item a fazer."
 	]
 	quest.5A01000000000074.title: "Cavernas Tóxicas"
 	quest.5A01000000000075.quest_desc: [
-		"Pasta tóxica, radônio, enxofre e ferro."
+		"§eMatéria-prima§r"
+		""
+		"O §aPolímero§r leva pasta tóxica, frasco de radônio, pó de enxofre e ferro. É a base do equipamento desse bioma."
 	]
 	quest.5A01000000000075.title: "Polímero"
 	quest.5A01000000000076.quest_desc: [
-		"Comece o traje antirradiação pela máscara."
+		"§eTraje antirradiação§r"
+		""
+		"Comece pela §amáscara§r, feita de placas de polímero, e complete o traje antes de ficar muito tempo lá."
 	]
 	quest.5A01000000000076.title: "Proteção"
 	quest.5A01000000000077.quest_desc: [
-		"Polímero, urânio e um núcleo físsil."
+		"§eTiro de urânio§r"
+		""
+		"A §aArma de Raios§r combina polímero, barra de urânio e núcleo físsil. Uma das armas mais chamativas das cavernas."
 	]
 	quest.5A01000000000077.title: "Arma de Raios"
 	quest.5A01000000000078.quest_desc: [
-		"Opcional: o maior monstro das cavernas."
+		"§eO maior monstro§r"
+		""
+		"A §aTremorzilla§r é um desafio opcional e enorme, ligado ao embrião imortal. Só vá com equipamento de fim de jogo."
 	]
 	quest.5A01000000000078.title: "Tremorzilla"
 	quest.5A01000000000079.quest_desc: [
-		"Leve como respirar."
+		"§eLeve como respirar§r"
+		""
+		"A §aFossa Abissal§r fica no fundo do mar. O §aCapacete de Mergulho§r ajuda você a ficar lá embaixo."
 	]
 	quest.5A01000000000079.title: "Fossa Abissal"
 	quest.5A0100000000007A.quest_desc: [
-		"Um predador enorme das profundezas. Opcional."
+		"§ePredador das profundezas§r"
+		""
+		"O §aHullbreaker§r é enorme e opcional. A neve marinha, obtida alimentando um porco-do-mar, serve até para rejuvenescer corais."
 	]
 	quest.5A0100000000007A.title: "Hullbreaker"
 	quest.5A0100000000007B.quest_desc: [
-		"O reino da escuridão."
+		"§eReino sem luz§r"
+		""
+		"Os §aVazios Desolados§r são escuridão quase total. Leve tochas, comida e uma rota de volta para buscar §aEscuridão Pura§r."
 	]
 	quest.5A0100000000007B.title: "Vazios Desolados"
 	quest.5A0100000000007C.quest_desc: [
-		"Escuridão pura, asas de vesper e seda sombria."
+		"§eUma flecha vira muitas§r"
+		""
+		"O §aArco do Pavor§r transforma uma única flecha numa saraivada de flechas sombrias. Ótimo contra grupos."
 	]
 	quest.5A0100000000007C.title: "Arco do Pavor"
 	quest.5A0100000000007D.quest_desc: [
-		"Seda sombria e uma gema oculta."
+		"§eVista a sombra§r"
+		""
+		"O §aManto das Trevas§r é feito de seda sombria e uma gema oculta. Um item para quem domina os Vazios."
 	]
 	quest.5A0100000000007D.title: "Manto das Trevas"
 	quest.5A0100000000007E.quest_desc: [
-		"Tudo aqui é comestível, quase."
+		"§eTudo doce§r"
+		""
+		"Na §aCaverna de Doces§r quase tudo é comestível. Explore e colha os ingredientes do lugar."
 	]
 	quest.5A0100000000007E.title: "Caverna de Doces"
 	quest.5A0100000000007F.quest_desc: [
-		"Feita de menta gelada e bengala doce."
+		"§eLança gelada§r"
+		""
+		"A §aLança de Menta§r junta menta gelada e bengala doce e pode resfriar vários inimigos no impacto."
 	]
 	quest.5A0100000000007F.title: "Lança de Menta"
 }

@@ -354,31 +354,45 @@
 	]
 	quest.1000000000007284.title: "Tachyon Collector"
 	quest.5A01000000000046.quest_desc: [
-		"A helper for multiblock machines."
+		"§eBuild the easy way§r"
+		""
+		"The §aFrame Placer§r builds the frame for compatible machines: sneak and right-click the machine."
 	]
 	quest.5A01000000000046.title: "Frame Placer"
 	quest.5A01000000000047.quest_desc: [
-		"Addons now go up to tier 9."
+		"§eMore speed§r"
+		""
+		"The §aSpeed Addon Tier 2§r is assembled from the basic addon. Tiers go up to 9."
 	]
 	quest.5A01000000000047.title: "Speed Tier 2"
 	quest.5A01000000000048.quest_desc: [
-		"Spend less energy."
+		"§eLess power§r"
+		""
+		"The §aEfficiency Addon Tier 2§r lowers machine power use. Handy when generators cannot keep up."
 	]
 	quest.5A01000000000048.title: "Efficiency Tier 2"
 	quest.5A01000000000049.quest_desc: [
-		"Process more at once."
+		"§eSeveral at once§r"
+		""
+		"The §aProcessing Addon Tier 2§r makes a machine process more per cycle."
 	]
 	quest.5A01000000000049.title: "Processing Tier 2"
 	quest.5A0100000000004A.quest_desc: [
-		"Store more energy."
+		"§eMore reserve§r"
+		""
+		"The §aCapacitor Addon Tier 2§r increases the energy a machine stores."
 	]
 	quest.5A0100000000004A.title: "Capacitor Tier 2"
 	quest.5A0100000000004B.quest_desc: [
-		"An endgame addon."
+		"§eAcross dimensions§r"
+		""
+		"Attach the §aCross Dimensional Addon§r to a drone port so drones travel between dimensions. An endgame part."
 	]
 	quest.5A0100000000004B.title: "Cross Dimensional"
 	quest.5A01000000001008.quest_desc: [
-		"An expensive tool: it needs a netherite block."
+		"§eRemove a black hole§r"
+		""
+		"The §aDislocator§r is expensive. Hold one in each hand and right-click a black hole to remove it."
 	]
 	quest.5A01000000001008.title: "Black Hole Dislocator"
 }

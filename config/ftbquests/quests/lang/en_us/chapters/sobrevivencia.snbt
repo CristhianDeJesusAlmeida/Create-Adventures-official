@@ -1,58 +1,86 @@
 {
 	quest.5A01000000000080.quest_desc: [
-		"Climate matters: watch the temperature."
+		"§eFeel the weather§r"
+		""
+		"The §aThermometer§r shows the world temperature on right-click. Worn as an accessory, it shows your body temperature."
 	]
 	quest.5A01000000000080.title: "Thermometer"
 	quest.5A01000000000081.quest_desc: [
-		"Carry water with you."
+		"§eNever leave without water§r"
+		""
+		"Thirst matters here. Fill your §aCanteen§r before travelling, especially to deserts."
 	]
 	quest.5A01000000000081.title: "Canteen"
 	quest.5A01000000000082.quest_desc: [
-		"Purify water before drinking."
+		"§eDrink clean§r"
+		""
+		"Purify water before drinking to stay out of trouble. §aPurified Water§r is also an ingredient."
 	]
 	quest.5A01000000000082.title: "Clean Water"
 	quest.5A01000000000083.quest_desc: [
-		"Purified water, sugar and fruit."
+		"§eRefreshment§r"
+		""
+		"Purified water, sugar and fruit make §ajuice§r, a tastier way to quench thirst."
 	]
 	quest.5A01000000000083.title: "Juices"
 	quest.5A01000000000084.quest_desc: [
-		"Needs netherite scrap."
+		"§eLarge canteen§r"
+		""
+		"The §aLarge Canteen§r holds more water but needs netherite scrap."
 	]
 	quest.5A01000000000084.title: "Large Canteen"
 	quest.5A01000000000085.quest_desc: [
-		"Flowers and seeds make healing herbs."
+		"§eField medicine§r"
+		""
+		"Flowers and seeds make §aHealing Herbs§r, the base of healing items."
 	]
 	quest.5A01000000000085.title: "Herbs"
 	quest.5A01000000000086.quest_desc: [
-		"Herbs and plasters."
+		"§eFirst aid§r"
+		""
+		"A §aBandage§r combines healing herbs and plaster. Carry a few on every trip."
 	]
 	quest.5A01000000000086.title: "Bandage"
 	quest.5A01000000000087.quest_desc: [
-		"The full treatment."
+		"§eFull treatment§r"
+		""
+		"The §aMedkit§r builds on a bandage with gold, iron and wool. For when things get bad."
 	]
 	quest.5A01000000000087.title: "Medkit"
 	quest.5A01000000000088.quest_desc: [
-		"Gold and herbs in a bottle."
+		"§eTonic§r"
+		""
+		"Gold and herbs in a bottle make a §aTonic§r, another boost for your health."
 	]
 	quest.5A01000000000088.title: "Tonic"
 	quest.5A01000000000089.quest_desc: [
-		"Where warm and cold strings are made."
+		"§eSew your comfort§r"
+		""
+		"At the §aSewing Table§r you apply coats to clothing using warm and cold threads."
 	]
 	quest.5A01000000000089.title: "Sewing Table"
 	quest.5A0100000000008A.quest_desc: [
-		"Against the heat."
+		"§eBeat the heat§r"
+		""
+		"The §aCooling Coat§r uses cold thread and helps in hot biomes."
 	]
 	quest.5A0100000000008A.title: "Cooling Coat"
 	quest.5A0100000000008B.quest_desc: [
-		"Against the cold."
+		"§eBeat the cold§r"
+		""
+		"The §aHeating Coat§r uses warm thread and protects you in snow."
 	]
 	quest.5A0100000000008B.title: "Warming Coat"
 	quest.5A0100000000008C.quest_desc: [
-		"Combine both coats."
+		"§eBoth ways§r"
+		""
+		"Merge the cooling and heating coats into the §aThermal Coat§r, good for any weather."
 	]
 	quest.5A0100000000008C.title: "Thermal Coat"
 	quest.5A0100000000008D.quest_desc: [
-		"Collect nine fragments found around the world."
+		"§eMore health§r"
+		""
+		"Combine nine fragments found around the world into a §aHeart Container§r to gain health."
 	]
 	quest.5A0100000000008D.title: "Crystal Heart"
 }

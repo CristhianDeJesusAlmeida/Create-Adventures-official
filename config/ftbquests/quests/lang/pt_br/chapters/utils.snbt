@@ -1,58 +1,86 @@
 {
 	quest.5A01000000000068.quest_desc: [
-		"Ache qualquer bioma."
+		"§eAche biomas§r"
+		""
+		"A §aBússola da Natureza§r abre uma lista de biomas e aponta o caminho até o escolhido."
 	]
 	quest.5A01000000000068.title: "Bússola da Natureza"
 	quest.5A01000000000069.quest_desc: [
-		"Ache estruturas, inclusive as dos chefes."
+		"§eAche estruturas§r"
+		""
+		"A §aBússola do Explorador§r procura estruturas, inclusive as dos chefes. Essencial para a aventura."
 	]
 	quest.5A01000000000069.title: "Bússola do Explorador"
 	quest.5A01000000001004.quest_desc: [
-		"Um bloco próprio para cortar madeira."
+		"§eMadeira sem desperdício§r"
+		""
+		"A §aSerraria§r é uma bancada própria para cortar madeira em tábuas, escadas e outras peças."
 	]
 	quest.5A01000000001004.title: "Serraria"
 	quest.5A01000000001005.quest_desc: [
-		"Cartografe estradas para viajar rápido por elas."
+		"§eAbra estradas§r"
+		""
+		"Use o §aMapa de Cartografia§r para registrar um caminho andando por ele. Depois ligue uma placa perto da rota para viajar rápido."
 	]
 	quest.5A01000000001005.title: "Mapa de Estradas"
 	quest.5A01000000000060.quest_desc: [
-		"Uma alternativa às mochilas sofisticadas, feita com couro, linha e ferro."
+		"§eSua mochila§r"
+		""
+		"Couro, linha e ferro fazem a §aMochila§r. Os espaços extras são liberados na tela dela com níveis de XP ou Fichas de Desbloqueio."
 	]
 	quest.5A01000000000060.title: "Mochila Simples"
 	quest.5A01000000000061.quest_desc: [
-		"Pendure a mochila em casa."
+		"§eGuarde na parede§r"
+		""
+		"A §aPrateleira de Mochila§r pendura a mochila em casa. A receita já rende quatro."
 	]
 	quest.5A01000000000061.title: "Prateleira de Mochila"
 	quest.5A01000000000062.quest_desc: [
-		"Automatize a mochila com uma doca."
+		"§eAutomatize§r"
+		""
+		"A §aDoca de Mochila§r leva cobre e funil e liga a mochila à sua automação."
 	]
 	quest.5A01000000000062.title: "Doca de Mochila"
 	quest.5A01000000000063.quest_desc: [
-		"Coloque vários blocos de uma vez."
+		"§eConstrua rápido§r"
+		""
+		"A §aVarinha de Ferro§r coloca vários blocos de uma vez, estendendo a face em que você mira."
 	]
 	quest.5A01000000000063.title: "Varinha de Construção"
 	quest.5A01000000000064.quest_desc: [
-		"Alcança mais blocos."
+		"§eMais alcance§r"
+		""
+		"A §aVarinha de Diamante§r coloca mais blocos por clique que a de ferro."
 	]
 	quest.5A01000000000064.title: "Varinha de Diamante"
 	quest.5A01000000000065.quest_desc: [
-		"A melhor das varinhas."
+		"§eA melhor varinha§r"
+		""
+		"A §aVarinha de Netherita§r é a que coloca mais blocos. Para obras grandes."
 	]
 	quest.5A01000000000065.title: "Varinha de Netherita"
 	quest.5A01000000000066.quest_desc: [
-		"Uma melhoria para construir no ar."
+		"§eConstrua no ar§r"
+		""
+		"Aplique o §aMolde do Anjo§r na varinha pela mesa de ferraria. Ele coloca blocos do lado oposto e, com o bloco na mão secundária, até no ar."
 	]
 	quest.5A01000000000066.title: "Molde do Anjo"
 	quest.5A01000000000067.quest_desc: [
-		"Uma bancada na palma da mão. Há versões para outras estações."
+		"§eBancada portátil§r"
+		""
+		"A §aBancada no Palito§r abre o crafting em qualquer lugar. Existem versões para outras estações."
 	]
 	quest.5A01000000000067.title: "Bancada no Palito"
 	quest.5A01000000001001.quest_desc: [
-		"Descarte os itens que sobram."
+		"§eSem tralha§r"
+		""
+		"A §aLixeira§r apaga itens que sobram e tem filtro para até 9 itens. Cuidado com o que coloca nela."
 	]
 	quest.5A01000000001001.title: "Lixeira"
 	quest.5A01000000001002.quest_desc: [
-		"Junte as lixeiras de itens, líquidos e energia."
+		"§eTudo numa só§r"
+		""
+		"A §aLixeira Suprema§r junta as três lixeiras e descarta itens, líquidos e energia."
 	]
 	quest.5A01000000001002.title: "Lixeira Suprema"
 }

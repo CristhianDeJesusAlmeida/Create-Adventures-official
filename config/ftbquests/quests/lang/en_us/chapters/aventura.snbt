@@ -320,35 +320,51 @@
 	]
 	quest.0020000000700080.title: "Mowzie Spear"
 	quest.5A0100000000000C.quest_desc: [
-		"Find the yeti hideout and defeat Skor."
+		"§eIce and claws§r"
+		""
+		"Find the lair of §aSkor the Yeti§r. The ice gauntlet freezes targets on hit and is your trophy."
 	]
 	quest.5A0100000000000C.title: "Skor, the Yeti"
 	quest.5A0100000000000D.quest_desc: [
-		"Look for the sandworm nest."
+		"§eUnder the sand§r"
+		""
+		"Seek the nest of §aSirok§r in the desert. The sandworm gauntlet shoots poison while right-click is held."
 	]
 	quest.5A0100000000000D.title: "Sirok, the Sandworm"
 	quest.5A0100000000000E.quest_desc: [
-		"The knight waits in the underworld arena."
+		"§eDuel below§r"
+		""
+		"§aHelvar§r waits in the underworld arena. His sword throws a powerful slash on right-click."
 	]
 	quest.5A0100000000000E.title: "Helvar, the Knight"
 	quest.5A0100000000000F.quest_desc: [
-		"Search the sea for the kraken ship."
+		"§eSea monster§r"
+		""
+		"Find the ship of §aNerakyss§r on the ocean. Kraken teeth become special weapons."
 	]
 	quest.5A0100000000000F.title: "Nerakyss, the Kraken"
 	quest.5A01000000000010.quest_desc: [
-		"The infernal dragon lives in the dragon tower."
+		"§eThe dragon tower§r"
+		""
+		"§aAshlord§r lives atop the dragon tower. Bring fire resistance."
 	]
 	quest.5A01000000000010.title: "Ashlord, the Dragon"
 	quest.5A01000000000011.quest_desc: [
-		"Craft a chestplate from dragon bones."
+		"§eBone armor§r"
+		""
+		"Use dragon bones to make the §achestplate§r. A prize worthy of the fight."
 	]
 	quest.5A01000000000011.title: "Dragon Bones"
 	quest.5A01000000000012.quest_desc: [
-		"Three kraken teeth and two sticks."
+		"§eLegendary trident§r"
+		""
+		"Three teeth and two sticks make the §aKraken Trident§r, which damages and pulls nearby foes on impact."
 	]
 	quest.5A01000000000012.title: "Kraken Trident"
 	quest.5A01000000000013.quest_desc: [
-		"Made from kraken teeth."
+		"§eLiving pull§r"
+		""
+		"The §aUndying Tentacle§r hooks you to a block, or drags a creature to you."
 	]
 	quest.5A01000000000013.title: "Undying Tentacle"
 }

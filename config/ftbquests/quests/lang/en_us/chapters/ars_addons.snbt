@@ -276,63 +276,93 @@
 	]
 	quest.0020000000730069.title: "Elemancer Bracelet"
 	quest.5A01000000000038.quest_desc: [
-		"Pick an element. Focuses empower its magic."
+		"§ePath of Fire§r"
+		""
+		"Foci strengthen one element. The §aLesser Fire Focus§r is imbued with fire essence, amethyst and gold."
 	]
 	quest.5A01000000000038.title: "Lesser Fire Focus"
 	quest.5A01000000000039.quest_desc: [
-		"The path of water."
+		"§ePath of Water§r"
+		""
+		"The §aLesser Water Focus§r boosts water spells. Same recipe, with water essence."
 	]
 	quest.5A01000000000039.title: "Lesser Water Focus"
 	quest.5A0100000000003A.quest_desc: [
-		"The path of air."
+		"§ePath of Air§r"
+		""
+		"The §aLesser Air Focus§r favors wind and movement spells. Imbue it with air essence."
 	]
 	quest.5A0100000000003A.title: "Lesser Air Focus"
 	quest.5A0100000000003B.quest_desc: [
-		"The path of earth."
+		"§ePath of Earth§r"
+		""
+		"The §aLesser Earth Focus§r favors earth spells. Imbue it with earth essence."
 	]
 	quest.5A0100000000003B.title: "Lesser Earth Focus"
 	quest.5A0100000000003C.quest_desc: [
-		"Needs the Wilden Tribute and the essences. Unlocks greater focuses and elemental armor."
+		"§eMaster the elements§r"
+		""
+		"The §aMark of Mastery§r combines the Wilden tribute and every essence. It unlocks the greater foci and elemental armors."
 	]
 	quest.5A0100000000003C.title: "Mark of Mastery"
 	quest.5A0100000000003D.quest_desc: [
-		"The greater focus. Other elements follow the same pattern."
+		"§eGreater focus§r"
+		""
+		"With the Mark of Mastery, upgrade your focus in the enchanting apparatus. The other elements follow the same recipe."
 	]
 	quest.5A0100000000003D.title: "Focus of Fire"
 	quest.5A0100000000003E.quest_desc: [
-		"Keep your trinkets together."
+		"§eLess clutter§r"
+		""
+		"The §aCurio Bag§r stores the curios you are not wearing. Cheap: a chest and magebloom fiber."
 	]
 	quest.5A0100000000003E.title: "Trinkets Pouch"
 	quest.5A0100000000003F.quest_desc: [
-		"Made in the enchanting apparatus."
+		"§eMagic mirror§r"
+		""
+		"The §aSpell Mirror§r is made in the enchanting apparatus with archwood, quartz, gold and source."
 	]
 	quest.5A0100000000003F.title: "Spell Mirror"
 	quest.5A01000000000040.quest_desc: [
-		"Starbuncles like to dress up too."
+		"§eStarbuncle fashion§r"
+		""
+		"The §aStar Hat§r dresses up your helper. Pure style and easy to make."
 	]
 	quest.5A01000000000040.title: "Starbuncle Hat"
 	quest.5A01000000000041.quest_desc: [
-		"Give a starbuncle a new job."
+		"§eMining starbuncle§r"
+		""
+		"Give a starbuncle the §aMiner Helmet§r to change its job and put it to mine."
 	]
 	quest.5A01000000000041.title: "Starminer"
 	quest.5A01000000000042.quest_desc: [
-		"A starbuncle that places blocks."
+		"§eBuilder starbuncle§r"
+		""
+		"With the §aBuilder§r item, a starbuncle places blocks for you."
 	]
 	quest.5A01000000000042.title: "Starbuilder"
 	quest.5A01000000000043.quest_desc: [
-		"Store and move fluids with magic."
+		"§eMagic fluids§r"
+		""
+		"The §aFluid Jar§r stores liquids the Ars Nouveau way. It is the base of the fluid pieces."
 	]
 	quest.5A01000000000043.title: "Fluid Jar"
 	quest.5A01000000000044.quest_desc: [
-		"Starbuncles hauling fluids."
+		"§eLiving transport§r"
+		""
+		"The §aStar Bucket§r makes starbuncles carry fluids between containers."
 	]
 	quest.5A01000000000044.title: "Starbucket"
 	quest.5A01000000000045.quest_desc: [
-		"A fluid jar and a relay."
+		"§eCondense source§r"
+		""
+		"A fluid jar and a relay make the §aSource Condenser§r."
 	]
 	quest.5A01000000000045.title: "Source Condenser"
 	quest.5A01000000001007.quest_desc: [
-		"A starbuncle producing rotation for Create."
+		"§eMagic into rotation§r"
+		""
+		"The §aStarbuncle Wheel§r has a starbuncle generate rotation for Create. A friendly bridge between both mods."
 	]
 	quest.5A01000000001007.title: "Starbuncle Wheel"
 }

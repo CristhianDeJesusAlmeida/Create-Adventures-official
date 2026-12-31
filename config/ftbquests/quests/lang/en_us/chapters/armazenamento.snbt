@@ -474,7 +474,9 @@
 	]
 	quest.2000000000820079.title: "Ender Pouch"
 	quest.5A01000000001003.quest_desc: [
-		"A copper backtank becomes a backpack upgrade."
+		"§eAir in your pack§r"
+		""
+		"The §aPressurized Air Upgrade§r turns a copper backtank into a backpack upgrade. It takes some inventory space and refills with the pack placed and given rotation."
 	]
 	quest.5A01000000001003.title: "Air in a Backpack"
 }

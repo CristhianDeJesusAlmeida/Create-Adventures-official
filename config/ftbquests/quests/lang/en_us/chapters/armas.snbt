@@ -256,47 +256,69 @@
 	]
 	quest.0020000000920064.title: "Solar"
 	quest.5A01000000000001.quest_desc: [
-		"Cataclysm's ancient metal can now be forged into Simply Swords weapons. There are 15 shapes; start with the longsword."
+		"§eCataclysm arsenal§r"
+		""
+		"Ancient metal ingots now make Simply Swords weapons in 15 shapes. The §alongsword§r is a good start."
 	]
 	quest.5A01000000000001.title: "Ancient Metal Blade"
 	quest.5A01000000000002.quest_desc: [
-		"Black steel also makes any of the 15 weapon shapes."
+		"§eBlack Steel§r"
+		""
+		"Cataclysm black steel also works for all 15 shapes. Pick the one that suits how you fight."
 	]
 	quest.5A01000000000002.title: "Black Steel"
 	quest.5A01000000000003.quest_desc: [
-		"A weapon made from witherite ingots."
+		"§eWitherite§r"
+		""
+		"§aWitherite§r ingots and sticks forge another weapon line. It needs boss material, so plan the fight."
 	]
 	quest.5A01000000000003.title: "Witherite"
 	quest.5A01000000000004.quest_desc: [
-		"Smithing table: a netherite weapon, a cursium ingot and the cursium upgrade template."
+		"§eCursium upgrade§r"
+		""
+		"At the smithing table combine a §anetherite§r weapon, a cursium ingot and the cursium template."
 	]
 	quest.5A01000000000004.title: "Cursium"
 	quest.5A01000000000005.quest_desc: [
-		"Smithing table: a netherite weapon, an ignitium ingot and the ignitium upgrade template."
+		"§eIgnitium upgrade§r"
+		""
+		"At the smithing table combine a §anetherite§r weapon, an ignitium ingot and the ignitium template."
 	]
 	quest.5A01000000000005.title: "Ignitium"
 	quest.5A01000000000006.quest_desc: [
-		"Built by sequenced assembly starting from Create's wrench."
+		"§eA wrench that cuts§r"
+		""
+		"The §aCreator's Sword§r comes from sequenced assembly starting with a wrench and still works as one. Attacking adds air to your backtank."
 	]
 	quest.5A01000000000006.title: "Creator's Sword"
 	quest.5A01000000000007.quest_desc: [
-		"Upgrade the Creator's Sword with netherite on the smithing table."
+		"§eNetherite version§r"
+		""
+		"Take the Creator's Sword to the smithing table with netherite: stronger, with the same wrench functions."
 	]
 	quest.5A01000000000007.title: "Netherite Creator"
 	quest.5A01000000000008.quest_desc: [
-		"A shield made of planks and a shaft."
+		"§eSpinning shield§r"
+		""
+		"The §aCogwheel Shield§r is made of planks and a shaft. The rotation key spins it faster and faster; a backtank speeds that up."
 	]
 	quest.5A01000000000008.title: "Cogwheel Shield"
 	quest.5A01000000000009.quest_desc: [
-		"Upgrade the vanilla mace through sequenced assembly."
+		"§eCharge and smash§r"
+		""
+		"The §aFlywheel Mace§r starts from the vanilla mace. Hold right-click to store energy, then release to dash and smash."
 	]
 	quest.5A01000000000009.title: "Flywheel Mace"
 	quest.5A0100000000000A.quest_desc: [
-		"A grapple made from a frogport and goggles."
+		"§eFrog hook§r"
+		""
+		"The §aFrogport Grapple§r pulls you to distant blocks with right-click. Made with a frogport, goggles, string and slime."
 	]
 	quest.5A0100000000000A.title: "Frogport Grapple"
 	quest.5A0100000000000B.quest_desc: [
-		"A stand to display your sword."
+		"§eShow off your blade§r"
+		""
+		"The §aSword Pedestal§r holds and displays your sword. A nice piece for the workshop."
 	]
 	quest.5A0100000000000B.title: "Pedestal"
 }

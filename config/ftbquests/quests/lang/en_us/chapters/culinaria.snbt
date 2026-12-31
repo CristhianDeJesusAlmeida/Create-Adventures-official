@@ -256,35 +256,51 @@
 	]
 	quest.2000000000850064.title: "Preservation Chamber"
 	quest.5A01000000000053.quest_desc: [
-		"Cataclysm Delight brings the bosses to the kitchen."
+		"§eBoss kitchen§r"
+		""
+		"Cataclysm Delight puts bosses on the menu. Start with the §aAncient Metal Knife§r."
 	]
 	quest.5A01000000000053.title: "Ancient Knife"
 	quest.5A01000000000054.quest_desc: [
-		"Cook amethyst crab meat."
+		"§eAmethyst meat§r"
+		""
+		"Cook amethyst crab meat. It works as food and as an ingredient."
 	]
 	quest.5A01000000000054.title: "Amethyst Crab"
 	quest.5A01000000000055.quest_desc: [
-		"Bread, crab, greens and tomato."
+		"§eHearty snack§r"
+		""
+		"Bread, cooked crab, a leafy green and tomato make a §asandwich§r good for expeditions."
 	]
 	quest.5A01000000000055.title: "Crab Sandwich"
 	quest.5A01000000000056.quest_desc: [
-		"Pot-cooked with berries and cabbage."
+		"§eSea to pot§r"
+		""
+		"§aGrilled Lionfish§r goes in the cooking pot with sweet berries and cabbage."
 	]
 	quest.5A01000000000056.title: "Grilled Lionfish"
 	quest.5A01000000000057.quest_desc: [
-		"Coral with tomato sauce."
+		"§eCoral soup§r"
+		""
+		"Cook a coral chunk with tomato sauce for §aRed Coral Stew§r."
 	]
 	quest.5A01000000000057.title: "Red Coral Stew"
 	quest.5A01000000000058.quest_desc: [
-		"A void jaw dessert."
+		"§eDark dessert§r"
+		""
+		"A void jaw with ice and sugar becomes a §aVoid Popsicle§r."
 	]
 	quest.5A01000000000058.title: "Void Popsicle"
 	quest.5A01000000000059.quest_desc: [
-		"A boss dish: needs the monstrous horn."
+		"§eMonster feast§r"
+		""
+		"The §aHoney Glazed Horn§r takes the monstrous horn, honey, berries and rice. A dish to celebrate a win."
 	]
 	quest.5A01000000000059.title: "Glazed Horn"
 	quest.5A0100000000005A.quest_desc: [
-		"Only for those who have beaten the boss."
+		"§eChampion's dish§r"
+		""
+		"The §aMaledictus Heart Stew§r requires beating the boss. Cook the heart with tomato sauce."
 	]
 	quest.5A0100000000005A.title: "Maledictus Stew"
 }

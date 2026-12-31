@@ -320,35 +320,51 @@
 	]
 	quest.0020000000700080.title: "Lança Mowzie"
 	quest.5A0100000000000C.quest_desc: [
-		"Encontre o esconderijo do yeti e derrote Skor."
+		"§eGelo e garras§r"
+		""
+		"Ache o esconderijo de §aSkor, o Yeti§r. A manopla de gelo congela o alvo nos golpes e é o seu troféu."
 	]
 	quest.5A0100000000000C.title: "Skor, o Yeti"
 	quest.5A0100000000000D.quest_desc: [
-		"Procure o ninho do verme de areia."
+		"§eDebaixo da areia§r"
+		""
+		"Procure o ninho de §aSirok§r no deserto. A manopla do verme dispara veneno quando você segura o botão direito."
 	]
 	quest.5A0100000000000D.title: "Sirok, o Verme"
 	quest.5A0100000000000E.quest_desc: [
-		"O cavaleiro espera na arena do submundo."
+		"§eDuelo no submundo§r"
+		""
+		"§aHelvar§r espera na arena do submundo. A espada dele lança um corte poderoso com o botão direito."
 	]
 	quest.5A0100000000000E.title: "Helvar, o Cavaleiro"
 	quest.5A0100000000000F.quest_desc: [
-		"Procure o navio do kraken no mar."
+		"§eMonstro do mar§r"
+		""
+		"Encontre o navio de §aNerakyss§r no oceano. Os dentes do kraken viram armas especiais."
 	]
 	quest.5A0100000000000F.title: "Nerakyss, o Kraken"
 	quest.5A01000000000010.quest_desc: [
-		"O dragão infernal vive na torre do dragão."
+		"§eA torre do dragão§r"
+		""
+		"§aAshlord§r vive no alto da torre do dragão. Vá com resistência ao fogo."
 	]
 	quest.5A01000000000010.title: "Ashlord, o Dragão"
 	quest.5A01000000000011.quest_desc: [
-		"Faça um peitoral com os ossos do dragão."
+		"§eArmadura de ossos§r"
+		""
+		"Use ossos do dragão para fazer o §apeitoral§r. Um prêmio à altura da luta."
 	]
 	quest.5A01000000000011.title: "Ossos de Dragão"
 	quest.5A01000000000012.quest_desc: [
-		"Três dentes de kraken e duas varetas."
+		"§eArpão lendário§r"
+		""
+		"Três dentes e duas varetas formam o §aTridente do Kraken§r, que causa dano e puxa quem está perto do impacto."
 	]
 	quest.5A01000000000012.title: "Tridente do Kraken"
 	quest.5A01000000000013.quest_desc: [
-		"Feito com dentes de kraken."
+		"§ePuxão vivo§r"
+		""
+		"O §aTentáculo Imortal§r prende você a um bloco, ou puxa uma criatura até você."
 	]
 	quest.5A01000000000013.title: "Tentáculo Imortal"
 }

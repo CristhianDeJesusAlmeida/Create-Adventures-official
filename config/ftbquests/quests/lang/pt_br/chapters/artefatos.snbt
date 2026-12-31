@@ -1,198 +1,296 @@
 {
 	quest.5A01000000000014.quest_desc: [
-		"Artefatos só aparecem em saques e em mímicos. Esta quest é opcional."
+		"§eFôlego extra§r"
+		""
+		"O §aSnorkel§r é uma relíquia opcional, achada em saques e mímicos, que ajuda a ficar mais tempo debaixo da água."
 	]
 	quest.5A01000000000014.title: "Relíquia: Snorkel"
 	quest.5A01000000000015.quest_desc: [
-		"Se achar tênis de corrida, equipe-os num slot de acessório."
+		"§ePernas rápidas§r"
+		""
+		"Os §aTênis de Corrida§r aumentam a velocidade ao correr. Equipe num slot de acessório se achar um par."
 	]
 	quest.5A01000000000015.title: "Relíquia: Tênis"
 	quest.5A01000000000016.quest_desc: [
-		"Outra relíquia de saque, opcional."
+		"§ePulo no ar§r"
+		""
+		"A §aNuvem na Garrafa§r permite dar um segundo pulo em pleno ar. Uma das melhores relíquias para explorar."
 	]
 	quest.5A01000000000016.title: "Relíquia: Nuvem na Garrafa"
 	quest.5A01000000000017.quest_desc: [
-		"Outra relíquia de saque, opcional."
+		"§eCave melhor§r"
+		""
+		"As §aGarras de Escavação§r elevam o nível de mineração das suas mãos. Relíquia opcional de saque."
 	]
 	quest.5A01000000000017.title: "Relíquia: Garras de Escavação"
 	quest.5A01000000000018.quest_desc: [
-		"Um artefato que pode ser assado na fogueira. Opcional."
+		"§eBife sem fim§r"
+		""
+		"A §aCarne Eterna§r não é consumida ao comer. Se achar uma, nunca mais passe fome."
 	]
 	quest.5A01000000000018.title: "Relíquia: Carne Eterna"
 	quest.6A01000000000000.quest_desc: [
-		"Alguns baús mordem. Artefatos vêm de acampamentos subterrâneos, baús e Mímicos, ao acaso: complete na ordem que achar."
+		"§eAlguns baús mordem§r"
+		""
+		"Artefatos vêm de acampamentos subterrâneos, baús e §aMímicos§r, ao acaso. Equipe o que achar nos slots de acessório e complete na ordem que quiser."
 	]
 	quest.6A01000000000000.title: "Mímico"
 	quest.6A01000000000001.quest_desc: [
-		"Beba e coma mais rápido."
+		"§eSede rápida§r"
+		""
+		"Você bebe e come em menos tempo. Útil no meio de uma luta, com poções e comida."
 	]
 	quest.6A01000000000001.title: "Chapéu de Bebidas de Plástico"
 	quest.6A01000000000002.quest_desc: [
-		"Beba e coma mais rápido, com mais estilo."
+		"§eCom mais estilo§r"
+		""
+		"Mesmo efeito do chapéu de plástico, num visual muito mais chamativo."
 	]
 	quest.6A01000000000002.title: "Chapéu de Bebidas Divertido"
 	quest.6A01000000000003.quest_desc: [
-		"Melhora sua reputação com os aldeões."
+		"§eBom de conversa§r"
+		""
+		"Os aldeões vendem mais barato para você. Use antes de negociar."
 	]
 	quest.6A01000000000003.title: "Chapéu de Aldeão"
 	quest.6A01000000000004.quest_desc: [
-		"Os mobs largam mais itens, como com Pilhagem."
+		"§eSorte no saque§r"
+		""
+		"Os mobs largam mais itens, como com um nível de Pilhagem. Ótimo para farmar materiais."
 	]
 	quest.6A01000000000004.title: "Chapéu Supersticioso"
 	quest.6A01000000000005.quest_desc: [
-		"Suas montarias correm mais."
+		"§eGalope§r"
+		""
+		"Suas montarias correm mais. Vale a pena em viagens longas."
 	]
 	quest.6A01000000000005.title: "Chapéu de Cowboy"
 	quest.6A01000000000006.quest_desc: [
-		"Pesca mais rápida e com mais sorte."
+		"§eDia de pesca§r"
+		""
+		"A pesca fica mais rápida e com mais chance de tesouro."
 	]
 	quest.6A01000000000006.title: "Chapéu de Pescador"
 	quest.6A01000000000007.quest_desc: [
-		"Enxergue no escuro."
+		"§eOlhos na noite§r"
+		""
+		"Enxergue no escuro sem poção nem tocha. O efeito pode ser ligado e desligado."
 	]
 	quest.6A01000000000007.title: "Óculos de Visão Noturna"
 	quest.6A01000000000008.quest_desc: [
-		"Mais minérios por bloco, como com Fortuna."
+		"§eSorte na mina§r"
+		""
+		"Os blocos minerados rendem mais, como com um nível de Fortuna."
 	]
 	quest.6A01000000000008.title: "Cachecol da Sorte"
 	quest.6A01000000000009.quest_desc: [
-		"Deixa você invisível."
+		"§eSumiço§r"
+		""
+		"Você fica invisível. Bom para atravessar um lugar cheio de mobs."
 	]
 	quest.6A01000000000009.title: "Cachecol da Invisibilidade"
 	quest.6A0100000000000A.quest_desc: [
-		"Você fica mais tempo invulnerável depois de levar dano."
+		"§eRespiro extra§r"
+		""
+		"Depois de levar dano você fica invulnerável por mais tempo, o que ajuda contra ataques em sequência."
 	]
 	quest.6A0100000000000A.title: "Colar da Cruz"
 	quest.6A0100000000000B.quest_desc: [
-		"Velocidade ao levar dano."
+		"§eCorra!§r"
+		""
+		"Ao levar dano você ganha velocidade para escapar ou reposicionar."
 	]
 	quest.6A0100000000000B.title: "Colar do Pânico"
 	quest.6A0100000000000C.quest_desc: [
-		"Pode chamar um raio em quem te ataca e protege de raios."
+		"§eFúria do céu§r"
+		""
+		"Quem atacar você pode levar um raio, e você fica protegido de raios."
 	]
 	quest.6A0100000000000C.title: "Pingente de Choque"
 	quest.6A0100000000000D.quest_desc: [
-		"Pode incendiar quem te ataca."
+		"§eToque e queime§r"
+		""
+		"Quem atacar você pode pegar fogo."
 	]
 	quest.6A0100000000000D.title: "Pingente de Chamas"
 	quest.6A0100000000000E.quest_desc: [
-		"Pode devolver dano a quem te ataca."
+		"§eEspinhos§r"
+		""
+		"Parte das vezes, quem atacar você também leva dano."
 	]
 	quest.6A0100000000000E.title: "Pingente de Espinhos"
 	quest.6A0100000000000F.quest_desc: [
-		"Você afunda na água, com mais fôlego e sem dano de queda ao mergulhar."
+		"§ePara o fundo§r"
+		""
+		"Você se move livremente dentro da água, como se andasse no fundo."
 	]
 	quest.6A0100000000000F.title: "Amuleto do Afundamento"
 	quest.6A01000000000010.quest_desc: [
-		"Deixa você menor."
+		"§ePequeno e ágil§r"
+		""
+		"Você diminui de tamanho e passa por lugares apertados."
 	]
 	quest.6A01000000000010.title: "Amuleto do Encolhimento"
 	quest.6A01000000000011.quest_desc: [
-		"Ataques mais rápidos."
+		"§eGarras rápidas§r"
+		""
+		"Seus ataques ficam mais rápidos. Combina com armas de golpe forte."
 	]
 	quest.6A01000000000011.title: "Garras Ferais"
 	quest.6A01000000000012.quest_desc: [
-		"Mais dano corpo a corpo."
+		"§ePunho forte§r"
+		""
+		"Aumenta o dano dos seus ataques."
 	]
 	quest.6A01000000000012.title: "Luva do Poder"
 	quest.6A01000000000013.quest_desc: [
-		"Seus golpes incendeiam os inimigos."
+		"§eMãos em chamas§r"
+		""
+		"Seus golpes corpo a corpo causam dano de fogo."
 	]
 	quest.6A01000000000013.title: "Manopla de Fogo"
 	quest.6A01000000000014.quest_desc: [
-		"Seus golpes empurram mais longe."
+		"§eEmpurrão§r"
+		""
+		"Seus golpes jogam os inimigos mais longe, bom para manter distância."
 	]
 	quest.6A01000000000014.title: "Pistão de Bolso"
 	quest.6A01000000000015.quest_desc: [
-		"Recupere vida ao causar dano."
+		"§eSede de vida§r"
+		""
+		"Seus golpes podem devolver vida a você."
 	]
 	quest.6A01000000000015.title: "Luva Vampírica"
 	quest.6A01000000000016.quest_desc: [
-		"Mobs largam mais experiência."
+		"§eMais experiência§r"
+		""
+		"As criaturas largam mais XP. Ajuda até a liberar espaços da mochila."
 	]
 	quest.6A01000000000016.title: "Gancho Dourado"
 	quest.6A01000000000017.quest_desc: [
-		"Minera mais rápido por um tempo depois de comer."
+		"§eComeu, minerou§r"
+		""
+		"Depois de comer, você minera mais rápido por um tempo."
 	]
 	quest.6A01000000000017.title: "Anel de Cebola"
 	quest.6A01000000000018.quest_desc: [
-		"Os minérios saem já fundidos."
+		"§eFundição na hora§r"
+		""
+		"Os minérios minerados já saem fundidos, poupando fornalha."
 	]
 	quest.6A01000000000018.title: "Aquecedor de Picareta"
 	quest.6A01000000000019.quest_desc: [
-		"Seus golpes podem causar Decomposição."
+		"§eToque sombrio§r"
+		""
+		"Seus golpes podem causar Decomposição no alvo."
 	]
 	quest.6A01000000000019.title: "Pulseira da Decomposição"
 	quest.6A0100000000001A.quest_desc: [
-		"Resistência ao fogo depois de se queimar."
+		"§eSem queimaduras§r"
+		""
+		"Ao sofrer dano de fogo, você ganha resistência ao fogo por um tempo."
 	]
 	quest.6A0100000000001A.title: "Crânio de Obsidiana"
 	quest.6A0100000000001B.quest_desc: [
-		"Encurta efeitos negativos."
+		"§eAntídoto§r"
+		""
+		"Efeitos negativos passam muito mais rápido."
 	]
 	quest.6A0100000000001B.title: "Receptáculo de Antídoto"
 	quest.6A0100000000001C.quest_desc: [
-		"Atrai os itens do chão."
+		"§eÍmã de itens§r"
+		""
+		"Os itens próximos vêm até você. O efeito pode ser ligado e desligado."
 	]
 	quest.6A0100000000001C.title: "Atraidor Universal"
 	quest.6A0100000000001D.quest_desc: [
-		"Mais corações de vida."
+		"§eCoração extra§r"
+		""
+		"Aumenta a sua vida máxima. Um dos artefatos mais úteis contra chefes."
 	]
 	quest.6A0100000000001D.title: "Coração de Cristal"
 	quest.6A0100000000001E.quest_desc: [
-		"Nade pelo ar por um tempo."
+		"§eNade no céu§r"
+		""
+		"Use a tecla indicada no item para nadar pelo ar por um tempo limitado."
 	]
 	quest.6A0100000000001E.title: "Flamingo de Hélio"
 	quest.6A0100000000001F.quest_desc: [
-		"Um golpe fatal te teleporta para longe."
+		"§eSegunda chance§r"
+		""
+		"Um golpe fatal pode teleportar você para longe em vez de matar."
 	]
 	quest.6A0100000000001F.title: "Totem do Coro"
 	quest.6A01000000000020.quest_desc: [
-		"Pérolas do Fim gastam fome em vez de serem consumidas."
+		"§eTeleporte à vontade§r"
+		""
+		"Pérolas do Fim não são consumidas nem causam dano, mas gastam fome."
 	]
 	quest.6A01000000000020.title: "Motor de Dobra"
 	quest.6A01000000000021.quest_desc: [
-		"Corra sobre a água."
+		"§eSobre as águas§r"
+		""
+		"Corra e passe por cima de líquidos sem afundar."
 	]
 	quest.6A01000000000021.title: "Corredores Aquáticos"
 	quest.6A01000000000022.quest_desc: [
-		"Pule mais alto e sofra menos com quedas."
+		"§eCoelhinho§r"
+		""
+		"Pule mais alto e sofra menos dano de queda."
 	]
 	quest.6A01000000000022.title: "Saltadores de Coelho"
 	quest.6A01000000000023.quest_desc: [
-		"Creepers fogem de você."
+		"§eMiau§r"
+		""
+		"Os creepers evitam chegar perto de você. Alívio para quem constrói."
 	]
 	quest.6A01000000000023.title: "Pantufas de Gatinho"
 	quest.6A01000000000024.quest_desc: [
-		"Ande mais rápido na neve."
+		"§eNeve firme§r"
+		""
+		"Ande sobre neve fofa sem afundar e mais rápido na neve."
 	]
 	quest.6A01000000000024.title: "Raquetes de Neve"
 	quest.6A01000000000025.quest_desc: [
-		"Resista a empurrões e não escorregue."
+		"§ePés firmes§r"
+		""
+		"Você não é empurrado e escorrega menos no gelo."
 	]
 	quest.6A01000000000025.title: "Espinhos Firmes"
 	quest.6A01000000000026.quest_desc: [
-		"Nade mais rápido."
+		"§eNadador§r"
+		""
+		"Você nada com mais agilidade. Ótimo para explorar o oceano."
 	]
 	quest.6A01000000000026.title: "Pés de Pato"
 	quest.6A01000000000027.quest_desc: [
-		"Na grama, recupera fome; comer faz as plantas crescerem."
+		"§ePés na terra§r"
+		""
+		"Andando na grama você recupera fome aos poucos, e comer faz as plantas crescerem."
 	]
 	quest.6A01000000000027.title: "Botas Enraizadas"
 	quest.6A01000000000028.quest_desc: [
-		"Agachado, ande sobre a lava sem se queimar no chão quente."
+		"§ePisando em lava§r"
+		""
+		"Agachado, você fica em pé sobre a lava e não se queima no chão quente."
 	]
 	quest.6A01000000000028.title: "Sapatos de Lavagante"
 	quest.6A01000000000029.quest_desc: [
+		"§eSó pela risada§r"
+		""
 		"Puramente por diversão. Faz exatamente o que você imagina."
 	]
 	quest.6A01000000000029.title: "Almofada de Pum"
 	quest.6A0100000000002A.quest_desc: [
-		"Na mão, amortece a queda e serve de escudo."
+		"§eGuarda-chuva útil§r"
+		""
+		"Segurando na mão, você cai devagar e ainda pode usá-lo como escudo."
 	]
 	quest.6A0100000000002A.title: "Guarda-chuva"
 	quest.6A0100000000002B.quest_desc: [
-		"Cozinhe a Carne Eterna: um bife que nunca acaba."
+		"§eBife eterno§r"
+		""
+		"Asse a §aCarne Eterna§r para obter um bife que não acaba quando você come."
 	]
 	quest.6A0100000000002B.title: "Bife Eterno"
 }

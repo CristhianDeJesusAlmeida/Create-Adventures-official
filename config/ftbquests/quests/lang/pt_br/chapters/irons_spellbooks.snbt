@@ -224,23 +224,33 @@
 	]
 	quest.2000000000014050.title: "Fragmento de Alma Divino"
 	quest.5A0100000000005B.quest_desc: [
-		"Comece o caminho do bardo com uma runa em branco e blocos musicais."
+		"§eO caminho do bardo§r"
+		""
+		"A §aRuna Melódica§r une uma runa em branco a blocos musicais. É a porta de entrada da magia sonora."
 	]
 	quest.5A0100000000005B.title: "Runa Melódica"
 	quest.5A0100000000005C.quest_desc: [
-		"O instrumento do bardo."
+		"§eInstrumento encantado§r"
+		""
+		"Faça a §aHarpa§r com a runa melódica, linha e lingote arcano."
 	]
 	quest.5A0100000000005C.title: "Harpa"
 	quest.5A0100000000005D.quest_desc: [
-		"Melhore a armadura de mago na mesa de ferraria."
+		"§eVista-se de bardo§r"
+		""
+		"Na mesa de ferraria, melhore o peitoral de mago com essência arcana e a runa melódica."
 	]
 	quest.5A0100000000005D.title: "Traje de Bardo"
 	quest.5A0100000000005E.quest_desc: [
-		"Junte discos e chifres de cabra."
+		"§eGrimório musical§r"
+		""
+		"O §aGrimório Sinfônico§r reúne discos de música, chifres de cabra e o livro de diamante. Um grande passo para o bardo."
 	]
 	quest.5A0100000000005E.title: "Grimório Sinfônico"
 	quest.5A0100000000005F.quest_desc: [
-		"Uma melhoria para o equipamento do bardo."
+		"§eReforço musical§r"
+		""
+		"O §aOrbe Melódico§r junta um orbe de melhoria à runa e fortalece o equipamento do bardo."
 	]
 	quest.5A0100000000005F.title: "Orbe Melódico"
 }

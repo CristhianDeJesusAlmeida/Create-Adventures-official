@@ -474,7 +474,9 @@
 	]
 	quest.2000000000820079.title: "Bolsa do Ender"
 	quest.5A01000000001003.quest_desc: [
-		"Um tanque de cobre vira uma melhoria de mochila."
+		"§eFôlego na mochila§r"
+		""
+		"O §aUpgrade de Ar Pressurizado§r transforma um tanque de cobre em melhoria de mochila. Ocupa parte do inventário e é recarregado com a mochila colocada e ligada à rotação."
 	]
 	quest.5A01000000001003.title: "Ar na Mochila"
 }

@@ -178,127 +178,189 @@
 	]
 	quest.1000000000004010.title: "Montagem Concluída: Piloto Automático"
 	quest.5A01000000000019.quest_desc: [
-		"Minere platina e derreta o minério. É a base das peças avançadas de propulsão."
+		"§eMetal de propulsão§r"
+		""
+		"A §aPlatina§r é minerada e fundida. Ela é a base das peças avançadas, então vale guardar um estoque."
 	]
 	quest.5A01000000000019.title: "Platina"
 	quest.5A0100000000001A.quest_desc: [
-		"Prense os lingotes."
+		"§ePara a prensa§r"
+		""
+		"Passe o lingote na §aPrensa Mecânica§r para obter a §aChapa de Platina§r, usada no propulsor vetorial."
 	]
 	quest.5A0100000000001A.title: "Chapa de Platina"
 	quest.5A0100000000001B.quest_desc: [
-		"Asas de chapa de ferro para a sua aeronave."
+		"§eSustentação§r"
+		""
+		"As §aAsas§r são baratas: chapa de ferro, liga de andesito e pepitas. Use várias para dar forma à aeronave."
 	]
 	quest.5A0100000000001B.title: "Asas"
 	quest.5A0100000000001C.quest_desc: [
-		"O primeiro propulsor movido a fluido."
+		"§eEmpuxo a fluido§r"
+		""
+		"O §aPropulsor§r queima combustível líquido levado por canos e bomba. É o primeiro motor de verdade da sua nave."
 	]
 	quest.5A0100000000001C.title: "Propulsor"
 	quest.5A0100000000001D.quest_desc: [
-		"Um propulsor para combustível sólido."
+		"§eEmpuxo a carvão§r"
+		""
+		"O §aPropulsor de Combustível Sólido§r dispensa tanques e bombas. Uma opção simples para as primeiras naves."
 	]
 	quest.5A0100000000001D.title: "Combustível Sólido"
 	quest.5A0100000000001E.quest_desc: [
-		"Um motor de chapas de cobre."
+		"§eForça a calor§r"
+		""
+		"O §aMotor Stirling§r é feito de chapas de cobre, engrenagem e eixo. Uma fonte compacta de rotação para levar a bordo."
 	]
 	quest.5A0100000000001E.title: "Motor Stirling"
 	quest.5A0100000000001F.quest_desc: [
-		"Peça avançada: acumulador e indutor de redstone do Simulated."
+		"§ePropulsão elétrica§r"
+		""
+		"O §aPropulsor Iônico§r pede acumulador e indutor de redstone do Simulated, além de um mecanismo de precisão. É um passo caro e avançado."
 	]
 	quest.5A0100000000001F.title: "Propulsor Iônico"
 	quest.5A01000000000020.quest_desc: [
-		"Um propulsor que aponta o empuxo."
+		"§eEmpuxo que aponta§r"
+		""
+		"O §aPropulsor Vetorial§r parte do iônico e usa um sensor gimbal para direcionar o empuxo, útil para manobras finas."
 	]
 	quest.5A01000000000020.title: "Empuxo Vetorial"
 	quest.5A01000000000021.quest_desc: [
-		"Controla a inclinação por redstone."
+		"§eInclinação por sinal§r"
+		""
+		"O §aAdaptador de Inclinação§r controla o ângulo com redstone. Combine com alavancas analógicas para ajustar aos poucos."
 	]
 	quest.5A01000000000021.title: "Adaptador de Inclinação"
 	quest.5A01000000000022.quest_desc: [
-		"Monte o painel de comando da sua nave."
+		"§eSeu painel de comando§r"
+		""
+		"A §aMesa de Controle§r recebe módulos e transmite os comandos por redstone link. Comece a cabine por ela."
 	]
 	quest.5A01000000000022.title: "Mesa de Controle"
 	quest.5A01000000000023.quest_desc: [
-		"Uma estação de controle compacta."
+		"§eCabine compacta§r"
+		""
+		"O §aSuporte de Controle§r é a versão menor, feita com carcaça de cobre. Cabe bem em veículos pequenos."
 	]
 	quest.5A01000000000023.title: "Suporte de Controle"
 	quest.5A01000000000024.quest_desc: [
-		"Encaixe módulos na mesa para acionar a nave."
+		"§eAlavanca de encaixe§r"
+		""
+		"O §aMódulo de Alavanca§r se encaixa na mesa de controle e dá a você um comando analógico para a nave."
 	]
 	quest.5A01000000000024.title: "Módulo de Alavanca"
 	quest.5A01000000000025.quest_desc: [
-		"Quatro alavancas viram um quadrante de aceleração."
+		"§eQuadrante de potência§r"
+		""
+		"Quatro módulos de alavanca formam as §aManetes§r. Ótimo para controlar vários propulsores de uma vez."
 	]
 	quest.5A01000000000025.title: "Manetes"
 	quest.5A01000000000026.quest_desc: [
-		"Feito na bancada mecânica."
+		"§ePilotagem na mão§r"
+		""
+		"O §aJoystick§r é montado na bancada mecânica com latão e um mecanismo de precisão. Deixa a pilotagem bem mais natural."
 	]
 	quest.5A01000000000026.title: "Joystick"
 	quest.5A01000000000027.quest_desc: [
-		"Um atuador para mover partes da nave."
+		"§ePartes que se mexem§r"
+		""
+		"O §aServo Mecânico§r gira até um ângulo definido. Use para lemes, flaps e outras peças móveis."
 	]
 	quest.5A01000000000027.title: "Servo Mecânico"
 	quest.5A01000000000028.quest_desc: [
-		"Volante mais sensor gimbal."
+		"§eEstabilidade§r"
+		""
+		"Volante de inércia mais sensor gimbal formam o §aGiroscópio§r, que ajuda a manter a nave estável."
 	]
 	quest.5A01000000000028.title: "Giroscópio"
 	quest.5A01000000000029.quest_desc: [
-		"A base para navegar em alto mar."
+		"§eAo mar§r"
+		""
+		"A §aVela de Navio§r é o começo da navegação: uma vela comum com linha. O vento faz o trabalho e não gasta combustível."
 	]
 	quest.5A01000000000029.title: "Vela de Navio"
 	quest.5A0100000000002A.quest_desc: [
-		"Vire o seu barco."
+		"§eDireção§r"
+		""
+		"Coloque o §aLeme§r na popa; as velas o usam para saber onde é a frente. Num mancal giratório, ele passa a virar o barco."
 	]
 	quest.5A0100000000002A.title: "Leme"
 	quest.5A0100000000002B.quest_desc: [
-		"Para quando o vento não ajuda."
+		"§eQuando o vento falha§r"
+		""
+		"O §aMotor de Barco§r queima combustível para girar a hélice. Instale na popa, com a hélice dentro da água."
 	]
 	quest.5A0100000000002B.title: "Motor de Barco"
 	quest.5A0100000000002C.quest_desc: [
-		"Mantenha o navio parado."
+		"§eParado no lugar§r"
+		""
+		"A §aÂncora§r pesa 20 quilos e passa a pesar 1 tonelada ao tocar o fundo, segurando o barco."
 	]
 	quest.5A0100000000002C.title: "Âncora"
 	quest.5A0100000000002D.quest_desc: [
-		"Saiba de onde vem o vento."
+		"§eLeia o vento§r"
+		""
+		"O §aCata-vento§r aponta a direção do vento. Navegue seguindo a seta; com os óculos de engenheiro aparece o aproveitamento em porcentagem."
 	]
 	quest.5A0100000000002D.title: "Cata-vento"
 	quest.5A0100000000002E.quest_desc: [
-		"Prense algas para os equipamentos submarinos."
+		"§eFeita de algas§r"
+		""
+		"Prense kelp para fazer a §aMembrana Ficológica§r. Ela pode ser enchida de ar e entra nos equipamentos de mergulho."
 	]
 	quest.5A0100000000002E.title: "Membrana"
 	quest.5A0100000000002F.quest_desc: [
-		"O que faz o submarino afundar e subir."
+		"§eSobe e desce§r"
+		""
+		"O §aTanque de Lastro§r faz o submarino flutuar; encha de água para afundar. Os óculos de engenheiro mostram a capacidade."
 	]
 	quest.5A0100000000002F.title: "Tanque de Lastro"
 	quest.5A01000000000030.quest_desc: [
-		"Uma saída para o lastro."
+		"§eSaída do lastro§r"
+		""
+		"A §aVentilação de Lastro§r é uma saída barata para o sistema de tanques, feita com cobre."
 	]
 	quest.5A01000000000030.title: "Ventilação"
 	quest.5A01000000000031.quest_desc: [
-		"Janelas que aguentam a pressão."
+		"§eJanelas que aguentam§r"
+		""
+		"O §aVidro Pressurizado§r suporta a pressão das profundezas. Vidro comum não é uma boa ideia num submarino."
 	]
 	quest.5A01000000000031.title: "Vidro Pressurizado"
 	quest.5A01000000000032.quest_desc: [
-		"Impulso debaixo d'água."
+		"§eImpulso submerso§r"
+		""
+		"O §aPropulsor Aquático§r junta bomba, cobre e hélice para mover o submarino debaixo da água."
 	]
 	quest.5A01000000000032.title: "Propulsor Aquático"
 	quest.5A01000000000033.quest_desc: [
-		"Use a água para conseguir oxigênio."
+		"§eAr a partir da água§r"
+		""
+		"O §aEletrolisador§r usa a água para conseguir oxigênio, essencial em viagens longas no fundo."
 	]
 	quest.5A01000000000033.title: "Eletrolisador"
 	quest.5A01000000000034.quest_desc: [
-		"Respire dentro da nave."
+		"§eRespire a bordo§r"
+		""
+		"O §aDifusor de Oxigênio§r leva o ar para dentro da nave, para você respirar sem subir."
 	]
 	quest.5A01000000000034.title: "Difusor de Oxigênio"
 	quest.5A01000000000035.quest_desc: [
-		"Peitoral de cobre para mergulhar."
+		"§eContra a pressão§r"
+		""
+		"O §aPeitoral de Mergulho§r faz parte do traje de cobre. Com o traje completo você aguenta até 280 m; sem ele a pressão machuca a partir de 120 m."
 	]
 	quest.5A01000000000035.title: "Traje de Mergulho"
 	quest.5A01000000000036.quest_desc: [
-		"Enxergue o que está no escuro."
+		"§eVer no escuro§r"
+		""
+		"O §aSonar§r revela o que está escondido na escuridão do mar. Leve antes de explorar o fundo."
 	]
 	quest.5A01000000000036.title: "Sonar"
 	quest.5A01000000000037.quest_desc: [
-		"Desça até o bioma abissal. Vá preparado."
+		"§eDesça ao Abismo§r"
+		""
+		"Monte o §aBarômetro§r e acompanhe a profundidade na descida até o bioma abissal. Vá com traje completo e lastro funcionando."
 	]
 	quest.5A01000000000037.title: "O Abismo"
 	quest.5A0100000000008E.quest_desc: [
