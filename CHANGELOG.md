@@ -18,7 +18,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - Resource pack Visual Traveler's Titles (títulos ilustrados ao entrar nas dimensões; ativar no menu de resource packs).
 - Epic Fight: Curios Compat, para os itens dos slots do Curios aparecerem no modelo do Epic Fight.
 - Golpes do Epic Fight para as 5 espadas e a maça do Creator Sword.
-- Epic Fight: o Wrought Helmet (Mowzie's Mobs) ganhou um modelo próprio, para não sair da cabeça na terceira pessoa (ainda sem teste no jogo).
+- Epic Fight: o Wrought Helmet (Mowzie's Mobs) ganhou um modelo próprio, para não sair da cabeça na terceira pessoa.
 - No modo de combate do Epic Fight, o rolamento do Bosses'Rise passa a usar a animação do Epic Fight, virando o corpo na diagonal.
 - Aeronautics reorganizado em grade, um bloco por mod.
 - Descrições das quests novas reescritas em português e inglês.
