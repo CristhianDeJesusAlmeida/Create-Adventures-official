@@ -513,6 +513,10 @@ file = "config/iris.properties"
 hash = "d40569c223121c556c8a41bb7184b6401bd94b70e7cbe79da4ec7b960185304b"
 
 [[files]]
+file = "kubejs/assets/mowziesmobs/animmodels/armor/wrought_helmet.json"
+hash = "2ed6180034693ea0f15bac39eccfd4d260f28a85f7ba4b8429ceb17c7539da97"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
