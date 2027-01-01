@@ -65,7 +65,6 @@
 				id: "artifacts:mimic_spawn_egg"
 			}
 			id: "6A01000000000000"
-			optional: true
 			rewards: [
 				{
 					count: 2
