@@ -26,7 +26,7 @@ Versão estimada pelos commits desde a v0.9.0: o NeoForge mudou de 21.1.248 para
 - As quests de nível do Sophisticated Storage (cobre a netherita) pedem o upgrade, que serve para baú e barril (ainda sem teste no jogo).
 - Livro de quests organizado em grupos: Create, Tecnologia e Energia, Armazenamento e ME, Magia, Aventura e Combate, Culinária e Decoração. Introdução e os capítulos do Minecraft ficam no topo, fora de grupo.
 - Capítulo Utils com os utilitários soltos (bússolas, serraria, Via Romana, bastões de construção, mesa portátil, lixeiras e Backpacked). Glifos entrou em Ars Nouveau, Apotheosis Gear em Apotheosis, e Ore Excavation, Enchantment Industry e Diesel Generators viraram Create: Indústria. Layout mais compacto em 14 capítulos.
-- Capítulo Artifacts no grupo Aventura e Combate: uma quest por artefato (48) mais a do Mímico, em colunas por slot com um ícone em cima de cada uma; as 5 que estavam em Aventura foram para ele.
+- Capítulo Artifacts no grupo Aventura e Combate: uma quest por artefato (48) mais a do Mímico, em colunas por slot com um ícone em cima de cada uma; as 5 que estavam em Aventura foram para ele. O capítulo só conclui com os 48 artefatos (ainda sem teste no jogo).
 - Addons de Create e Create Aeronautics: Aeroworks, Gadgets & Gizmos, Simulated Copycats, Propulsion: Simulated, Offroad: Narrow Roads, Connected e Dreams & Desires. Também Via Romana (viagem rápida por estradas) e Dreams Menu (menu principal 3D, com cutscenes ao entrar e sair do mundo; ainda sem teste no jogo).
 - Sophisticated Core, Backpacks e Storage, com resource packs para combinar com o Create.
 - Mochila do Backpacked ampliada para 15 × 8 (120 slots), liberados com XP (até 30 níveis por slot) ou com a Ficha de Desbloqueio, que ganhou receita.
