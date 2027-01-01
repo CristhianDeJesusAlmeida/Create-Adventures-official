@@ -13,6 +13,10 @@ file = "config/ars_nouveau-common.toml"
 hash = "b1a7e267eac38e5dab7a225798f854333eb45a405e1caee6e895af1cc51b006f"
 
 [[files]]
+file = "config/artifacts/general.toml"
+hash = "89914268eb2411fa4b644ba77da79f558d2b1bca69810004dad1a0589596684a"
+
+[[files]]
 file = "config/backpacked.backpack.toml"
 hash = "0e09acc960b2b24fb364d7fe0b5018738042e943f2f7e03cef50f167058241bd"
 
