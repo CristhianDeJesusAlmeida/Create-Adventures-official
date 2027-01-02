@@ -604,7 +604,7 @@ metafile = true
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
-hash = "c9853b3f3c724700c0441c5114171bb67afb0386c0361b9446b7067f89b1f525"
+hash = "e576823631e7a0fe6b8891ce4a5f0aa8a6f365ec56f0227bd5cca457f38d4a21"
 metafile = true
 
 [[files]]
@@ -1529,7 +1529,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "6ca3f50359c5584e56accdd003ea49689614efeb69a5c315da80080319810f9c"
+hash = "4f7ef8bd9e05ab690a81d0f698d38a25bbaf0729953fd015bca3a852aadf7689"
 metafile = true
 
 [[files]]
@@ -1925,11 +1925,6 @@ metafile = true
 [[files]]
 file = "mods/simulated-copycats.pw.toml"
 hash = "d51634fccfc5064d7f60f8863ba9b83c489d8e62e68f5d431f7c9fa7434a4c98"
-metafile = true
-
-[[files]]
-file = "mods/skillcasting.pw.toml"
-hash = "977106292084d2a9e621c67d97c51db910ffa40a10656c9a597d36a1b547c1d4"
 metafile = true
 
 [[files]]
