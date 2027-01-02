@@ -1,13 +1,13 @@
 name = "Create-Aeronautics:Compatibility + Bug fixes"
-filename = "fuck-sable-1.8.0.jar"
+filename = "fuck-sable-1.8.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/YS1hdEUp/versions/7yXD09Rw/fuck-sable-1.8.0.jar"
+url = "https://cdn.modrinth.com/data/YS1hdEUp/versions/gJdM0GXS/fuck-sable-1.8.2.jar"
 hash-format = "sha512"
-hash = "7d048282db2414ff389550c2f173926ecce358432bf0e65480c340f70d0e96bedd4191150ae32edca6bac5180e2c3010af03d6ad43996f67246bc7d605df9fbd"
+hash = "ed43357d6fa92fcccf627f8734f6eb7764832013eecf77b7b958f119496d2fbcc81bfbe333201360743f42ee6586214802ec1afc7121468ef5b4498745f2380a"
 
 [update]
 [update.modrinth]
 mod-id = "YS1hdEUp"
-version = "7yXD09Rw"
+version = "gJdM0GXS"

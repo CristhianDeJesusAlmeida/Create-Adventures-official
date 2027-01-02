@@ -1,13 +1,13 @@
 name = "Epic Fight - Mod Compat"
-filename = "epicfightcompat-1.1.0-mc1.21.1-neoforge.jar"
+filename = "epicfightcompat-1.2.0-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hjgBurqe/versions/tI0fnvPU/epicfightcompat-1.1.0-mc1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/hjgBurqe/versions/H0edDzCF/epicfightcompat-1.2.0-mc1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "c0584e740636bc58fbedae69b577c3636f765b4bd014cc7f6ab33d6feee476f6e9c58e7b0ce07d7e35f66eee17763dd88c450d3c0058ce0f51fbe1459a460b61"
+hash = "f45cf4eb300362812e45665daf31665f88c2c26f2f17f2680597a450d23ce591e3e4b0ebd646c29ab03711a7bfb31c2a68c5b40c799d01ce03a61c0ffc13f2ce"
 
 [update]
 [update.modrinth]
 mod-id = "hjgBurqe"
-version = "tI0fnvPU"
+version = "H0edDzCF"

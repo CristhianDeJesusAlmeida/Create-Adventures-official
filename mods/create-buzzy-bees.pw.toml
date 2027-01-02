@@ -1,13 +1,13 @@
 name = "Create: Buzzy Bees"
-filename = "cbbees-1.7.1.jar"
+filename = "cbbees-1.7.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/eYbO4GyQ/versions/z3JzT5bu/cbbees-1.7.1.jar"
+url = "https://cdn.modrinth.com/data/eYbO4GyQ/versions/81rakjgy/cbbees-1.7.2.jar"
 hash-format = "sha512"
-hash = "47819f59f5672273cf1c40378f83fb158c5291fcf7399f14900d44c2643117c0c89576bca9d7d19957a280853bdf59326d6407b1431583e86fb30706e822ba8f"
+hash = "2e5fced8f8fc7637fce154795c4afbbc50b23576a1d57796f378d34d06f5f44c51d559dfa3b82c69ae212f08d8cd9728370e7d2424392e0bf2e1dd68552b586d"
 
 [update]
 [update.modrinth]
 mod-id = "eYbO4GyQ"
-version = "z3JzT5bu"
+version = "81rakjgy"
