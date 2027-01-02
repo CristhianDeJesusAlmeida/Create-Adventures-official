@@ -38,7 +38,7 @@ hash = "928493806598d9c8b2016fcbec84728dc953ec74da50647ec3cb416d5fa0f0dd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aeronautics.snbt"
-hash = "b4ebd78d72ecbe14e45093c2f88911b7cd970f4dcc04e66f2d16eafb87c788aa"
+hash = "39c3f9b2066cd85458c3d92872d74081c0af586e3cbee6756266eaf1280260b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/alexscaves.snbt"
@@ -86,7 +86,7 @@ hash = "52f769a2ac6e8e2d0a3950499a5fb4ff0ba98b9a3511e40613fe675dcbcd943e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_addons.snbt"
-hash = "59fa29ec4543057423de0e2c9bd14883dbe4b2308eec259d2be5c28ad98378ea"
+hash = "379c094c000670245fd8bec4e6807ca8917fc37d350e8814a0ea040092d8c9b1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_crafts_additions.snbt"
@@ -206,7 +206,7 @@ hash = "434dd5e7f200a33ae3d8a6deab4d35eae207613193b96be7b6dfa46e3929eb3e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/aeronautics.snbt"
-hash = "a44ab59e95936b71075e467954d72223d583e841145505b978261b93a24a0d2a"
+hash = "848baeb68bd23eaf2025d145710ffd05d7e8b2a51f34cda6a16b0afce9631e0a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/alexscaves.snbt"
@@ -254,7 +254,7 @@ hash = "f9403ee373d77cc2f71da6eda9d2949b00d607bf4101df1f6a51786efb5fb323"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_addons.snbt"
-hash = "f0df5c402eb86c194830ea5e7f7e0caef8fc4e4bed71d09e2f061c8e53c7f82d"
+hash = "5a1ce1e0f253ecc688e30297ab71c7c545b4228d379bee03a74682c049bc6242"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us/chapters/create_crafts_additions.snbt"
@@ -370,7 +370,7 @@ hash = "50fddf15853ba8d1ae0f432520650cd5417a0fbd7222182a96838fdeb219800f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/aeronautics.snbt"
-hash = "b32fc6540693fde929b33137f1fb62f4ae8a33e01114e7b2240b3eb944839604"
+hash = "e1691223169ec0c0049f92de4884ae9962f3c5ed6f5002101c220d834162d688"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/alexscaves.snbt"
@@ -418,7 +418,7 @@ hash = "30302063c5e62ed9d11ca092a7d7a389d072ea24ffb643b9d34c0422982b40ba"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_addons.snbt"
-hash = "fb1aa31fb5c381cc8993aa32773db26face0e7d52dac46ace63522c0a5ef9932"
+hash = "145e04170bfb9da2f41e94933a00ca372ced8343d1deee4e5a651d7b48155e5b"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br/chapters/create_crafts_additions.snbt"
@@ -604,7 +604,7 @@ metafile = true
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
-hash = "e576823631e7a0fe6b8891ce4a5f0aa8a6f365ec56f0227bd5cca457f38d4a21"
+hash = "c9853b3f3c724700c0441c5114171bb67afb0386c0361b9446b7067f89b1f525"
 metafile = true
 
 [[files]]
@@ -789,7 +789,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "dd56ff2bcc4253d1d70c08333632743fb56cdc4cf5518dc6afc024164633145d"
+hash = "b6ded3d1fd7a2685f65ab5ffb8af22d79f44161344cd339952b4ef6a76cc935c"
 metafile = true
 
 [[files]]
@@ -929,7 +929,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "1c9f21b7aa723402f2685c0cd531a90316b06bff0e78f20ab0b60712a56cc274"
+hash = "8929cbf47182fd771d08dce08d2fb7ea9bf372226e56b90486afc700f89f8a16"
 metafile = true
 
 [[files]]
@@ -1029,7 +1029,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-gadgets-and-gizmos.pw.toml"
-hash = "3a2390ed14dae4a665beb530fb4296496ddb6c1aac090dc573974977af940ada"
+hash = "ab417e28f79ef53f06751c33b5534f200f1b07ec5e48c8ccd938362d57266f0b"
 metafile = true
 
 [[files]]
@@ -1124,7 +1124,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-flight-control.pw.toml"
-hash = "ee0169c5308cad4f1dcc425f5c0980b86a3c6752d7b05bc9ad571b747c3438ad"
+hash = "eb189bb99bf89a6468090836a2323339d352f0b2e0a61944f6d23d072fe22ae7"
 metafile = true
 
 [[files]]
@@ -1169,12 +1169,12 @@ metafile = true
 
 [[files]]
 file = "mods/create-perfect-processing.pw.toml"
-hash = "85adf464cba75c8db514556b10ef530d4d2011aad12c8cc7fa5911ec804ce3dc"
+hash = "6c2f6978ab64d8981ee0edd01355b96abb4639bc76719261593443546ff2c4b2"
 metafile = true
 
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
-hash = "f82cdd570cb4f6bd9b87a6a30c5e5ecc23125dfcecc715d4950a17301de8c58a"
+hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
 metafile = true
 
 [[files]]
@@ -1349,7 +1349,7 @@ metafile = true
 
 [[files]]
 file = "mods/extreme_sound_muffler.pw.toml"
-hash = "7a60a9640f09e527a7d2bef362ee0e950dc5047a549a2afcb802f266818b7cd4"
+hash = "4cfe001731eb349782c964641fb58ffa1e785feea49e0bf89012b08ab9b3012f"
 metafile = true
 
 [[files]]
@@ -1529,7 +1529,7 @@ metafile = true
 
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "4f7ef8bd9e05ab690a81d0f698d38a25bbaf0729953fd015bca3a852aadf7689"
+hash = "6ca3f50359c5584e56accdd003ea49689614efeb69a5c315da80080319810f9c"
 metafile = true
 
 [[files]]
@@ -1928,6 +1928,11 @@ hash = "d51634fccfc5064d7f60f8863ba9b83c489d8e62e68f5d431f7c9fa7434a4c98"
 metafile = true
 
 [[files]]
+file = "mods/skillcasting.pw.toml"
+hash = "977106292084d2a9e621c67d97c51db910ffa40a10656c9a597d36a1b547c1d4"
+metafile = true
+
+[[files]]
 file = "mods/sl-library.pw.toml"
 hash = "201ebeeb60f9fbe268de50f146fd6f9c9a8843d5b604cb8cb2649c4fb5ef81d1"
 metafile = true
@@ -1984,7 +1989,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "902b9f7cae33327dfb12e7a2dd454b20625644ce3c760d21b985e75e18a57e7c"
+hash = "167e5e7579e0df1665be0ede62504780672e73570e498b6675e7b476207aa8f6"
 metafile = true
 
 [[files]]
@@ -2059,7 +2064,7 @@ metafile = true
 
 [[files]]
 file = "mods/txnilib.pw.toml"
-hash = "bbf8f2ba1e4bba18c1f61b2f003063052f56dd9951ceae3e227b6cbf9affd29f"
+hash = "c6ff88922125e44f8da52fbb56a69610ce8a0cea0160f2450163d65b426069c8"
 metafile = true
 
 [[files]]
@@ -2069,7 +2074,7 @@ metafile = true
 
 [[files]]
 file = "mods/via-romana.pw.toml"
-hash = "9e26a9936491607f08239c18d8d41327172a401ae70dbce5c5277573f9c05be2"
+hash = "dfd233ca30dfa7010527941adc4977d81f6c35a18f88f1a4afebaa9e82445291"
 metafile = true
 
 [[files]]

@@ -2333,45 +2333,6 @@
 		}
 		{
 			dependencies: [
-				"2000000000003044"
-			]
-			dependency_requirement: "all_completed"
-			icon: {
-				id: "createpropulsion:tilt_adapter"
-			}
-			id: "5A01000000000021"
-			rewards: [
-				{
-					count: 4
-					id: "5A0300000000006A"
-					item: {
-						count: 1
-						id: "minecraft:redstone"
-					}
-					type: "item"
-				}
-				{
-					id: "5A0300000000006B"
-					type: "xp_levels"
-					xp_levels: 2
-				}
-			]
-			size: 1.0d
-			tasks: [
-				{
-					id: "5A02000000000069"
-					item: {
-						count: 1
-						id: "createpropulsion:tilt_adapter"
-					}
-					type: "item"
-				}
-			]
-			x: 12.0d
-			y: 9.5d
-		}
-		{
-			dependencies: [
 				"2000000000003062"
 				"2000000000003061"
 			]

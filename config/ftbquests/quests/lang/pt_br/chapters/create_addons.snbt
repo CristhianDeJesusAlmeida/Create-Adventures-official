@@ -172,9 +172,9 @@
 	]
 	quest.0020000000780043.title: "Pistola de Ferramentas de Voo"
 	quest.0020000000780044.quest_desc: [
-		"Mede a posição de uma aeronave montada."
+		"Rastreia entidades e blocos em estruturas montadas."
 	]
-	quest.0020000000780044.title: "Calculadora"
+	quest.0020000000780044.title: "Localizador Espacial"
 	quest.0020000000780045.quest_desc: [
 		"Marca qual lado é a frente da aeronave."
 	]

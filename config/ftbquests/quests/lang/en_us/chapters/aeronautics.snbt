@@ -241,14 +241,6 @@
 		"It needs platinum sheet and nugget, a finished ion thruster and a gimbal sensor. Place it where a small change of direction matters."
 	]
 	quest.5A01000000000020.title: "Vector Thrust"
-	quest.5A01000000000021.quest_desc: [
-		"§eTilt by signal§r"
-		""
-		"The §aTilt Adapter§r controls an angle with redstone. Pair it with analog levers for gradual adjustment."
-		""
-		"It uses a gantry shaft, a cogwheel, an andesite casing, redstone and an iron sheet. Test it while grounded before wiring it to an important surface."
-	]
-	quest.5A01000000000021.title: "Tilt Adapter"
 	quest.5A01000000000022.quest_desc: [
 		"§eYour command panel§r"
 		""

@@ -241,14 +241,6 @@
 		"Precisa de chapa e pepita de platina, um propulsor iônico pronto e um sensor gimbal. Coloque em pontos onde uma pequena correção de direção faça diferença."
 	]
 	quest.5A01000000000020.title: "Empuxo Vetorial"
-	quest.5A01000000000021.quest_desc: [
-		"§eInclinação por sinal§r"
-		""
-		"O §aAdaptador de Inclinação§r controla o ângulo com redstone. Combine com alavancas analógicas para ajustar aos poucos."
-		""
-		"A receita usa eixo de guindaste, engrenagem, carcaça de andesito, redstone e chapa de ferro. Faça testes parado no chão antes de ligar em uma superfície importante da nave."
-	]
-	quest.5A01000000000021.title: "Adaptador de Inclinação"
 	quest.5A01000000000022.quest_desc: [
 		"§eSeu painel de comando§r"
 		""

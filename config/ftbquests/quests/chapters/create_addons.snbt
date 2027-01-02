@@ -2211,13 +2211,13 @@
 			]
 		}
 		{
-			title: "Calculator"
+			title: "Spatial Locator"
 			dependencies: [
 				"20000000780041"
 			]
 			dependency_requirement: "all_completed"
 			icon: {
-				id: "create_flight_control:calculator"
+				id: "create_flight_control:locator"
 			}
 			id: "20000000780044"
 			hide_dependency_lines: true
@@ -2241,14 +2241,14 @@
 			x: 24.75d
 			y: 7.5d
 			description: [
-				"Measures the position of an assembled aircraft."
+				"Tracks entities and blocks on assembled structures."
 			]
 			tasks: [
 				{
 					id: "3000000078000043"
 					item: {
 						count: 1
-						id: "create_flight_control:calculator"
+						id: "create_flight_control:locator"
 					}
 					type: "item"
 				}

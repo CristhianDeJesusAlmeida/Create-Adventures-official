@@ -172,9 +172,9 @@
 	]
 	quest.0020000000780043.title: "Flight Tool Gun"
 	quest.0020000000780044.quest_desc: [
-		"Measures the position of an assembled aircraft."
+		"Tracks entities and blocks on assembled structures."
 	]
-	quest.0020000000780044.title: "Calculator"
+	quest.0020000000780044.title: "Spatial Locator"
 	quest.0020000000780045.quest_desc: [
 		"Marks which side is the front of the aircraft."
 	]
